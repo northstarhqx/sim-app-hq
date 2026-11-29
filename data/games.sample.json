@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "schema_version": 1,
+    "generated_at": "2026-11-29T12:00:00Z",
+    "is_sample": true,
+    "iterations_default": 50000
+  },
+  "games": [
+    {
+      "id": "nba-sample-001",
+      "sport": "NBA",
+      "start_time": "2026-11-29T00:30:00Z",
+      "status": "scheduled",
+      "venue": { "name": "Sample Arena", "city": "Sample City", "indoor": true, "lat": 40.0, "lon": -75.0 },
+      "teams": {
+        "away": { "name": "Sample Visitors", "abbr": "SVI", "record": "10-5", "streak": "W2" },
+        "home": { "name": "Sample Hosts", "abbr": "SHO", "record": "9-6", "streak": "L1" }
+      },
+      "simulation": {
+        "iterations": 50000,
+        "win_prob": { "away": 0.46, "home": 0.54, "tie": 0.0 },
+        "score_mean": { "away": 112.4, "home": 114.9 },
+        "score_median": { "away": 112.0, "home": 115.0 },
+        "total_mean": 227.3,
+        "margin_mean": 2.5,
+        "percentiles": {
+          "away_points": { "p10": 100, "p25": 106, "p50": 112, "p75": 119, "p90": 125 },
+          "home_points": { "p10": 102, "p25": 108, "p50": 115, "p75": 121, "p90": 127 },
+          "total_points": { "p10": 210, "p25": 218, "p50": 227, "p75": 236, "p90": 244 },
+          "margin": { "p10": -12, "p25": -5, "p50": 3, "p75": 10, "p90": 16 }
+        },
+        "game_script": { "close_within_5": 0.31, "blowout_12_plus": 0.22, "overtime": 0.06 }
+      },
+      "lineups": {
+        "away": [ { "name": "Sample Player A", "pos": "G", "starter": true, "status": "healthy", "note": null } ],
+        "home": [ { "name": "Sample Player B", "pos": "F", "starter": true, "status": "questionable", "note": "Sample ankle note" } ]
+      },
+      "weather": { "available": true, "indoor": true, "summary": "Indoor arena; weather has no model impact" },
+      "props": [
+        {
+          "player": "Sample Player A", "team": "SVI", "stat": "points",
+          "mean": 24.1, "median": 24.0, "p10": 15, "p90": 33,
+          "lines": [ { "line": 22.5, "over_prob": 0.57 } ]
+        }
+      ],
+      "news_ids": []
+    }
+  ]
+}

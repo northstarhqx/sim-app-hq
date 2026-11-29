@@ -1,0 +1,907 @@
+(() => {
+  "use strict";
+
+  const state = {
+    data: null,
+    view: "all",          // all | NBA | NHL | NFL | props | news
+    search: "",
+    activeGameId: null,
+    drawerTab: "sim",     // sim | lineups | weather | props | news
+    drawerPropsTeam: "ALL",
+    propsSport: "ALL",
+    propsStat: "ALL",
+    propsStartersOnly: false,
+    propsSort: "over",    // over | mean | name
+    propsLimit: 90,
+    newsSport: "ALL",
+    newsMatchedOnly: false,
+  };
+
+  const els = {
+    navPills: document.querySelectorAll(".nav-pill"),
+    brand: document.querySelector(".brand"),
+    search: document.getElementById("search-input"),
+    statusCard: document.getElementById("status-card"),
+    statusMsg: document.getElementById("status-message"),
+    statusTrials: document.getElementById("status-trials"),
+    statusUpdated: document.getElementById("status-updated"),
+    telemetryStats: document.getElementById("telemetry-stats"),
+    subToolbar: document.getElementById("sub-toolbar"),
+    content: document.getElementById("content-root"),
+    backdrop: document.getElementById("drawer-backdrop"),
+    drawer: document.getElementById("detail-drawer"),
+    drawerClose: document.getElementById("drawer-close"),
+    drawerSport: document.getElementById("drawer-sport-badge"),
+    drawerTime: document.getElementById("drawer-meta-time"),
+    drawerScoreboard: document.getElementById("drawer-scoreboard"),
+    drawerTabs: document.querySelectorAll(".drawer-tab"),
+    drawerBody: document.getElementById("drawer-body"),
+  };
+
+  function esc(val) {
+    return String(val ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+  }
+
+  function safeUrl(url) {
+    try {
+      const u = new URL(String(url));
+      return (u.protocol === "https:" || u.protocol === "http:") ? u.href : "#";
+    } catch {
+      return "#";
+    }
+  }
+
+  function fmtPct(p, digits = 1) {
+    if (typeof p !== "number" || Number.isNaN(p)) return "--";
+    return `${(p * 100).toFixed(digits)}%`;
+  }
+
+  function fmtNum(n, digits = 1) {
+    if (typeof n !== "number" || Number.isNaN(n)) return "--";
+    return n.toFixed(digits);
+  }
+
+  function fmtTime(iso) {
+    if (!iso) return "";
+    const d = new Date(iso);
+    if (Number.isNaN(d.getTime())) return iso;
+    return d.toLocaleString(undefined, {
+      month: "short", day: "numeric", hour: "numeric", minute: "2-digit",
+    });
+  }
+
+  function labelize(key) {
+    const map = {
+      close_within_5: "Close (within 5 pts)",
+      blowout_12_plus: "Blowout (12+ pts)",
+      blowout_15_plus: "Blowout (15+ pts)",
+      one_goal_game: "1-Goal Game",
+      two_plus_goal_win: "2+ Goal Margin",
+      three_plus_goal_win: "3+ Goal Margin",
+      one_score_within_8: "One-Score (<= 8 pts)",
+      multi_score_9_plus: "Multi-Score (9+ pts)",
+      blowout_14_plus: "Blowout (14+ pts)",
+      blowout_17_plus: "Blowout (17+ pts)",
+      overtime: "Overtime",
+    };
+    return map[key] || key.replace(/_/g, " ").replace(/\b\w/g, c => c.toUpperCase());
+  }
+
+  function statusBadgeClass(status) {
+    const s = (status || "Healthy").toLowerCase();
+    if (s === "healthy" || s === "active") return "status-healthy";
+    if (s.includes("out") || s.includes("reserve") || s.includes("suspend")) return "status-out";
+    return "status-q";
+  }
+
+  function teamLogoHtml(team, cls = "team-logo") {
+    if (team && team.logo) {
+      return `<img class="${cls}" src="${esc(team.logo)}" alt="${esc(team.abbr || "")}" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='grid';" /><div class="team-logo-fallback" style="display:none">${esc(team.abbr || "?")}</div>`;
+    }
+    return `<div class="team-logo-fallback">${esc((team && team.abbr) || "?")}</div>`;
+  }
+
+  async function loadBundle() {
+    const candidates = ["../data/data.json", "data/data.json", "/data/data.json"];
+    let lastErr = null;
+    for (const url of candidates) {
+      try {
+        const res = await fetch(url, { cache: "no-store" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return await res.json();
+      } catch (err) {
+        lastErr = err;
+      }
+    }
+    throw lastErr || new Error("Could not load data.json");
+  }
+
+  function updateCountsAndTelemetry() {
+    const meta = state.data.meta || {};
+    const counts = meta.counts || {};
+    const bySport = counts.by_sport || {};
+    document.getElementById("count-all").textContent = counts.total_games ?? state.data.games.length;
+    document.getElementById("count-nba").textContent = bySport.NBA ?? 0;
+    document.getElementById("count-nhl").textContent = bySport.NHL ?? 0;
+    document.getElementById("count-nfl").textContent = bySport.NFL ?? 0;
+    document.getElementById("count-props").textContent = (counts.props ?? 0).toLocaleString();
+    document.getElementById("count-news").textContent = counts.news ?? (state.data.news || []).length;
+
+    const leagueVals = Object.values(meta.leagues || {});
+    const iters = leagueVals.length ? (leagueVals[0].iterations || 50000) : 50000;
+    els.statusTrials.textContent = `${counts.total_games || 0} Games · ${Number(iters).toLocaleString()} Trials / Game`;
+    els.statusUpdated.textContent = `Updated ${fmtTime(meta.generated_at)}`;
+
+    els.telemetryStats.innerHTML = [
+      `<span class="telemetry-pill">${counts.weather_attached || 0} Weather Forecasts</span>`,
+      `<span class="telemetry-pill">${(counts.players || 0).toLocaleString()} Roster Players</span>`,
+      `<span class="telemetry-pill">${(counts.props || 0).toLocaleString()} Simulated Props</span>`,
+      `<span class="telemetry-pill">${counts.news || 0} News Stories</span>`,
+    ].join("");
+  }
+
+  function wxSummaryPill(g) {
+    const w = g.weather || {};
+    if (!w.available || typeof w.temp_f !== "number") {
+      return `<span class="wx-pill">${w.indoor ? "Indoor" : "Weather N/A"}</span>`;
+    }
+    const applied = w.model_adjustment && w.model_adjustment.applied;
+    const tag = w.indoor ? "Indoor" : `${Math.round(w.wind_mph || 0)} mph`;
+    const cls = applied ? "wx-pill applied" : "wx-pill";
+    const mult = applied ? ` · x${Number(w.model_adjustment.scoring_multiplier).toFixed(2)}` : "";
+    return `<span class="${cls}">${Math.round(w.temp_f)}°F · ${esc(tag)}${mult}</span>`;
+  }
+
+  function renderGameCard(g, index) {
+    const sim = g.simulation || {};
+    const away = g.teams.away;
+    const home = g.teams.home;
+    const wpA = sim.win_prob?.away ?? 0.5;
+    const wpH = sim.win_prob?.home ?? 0.5;
+    const dec = g.sport === "NHL" ? 2 : 1;
+    const scA = fmtNum(sim.score_mean?.away, dec);
+    const scH = fmtNum(sim.score_mean?.home, dec);
+    const total = fmtNum(sim.total_mean, dec);
+    const margin = sim.margin_mean ?? 0;
+    const favLabel = margin >= 0 ? `${home.abbr} -${Math.abs(margin).toFixed(1)}` : `${away.abbr} -${Math.abs(margin).toFixed(1)}`;
+    const otPct = fmtPct(sim.overtime_prob, 1);
+    const propsCount = (g.props || []).length;
+    const newsCount = (g.news_ids || []).length;
+    const stateTag = g.status === "in" ? " · LIVE" : g.status === "post" ? " · FINAL" : "";
+
+    return `
+      <article class="game-card" data-sport="${esc(g.sport)}" data-game-id="${esc(g.id)}" style="animation-delay:${Math.min(index, 12) * 28}ms" tabindex="0">
+        <div class="game-card-top">
+          <div style="display:flex;align-items:center;gap:8px;">
+            <span class="sport-badge" data-sport="${esc(g.sport)}">${esc(g.sport)}</span>
+            <span class="game-time">${esc(fmtTime(g.start_time))}${esc(stateTag)}</span>
+          </div>
+          ${wxSummaryPill(g)}
+        </div>
+
+        <div class="teams-stack">
+          <div class="team-row">
+            <div class="team-info">
+              ${teamLogoHtml(away)}
+              <div class="team-name-wrap">
+                <div class="team-name">${esc(away.name)}</div>
+                <div class="team-meta">${esc(away.record || "Record --")} · Away</div>
+              </div>
+            </div>
+            <div class="team-nums">
+              <span class="proj-score">${scA}</span>
+              <span class="win-pct ${wpA >= wpH ? "fav" : ""}">${fmtPct(wpA)}</span>
+            </div>
+          </div>
+
+          <div class="team-row">
+            <div class="team-info">
+              ${teamLogoHtml(home)}
+              <div class="team-name-wrap">
+                <div class="team-name">${esc(home.name)}</div>
+                <div class="team-meta">${esc(home.record || "Record --")} · Home</div>
+              </div>
+            </div>
+            <div class="team-nums">
+              <span class="proj-score">${scH}</span>
+              <span class="win-pct ${wpH > wpA ? "fav" : ""}">${fmtPct(wpH)}</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="prob-bar" aria-label="Win probability split">
+          <div class="prob-away" style="width:${(wpA * 100).toFixed(1)}%"></div>
+          <div class="prob-home" style="width:${(wpH * 100).toFixed(1)}%"></div>
+        </div>
+
+        <div class="card-footer">
+          <div class="card-chips">
+            <span class="chip">O/U ${total}</span>
+            <span class="chip">${esc(favLabel)}</span>
+            <span class="chip">OT ${otPct}</span>
+            ${propsCount ? `<span class="chip">${propsCount} props</span>` : ""}
+            ${newsCount ? `<span class="chip">${newsCount} news</span>` : ""}
+          </div>
+          <span class="card-cta">Inspect →</span>
+        </div>
+      </article>
+    `;
+  }
+
+  function matchesSearch(g, q) {
+    if (!q) return true;
+    const hay = [
+      g.sport,
+      g.venue?.name,
+      g.venue?.city,
+      g.teams?.away?.name,
+      g.teams?.away?.abbr,
+      g.teams?.home?.name,
+      g.teams?.home?.abbr,
+      ...(g.props || []).slice(0, 30).map(p => p.player),
+    ].join(" ").toLowerCase();
+    return hay.includes(q);
+  }
+
+  function renderGamesView() {
+    els.subToolbar.classList.add("hidden");
+    const q = state.search.trim().toLowerCase();
+    const sportsOrder = state.view === "all" ? ["NFL", "NBA", "NHL"] : [state.view];
+    const htmlParts = [];
+
+    for (const sp of sportsOrder) {
+      const list = (state.data.games || []).filter(g => g.sport === sp && matchesSearch(g, q));
+      if (!list.length) continue;
+      htmlParts.push(`
+        <section class="section-block">
+          <div class="section-head">
+            <h2 class="section-title">
+              <span class="sport-dot sport-${sp.toLowerCase()}"></span>
+              <span>${sp} Matchups</span>
+            </h2>
+            <span class="section-count">${list.length} game${list.length === 1 ? "" : "s"}</span>
+          </div>
+          <div class="games-grid">
+            ${list.map((g, idx) => renderGameCard(g, idx)).join("")}
+          </div>
+        </section>
+      `);
+    }
+
+    if (!htmlParts.length) {
+      els.content.innerHTML = `<div class="status-card"><p>No matchups match your current filter.</p></div>`;
+      return;
+    }
+    els.content.innerHTML = htmlParts.join("");
+  }
+
+  function allPropsList() {
+    const out = [];
+    for (const g of state.data.games || []) {
+      const label = `${g.teams.away.abbr} @ ${g.teams.home.abbr}`;
+      for (const p of g.props || []) {
+        out.push({ ...p, sport: g.sport, game_id: g.id, matchup: label });
+      }
+    }
+    return out;
+  }
+
+  function renderPropCard(p, showMatchup = true) {
+    const lines = (p.lines || []).map(l => {
+      const hot = (l.over_prob || 0) >= 0.55 ? "hot" : "";
+      return `
+        <div class="line-pill">
+          <span>Over ${l.line}</span>
+          <span class="over-prob ${hot}">${fmtPct(l.over_prob, 1)}</span>
+        </div>
+      `;
+    }).join("");
+    const stCls = statusBadgeClass(p.status);
+    return `
+      <article class="prop-card">
+        <div class="prop-head">
+          <div>
+            <div class="prop-player">${esc(p.player)} <span style="color:var(--text-muted);font-weight:500;">· ${esc(p.team)} ${esc(p.pos)}</span></div>
+            <div class="prop-stat">${esc(p.label)}${showMatchup && p.matchup ? ` · ${esc(p.sport)} (${esc(p.matchup)})` : ""}</div>
+          </div>
+          <div class="player-badges">
+            ${p.starter ? `<span class="starter-badge">STARTER</span>` : ""}
+            ${p.status && p.status !== "Healthy" ? `<span class="status-badge ${stCls}">${esc(p.status)}</span>` : ""}
+          </div>
+        </div>
+        <div class="prop-nums">
+          <div>
+            <span class="prop-mean">${fmtNum(p.mean, 2)}</span>
+            <span style="font-size:11.5px;color:var(--text-muted);margin-left:5px;">proj mean (med ${fmtNum(p.median, 1)})</span>
+          </div>
+          <span class="prop-range">P10 ${p.p10} – P90 ${p.p90}</span>
+        </div>
+        <div class="prop-lines">${lines}</div>
+      </article>
+    `;
+  }
+
+  function renderPropsView() {
+    const all = allPropsList();
+    const q = state.search.trim().toLowerCase();
+
+    const bySport = all.filter(p => state.propsSport === "ALL" || p.sport === state.propsSport);
+    const statLabels = new Map();
+    for (const p of bySport) {
+      if (!statLabels.has(p.stat)) statLabels.set(p.stat, p.label);
+    }
+
+    els.subToolbar.classList.remove("hidden");
+    els.subToolbar.innerHTML = `
+      <div class="toolbar-group">
+        ${["ALL", "NBA", "NHL", "NFL"].map(sp => `
+          <button class="filter-chip ${state.propsSport === sp ? "active" : ""}" data-psport="${sp}">${sp === "ALL" ? "All Sports" : sp}</button>
+        `).join("")}
+      </div>
+      <select class="toolbar-select" id="props-stat-select" aria-label="Filter by stat">
+        <option value="ALL">All Stat Categories</option>
+        ${Array.from(statLabels.entries()).map(([k, v]) => `
+          <option value="${esc(k)}" ${state.propsStat === k ? "selected" : ""}>${esc(v)}</option>
+        `).join("")}
+      </select>
+      <button class="filter-chip ${state.propsStartersOnly ? "active" : ""}" id="props-starters-btn">Starters Only</button>
+      <select class="toolbar-select" id="props-sort-select" aria-label="Sort props">
+        <option value="over" ${state.propsSort === "over" ? "selected" : ""}>Sort: Highest Over %</option>
+        <option value="mean" ${state.propsSort === "mean" ? "selected" : ""}>Sort: Highest Projection</option>
+        <option value="name" ${state.propsSort === "name" ? "selected" : ""}>Sort: Player Name</option>
+      </select>
+    `;
+
+    let filtered = bySport.filter(p => {
+      if (state.propsStat !== "ALL" && p.stat !== state.propsStat) return false;
+      if (state.propsStartersOnly && !p.starter) return false;
+      if (q) {
+        const hay = `${p.player} ${p.team} ${p.label} ${p.matchup} ${p.sport}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+
+    const bestOver = p => Math.max(0, ...(p.lines || []).map(l => l.over_prob || 0));
+    if (state.propsSort === "over") filtered.sort((a, b) => bestOver(b) - bestOver(a));
+    else if (state.propsSort === "mean") filtered.sort((a, b) => (b.mean || 0) - (a.mean || 0));
+    else filtered.sort((a, b) => a.player.localeCompare(b.player));
+
+    const visible = filtered.slice(0, state.propsLimit);
+    els.content.innerHTML = `
+      <section class="section-block">
+        <div class="section-head">
+          <h2 class="section-title">Player Props Explorer</h2>
+          <span class="section-count">Showing ${visible.length} of ${filtered.length.toLocaleString()} props</span>
+        </div>
+        ${visible.length
+          ? `<div class="props-grid">${visible.map(p => renderPropCard(p, true)).join("")}</div>`
+          : `<div class="status-card"><p>No player props match your filter.</p></div>`}
+        ${filtered.length > visible.length
+          ? `<div style="margin-top:18px;text-align:center;"><button class="filter-chip active" id="props-load-more">Show 90 More Props</button></div>`
+          : ""}
+      </section>
+    `;
+  }
+
+  function renderNewsCard(a) {
+    const teamTags = (a.teams || []).map(t => `<span class="tag-pill">${esc(t.abbr || t.name)}</span>`).join("");
+    const playerTags = (a.players || []).slice(0, 2).map(pl => `<span class="tag-pill">${esc(pl)}</span>`).join("");
+    const matchTag = (a.game_ids || []).length
+      ? `<span class="tag-pill" style="color:var(--ok);">Slate Match (${a.game_ids.length})</span>`
+      : "";
+    return `
+      <article class="news-card">
+        ${a.image ? `<img class="news-thumb" src="${esc(a.image)}" alt="" loading="lazy" onerror="this.style.display='none'" />` : ""}
+        <div class="news-body">
+          <div class="news-meta">
+            <span class="sport-badge" data-sport="${esc(a.sport)}">${esc(a.sport)}</span>
+            <span>${esc(fmtTime(a.published))}</span>
+          </div>
+          <h3 class="news-headline">${esc(a.headline)}</h3>
+          ${a.summary ? `<p class="news-summary">${esc(a.summary)}</p>` : ""}
+          <div class="news-tags">${matchTag}${teamTags}${playerTags}</div>
+          ${a.url ? `<a class="news-link" href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">Read full story on ESPN →</a>` : ""}
+        </div>
+      </article>
+    `;
+  }
+
+  function renderNewsView() {
+    const q = state.search.trim().toLowerCase();
+    els.subToolbar.classList.remove("hidden");
+    els.subToolbar.innerHTML = `
+      <div class="toolbar-group">
+        ${["ALL", "NBA", "NHL", "NFL"].map(sp => `
+          <button class="filter-chip ${state.newsSport === sp ? "active" : ""}" data-nsport="${sp}">${sp === "ALL" ? "All Sports" : sp}</button>
+        `).join("")}
+      </div>
+      <button class="filter-chip ${state.newsMatchedOnly ? "active" : ""}" id="news-matched-btn">Matched to Today's Slate Only</button>
+    `;
+
+    const articles = (state.data.news || []).filter(a => {
+      if (state.newsSport !== "ALL" && a.sport !== state.newsSport) return false;
+      if (state.newsMatchedOnly && !(a.game_ids || []).length) return false;
+      if (q) {
+        const hay = [
+          a.headline, a.summary, a.sport,
+          ...(a.teams || []).map(t => `${t.abbr} ${t.name}`),
+          ...(a.players || []),
+        ].join(" ").toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+
+    els.content.innerHTML = `
+      <section class="section-block">
+        <div class="section-head">
+          <h2 class="section-title">League Intelligence &amp; News Hub</h2>
+          <span class="section-count">${articles.length} headline${articles.length === 1 ? "" : "s"}</span>
+        </div>
+        ${articles.length
+          ? `<div class="news-grid">${articles.map(renderNewsCard).join("")}</div>`
+          : `<div class="status-card"><p>No news headlines match your filter.</p></div>`}
+      </section>
+    `;
+  }
+
+  function renderMain() {
+    if (!state.data) return;
+    if (state.view === "props") renderPropsView();
+    else if (state.view === "news") renderNewsView();
+    else renderGamesView();
+  }
+
+  // ---- Detail Drawer ----
+  function openDrawer(gameId) {
+    state.activeGameId = gameId;
+    state.drawerTab = "sim";
+    state.drawerPropsTeam = "ALL";
+    renderDrawer();
+    els.backdrop.classList.add("open");
+    els.drawer.classList.add("open");
+    els.backdrop.setAttribute("aria-hidden", "false");
+    els.drawer.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeDrawer() {
+    els.backdrop.classList.remove("open");
+    els.drawer.classList.remove("open");
+    els.backdrop.setAttribute("aria-hidden", "true");
+    els.drawer.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+  }
+
+  function renderPctRow(label, pObj, minBound, maxBound) {
+    if (!pObj) return "";
+    const span = Math.max(1, maxBound - minBound);
+    const left = Math.max(0, Math.min(100, ((pObj.p10 - minBound) / span) * 100));
+    const right = Math.max(0, Math.min(100, ((pObj.p90 - minBound) / span) * 100));
+    const med = Math.max(0, Math.min(100, ((pObj.p50 - minBound) / span) * 100));
+    return `
+      <div class="pct-row">
+        <span class="pct-label">${esc(label)}</span>
+        <div class="pct-track">
+          <div class="pct-range" style="left:${left.toFixed(1)}%;width:${Math.max(3, right - left).toFixed(1)}%;"></div>
+          <div class="pct-median-dot" style="left:${med.toFixed(1)}%;"></div>
+        </div>
+        <span class="pct-nums">${pObj.p10} / <strong>${pObj.p50}</strong> / ${pObj.p90}</span>
+      </div>
+    `;
+  }
+
+  function renderDrawerSim(g) {
+    const sim = g.simulation || {};
+    const dec = g.sport === "NHL" ? 2 : 1;
+    const away = g.teams.away;
+    const home = g.teams.home;
+    const pcts = sim.percentiles || {};
+    const aPct = pcts.away_points || pcts.away_goals;
+    const hPct = pcts.home_points || pcts.home_goals;
+    const tPct = pcts.total_points || pcts.total_goals;
+
+    const teamMin = g.sport === "NHL" ? 0 : g.sport === "NFL" ? 3 : 80;
+    const teamMax = g.sport === "NHL" ? 8 : g.sport === "NFL" ? 48 : 145;
+    const totMin = g.sport === "NHL" ? 1 : g.sport === "NFL" ? 20 : 175;
+    const totMax = g.sport === "NHL" ? 12 : g.sport === "NFL" ? 75 : 275;
+
+    const scorelines = sim.top_scorelines || sim.top_scorelines_final || [];
+    const dist = sim.total_distribution || sim.total_goals_distribution || [];
+    const maxProb = Math.max(0.01, ...dist.map(d => d.prob || 0));
+
+    const scriptEntries = Object.entries(sim.game_script || {});
+    if (sim.puck_line) {
+      scriptEntries.push(["home_-1.5_puck_line", sim.puck_line.home_minus_1_5]);
+      scriptEntries.push(["away_-1.5_puck_line", sim.puck_line.away_minus_1_5]);
+    }
+
+    return `
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-label">${esc(away.abbr)} Win Prob</div>
+          <div class="kpi-value">${fmtPct(sim.win_prob?.away)}</div>
+          <div class="kpi-sub">Mean ${fmtNum(sim.score_mean?.away, dec)} · Med ${fmtNum(sim.score_median?.away, dec)}</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">${esc(home.abbr)} Win Prob</div>
+          <div class="kpi-value">${fmtPct(sim.win_prob?.home)}</div>
+          <div class="kpi-sub">Mean ${fmtNum(sim.score_mean?.home, dec)} · Med ${fmtNum(sim.score_median?.home, dec)}</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Projected Total</div>
+          <div class="kpi-value">${fmtNum(sim.total_mean, dec)}</div>
+          <div class="kpi-sub">Margin (${esc(home.abbr)}): ${sim.margin_mean >= 0 ? "+" : ""}${fmtNum(sim.margin_mean, dec)}</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Overtime ${g.sport === "NHL" ? "/ SO" : ""}</div>
+          <div class="kpi-value">${fmtPct(sim.overtime_prob)}</div>
+          <div class="kpi-sub">${(sim.iterations || 50000).toLocaleString()} independent trials</div>
+        </div>
+      </div>
+
+      <div class="panel-card">
+        <h3 class="panel-title">10th – 50th – 90th Percentile Outcomes</h3>
+        <div class="pct-list">
+          ${renderPctRow(away.abbr, aPct, teamMin, teamMax)}
+          ${renderPctRow(home.abbr, hPct, teamMin, teamMax)}
+          ${renderPctRow("Total", tPct, totMin, totMax)}
+        </div>
+      </div>
+
+      <div class="panel-card">
+        <h3 class="panel-title">Game Script Probabilities</h3>
+        <div class="script-grid">
+          ${scriptEntries.map(([k, v]) => `
+            <div class="script-item">
+              <span style="color:var(--text-muted);">${esc(labelize(k))}</span>
+              <strong>${fmtPct(v)}</strong>
+            </div>
+          `).join("")}
+        </div>
+      </div>
+
+      ${scorelines.length ? `
+        <div class="panel-card">
+          <h3 class="panel-title">Most Frequent Simulated Final Scorelines</h3>
+          <div class="scorelines-list">
+            ${scorelines.map(s => `
+              <span class="scoreline-pill">${esc(away.abbr)} <strong>${s.away}</strong> – ${esc(home.abbr)} <strong>${s.home}</strong> <span style="color:var(--text-dim);">(${fmtPct(s.prob, 2)})</span></span>
+            `).join("")}
+          </div>
+        </div>
+      ` : ""}
+
+      ${dist.length ? `
+        <div class="panel-card">
+          <h3 class="panel-title">Total ${g.sport === "NHL" ? "Goals" : "Points"} Distribution</h3>
+          <div class="hist-bars">
+            ${dist.map(d => {
+              const h = Math.max(4, Math.round(((d.prob || 0) / maxProb) * 100));
+              const lbl = d.range || d.goals;
+              return `
+                <div class="hist-col">
+                  <span class="hist-prob">${fmtPct(d.prob, 0)}</span>
+                  <div class="hist-fill" style="height:${h}%"></div>
+                  <span class="hist-label">${esc(lbl)}</span>
+                </div>
+              `;
+            }).join("")}
+          </div>
+        </div>
+      ` : ""}
+
+      ${(g.data_gaps || []).length ? `
+        <div class="panel-card">
+          <h3 class="panel-title">Model Transparency &amp; Known Data Gaps</h3>
+          <ul class="gaps-list">
+            ${g.data_gaps.map(gap => `<li>${esc(gap)}</li>`).join("")}
+          </ul>
+        </div>
+      ` : ""}
+    `;
+  }
+
+  function renderPlayerRow(p) {
+    const stCls = statusBadgeClass(p.status);
+    const slot = p.depth_slot ? `${p.depth_slot}` : p.pos;
+    return `
+      <div class="player-row">
+        ${p.headshot
+          ? `<img class="player-avatar" src="${esc(p.headshot)}" alt="" loading="lazy" onerror="this.style.display='none'" />`
+          : `<div class="player-avatar" style="display:grid;place-items:center;font-size:11px;color:var(--text-muted);">${esc(p.jersey || p.pos)}</div>`}
+        <div class="player-main">
+          <div class="player-name">${esc(p.name)} ${p.jersey ? `<span style="color:var(--text-dim);font-weight:400;">#${esc(p.jersey)}</span>` : ""}</div>
+          <div class="player-sub">${esc(slot)}${p.pp_unit ? ` · ${esc(p.pp_unit)}` : ""}</div>
+          ${p.note ? `<div class="player-note">${esc(p.note)}</div>` : ""}
+        </div>
+        <div class="player-badges">
+          ${p.starter ? `<span class="starter-badge">STARTER</span>` : ""}
+          <span class="status-badge ${stCls}">${esc(p.status || "Healthy")}</span>
+        </div>
+      </div>
+    `;
+  }
+
+  function renderDrawerLineups(g) {
+    const lineups = g.lineups || {};
+    const sides = [
+      { key: "away", team: g.teams.away },
+      { key: "home", team: g.teams.home },
+    ];
+    return `
+      <div class="lineups-split">
+        ${sides.map(({ key, team }) => {
+          const all = lineups[key] || [];
+          const starters = all.filter(p => p.starter);
+          const injured = all.filter(p => (p.status || "Healthy") !== "Healthy" && !p.starter);
+          const bench = all.filter(p => !p.starter && (p.status || "Healthy") === "Healthy");
+          return `
+            <div class="team-col panel-card">
+              <div class="team-col-head">
+                <span>${esc(team.name)}</span>
+                <span style="font-size:11.5px;color:var(--text-muted);">${all.length} players</span>
+              </div>
+              <div class="sub-group-title">Projected Starters (${starters.length})</div>
+              ${starters.length ? starters.map(renderPlayerRow).join("") : `<div class="player-sub">Starter data unavailable</div>`}
+              ${injured.length ? `
+                <div class="sub-group-title" style="margin-top:8px;">Injury Watch (${injured.length})</div>
+                ${injured.map(renderPlayerRow).join("")}
+              ` : ""}
+              ${bench.length ? `
+                <details style="margin-top:8px;">
+                  <summary style="cursor:pointer;font-size:12px;color:var(--text-muted);">Show full healthy bench / depth (${bench.length})</summary>
+                  <div style="display:flex;flex-direction:column;gap:6px;margin-top:8px;">
+                    ${bench.map(renderPlayerRow).join("")}
+                  </div>
+                </details>
+              ` : ""}
+            </div>
+          `;
+        }).join("")}
+      </div>
+    `;
+  }
+
+  function renderDrawerWeather(g) {
+    const w = g.weather || {};
+    const adj = w.model_adjustment || {};
+    const comp = adj.components || {};
+    if (!w.available) {
+      return `<div class="panel-card"><p style="margin:0;color:var(--text-muted);">${esc((w.notes && w.notes[0]) || w.summary || "Weather data not available for this venue.")}</p></div>`;
+    }
+    return `
+      <div class="panel-card">
+        <div class="wx-hero">
+          <div>
+            <div style="font-size:12px;color:var(--text-muted);">${esc(w.venue || g.venue?.name || "")} · ${esc(w.city || "")}${w.state ? `, ${esc(w.state)}` : ""}</div>
+            <div class="wx-temp-big">${typeof w.temp_f === "number" ? `${Math.round(w.temp_f)}°F` : "--"} <span style="font-size:18px;font-weight:500;color:var(--text-muted);">${esc(w.condition || "")}</span></div>
+          </div>
+          <span class="wx-pill ${adj.applied ? "applied" : ""}">${w.indoor ? "Indoor / Dome" : "Outdoor Stadium"}</span>
+        </div>
+
+        <div class="wx-grid">
+          <div class="wx-metric"><div class="kpi-label">Feels Like</div><div class="kpi-value" style="font-size:16px;">${typeof w.feels_like_f === "number" ? `${Math.round(w.feels_like_f)}°F` : "--"}</div></div>
+          <div class="wx-metric"><div class="kpi-label">Wind / Gusts</div><div class="kpi-value" style="font-size:16px;">${Math.round(w.wind_mph || 0)} / ${Math.round(w.gust_mph || 0)} mph ${esc(w.wind_dir || "")}</div></div>
+          <div class="wx-metric"><div class="kpi-label">Precip (1h)</div><div class="kpi-value" style="font-size:16px;">${Number(w.precip_in || 0).toFixed(2)} in (${w.precip_prob_pct ?? 0}%)</div></div>
+          <div class="wx-metric"><div class="kpi-label">Model Multiplier</div><div class="kpi-value" style="font-size:16px;">x${Number(adj.scoring_multiplier || 1).toFixed(3)}</div></div>
+        </div>
+
+        ${adj.applied ? `
+          <div class="wx-grid" style="margin-top:10px;">
+            <div class="wx-metric"><div class="kpi-label">Wind Penalty</div><div class="kpi-value" style="font-size:14px;">-${fmtPct(comp.wind)}</div></div>
+            <div class="wx-metric"><div class="kpi-label">Rain Penalty</div><div class="kpi-value" style="font-size:14px;">-${fmtPct(comp.rain)}</div></div>
+            <div class="wx-metric"><div class="kpi-label">Snow Penalty</div><div class="kpi-value" style="font-size:14px;">-${fmtPct(comp.snow)}</div></div>
+            <div class="wx-metric"><div class="kpi-label">Cold Penalty</div><div class="kpi-value" style="font-size:14px;">-${fmtPct(comp.cold)}</div></div>
+          </div>
+        ` : ""}
+
+        ${(w.notes || []).length ? `<ul class="wx-notes">${w.notes.map(n => `<li>${esc(n)}</li>`).join("")}</ul>` : ""}
+      </div>
+    `;
+  }
+
+  function renderDrawerProps(g) {
+    const props = g.props || [];
+    if (!props.length) {
+      return `<div class="panel-card"><p style="margin:0;color:var(--text-muted);">No player props simulated for this matchup yet.</p></div>`;
+    }
+    const awayAbbr = g.teams.away.abbr;
+    const homeAbbr = g.teams.home.abbr;
+    const filtered = state.drawerPropsTeam === "ALL"
+      ? props
+      : props.filter(p => p.team === state.drawerPropsTeam);
+    return `
+      <div class="toolbar-group">
+        ${["ALL", awayAbbr, homeAbbr].map(tm => `
+          <button class="filter-chip ${state.drawerPropsTeam === tm ? "active" : ""}" data-dpteam="${esc(tm)}">${tm === "ALL" ? `All Players (${props.length})` : esc(tm)}</button>
+        `).join("")}
+      </div>
+      <div class="props-grid">${filtered.map(p => renderPropCard(p, false)).join("")}</div>
+    `;
+  }
+
+  function renderDrawerNews(g) {
+    const ids = new Set(g.news_ids || []);
+    const matched = (state.data.news || []).filter(a => ids.has(a.id));
+    if (!matched.length) {
+      return `<div class="panel-card"><p style="margin:0;color:var(--text-muted);">No recent ESPN headlines directly tagged either team on this slate.</p></div>`;
+    }
+    return `<div class="news-grid">${matched.map(renderNewsCard).join("")}</div>`;
+  }
+
+  function renderDrawer() {
+    const g = (state.data.games || []).find(x => x.id === state.activeGameId);
+    if (!g) return;
+    const sim = g.simulation || {};
+    const dec = g.sport === "NHL" ? 2 : 1;
+    const away = g.teams.away;
+    const home = g.teams.home;
+
+    els.drawerSport.textContent = g.sport;
+    els.drawerSport.setAttribute("data-sport", g.sport);
+    els.drawerTime.textContent = `${fmtTime(g.start_time)} · ${g.venue?.name || ""}`;
+
+    els.drawerScoreboard.innerHTML = `
+      <div class="sb-team">
+        ${teamLogoHtml(away, "sb-logo")}
+        <div>
+          <div class="sb-abbr">${esc(away.abbr)} <span style="font-size:13px;font-weight:500;color:var(--text-muted);">${fmtPct(sim.win_prob?.away)}</span></div>
+          <div class="sb-record">${esc(away.name)} (${esc(away.record || "--")})</div>
+        </div>
+      </div>
+      <div class="sb-center">
+        <div class="sb-score-line">${fmtNum(sim.score_mean?.away, dec)} – ${fmtNum(sim.score_mean?.home, dec)}</div>
+        <div class="sb-vs">Projected Mean · O/U ${fmtNum(sim.total_mean, dec)}</div>
+      </div>
+      <div class="sb-team home">
+        <div>
+          <div class="sb-abbr"><span style="font-size:13px;font-weight:500;color:var(--text-muted);">${fmtPct(sim.win_prob?.home)}</span> ${esc(home.abbr)}</div>
+          <div class="sb-record">${esc(home.name)} (${esc(home.record || "--")})</div>
+        </div>
+        ${teamLogoHtml(home, "sb-logo")}
+      </div>
+    `;
+
+    els.drawerTabs.forEach(btn => {
+      btn.classList.toggle("active", btn.dataset.dtab === state.drawerTab);
+    });
+
+    if (state.drawerTab === "sim") els.drawerBody.innerHTML = renderDrawerSim(g);
+    else if (state.drawerTab === "lineups") els.drawerBody.innerHTML = renderDrawerLineups(g);
+    else if (state.drawerTab === "weather") els.drawerBody.innerHTML = renderDrawerWeather(g);
+    else if (state.drawerTab === "props") els.drawerBody.innerHTML = renderDrawerProps(g);
+    else if (state.drawerTab === "news") els.drawerBody.innerHTML = renderDrawerNews(g);
+  }
+
+  function bindEvents() {
+    els.navPills.forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.view = btn.dataset.view;
+        els.navPills.forEach(b => b.classList.toggle("active", b === btn));
+        renderMain();
+      });
+    });
+
+    els.brand.addEventListener("click", () => {
+      state.view = "all";
+      els.navPills.forEach(b => b.classList.toggle("active", b.dataset.view === "all"));
+      renderMain();
+    });
+
+    els.search.addEventListener("input", e => {
+      state.search = e.target.value;
+      state.propsLimit = 90;
+      renderMain();
+    });
+
+    document.addEventListener("keydown", e => {
+      if (e.key === "/" && document.activeElement !== els.search) {
+        e.preventDefault();
+        els.search.focus();
+      } else if (e.key === "Escape") {
+        closeDrawer();
+      }
+    });
+
+    els.content.addEventListener("click", e => {
+      const card = e.target.closest(".game-card");
+      if (card) {
+        openDrawer(card.dataset.gameId);
+        return;
+      }
+      if (e.target.id === "props-load-more") {
+        state.propsLimit += 90;
+        renderMain();
+      }
+    });
+
+    els.content.addEventListener("keydown", e => {
+      if (e.key === "Enter" || e.key === " ") {
+        const card = e.target.closest(".game-card");
+        if (card) {
+          e.preventDefault();
+          openDrawer(card.dataset.gameId);
+        }
+      }
+    });
+
+    els.subToolbar.addEventListener("click", e => {
+      const ps = e.target.closest("[data-psport]");
+      if (ps) {
+        state.propsSport = ps.dataset.psport;
+        state.propsStat = "ALL";
+        state.propsLimit = 90;
+        renderMain();
+        return;
+      }
+      if (e.target.id === "props-starters-btn") {
+        state.propsStartersOnly = !state.propsStartersOnly;
+        renderMain();
+        return;
+      }
+      const ns = e.target.closest("[data-nsport]");
+      if (ns) {
+        state.newsSport = ns.dataset.nsport;
+        renderMain();
+        return;
+      }
+      if (e.target.id === "news-matched-btn") {
+        state.newsMatchedOnly = !state.newsMatchedOnly;
+        renderMain();
+      }
+    });
+
+    els.subToolbar.addEventListener("change", e => {
+      if (e.target.id === "props-stat-select") {
+        state.propsStat = e.target.value;
+        state.propsLimit = 90;
+        renderMain();
+      } else if (e.target.id === "props-sort-select") {
+        state.propsSort = e.target.value;
+        renderMain();
+      }
+    });
+
+    els.drawerClose.addEventListener("click", closeDrawer);
+    els.backdrop.addEventListener("click", closeDrawer);
+    els.drawerTabs.forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.drawerTab = btn.dataset.dtab;
+        renderDrawer();
+      });
+    });
+
+    els.drawerBody.addEventListener("click", e => {
+      const btn = e.target.closest("[data-dpteam]");
+      if (btn) {
+        state.drawerPropsTeam = btn.dataset.dpteam;
+        renderDrawer();
+      }
+    });
+  }
+
+  async function init() {
+    bindEvents();
+    try {
+      state.data = await loadBundle();
+      els.statusCard.classList.add("hidden");
+      updateCountsAndTelemetry();
+      renderMain();
+    } catch (err) {
+      els.statusCard.querySelector(".spinner").style.display = "none";
+      const fileHint = window.location.protocol === "file:"
+        ? " You opened index.html directly as a file—browsers block loading JSON from file://. Start a local server in Terminal with: python -m http.server 8000 and open http://localhost:8000/web/"
+        : ` (${err.message})`;
+      els.statusMsg.textContent = `Could not load data/data.json.${fileHint}`;
+    }
+  }
+
+  init();
+})();

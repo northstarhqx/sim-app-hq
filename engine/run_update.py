@@ -1,0 +1,95 @@
+"""One-command pipeline runner: fetches schedules, stats, weather, news,
+rosters/injuries, runs Monte Carlo game & player prop simulations,
+and builds data/data.json.
+
+Usage:
+    python engine/run_update.py
+    python engine/run_update.py --quick
+    python engine/run_update.py --iters 100000
+    python engine/run_update.py --skip-ingest
+    python engine/run_update.py --leagues nba nhl
+"""
+import argparse
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+PY = sys.executable
+
+
+def run_step(label: str, cmd: list[str]) -> bool:
+    print(f"\n>>> {label}")
+    print("   ", " ".join(cmd[1:]))
+    t0 = time.time()
+    proc = subprocess.run(cmd, cwd=ROOT)
+    dt = time.time() - t0
+    if proc.returncode != 0:
+        print(f"!!! FAILED ({dt:.1f}s): {label} (exit {proc.returncode})")
+        return False
+    print(f"    OK ({dt:.1f}s)")
+    return True
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--quick", action="store_true", help="Run 2,000 trials instead of 50,000")
+    parser.add_argument("--iters", type=int, help="Trial count between 50,000 and 100,000")
+    parser.add_argument("--skip-ingest", action="store_true", help="Reuse saved data/ files without fetching")
+    parser.add_argument("--date", help="Optional US Eastern date YYYYMMDD for schedules")
+    parser.add_argument("--leagues", nargs="+", default=["nba", "nhl", "nfl"],
+                        choices=["nba", "nhl", "nfl"], help="Which leagues to run")
+    args = parser.parse_args()
+
+    if args.iters is not None and not (50_000 <= args.iters <= 100_000):
+        print("--iters must be between 50,000 and 100,000 (use --quick for fast tests).")
+        sys.exit(1)
+
+    leagues = list(dict.fromkeys(args.leagues))
+    sim_flags = ["--quick"] if args.quick else (["--iters", str(args.iters)] if args.iters else [])
+
+    steps: list[tuple[str, list[str]]] = []
+
+    if not args.skip_ingest:
+        for lg in leagues:
+            cmd = [PY, "engine/ingest/espn_schedule.py", lg]
+            if args.date:
+                cmd.append(args.date)
+            steps.append((f"Schedule ({lg.upper()})", cmd))
+
+        for lg in leagues:
+            steps.append((f"Standings/Ratings ({lg.upper()})", [PY, "engine/ingest/espn_ratings.py", lg]))
+
+        if "nhl" in leagues:
+            steps.append(("NHL Team & Goalie Stats", [PY, "engine/ingest/nhl_stats.py"]))
+        if "nfl" in leagues:
+            steps.append(("NFL Team Stats", [PY, "engine/ingest/espn_nfl_stats.py"]))
+
+        steps.append(("Kickoff Weather (Open-Meteo)", [PY, "engine/ingest/weather.py", *leagues]))
+        steps.append(("Rosters, Starters & Injuries", [PY, "engine/ingest/rosters_injuries.py", *leagues]))
+        steps.append(("League News Feeds", [PY, "engine/ingest/espn_news.py", *leagues]))
+
+    for lg in leagues:
+        steps.append((f"{lg.upper()} Game Simulation", [PY, f"engine/models/{lg}.py", *sim_flags]))
+
+    steps.append(("Player Props Simulation", [PY, "engine/props/simulate_props.py", *leagues, *sim_flags]))
+    steps.append(("Assemble data/data.json", [PY, "engine/assemble.py"]))
+
+    t_start = time.time()
+    failures = []
+    for label, cmd in steps:
+        ok = run_step(label, cmd)
+        if not ok:
+            failures.append(label)
+
+    print("\n" + "=" * 60)
+    print(f"Pipeline finished in {time.time() - t_start:.1f}s")
+    if failures:
+        print("Steps with errors:", ", ".join(failures))
+        sys.exit(1)
+    print("All steps succeeded. Ready: data/data.json")
+
+
+if __name__ == "__main__":
+    main()

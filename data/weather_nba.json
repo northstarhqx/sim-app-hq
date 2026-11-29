@@ -1,0 +1,329 @@
+{
+  "meta": {
+    "league": "NBA",
+    "source": "Open-Meteo (free, no key)",
+    "fetched_at": "2026-11-29T18:25:21+00:00"
+  },
+  "games": {
+    "nba-401910054": {
+      "game_id": "nba-401910054",
+      "venue": "Rocket Arena",
+      "city": "Cleveland",
+      "state": "OH",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-11-29T20:00",
+      "location_match": {
+        "lat": 41.4995,
+        "lon": -81.69541,
+        "state_match": true,
+        "matched": "Cleveland, Ohio, US"
+      },
+      "temp_f": 48.4,
+      "feels_like_f": 42.7,
+      "wind_mph": 9.1,
+      "gust_mph": 23.7,
+      "wind_dir_deg": 162,
+      "wind_dir": "SSE",
+      "precip_prob_pct": 54,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-11-29T18:25:13+00:00"
+    },
+    "nba-401910051": {
+      "game_id": "nba-401910051",
+      "venue": "FedExForum",
+      "city": "Memphis",
+      "state": "TN",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-11-29T21:00",
+      "location_match": {
+        "lat": 35.14953,
+        "lon": -90.04898,
+        "state_match": true,
+        "matched": "Memphis, Tennessee, US"
+      },
+      "temp_f": 58.7,
+      "feels_like_f": 50.6,
+      "wind_mph": 19.9,
+      "gust_mph": 38.9,
+      "wind_dir_deg": 263,
+      "wind_dir": "W",
+      "precip_prob_pct": 11,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Partly cloudy",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-11-29T18:25:15+00:00"
+    },
+    "nba-401910052": {
+      "game_id": "nba-401910052",
+      "venue": "Frost Bank Center",
+      "city": "San Antonio",
+      "state": "TX",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-11-29T21:00",
+      "location_match": {
+        "lat": 29.42412,
+        "lon": -98.49363,
+        "state_match": true,
+        "matched": "San Antonio, Texas, US"
+      },
+      "temp_f": 65.1,
+      "feels_like_f": 54.7,
+      "wind_mph": 15.7,
+      "gust_mph": 25.3,
+      "wind_dir_deg": 342,
+      "wind_dir": "NNW",
+      "precip_prob_pct": 0,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-11-29T18:25:16+00:00"
+    },
+    "nba-401910053": {
+      "game_id": "nba-401910053",
+      "venue": "Delta Center",
+      "city": "Salt Lake City",
+      "state": "UT",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-11-29T22:00",
+      "location_match": {
+        "lat": 40.76078,
+        "lon": -111.89105,
+        "state_match": true,
+        "matched": "Salt Lake City, Utah, US"
+      },
+      "temp_f": 56.1,
+      "feels_like_f": 49.4,
+      "wind_mph": 1.1,
+      "gust_mph": 7.4,
+      "wind_dir_deg": 250,
+      "wind_dir": "WSW",
+      "precip_prob_pct": 0,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Clear",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-11-29T18:25:16+00:00"
+    },
+    "nba-401910055": {
+      "game_id": "nba-401910055",
+      "venue": "Little Caesars Arena",
+      "city": "Detroit",
+      "state": "MI",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-11-29T23:00",
+      "location_match": {
+        "lat": 42.33143,
+        "lon": -83.04575,
+        "state_match": true,
+        "matched": "Detroit, Michigan, US"
+      },
+      "temp_f": 44.2,
+      "feels_like_f": 40.5,
+      "wind_mph": 4.9,
+      "gust_mph": 10.7,
+      "wind_dir_deg": 69,
+      "wind_dir": "ENE",
+      "precip_prob_pct": 97,
+      "precip_in": 0.087,
+      "snow_in": 0.0,
+      "condition": "Rain",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-11-29T18:25:17+00:00"
+    },
+    "nba-401910056": {
+      "game_id": "nba-401910056",
+      "venue": "Madison Square Garden",
+      "city": "New York",
+      "state": "NY",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-11-29T23:00",
+      "location_match": {
+        "lat": 40.71427,
+        "lon": -74.00597,
+        "state_match": true,
+        "matched": "New York, New York, US"
+      },
+      "temp_f": 45.5,
+      "feels_like_f": 41.3,
+      "wind_mph": 4.8,
+      "gust_mph": 9.6,
+      "wind_dir_deg": 167,
+      "wind_dir": "SSE",
+      "precip_prob_pct": 1,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-11-29T18:25:17+00:00"
+    },
+    "nba-401910057": {
+      "game_id": "nba-401910057",
+      "venue": "Scotiabank Arena",
+      "city": "Toronto",
+      "state": "ON",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-11-29T23:00",
+      "location_match": {
+        "lat": 43.70643,
+        "lon": -79.39864,
+        "state_match": true,
+        "matched": "Toronto, Ontario, CA"
+      },
+      "temp_f": 44.5,
+      "feels_like_f": 40.9,
+      "wind_mph": 3.6,
+      "gust_mph": 5.6,
+      "wind_dir_deg": 144,
+      "wind_dir": "SE",
+      "precip_prob_pct": 17,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-11-29T18:25:18+00:00"
+    },
+    "nba-401910058": {
+      "game_id": "nba-401910058",
+      "venue": "Moda Center",
+      "city": "Portland",
+      "state": "OR",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-11-29T23:00",
+      "location_match": {
+        "lat": 45.52345,
+        "lon": -122.67621,
+        "state_match": true,
+        "matched": "Portland, Oregon, US"
+      },
+      "temp_f": 49.7,
+      "feels_like_f": 47.9,
+      "wind_mph": 2.7,
+      "gust_mph": 21.5,
+      "wind_dir_deg": 155,
+      "wind_dir": "SSE",
+      "precip_prob_pct": 60,
+      "precip_in": 0.043,
+      "snow_in": 0.0,
+      "condition": "Drizzle",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-11-29T18:25:19+00:00"
+    },
+    "nba-401910059": {
+      "game_id": "nba-401910059",
+      "venue": "Chase Center",
+      "city": "San Francisco",
+      "state": "CA",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-11-30T01:00",
+      "location_match": {
+        "lat": 37.77493,
+        "lon": -122.41942,
+        "state_match": true,
+        "matched": "San Francisco, California, US"
+      },
+      "temp_f": 61.3,
+      "feels_like_f": 60.4,
+      "wind_mph": 9.9,
+      "gust_mph": 26.8,
+      "wind_dir_deg": 223,
+      "wind_dir": "SW",
+      "precip_prob_pct": 64,
+      "precip_in": 0.539,
+      "snow_in": 0.0,
+      "condition": "Rain",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-11-29T18:25:19+00:00"
+    },
+    "nba-401910060": {
+      "game_id": "nba-401910060",
+      "venue": "Golden 1 Center",
+      "city": "Sacramento",
+      "state": "CA",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-11-30T02:00",
+      "location_match": {
+        "lat": 38.58157,
+        "lon": -121.4944,
+        "state_match": true,
+        "matched": "Sacramento, California, US"
+      },
+      "temp_f": 57.2,
+      "feels_like_f": 50.9,
+      "wind_mph": 17.7,
+      "gust_mph": 42.7,
+      "wind_dir_deg": 161,
+      "wind_dir": "SSE",
+      "precip_prob_pct": 85,
+      "precip_in": 0.228,
+      "snow_in": 0.0,
+      "condition": "Rain",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-11-29T18:25:21+00:00"
+    }
+  }
+}

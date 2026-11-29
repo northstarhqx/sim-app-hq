@@ -1,0 +1,1994 @@
+{
+  "meta": {
+    "league": "NBA",
+    "run_id": "20261129T194526",
+    "generated_at": "2026-11-29T19:45:26+00:00",
+    "iterations": 50000,
+    "schedule_date_et": "20261129",
+    "model_basis": "points_for_against_baseline",
+    "constants": {
+      "home_adv_net": 2.2,
+      "shrink": 0.3,
+      "team_sd": 9.3,
+      "pace_sd": 0.04
+    },
+    "league_avg_ppg": 112.89980786666666,
+    "is_sample": false
+  },
+  "games": [
+    {
+      "id": "nba-401910054",
+      "sport": "NBA",
+      "start_time": "2026-11-29T20:30Z",
+      "status": "pre",
+      "venue": {
+        "name": "Rocket Arena",
+        "city": "Cleveland",
+        "state": "OH",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "14",
+          "name": "Miami Heat",
+          "abbr": "MIA",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+          "record": "11-7"
+        },
+        "home": {
+          "espn_id": "5",
+          "name": "Cleveland Cavaliers",
+          "abbr": "CLE",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+          "record": "9-10"
+        }
+      },
+      "simulation": {
+        "iterations": 50000,
+        "model_basis": "points_for_against_baseline",
+        "win_prob": {
+          "away": 0.44223999999999997,
+          "home": 0.55776,
+          "tie": 0.0
+        },
+        "overtime_prob": 0.02966,
+        "score_mean": {
+          "away": 119.364,
+          "home": 121.23632
+        },
+        "score_median": {
+          "away": 119.0,
+          "home": 121.0
+        },
+        "total_mean": 240.60032,
+        "margin_mean": 1.87232,
+        "percentiles": {
+          "away_points": {
+            "p10": 106.0,
+            "p25": 112.0,
+            "p50": 119.0,
+            "p75": 127.0,
+            "p90": 133.0
+          },
+          "home_points": {
+            "p10": 108.0,
+            "p25": 114.0,
+            "p50": 121.0,
+            "p75": 128.0,
+            "p90": 135.0
+          },
+          "total_points": {
+            "p10": 219.0,
+            "p25": 229.0,
+            "p50": 240.0,
+            "p75": 252.0,
+            "p90": 262.0
+          },
+          "margin": {
+            "p10": -15.0,
+            "p25": -7.0,
+            "p50": 2.0,
+            "p75": 11.0,
+            "p90": 19.0
+          }
+        },
+        "game_script": {
+          "close_within_5": 0.31468,
+          "blowout_12_plus": 0.38848,
+          "blowout_15_plus": 0.27656,
+          "overtime": 0.02966
+        },
+        "top_scorelines": [
+          {
+            "away": 121,
+            "home": 122,
+            "prob": 0.00186
+          },
+          {
+            "away": 123,
+            "home": 119,
+            "prob": 0.00186
+          },
+          {
+            "away": 121,
+            "home": 120,
+            "prob": 0.0018
+          },
+          {
+            "away": 117,
+            "home": 125,
+            "prob": 0.00176
+          },
+          {
+            "away": 116,
+            "home": 117,
+            "prob": 0.00174
+          }
+        ],
+        "total_distribution": [
+          {
+            "range": "170-179",
+            "prob": 0.00016
+          },
+          {
+            "range": "180-189",
+            "prob": 0.00106
+          },
+          {
+            "range": "190-199",
+            "prob": 0.00508
+          },
+          {
+            "range": "200-209",
+            "prob": 0.02372
+          },
+          {
+            "range": "210-219",
+            "prob": 0.07276
+          },
+          {
+            "range": "220-229",
+            "prob": 0.15232
+          },
+          {
+            "range": "230-239",
+            "prob": 0.22666
+          },
+          {
+            "range": "240-249",
+            "prob": 0.22588
+          },
+          {
+            "range": "250-259",
+            "prob": 0.1641
+          },
+          {
+            "range": "260-269",
+            "prob": 0.0832
+          },
+          {
+            "range": "270-279",
+            "prob": 0.03054
+          },
+          {
+            "range": "280-289",
+            "prob": 0.0098
+          },
+          {
+            "range": "290-299",
+            "prob": 0.00312
+          },
+          {
+            "range": "300-309",
+            "prob": 0.0011
+          }
+        ],
+        "inputs": {
+          "expected_points_before_noise": {
+            "away": 118.97896885333333,
+            "home": 120.81463565333334
+          },
+          "league_avg_ppg": 112.89980786666666,
+          "games_played": {
+            "away": 18,
+            "home": 19
+          }
+        }
+      },
+      "lineups": null,
+      "weather": {
+        "available": true,
+        "indoor": true,
+        "summary": "Indoor arena; weather has no model impact"
+      },
+      "props": [],
+      "news_ids": [],
+      "data_gaps": [
+        "Injuries and lineups not yet included",
+        "Rest days / back-to-backs not yet included",
+        "Pace and offensive/defensive rating unavailable from this source; using points for/against"
+      ]
+    },
+    {
+      "id": "nba-401910051",
+      "sport": "NBA",
+      "start_time": "2026-11-29T21:00Z",
+      "status": "pre",
+      "venue": {
+        "name": "FedExForum",
+        "city": "Memphis",
+        "state": "TN",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "13",
+          "name": "Los Angeles Lakers",
+          "abbr": "LAL",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+          "record": "15-4"
+        },
+        "home": {
+          "espn_id": "29",
+          "name": "Memphis Grizzlies",
+          "abbr": "MEM",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+          "record": "15-5"
+        }
+      },
+      "simulation": {
+        "iterations": 50000,
+        "model_basis": "points_for_against_baseline",
+        "win_prob": {
+          "away": 0.37005999999999994,
+          "home": 0.62994,
+          "tie": 0.0
+        },
+        "overtime_prob": 0.02896,
+        "score_mean": {
+          "away": 114.23534,
+          "home": 118.6222
+        },
+        "score_median": {
+          "away": 114.0,
+          "home": 119.0
+        },
+        "total_mean": 232.85754,
+        "margin_mean": 4.38686,
+        "percentiles": {
+          "away_points": {
+            "p10": 101.0,
+            "p25": 107.0,
+            "p50": 114.0,
+            "p75": 121.0,
+            "p90": 128.0
+          },
+          "home_points": {
+            "p10": 105.0,
+            "p25": 111.0,
+            "p50": 119.0,
+            "p75": 126.0,
+            "p90": 132.0
+          },
+          "total_points": {
+            "p10": 212.0,
+            "p25": 222.0,
+            "p50": 233.0,
+            "p75": 244.0,
+            "p90": 254.0
+          },
+          "margin": {
+            "p10": -12.0,
+            "p25": -5.0,
+            "p50": 4.0,
+            "p75": 13.0,
+            "p90": 21.0
+          }
+        },
+        "game_script": {
+          "close_within_5": 0.30522,
+          "blowout_12_plus": 0.40558,
+          "blowout_15_plus": 0.29514,
+          "overtime": 0.02896
+        },
+        "top_scorelines": [
+          {
+            "away": 113,
+            "home": 117,
+            "prob": 0.00194
+          },
+          {
+            "away": 111,
+            "home": 117,
+            "prob": 0.00188
+          },
+          {
+            "away": 114,
+            "home": 118,
+            "prob": 0.00184
+          },
+          {
+            "away": 110,
+            "home": 122,
+            "prob": 0.00178
+          },
+          {
+            "away": 114,
+            "home": 117,
+            "prob": 0.00176
+          }
+        ],
+        "total_distribution": [
+          {
+            "range": "170-179",
+            "prob": 0.00052
+          },
+          {
+            "range": "180-189",
+            "prob": 0.00308
+          },
+          {
+            "range": "190-199",
+            "prob": 0.01664
+          },
+          {
+            "range": "200-209",
+            "prob": 0.0578
+          },
+          {
+            "range": "210-219",
+            "prob": 0.13426
+          },
+          {
+            "range": "220-229",
+            "prob": 0.21258
+          },
+          {
+            "range": "230-239",
+            "prob": 0.23628
+          },
+          {
+            "range": "240-249",
+            "prob": 0.18352
+          },
+          {
+            "range": "250-259",
+            "prob": 0.09846
+          },
+          {
+            "range": "260-269",
+            "prob": 0.04064
+          },
+          {
+            "range": "270-279",
+            "prob": 0.01108
+          },
+          {
+            "range": "280-289",
+            "prob": 0.00326
+          },
+          {
+            "range": "290-299",
+            "prob": 0.0013
+          },
+          {
+            "range": "300-309",
+            "prob": 0.00036
+          }
+        ],
+        "inputs": {
+          "expected_points_before_noise": {
+            "away": 113.87060685333333,
+            "home": 118.16507685333332
+          },
+          "league_avg_ppg": 112.89980786666666,
+          "games_played": {
+            "away": 19,
+            "home": 20
+          }
+        }
+      },
+      "lineups": null,
+      "weather": {
+        "available": true,
+        "indoor": true,
+        "summary": "Indoor arena; weather has no model impact"
+      },
+      "props": [],
+      "news_ids": [],
+      "data_gaps": [
+        "Injuries and lineups not yet included",
+        "Rest days / back-to-backs not yet included",
+        "Pace and offensive/defensive rating unavailable from this source; using points for/against"
+      ]
+    },
+    {
+      "id": "nba-401910052",
+      "sport": "NBA",
+      "start_time": "2026-11-29T21:00Z",
+      "status": "pre",
+      "venue": {
+        "name": "Frost Bank Center",
+        "city": "San Antonio",
+        "state": "TX",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "2",
+          "name": "Boston Celtics",
+          "abbr": "BOS",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+          "record": "12-7"
+        },
+        "home": {
+          "espn_id": "24",
+          "name": "San Antonio Spurs",
+          "abbr": "SA",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+          "record": "16-4"
+        }
+      },
+      "simulation": {
+        "iterations": 50000,
+        "model_basis": "points_for_against_baseline",
+        "win_prob": {
+          "away": 0.38942,
+          "home": 0.61058,
+          "tie": 0.0
+        },
+        "overtime_prob": 0.02858,
+        "score_mean": {
+          "away": 105.65664,
+          "home": 109.2635
+        },
+        "score_median": {
+          "away": 106.0,
+          "home": 109.0
+        },
+        "total_mean": 214.92014,
+        "margin_mean": 3.60686,
+        "percentiles": {
+          "away_points": {
+            "p10": 92.0,
+            "p25": 98.0,
+            "p50": 106.0,
+            "p75": 113.0,
+            "p90": 119.0
+          },
+          "home_points": {
+            "p10": 96.0,
+            "p25": 102.0,
+            "p50": 109.0,
+            "p75": 116.0,
+            "p90": 123.0
+          },
+          "total_points": {
+            "p10": 194.0,
+            "p25": 204.0,
+            "p50": 215.0,
+            "p75": 226.0,
+            "p90": 236.0
+          },
+          "margin": {
+            "p10": -13.0,
+            "p25": -5.0,
+            "p50": 4.0,
+            "p75": 12.0,
+            "p90": 20.0
+          }
+        },
+        "game_script": {
+          "close_within_5": 0.30772,
+          "blowout_12_plus": 0.40014,
+          "blowout_15_plus": 0.2921,
+          "overtime": 0.02858
+        },
+        "top_scorelines": [
+          {
+            "away": 103,
+            "home": 108,
+            "prob": 0.00194
+          },
+          {
+            "away": 102,
+            "home": 110,
+            "prob": 0.00188
+          },
+          {
+            "away": 108,
+            "home": 109,
+            "prob": 0.00188
+          },
+          {
+            "away": 103,
+            "home": 106,
+            "prob": 0.00182
+          },
+          {
+            "away": 107,
+            "home": 108,
+            "prob": 0.00182
+          }
+        ],
+        "total_distribution": [
+          {
+            "range": "150-159",
+            "prob": 0.00018
+          },
+          {
+            "range": "160-169",
+            "prob": 0.0018
+          },
+          {
+            "range": "170-179",
+            "prob": 0.01096
+          },
+          {
+            "range": "180-189",
+            "prob": 0.04352
+          },
+          {
+            "range": "190-199",
+            "prob": 0.11356
+          },
+          {
+            "range": "200-209",
+            "prob": 0.20492
+          },
+          {
+            "range": "210-219",
+            "prob": 0.24164
+          },
+          {
+            "range": "220-229",
+            "prob": 0.20254
+          },
+          {
+            "range": "230-239",
+            "prob": 0.11508
+          },
+          {
+            "range": "240-249",
+            "prob": 0.04658
+          },
+          {
+            "range": "250-259",
+            "prob": 0.01422
+          },
+          {
+            "range": "260-269",
+            "prob": 0.0035
+          },
+          {
+            "range": "270-279",
+            "prob": 0.001
+          },
+          {
+            "range": "280-289",
+            "prob": 0.0003
+          },
+          {
+            "range": "290-299",
+            "prob": 0.00018
+          }
+        ],
+        "inputs": {
+          "expected_points_before_noise": {
+            "away": 105.25323235333335,
+            "home": 108.82192135333332
+          },
+          "league_avg_ppg": 112.89980786666666,
+          "games_played": {
+            "away": 19,
+            "home": 20
+          }
+        }
+      },
+      "lineups": null,
+      "weather": {
+        "available": true,
+        "indoor": true,
+        "summary": "Indoor arena; weather has no model impact"
+      },
+      "props": [],
+      "news_ids": [],
+      "data_gaps": [
+        "Injuries and lineups not yet included",
+        "Rest days / back-to-backs not yet included",
+        "Pace and offensive/defensive rating unavailable from this source; using points for/against"
+      ]
+    },
+    {
+      "id": "nba-401910053",
+      "sport": "NBA",
+      "start_time": "2026-11-29T22:00Z",
+      "status": "pre",
+      "venue": {
+        "name": "Delta Center",
+        "city": "Salt Lake City",
+        "state": "UT",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "21",
+          "name": "Phoenix Suns",
+          "abbr": "PHX",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+          "record": "9-9"
+        },
+        "home": {
+          "espn_id": "26",
+          "name": "Utah Jazz",
+          "abbr": "UTAH",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+          "record": "3-17"
+        }
+      },
+      "simulation": {
+        "iterations": 50000,
+        "model_basis": "points_for_against_baseline",
+        "win_prob": {
+          "away": 0.5716399999999999,
+          "home": 0.42836,
+          "tie": 0.0
+        },
+        "overtime_prob": 0.02878,
+        "score_mean": {
+          "away": 114.5727,
+          "home": 112.15208
+        },
+        "score_median": {
+          "away": 115.0,
+          "home": 112.0
+        },
+        "total_mean": 226.72478,
+        "margin_mean": -2.42062,
+        "percentiles": {
+          "away_points": {
+            "p10": 101.0,
+            "p25": 107.0,
+            "p50": 115.0,
+            "p75": 122.0,
+            "p90": 128.0
+          },
+          "home_points": {
+            "p10": 99.0,
+            "p25": 105.0,
+            "p50": 112.0,
+            "p75": 119.0,
+            "p90": 126.0
+          },
+          "total_points": {
+            "p10": 206.0,
+            "p25": 216.0,
+            "p50": 227.0,
+            "p75": 237.0,
+            "p90": 248.0
+          },
+          "margin": {
+            "p10": -19.0,
+            "p25": -11.0,
+            "p50": -3.0,
+            "p75": 7.0,
+            "p90": 15.0
+          }
+        },
+        "game_script": {
+          "close_within_5": 0.31302,
+          "blowout_12_plus": 0.39338,
+          "blowout_15_plus": 0.27968,
+          "overtime": 0.02878
+        },
+        "top_scorelines": [
+          {
+            "away": 115,
+            "home": 117,
+            "prob": 0.00196
+          },
+          {
+            "away": 113,
+            "home": 110,
+            "prob": 0.00186
+          },
+          {
+            "away": 118,
+            "home": 111,
+            "prob": 0.00174
+          },
+          {
+            "away": 118,
+            "home": 113,
+            "prob": 0.00174
+          },
+          {
+            "away": 116,
+            "home": 109,
+            "prob": 0.00174
+          }
+        ],
+        "total_distribution": [
+          {
+            "range": "160-169",
+            "prob": 8e-05
+          },
+          {
+            "range": "170-179",
+            "prob": 0.00146
+          },
+          {
+            "range": "180-189",
+            "prob": 0.00924
+          },
+          {
+            "range": "190-199",
+            "prob": 0.03688
+          },
+          {
+            "range": "200-209",
+            "prob": 0.0992
+          },
+          {
+            "range": "210-219",
+            "prob": 0.18474
+          },
+          {
+            "range": "220-229",
+            "prob": 0.2442
+          },
+          {
+            "range": "230-239",
+            "prob": 0.21222
+          },
+          {
+            "range": "240-249",
+            "prob": 0.12902
+          },
+          {
+            "range": "250-259",
+            "prob": 0.05674
+          },
+          {
+            "range": "260-269",
+            "prob": 0.01868
+          },
+          {
+            "range": "270-279",
+            "prob": 0.0051
+          },
+          {
+            "range": "280-289",
+            "prob": 0.00134
+          },
+          {
+            "range": "290-299",
+            "prob": 0.00068
+          },
+          {
+            "range": "300-309",
+            "prob": 0.00028
+          }
+        ],
+        "inputs": {
+          "expected_points_before_noise": {
+            "away": 114.14896885333334,
+            "home": 111.86118485333336
+          },
+          "league_avg_ppg": 112.89980786666666,
+          "games_played": {
+            "away": 18,
+            "home": 20
+          }
+        }
+      },
+      "lineups": null,
+      "weather": {
+        "available": true,
+        "indoor": true,
+        "summary": "Indoor arena; weather has no model impact"
+      },
+      "props": [],
+      "news_ids": [],
+      "data_gaps": [
+        "Injuries and lineups not yet included",
+        "Rest days / back-to-backs not yet included",
+        "Pace and offensive/defensive rating unavailable from this source; using points for/against"
+      ]
+    },
+    {
+      "id": "nba-401910055",
+      "sport": "NBA",
+      "start_time": "2026-11-29T23:00Z",
+      "status": "pre",
+      "venue": {
+        "name": "Little Caesars Arena",
+        "city": "Detroit",
+        "state": "MI",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "19",
+          "name": "Orlando Magic",
+          "abbr": "ORL",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+          "record": "8-10"
+        },
+        "home": {
+          "espn_id": "8",
+          "name": "Detroit Pistons",
+          "abbr": "DET",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
+          "record": "12-6"
+        }
+      },
+      "simulation": {
+        "iterations": 50000,
+        "model_basis": "points_for_against_baseline",
+        "win_prob": {
+          "away": 0.24841999999999997,
+          "home": 0.75158,
+          "tie": 0.0
+        },
+        "overtime_prob": 0.02438,
+        "score_mean": {
+          "away": 104.3095,
+          "home": 113.15132
+        },
+        "score_median": {
+          "away": 104.0,
+          "home": 113.0
+        },
+        "total_mean": 217.46082,
+        "margin_mean": 8.84182,
+        "percentiles": {
+          "away_points": {
+            "p10": 91.0,
+            "p25": 97.0,
+            "p50": 104.0,
+            "p75": 111.0,
+            "p90": 118.0
+          },
+          "home_points": {
+            "p10": 100.0,
+            "p25": 106.0,
+            "p50": 113.0,
+            "p75": 120.0,
+            "p90": 126.0
+          },
+          "total_points": {
+            "p10": 197.0,
+            "p25": 207.0,
+            "p50": 217.0,
+            "p75": 228.0,
+            "p90": 238.0
+          },
+          "margin": {
+            "p10": -8.0,
+            "p25": 1.0,
+            "p50": 9.0,
+            "p75": 18.0,
+            "p90": 26.0
+          }
+        },
+        "game_script": {
+          "close_within_5": 0.25646,
+          "blowout_12_plus": 0.48058,
+          "blowout_15_plus": 0.37048,
+          "overtime": 0.02438
+        },
+        "top_scorelines": [
+          {
+            "away": 105,
+            "home": 116,
+            "prob": 0.00194
+          },
+          {
+            "away": 109,
+            "home": 117,
+            "prob": 0.0018
+          },
+          {
+            "away": 102,
+            "home": 115,
+            "prob": 0.00174
+          },
+          {
+            "away": 107,
+            "home": 113,
+            "prob": 0.00174
+          },
+          {
+            "away": 104,
+            "home": 112,
+            "prob": 0.00174
+          }
+        ],
+        "total_distribution": [
+          {
+            "range": "150-159",
+            "prob": 4e-05
+          },
+          {
+            "range": "160-169",
+            "prob": 0.00104
+          },
+          {
+            "range": "170-179",
+            "prob": 0.00756
+          },
+          {
+            "range": "180-189",
+            "prob": 0.03266
+          },
+          {
+            "range": "190-199",
+            "prob": 0.08978
+          },
+          {
+            "range": "200-209",
+            "prob": 0.1829
+          },
+          {
+            "range": "210-219",
+            "prob": 0.24276
+          },
+          {
+            "range": "220-229",
+            "prob": 0.22228
+          },
+          {
+            "range": "230-239",
+            "prob": 0.13318
+          },
+          {
+            "range": "240-249",
+            "prob": 0.0605
+          },
+          {
+            "range": "250-259",
+            "prob": 0.01998
+          },
+          {
+            "range": "260-269",
+            "prob": 0.0053
+          },
+          {
+            "range": "270-279",
+            "prob": 0.00128
+          },
+          {
+            "range": "280-289",
+            "prob": 0.00042
+          },
+          {
+            "range": "290-299",
+            "prob": 0.00024
+          },
+          {
+            "range": "300-309",
+            "prob": 8e-05
+          }
+        ],
+        "inputs": {
+          "expected_points_before_noise": {
+            "away": 103.96785035333332,
+            "home": 112.7400768533333
+          },
+          "league_avg_ppg": 112.89980786666666,
+          "games_played": {
+            "away": 18,
+            "home": 18
+          }
+        }
+      },
+      "lineups": null,
+      "weather": {
+        "available": true,
+        "indoor": true,
+        "summary": "Indoor arena; weather has no model impact"
+      },
+      "props": [],
+      "news_ids": [],
+      "data_gaps": [
+        "Injuries and lineups not yet included",
+        "Rest days / back-to-backs not yet included",
+        "Pace and offensive/defensive rating unavailable from this source; using points for/against"
+      ]
+    },
+    {
+      "id": "nba-401910056",
+      "sport": "NBA",
+      "start_time": "2026-11-29T23:00Z",
+      "status": "pre",
+      "venue": {
+        "name": "Madison Square Garden",
+        "city": "New York",
+        "state": "NY",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "1",
+          "name": "Atlanta Hawks",
+          "abbr": "ATL",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+          "record": "12-6"
+        },
+        "home": {
+          "espn_id": "18",
+          "name": "New York Knicks",
+          "abbr": "NY",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+          "record": "12-7"
+        }
+      },
+      "simulation": {
+        "iterations": 50000,
+        "model_basis": "points_for_against_baseline",
+        "win_prob": {
+          "away": 0.37172000000000005,
+          "home": 0.62828,
+          "tie": 0.0
+        },
+        "overtime_prob": 0.02782,
+        "score_mean": {
+          "away": 106.9447,
+          "home": 111.26334
+        },
+        "score_median": {
+          "away": 107.0,
+          "home": 111.0
+        },
+        "total_mean": 218.20804,
+        "margin_mean": 4.31864,
+        "percentiles": {
+          "away_points": {
+            "p10": 93.0,
+            "p25": 100.0,
+            "p50": 107.0,
+            "p75": 114.0,
+            "p90": 121.0
+          },
+          "home_points": {
+            "p10": 98.0,
+            "p25": 104.0,
+            "p50": 111.0,
+            "p75": 118.0,
+            "p90": 125.0
+          },
+          "total_points": {
+            "p10": 197.0,
+            "p25": 207.0,
+            "p50": 218.0,
+            "p75": 229.0,
+            "p90": 239.0
+          },
+          "margin": {
+            "p10": -12.0,
+            "p25": -5.0,
+            "p50": 4.0,
+            "p75": 13.0,
+            "p90": 21.0
+          }
+        },
+        "game_script": {
+          "close_within_5": 0.30302,
+          "blowout_12_plus": 0.40506,
+          "blowout_15_plus": 0.29646,
+          "overtime": 0.02782
+        },
+        "top_scorelines": [
+          {
+            "away": 106,
+            "home": 114,
+            "prob": 0.0019
+          },
+          {
+            "away": 109,
+            "home": 112,
+            "prob": 0.0018
+          },
+          {
+            "away": 107,
+            "home": 111,
+            "prob": 0.0018
+          },
+          {
+            "away": 108,
+            "home": 110,
+            "prob": 0.00178
+          },
+          {
+            "away": 106,
+            "home": 113,
+            "prob": 0.00176
+          }
+        ],
+        "total_distribution": [
+          {
+            "range": "150-159",
+            "prob": 8e-05
+          },
+          {
+            "range": "160-169",
+            "prob": 0.00122
+          },
+          {
+            "range": "170-179",
+            "prob": 0.00718
+          },
+          {
+            "range": "180-189",
+            "prob": 0.02946
+          },
+          {
+            "range": "190-199",
+            "prob": 0.08586
+          },
+          {
+            "range": "200-209",
+            "prob": 0.1755
+          },
+          {
+            "range": "210-219",
+            "prob": 0.23878
+          },
+          {
+            "range": "220-229",
+            "prob": 0.22368
+          },
+          {
+            "range": "230-239",
+            "prob": 0.14258
+          },
+          {
+            "range": "240-249",
+            "prob": 0.06576
+          },
+          {
+            "range": "250-259",
+            "prob": 0.02104
+          },
+          {
+            "range": "260-269",
+            "prob": 0.0058
+          },
+          {
+            "range": "270-279",
+            "prob": 0.00194
+          },
+          {
+            "range": "280-289",
+            "prob": 0.0007
+          },
+          {
+            "range": "290-299",
+            "prob": 0.0002
+          },
+          {
+            "range": "300-309",
+            "prob": 0.00012
+          }
+        ],
+        "inputs": {
+          "expected_points_before_noise": {
+            "away": 106.67370385333334,
+            "home": 110.93686285333334
+          },
+          "league_avg_ppg": 112.89980786666666,
+          "games_played": {
+            "away": 18,
+            "home": 19
+          }
+        }
+      },
+      "lineups": null,
+      "weather": {
+        "available": true,
+        "indoor": true,
+        "summary": "Indoor arena; weather has no model impact"
+      },
+      "props": [],
+      "news_ids": [],
+      "data_gaps": [
+        "Injuries and lineups not yet included",
+        "Rest days / back-to-backs not yet included",
+        "Pace and offensive/defensive rating unavailable from this source; using points for/against"
+      ]
+    },
+    {
+      "id": "nba-401910057",
+      "sport": "NBA",
+      "start_time": "2026-11-29T23:00Z",
+      "status": "pre",
+      "venue": {
+        "name": "Scotiabank Arena",
+        "city": "Toronto",
+        "state": "ON",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "7",
+          "name": "Denver Nuggets",
+          "abbr": "DEN",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+          "record": "11-6"
+        },
+        "home": {
+          "espn_id": "28",
+          "name": "Toronto Raptors",
+          "abbr": "TOR",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+          "record": "7-11"
+        }
+      },
+      "simulation": {
+        "iterations": 50000,
+        "model_basis": "points_for_against_baseline",
+        "win_prob": {
+          "away": 0.4302,
+          "home": 0.5698,
+          "tie": 0.0
+        },
+        "overtime_prob": 0.02944,
+        "score_mean": {
+          "away": 113.18308,
+          "home": 115.42308
+        },
+        "score_median": {
+          "away": 113.0,
+          "home": 115.0
+        },
+        "total_mean": 228.60616,
+        "margin_mean": 2.24,
+        "percentiles": {
+          "away_points": {
+            "p10": 100.0,
+            "p25": 106.0,
+            "p50": 113.0,
+            "p75": 120.0,
+            "p90": 127.0
+          },
+          "home_points": {
+            "p10": 102.0,
+            "p25": 108.0,
+            "p50": 115.0,
+            "p75": 122.0,
+            "p90": 129.0
+          },
+          "total_points": {
+            "p10": 208.0,
+            "p25": 217.0,
+            "p50": 228.0,
+            "p75": 239.0,
+            "p90": 250.0
+          },
+          "margin": {
+            "p10": -15.0,
+            "p25": -7.0,
+            "p50": 3.0,
+            "p75": 11.0,
+            "p90": 19.0
+          }
+        },
+        "game_script": {
+          "close_within_5": 0.31404,
+          "blowout_12_plus": 0.38956,
+          "blowout_15_plus": 0.27644,
+          "overtime": 0.02944
+        },
+        "top_scorelines": [
+          {
+            "away": 113,
+            "home": 115,
+            "prob": 0.00232
+          },
+          {
+            "away": 112,
+            "home": 110,
+            "prob": 0.00192
+          },
+          {
+            "away": 113,
+            "home": 114,
+            "prob": 0.00182
+          },
+          {
+            "away": 110,
+            "home": 112,
+            "prob": 0.00182
+          },
+          {
+            "away": 112,
+            "home": 114,
+            "prob": 0.0018
+          }
+        ],
+        "total_distribution": [
+          {
+            "range": "160-169",
+            "prob": 8e-05
+          },
+          {
+            "range": "170-179",
+            "prob": 0.00098
+          },
+          {
+            "range": "180-189",
+            "prob": 0.0072
+          },
+          {
+            "range": "190-199",
+            "prob": 0.02936
+          },
+          {
+            "range": "200-209",
+            "prob": 0.08478
+          },
+          {
+            "range": "210-219",
+            "prob": 0.16872
+          },
+          {
+            "range": "220-229",
+            "prob": 0.23916
+          },
+          {
+            "range": "230-239",
+            "prob": 0.22068
+          },
+          {
+            "range": "240-249",
+            "prob": 0.1466
+          },
+          {
+            "range": "250-259",
+            "prob": 0.06806
+          },
+          {
+            "range": "260-269",
+            "prob": 0.02424
+          },
+          {
+            "range": "270-279",
+            "prob": 0.00712
+          },
+          {
+            "range": "280-289",
+            "prob": 0.00208
+          },
+          {
+            "range": "290-299",
+            "prob": 0.00054
+          },
+          {
+            "range": "300-309",
+            "prob": 0.00024
+          }
+        ],
+        "inputs": {
+          "expected_points_before_noise": {
+            "away": 112.80477985333334,
+            "home": 114.99563085333332
+          },
+          "league_avg_ppg": 112.89980786666666,
+          "games_played": {
+            "away": 17,
+            "home": 18
+          }
+        }
+      },
+      "lineups": null,
+      "weather": {
+        "available": true,
+        "indoor": true,
+        "summary": "Indoor arena; weather has no model impact"
+      },
+      "props": [],
+      "news_ids": [],
+      "data_gaps": [
+        "Injuries and lineups not yet included",
+        "Rest days / back-to-backs not yet included",
+        "Pace and offensive/defensive rating unavailable from this source; using points for/against"
+      ]
+    },
+    {
+      "id": "nba-401910058",
+      "sport": "NBA",
+      "start_time": "2026-11-29T23:00Z",
+      "status": "pre",
+      "venue": {
+        "name": "Moda Center",
+        "city": "Portland",
+        "state": "OR",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "3",
+          "name": "New Orleans Pelicans",
+          "abbr": "NO",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+          "record": "6-14"
+        },
+        "home": {
+          "espn_id": "22",
+          "name": "Portland Trail Blazers",
+          "abbr": "POR",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+          "record": "13-6"
+        }
+      },
+      "simulation": {
+        "iterations": 50000,
+        "model_basis": "points_for_against_baseline",
+        "win_prob": {
+          "away": 0.16971999999999998,
+          "home": 0.83028,
+          "tie": 0.0
+        },
+        "overtime_prob": 0.01906,
+        "score_mean": {
+          "away": 110.50346,
+          "home": 123.041
+        },
+        "score_median": {
+          "away": 110.0,
+          "home": 123.0
+        },
+        "total_mean": 233.54446,
+        "margin_mean": 12.53754,
+        "percentiles": {
+          "away_points": {
+            "p10": 97.0,
+            "p25": 103.0,
+            "p50": 110.0,
+            "p75": 117.0,
+            "p90": 124.0
+          },
+          "home_points": {
+            "p10": 109.0,
+            "p25": 116.0,
+            "p50": 123.0,
+            "p75": 130.0,
+            "p90": 137.0
+          },
+          "total_points": {
+            "p10": 213.0,
+            "p25": 222.0,
+            "p50": 233.0,
+            "p75": 245.0,
+            "p90": 254.0
+          },
+          "margin": {
+            "p10": -5.0,
+            "p25": 4.0,
+            "p50": 12.0,
+            "p75": 22.0,
+            "p90": 29.0
+          }
+        },
+        "game_script": {
+          "close_within_5": 0.20468,
+          "blowout_12_plus": 0.56418,
+          "blowout_15_plus": 0.46048,
+          "overtime": 0.01906
+        },
+        "top_scorelines": [
+          {
+            "away": 112,
+            "home": 124,
+            "prob": 0.00196
+          },
+          {
+            "away": 111,
+            "home": 128,
+            "prob": 0.00186
+          },
+          {
+            "away": 110,
+            "home": 119,
+            "prob": 0.00186
+          },
+          {
+            "away": 107,
+            "home": 120,
+            "prob": 0.00182
+          },
+          {
+            "away": 111,
+            "home": 123,
+            "prob": 0.0018
+          }
+        ],
+        "total_distribution": [
+          {
+            "range": "160-169",
+            "prob": 4e-05
+          },
+          {
+            "range": "170-179",
+            "prob": 0.00028
+          },
+          {
+            "range": "180-189",
+            "prob": 0.00288
+          },
+          {
+            "range": "190-199",
+            "prob": 0.0157
+          },
+          {
+            "range": "200-209",
+            "prob": 0.05204
+          },
+          {
+            "range": "210-219",
+            "prob": 0.12674
+          },
+          {
+            "range": "220-229",
+            "prob": 0.20932
+          },
+          {
+            "range": "230-239",
+            "prob": 0.24142
+          },
+          {
+            "range": "240-249",
+            "prob": 0.18784
+          },
+          {
+            "range": "250-259",
+            "prob": 0.106
+          },
+          {
+            "range": "260-269",
+            "prob": 0.03936
+          },
+          {
+            "range": "270-279",
+            "prob": 0.01292
+          },
+          {
+            "range": "280-289",
+            "prob": 0.00376
+          },
+          {
+            "range": "290-299",
+            "prob": 0.00114
+          },
+          {
+            "range": "300-309",
+            "prob": 0.00036
+          }
+        ],
+        "inputs": {
+          "expected_points_before_noise": {
+            "away": 110.24349385333332,
+            "home": 122.77586485333333
+          },
+          "league_avg_ppg": 112.89980786666666,
+          "games_played": {
+            "away": 20,
+            "home": 19
+          }
+        }
+      },
+      "lineups": null,
+      "weather": {
+        "available": true,
+        "indoor": true,
+        "summary": "Indoor arena; weather has no model impact"
+      },
+      "props": [],
+      "news_ids": [],
+      "data_gaps": [
+        "Injuries and lineups not yet included",
+        "Rest days / back-to-backs not yet included",
+        "Pace and offensive/defensive rating unavailable from this source; using points for/against"
+      ]
+    },
+    {
+      "id": "nba-401910059",
+      "sport": "NBA",
+      "start_time": "2026-11-30T01:30Z",
+      "status": "pre",
+      "venue": {
+        "name": "Chase Center",
+        "city": "San Francisco",
+        "state": "CA",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "12",
+          "name": "LA Clippers",
+          "abbr": "LAC",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+          "record": "4-14"
+        },
+        "home": {
+          "espn_id": "9",
+          "name": "Golden State Warriors",
+          "abbr": "GS",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+          "record": "10-9"
+        }
+      },
+      "simulation": {
+        "iterations": 50000,
+        "model_basis": "points_for_against_baseline",
+        "win_prob": {
+          "away": 0.30933999999999995,
+          "home": 0.69066,
+          "tie": 0.0
+        },
+        "overtime_prob": 0.02712,
+        "score_mean": {
+          "away": 109.27376,
+          "home": 115.78136
+        },
+        "score_median": {
+          "away": 109.0,
+          "home": 116.0
+        },
+        "total_mean": 225.05512,
+        "margin_mean": 6.5076,
+        "percentiles": {
+          "away_points": {
+            "p10": 96.0,
+            "p25": 102.0,
+            "p50": 109.0,
+            "p75": 116.0,
+            "p90": 123.0
+          },
+          "home_points": {
+            "p10": 102.0,
+            "p25": 109.0,
+            "p50": 116.0,
+            "p75": 123.0,
+            "p90": 129.0
+          },
+          "total_points": {
+            "p10": 204.0,
+            "p25": 214.0,
+            "p50": 225.0,
+            "p75": 236.0,
+            "p90": 246.0
+          },
+          "margin": {
+            "p10": -10.0,
+            "p25": -3.0,
+            "p50": 7.0,
+            "p75": 15.0,
+            "p90": 23.0
+          }
+        },
+        "game_script": {
+          "close_within_5": 0.28444,
+          "blowout_12_plus": 0.43536,
+          "blowout_15_plus": 0.32734,
+          "overtime": 0.02712
+        },
+        "top_scorelines": [
+          {
+            "away": 110,
+            "home": 112,
+            "prob": 0.0018
+          },
+          {
+            "away": 105,
+            "home": 112,
+            "prob": 0.00178
+          },
+          {
+            "away": 108,
+            "home": 114,
+            "prob": 0.00176
+          },
+          {
+            "away": 107,
+            "home": 115,
+            "prob": 0.00174
+          },
+          {
+            "away": 109,
+            "home": 117,
+            "prob": 0.00174
+          }
+        ],
+        "total_distribution": [
+          {
+            "range": "150-159",
+            "prob": 6e-05
+          },
+          {
+            "range": "160-169",
+            "prob": 0.00016
+          },
+          {
+            "range": "170-179",
+            "prob": 0.00188
+          },
+          {
+            "range": "180-189",
+            "prob": 0.0121
+          },
+          {
+            "range": "190-199",
+            "prob": 0.04256
+          },
+          {
+            "range": "200-209",
+            "prob": 0.11292
+          },
+          {
+            "range": "210-219",
+            "prob": 0.2032
+          },
+          {
+            "range": "220-229",
+            "prob": 0.23986
+          },
+          {
+            "range": "230-239",
+            "prob": 0.2015
+          },
+          {
+            "range": "240-249",
+            "prob": 0.11692
+          },
+          {
+            "range": "250-259",
+            "prob": 0.04748
+          },
+          {
+            "range": "260-269",
+            "prob": 0.01518
+          },
+          {
+            "range": "270-279",
+            "prob": 0.00424
+          },
+          {
+            "range": "280-289",
+            "prob": 0.00126
+          },
+          {
+            "range": "290-299",
+            "prob": 0.00048
+          },
+          {
+            "range": "300-309",
+            "prob": 0.00014
+          }
+        ],
+        "inputs": {
+          "expected_points_before_noise": {
+            "away": 108.93949885333333,
+            "home": 115.49095365333332
+          },
+          "league_avg_ppg": 112.89980786666666,
+          "games_played": {
+            "away": 18,
+            "home": 19
+          }
+        }
+      },
+      "lineups": null,
+      "weather": {
+        "available": true,
+        "indoor": true,
+        "summary": "Indoor arena; weather has no model impact"
+      },
+      "props": [],
+      "news_ids": [],
+      "data_gaps": [
+        "Injuries and lineups not yet included",
+        "Rest days / back-to-backs not yet included",
+        "Pace and offensive/defensive rating unavailable from this source; using points for/against"
+      ]
+    },
+    {
+      "id": "nba-401910060",
+      "sport": "NBA",
+      "start_time": "2026-11-30T02:00Z",
+      "status": "pre",
+      "venue": {
+        "name": "Golden 1 Center",
+        "city": "Sacramento",
+        "state": "CA",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "16",
+          "name": "Minnesota Timberwolves",
+          "abbr": "MIN",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+          "record": "14-6"
+        },
+        "home": {
+          "espn_id": "23",
+          "name": "Sacramento Kings",
+          "abbr": "SAC",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+          "record": "2-16"
+        }
+      },
+      "simulation": {
+        "iterations": 50000,
+        "model_basis": "points_for_against_baseline",
+        "win_prob": {
+          "away": 0.85002,
+          "home": 0.14998,
+          "tie": 0.0
+        },
+        "overtime_prob": 0.0184,
+        "score_mean": {
+          "away": 119.0627,
+          "home": 105.49558
+        },
+        "score_median": {
+          "away": 119.0,
+          "home": 105.0
+        },
+        "total_mean": 224.55828,
+        "margin_mean": -13.56712,
+        "percentiles": {
+          "away_points": {
+            "p10": 106.0,
+            "p25": 112.0,
+            "p50": 119.0,
+            "p75": 126.0,
+            "p90": 132.0
+          },
+          "home_points": {
+            "p10": 92.0,
+            "p25": 98.0,
+            "p50": 105.0,
+            "p75": 112.0,
+            "p90": 119.0
+          },
+          "total_points": {
+            "p10": 204.0,
+            "p25": 214.0,
+            "p50": 224.0,
+            "p75": 235.0,
+            "p90": 245.0
+          },
+          "margin": {
+            "p10": -30.0,
+            "p25": -22.0,
+            "p50": -14.0,
+            "p75": -5.0,
+            "p90": 4.0
+          }
+        },
+        "game_script": {
+          "close_within_5": 0.18996,
+          "blowout_12_plus": 0.59296,
+          "blowout_15_plus": 0.48882,
+          "overtime": 0.0184
+        },
+        "top_scorelines": [
+          {
+            "away": 121,
+            "home": 106,
+            "prob": 0.00182
+          },
+          {
+            "away": 119,
+            "home": 108,
+            "prob": 0.0018
+          },
+          {
+            "away": 124,
+            "home": 108,
+            "prob": 0.00174
+          },
+          {
+            "away": 114,
+            "home": 104,
+            "prob": 0.00172
+          },
+          {
+            "away": 116,
+            "home": 108,
+            "prob": 0.00172
+          }
+        ],
+        "total_distribution": [
+          {
+            "range": "160-169",
+            "prob": 0.00026
+          },
+          {
+            "range": "170-179",
+            "prob": 0.0023
+          },
+          {
+            "range": "180-189",
+            "prob": 0.01186
+          },
+          {
+            "range": "190-199",
+            "prob": 0.04518
+          },
+          {
+            "range": "200-209",
+            "prob": 0.11632
+          },
+          {
+            "range": "210-219",
+            "prob": 0.20624
+          },
+          {
+            "range": "220-229",
+            "prob": 0.24268
+          },
+          {
+            "range": "230-239",
+            "prob": 0.19764
+          },
+          {
+            "range": "240-249",
+            "prob": 0.11406
+          },
+          {
+            "range": "250-259",
+            "prob": 0.0451
+          },
+          {
+            "range": "260-269",
+            "prob": 0.01358
+          },
+          {
+            "range": "270-279",
+            "prob": 0.00348
+          },
+          {
+            "range": "280-289",
+            "prob": 0.0009
+          },
+          {
+            "range": "290-299",
+            "prob": 0.00032
+          },
+          {
+            "range": "300-309",
+            "prob": 2e-05
+          }
+        ],
+        "inputs": {
+          "expected_points_before_noise": {
+            "away": 118.75729635333332,
+            "home": 105.18007685333333
+          },
+          "league_avg_ppg": 112.89980786666666,
+          "games_played": {
+            "away": 20,
+            "home": 18
+          }
+        }
+      },
+      "lineups": null,
+      "weather": {
+        "available": true,
+        "indoor": true,
+        "summary": "Indoor arena; weather has no model impact"
+      },
+      "props": [],
+      "news_ids": [],
+      "data_gaps": [
+        "Injuries and lineups not yet included",
+        "Rest days / back-to-backs not yet included",
+        "Pace and offensive/defensive rating unavailable from this source; using points for/against"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "meta": {
+    "league": "NFL",
+    "date_et": "20261129",
+    "source": "ESPN public scoreboard feed (unofficial)",
+    "fetched_at": "2026-11-29T17:54:41+00:00",
+    "game_count": 10
+  },
+  "games": [
+    {
+      "id": "nfl-401873087",
+      "sport": "NFL",
+      "start_time": "2026-11-29T18:00Z",
+      "status": "pre",
+      "status_detail": "Scheduled",
+      "venue": {
+        "name": "Paycor Stadium",
+        "city": "Cincinnati",
+        "state": "OH",
+        "indoor": false
+      },
+      "teams": {
+        "away": {
+          "espn_id": "18",
+          "name": "New Orleans Saints",
+          "abbr": "NO",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
+          "record": "3-7"
+        },
+        "home": {
+          "espn_id": "4",
+          "name": "Cincinnati Bengals",
+          "abbr": "CIN",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
+          "record": "7-3"
+        }
+      }
+    },
+    {
+      "id": "nfl-401873088",
+      "sport": "NFL",
+      "start_time": "2026-11-29T18:00Z",
+      "status": "pre",
+      "status_detail": "Scheduled",
+      "venue": {
+        "name": "Lucas Oil Stadium",
+        "city": "Indianapolis",
+        "state": "IN",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "19",
+          "name": "New York Giants",
+          "abbr": "NYG",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
+          "record": "6-3-1"
+        },
+        "home": {
+          "espn_id": "11",
+          "name": "Indianapolis Colts",
+          "abbr": "IND",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
+          "record": "3-8"
+        }
+      }
+    },
+    {
+      "id": "nfl-401873089",
+      "sport": "NFL",
+      "start_time": "2026-11-29T18:00Z",
+      "status": "pre",
+      "status_detail": "Scheduled",
+      "venue": {
+        "name": "Hard Rock Stadium",
+        "city": "Miami Gardens",
+        "state": "FL",
+        "indoor": false
+      },
+      "teams": {
+        "away": {
+          "espn_id": "20",
+          "name": "New York Jets",
+          "abbr": "NYJ",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
+          "record": "3-8"
+        },
+        "home": {
+          "espn_id": "15",
+          "name": "Miami Dolphins",
+          "abbr": "MIA",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
+          "record": "1-9"
+        }
+      }
+    },
+    {
+      "id": "nfl-401873084",
+      "sport": "NFL",
+      "start_time": "2026-11-29T18:00Z",
+      "status": "pre",
+      "status_detail": "Scheduled",
+      "venue": {
+        "name": "U.S. Bank Stadium",
+        "city": "Minneapolis",
+        "state": "MN",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "1",
+          "name": "Atlanta Falcons",
+          "abbr": "ATL",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
+          "record": "3-7"
+        },
+        "home": {
+          "espn_id": "16",
+          "name": "Minnesota Vikings",
+          "abbr": "MIN",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
+          "record": "7-3"
+        }
+      }
+    },
+    {
+      "id": "nfl-401873090",
+      "sport": "NFL",
+      "start_time": "2026-11-29T18:00Z",
+      "status": "pre",
+      "status_detail": "Scheduled",
+      "venue": {
+        "name": "EverBank Stadium",
+        "city": "Jacksonville",
+        "state": "FL",
+        "indoor": false
+      },
+      "teams": {
+        "away": {
+          "espn_id": "10",
+          "name": "Tennessee Titans",
+          "abbr": "TEN",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
+          "record": "1-9"
+        },
+        "home": {
+          "espn_id": "30",
+          "name": "Jacksonville Jaguars",
+          "abbr": "JAX",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
+          "record": "7-3"
+        }
+      }
+    },
+    {
+      "id": "nfl-401873085",
+      "sport": "NFL",
+      "start_time": "2026-11-29T18:00Z",
+      "status": "pre",
+      "status_detail": "Scheduled",
+      "venue": {
+        "name": "Reliant Stadium",
+        "city": "Houston",
+        "state": "TX",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "33",
+          "name": "Baltimore Ravens",
+          "abbr": "BAL",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
+          "record": "4-7"
+        },
+        "home": {
+          "espn_id": "34",
+          "name": "Houston Texans",
+          "abbr": "HOU",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
+          "record": "4-6"
+        }
+      }
+    },
+    {
+      "id": "nfl-401873093",
+      "sport": "NFL",
+      "start_time": "2026-11-29T21:05Z",
+      "status": "pre",
+      "status_detail": "Scheduled",
+      "venue": {
+        "name": "SoFi Stadium",
+        "city": "Inglewood",
+        "state": "CA",
+        "indoor": false
+      },
+      "teams": {
+        "away": {
+          "espn_id": "17",
+          "name": "New England Patriots",
+          "abbr": "NE",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+          "record": "5-5"
+        },
+        "home": {
+          "espn_id": "24",
+          "name": "Los Angeles Chargers",
+          "abbr": "LAC",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
+          "record": "1-9"
+        }
+      }
+    },
+    {
+      "id": "nfl-401873092",
+      "sport": "NFL",
+      "start_time": "2026-11-29T21:25Z",
+      "status": "pre",
+      "status_detail": "Scheduled",
+      "venue": {
+        "name": "State Farm Stadium",
+        "city": "Glendale",
+        "state": "AZ",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "28",
+          "name": "Washington Commanders",
+          "abbr": "WSH",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
+          "record": "4-5-1"
+        },
+        "home": {
+          "espn_id": "22",
+          "name": "Arizona Cardinals",
+          "abbr": "ARI",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
+          "record": "3-8"
+        }
+      }
+    },
+    {
+      "id": "nfl-401873091",
+      "sport": "NFL",
+      "start_time": "2026-11-29T21:25Z",
+      "status": "pre",
+      "status_detail": "Scheduled",
+      "venue": {
+        "name": "Levi's Stadium",
+        "city": "Santa Clara",
+        "state": "CA",
+        "indoor": false
+      },
+      "teams": {
+        "away": {
+          "espn_id": "26",
+          "name": "Seattle Seahawks",
+          "abbr": "SEA",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+          "record": "6-4"
+        },
+        "home": {
+          "espn_id": "25",
+          "name": "San Francisco 49ers",
+          "abbr": "SF",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+          "record": "9-1"
+        }
+      }
+    },
+    {
+      "id": "nfl-401873086",
+      "sport": "NFL",
+      "start_time": "2026-11-30T01:20Z",
+      "status": "pre",
+      "status_detail": "Scheduled",
+      "venue": {
+        "name": "Huntington Bank Field",
+        "city": "Cleveland",
+        "state": "OH",
+        "indoor": false
+      },
+      "teams": {
+        "away": {
+          "espn_id": "13",
+          "name": "Las Vegas Raiders",
+          "abbr": "LV",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
+          "record": "4-7"
+        },
+        "home": {
+          "espn_id": "5",
+          "name": "Cleveland Browns",
+          "abbr": "CLE",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
+          "record": "6-4"
+        }
+      }
+    }
+  ]
+}
