@@ -15,9 +15,9 @@
       "goalie_k": 1200.0
     },
     "league_avgs": {
-      "goals_per_game": 3.1358565625,
-      "shots_per_game": 27.367366250000003,
-      "save_pct": 0.8914073946393174
+      "goals_per_game": 3.1355540625000002,
+      "shots_per_game": 27.37326375,
+      "save_pct": 0.8913864104323953
     },
     "is_sample": false
   },
@@ -229,27 +229,27 @@
         ],
         "inputs": {
           "expected_shots": {
-            "away": 27.712943943749995,
-            "home": 26.56823395624999
+            "away": 27.709493906249996,
+            "home": 26.564606993749994
           },
           "goal_prob_per_shot": {
-            "away": 0.10418147957429857,
-            "home": 0.10581828821468856
+            "away": 0.1041521052275469,
+            "home": 0.10579257491628898
           },
           "special_teams_edge_goals": {
-            "away": -0.15857501328124993,
-            "home": 0.014742761718749999
+            "away": -0.15865587343749998,
+            "home": 0.014661901562499944
           },
           "goalies": {
             "away": {
               "name": "Linus Ullmark",
               "save_pct_raw": 0.93258,
-              "save_pct_used": 0.9008273480508875
+              "save_pct_used": 0.9008111648578884
             },
             "home": {
               "name": "Juuse Saros",
               "save_pct_raw": 0.91397,
-              "save_pct_used": 0.8985689041906604
+              "save_pct_used": 0.8985545804999285
             }
           },
           "injury_adjustment": {
@@ -510,27 +510,27 @@
         ],
         "inputs": {
           "expected_shots": {
-            "away": 30.85008054375,
-            "home": 23.033673156249993
+            "away": 30.846630506250005,
+            "home": 23.030046193749993
           },
           "goal_prob_per_shot": {
-            "away": 0.11145327613076243,
-            "home": 0.10407738661836352
+            "away": 0.11142479940140759,
+            "home": 0.1040491924286172
           },
           "special_teams_edge_goals": {
-            "away": -0.05960381328124996,
-            "home": -0.05049201328124994
+            "away": -0.059684673437500016,
+            "home": -0.0505728734375
           },
           "goalies": {
             "away": {
               "name": "Pyotr Kochetkov",
               "save_pct_raw": 0.91131,
-              "save_pct_used": 0.8956694456890509
+              "save_pct_used": 0.8956529551531593
             },
             "home": {
               "name": "Dylan Garand",
               "save_pct_raw": 0.9064,
-              "save_pct_used": 0.8951975551476842
+              "save_pct_used": 0.8951818757900837
             }
           },
           "injury_adjustment": {
@@ -791,27 +791,27 @@
         ],
         "inputs": {
           "expected_shots": {
-            "away": 26.467588143749996,
-            "home": 29.20733835624999
+            "away": 26.464138106249997,
+            "home": 29.203711393749995
           },
           "goal_prob_per_shot": {
-            "away": 0.10592992077231009,
-            "home": 0.10716599090629318
+            "away": 0.10589840258984735,
+            "home": 0.10713822134122689
           },
           "special_teams_edge_goals": {
-            "away": -0.04400181328124997,
-            "home": 0.012113911718750066
+            "away": -0.04408267343749998,
+            "home": 0.012033051562500011
           },
           "goalies": {
             "away": {
               "name": "Cam Talbot",
               "save_pct_raw": 0.9074,
-              "save_pct_used": 0.895238322919633
+              "save_pct_used": 0.8952223653478292
             },
             "home": {
               "name": "Arturs Silovs",
               "save_pct_raw": 0.87409,
-              "save_pct_used": 0.8869733686095356
+              "save_pct_used": 0.8869577572962644
             }
           },
           "injury_adjustment": {
@@ -1072,27 +1072,27 @@
         ],
         "inputs": {
           "expected_shots": {
-            "away": 25.846879743749998,
-            "home": 28.020634356249996
+            "away": 25.84342970625,
+            "home": 28.01700739375
           },
           "goal_prob_per_shot": {
-            "away": 0.11309777715115585,
-            "home": 0.11608317133439247
+            "away": 0.11306572869924941,
+            "home": 0.11605284796982339
           },
           "special_teams_edge_goals": {
-            "away": -0.05368853828124998,
-            "home": 0.026864036718750026
+            "away": -0.05376939843750003,
+            "home": 0.026783176562499973
           },
           "goalies": {
             "away": {
               "name": "Joseph Woll",
               "save_pct_raw": 0.88888,
-              "save_pct_used": 0.8907383784112628
+              "save_pct_used": 0.8907229488473495
             },
             "home": {
               "name": "Sergei Bobrovsky",
               "save_pct_raw": 0.87865,
-              "save_pct_used": 0.8879563061198668
+              "save_pct_used": 0.8879409984917169
             }
           },
           "injury_adjustment": {
@@ -1163,7 +1163,7 @@
           "name": "Chicago Blackhawks",
           "abbr": "CHI",
           "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png",
-          "record": "10-14-2"
+          "record": "11-14-2"
         },
         "home": {
           "espn_id": "28",
@@ -1353,27 +1353,27 @@
         ],
         "inputs": {
           "expected_shots": {
-            "away": 24.05508714374999,
-            "home": 30.41142635625
+            "away": 24.01941530625,
+            "home": 30.177682793749998
           },
           "goal_prob_per_shot": {
-            "away": 0.11664530830165001,
-            "home": 0.11254081380889283
+            "away": 0.11702470484514021,
+            "home": 0.11207746913299647
           },
           "special_teams_edge_goals": {
-            "away": 0.04661956171875,
-            "home": -0.008151288281249997
+            "away": 0.049021826562499954,
+            "home": -0.013175923437499985
           },
           "goalies": {
             "away": {
               "name": "Spencer Knight",
-              "save_pct_raw": 0.89523,
-              "save_pct_used": 0.8927233735339786
+              "save_pct_raw": 0.89586,
+              "save_pct_used": 0.8929629101558955
             },
             "home": {
               "name": "Stuart Skinner",
               "save_pct_raw": 0.8913,
-              "save_pct_used": 0.8913755413641153
+              "save_pct_used": 0.8913607810778865
             }
           },
           "injury_adjustment": {
@@ -1399,7 +1399,7 @@
             "pos": "G",
             "starter": true,
             "status": "unconfirmed",
-            "note": "Projected: most games started (21). Save% 0.89523"
+            "note": "Projected: most games started (22). Save% 0.89586"
           }
         ],
         "home": [
@@ -1634,27 +1634,27 @@
         ],
         "inputs": {
           "expected_shots": {
-            "away": 24.725481543749993,
-            "home": 29.92642095625
+            "away": 24.722031506249994,
+            "home": 29.922793993750002
           },
           "goal_prob_per_shot": {
-            "away": 0.1166765434345815,
-            "home": 0.1114815890455666
+            "away": 0.1166437588596665,
+            "home": 0.11145381232356373
           },
           "special_teams_edge_goals": {
-            "away": -0.01916041328124996,
-            "home": 0.07524908671875008
+            "away": -0.019241273437500015,
+            "home": 0.07516822656250007
           },
           "goalies": {
             "away": {
               "name": "Jacob Fowler",
               "save_pct_raw": 0.91144,
-              "save_pct_used": 0.8969847225298743
+              "save_pct_used": 0.8969695805886196
             },
             "home": {
               "name": "Karel Vejmelka",
               "save_pct_raw": 0.86714,
-              "save_pct_used": 0.8851826725942881
+              "save_pct_used": 0.8851670709534538
             }
           },
           "injury_adjustment": {

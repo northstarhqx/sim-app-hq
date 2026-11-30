@@ -4,7 +4,7 @@
     "run_id": "20261130T212445",
     "generated_at": "2026-11-30T21:24:45+00:00",
     "iterations": 50000,
-    "schedule_date_et": "20261129",
+    "schedule_date_et": "20261130",
     "model_basis": "drive_based_points_baseline",
     "constants": {
       "home_adv_net": 1.8,
@@ -25,35 +25,35 @@
         "calibrated": false
       }
     },
-    "league_avg_ppg": 23.11491477272727,
+    "league_avg_ppg": 23.08626893939394,
     "is_sample": false
   },
   "games": [
     {
-      "id": "nfl-401873087",
+      "id": "nfl-401873094",
       "sport": "NFL",
-      "start_time": "2026-11-29T18:00Z",
+      "start_time": "2026-12-01T01:15Z",
       "status": "pre",
       "venue": {
-        "name": "Paycor Stadium",
-        "city": "Cincinnati",
-        "state": "OH",
+        "name": "Raymond James Stadium",
+        "city": "Tampa",
+        "state": "FL",
         "indoor": false
       },
       "teams": {
         "away": {
-          "espn_id": "18",
-          "name": "New Orleans Saints",
-          "abbr": "NO",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
-          "record": "3-7"
+          "espn_id": "29",
+          "name": "Carolina Panthers",
+          "abbr": "CAR",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
+          "record": "5-5"
         },
         "home": {
-          "espn_id": "4",
-          "name": "Cincinnati Bengals",
-          "abbr": "CIN",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
-          "record": "7-3"
+          "espn_id": "27",
+          "name": "Tampa Bay Buccaneers",
+          "abbr": "TB",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
+          "record": "3-7"
         }
       },
       "simulation": {
@@ -70,8 +70,8 @@
           "home": 28.2401
         },
         "score_median": {
-          "away": 19.0,
-          "home": 28.0
+          "away": 21.0,
+          "home": 26.0
         },
         "regulation_score_mean": {
           "away": 19.25076,
@@ -88,25 +88,25 @@
             "p90": 32.0
           },
           "home_points": {
-            "p10": 14.0,
-            "p25": 20.0,
-            "p50": 28.0,
-            "p75": 35.0,
-            "p90": 42.0
+            "p10": 13.0,
+            "p25": 19.0,
+            "p50": 26.0,
+            "p75": 33.0,
+            "p90": 39.0
           },
           "total_points": {
-            "p10": 29.0,
-            "p25": 37.0,
+            "p10": 30.0,
+            "p25": 38.0,
             "p50": 47.0,
             "p75": 58.0,
             "p90": 67.0
           },
           "margin": {
-            "p10": -10.0,
-            "p25": -1.0,
-            "p50": 9.0,
-            "p75": 18.0,
-            "p90": 27.0
+            "p10": -14.0,
+            "p25": -6.0,
+            "p50": 4.0,
+            "p75": 13.0,
+            "p90": 21.0
           }
         },
         "game_script": {
@@ -2419,20 +2419,20 @@
         ],
         "inputs": {
           "expected_points_before_noise": {
-            "away": 21.830937539488637,
-            "home": 24.445953648579547
+            "away": 22.262746212121215,
+            "home": 25.802746212121207
           },
           "season_ppg": {
-            "away": 25.0,
-            "home": 18.8
+            "away": 25.4,
+            "home": 22.3
           },
           "season_papg": {
-            "away": 29.727272727272727,
-            "home": 22.0
+            "away": 26.9,
+            "home": 20.9
           },
-          "league_avg_ppg": 23.11491477272727,
+          "league_avg_ppg": 23.08626893939394,
           "games_played": {
-            "away": 11.0,
+            "away": 10.0,
             "home": 10.0
           },
           "injury_adjustment": {
@@ -2455,50 +2455,9 @@
       },
       "lineups": null,
       "weather": {
-        "game_id": "nfl-401873086",
-        "venue": "Huntington Bank Field",
-        "city": "Cleveland",
-        "state": "OH",
-        "roof": "outdoor",
+        "available": false,
         "indoor": false,
-        "source": "Open-Meteo",
-        "available": true,
-        "affects_model": true,
-        "forecast_hour_utc": "2026-11-30T01:00",
-        "location_match": {
-          "lat": 41.4995,
-          "lon": -81.69541,
-          "state_match": true,
-          "matched": "Cleveland, Ohio, US"
-        },
-        "temp_f": 46.8,
-        "feels_like_f": 40.9,
-        "wind_mph": 10.9,
-        "gust_mph": 25.1,
-        "wind_dir_deg": 162,
-        "wind_dir": "SSE",
-        "precip_prob_pct": 99,
-        "precip_in": 0.055,
-        "snow_in": 0.0,
-        "condition": "Rain",
-        "notes": [
-          "Breezy or gusty (11 mph, gusts 25): can hurt deep passing and kicking.",
-          "Rain or snow around kickoff: typically favors the run and raises turnover risk."
-        ],
-        "fetched_at": "2026-11-29T18:28:17+00:00",
-        "model_adjustment": {
-          "applied": true,
-          "scoring_multiplier": 0.96269,
-          "components": {
-            "effective_wind_mph": 15.16,
-            "wind": 0.01806,
-            "rain": 0.01925,
-            "snow": 0.0,
-            "cold": 0.0,
-            "total_reduction": 0.037309999999999996
-          },
-          "assumptions": "General football rules of thumb, not yet calibrated against results"
-        }
+        "summary": "Outdoor stadium; weather not yet loaded or applied to this simulation"
       },
       "props": [],
       "news_ids": [],

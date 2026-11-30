@@ -17,7 +17,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.08,
+        "mean": 2.09,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -63,7 +63,7 @@
           },
           {
             "line": 2.5,
-            "over_prob": 0.1241
+            "over_prob": 0.1262
           }
         ]
       },
@@ -191,7 +191,7 @@
         "status": "Healthy",
         "stat": "goals",
         "label": "Goals",
-        "mean": 0.43,
+        "mean": 0.42,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -572,7 +572,7 @@
         "median": 1.0,
         "p10": 0.0,
         "p25": 1.0,
-        "p75": 2.0,
+        "p75": 3.0,
         "p90": 4.0,
         "lines": [
           {
@@ -1556,7 +1556,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 1.43,
+        "mean": 1.42,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -1718,7 +1718,7 @@
           },
           {
             "line": 2.5,
-            "over_prob": 0.0131
+            "over_prob": 0.0128
           }
         ]
       },
@@ -2111,7 +2111,7 @@
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
-        "p75": 4.0,
+        "p75": 3.0,
         "p90": 5.0,
         "lines": [
           {
@@ -2203,7 +2203,7 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.7776
+            "over_prob": 0.7784
           },
           {
             "line": 1.5,
@@ -2397,7 +2397,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 1.13,
+        "mean": 1.14,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -2426,7 +2426,7 @@
         "status": "Healthy",
         "stat": "assists",
         "label": "Assists",
-        "mean": 1.05,
+        "mean": 1.06,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -2716,7 +2716,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.81,
+        "mean": 0.82,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -2745,7 +2745,7 @@
         "status": "Healthy",
         "stat": "assists",
         "label": "Assists",
-        "mean": 0.61,
+        "mean": 0.62,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -2861,7 +2861,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 1.9,
+        "mean": 1.89,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -3035,7 +3035,7 @@
         "status": "Healthy",
         "stat": "goals_allowed",
         "label": "Goals Allowed",
-        "mean": 3.24,
+        "mean": 3.23,
         "median": 3.0,
         "p10": 1.0,
         "p25": 2.0,
@@ -3066,7 +3066,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 3.17,
+        "mean": 3.19,
         "median": 3.0,
         "p10": 1.0,
         "p25": 2.0,
@@ -3158,7 +3158,7 @@
         "p10": 0.0,
         "p25": 1.0,
         "p75": 3.0,
-        "p90": 4.0,
+        "p90": 5.0,
         "lines": [
           {
             "line": 1.5,
@@ -3472,7 +3472,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.62,
+        "mean": 0.61,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -3501,7 +3501,7 @@
         "status": "Healthy",
         "stat": "goals",
         "label": "Goals",
-        "mean": 0.27,
+        "mean": 0.26,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -3605,7 +3605,7 @@
           },
           {
             "line": 2.5,
-            "over_prob": 0.0144
+            "over_prob": 0.0139
           }
         ]
       },
@@ -3762,7 +3762,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.37,
+        "mean": 2.38,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -3791,12 +3791,12 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 1.05,
+        "mean": 1.06,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
         "p75": 2.0,
-        "p90": 2.0,
+        "p90": 3.0,
         "lines": [
           {
             "line": 0.5,
@@ -3820,7 +3820,7 @@
         "status": "Healthy",
         "stat": "goals",
         "label": "Goals",
-        "mean": 0.38,
+        "mean": 0.39,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -3965,7 +3965,7 @@
         "status": "Day-To-Day",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.75,
+        "mean": 2.74,
         "median": 2.0,
         "p10": 1.0,
         "p25": 1.0,
@@ -4007,7 +4007,7 @@
           },
           {
             "line": 1.5,
-            "over_prob": 0.124
+            "over_prob": 0.1256
           },
           {
             "line": 2.5,
@@ -4081,7 +4081,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.77,
+        "mean": 0.78,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -4429,7 +4429,7 @@
         "status": "Healthy",
         "stat": "assists",
         "label": "Assists",
-        "mean": 0.39,
+        "mean": 0.38,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -4487,7 +4487,7 @@
         "status": "Healthy",
         "stat": "goals_allowed",
         "label": "Goals Allowed",
-        "mean": 2.98,
+        "mean": 2.99,
         "median": 3.0,
         "p10": 1.0,
         "p25": 2.0,
@@ -4535,7 +4535,7 @@
           },
           {
             "line": 3.5,
-            "over_prob": 0.1704
+            "over_prob": 0.1708
           }
         ]
       },
@@ -4556,11 +4556,11 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5538
+            "over_prob": 0.553
           },
           {
             "line": 1.5,
-            "over_prob": 0.208
+            "over_prob": 0.2064
           },
           {
             "line": 2.5,
@@ -4767,7 +4767,7 @@
           },
           {
             "line": 2.5,
-            "over_prob": 0.2542
+            "over_prob": 0.2532
           }
         ]
       },
@@ -4779,7 +4779,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.59,
+        "mean": 0.58,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -4866,7 +4866,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.62,
+        "mean": 0.61,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -4912,7 +4912,7 @@
           },
           {
             "line": 2.5,
-            "over_prob": 0.013
+            "over_prob": 0.0131
           }
         ]
       },
@@ -5161,7 +5161,7 @@
         "p10": 1.0,
         "p25": 2.0,
         "p75": 4.0,
-        "p90": 6.0,
+        "p90": 5.0,
         "lines": [
           {
             "line": 2.5,
@@ -5330,7 +5330,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.92,
+        "mean": 0.93,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -5388,7 +5388,7 @@
         "status": "Healthy",
         "stat": "assists",
         "label": "Assists",
-        "mean": 0.56,
+        "mean": 0.57,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -5446,7 +5446,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.99,
+        "mean": 1.0,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -5736,7 +5736,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.39,
+        "mean": 2.38,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -5952,7 +5952,7 @@
           },
           {
             "line": 1.5,
-            "over_prob": 0.0549
+            "over_prob": 0.0546
           },
           {
             "line": 2.5,
@@ -6031,7 +6031,7 @@
         "mean": 1.54,
         "median": 1.0,
         "p10": 0.0,
-        "p25": 1.0,
+        "p25": 0.0,
         "p75": 2.0,
         "p90": 3.0,
         "lines": [
@@ -6282,11 +6282,11 @@
         ]
       },
       {
-        "player": "Anton Frondell",
+        "player": "Tyler Bertuzzi",
         "team": "CHI",
-        "pos": "C",
-        "starter": true,
-        "status": "Healthy",
+        "pos": "L",
+        "starter": false,
+        "status": "Day-To-Day",
         "stat": "sog",
         "label": "Shots on Goal",
         "mean": 1.6,
@@ -6311,11 +6311,11 @@
         ]
       },
       {
-        "player": "Anton Frondell",
+        "player": "Tyler Bertuzzi",
         "team": "CHI",
-        "pos": "C",
-        "starter": true,
-        "status": "Healthy",
+        "pos": "L",
+        "starter": false,
+        "status": "Day-To-Day",
         "stat": "points",
         "label": "Points (G+A)",
         "mean": 0.49,
@@ -6964,6 +6964,10 @@
         "p90": 5.0,
         "lines": [
           {
+            "line": 1.5,
+            "over_prob": 0.7189
+          },
+          {
             "line": 2.5,
             "over_prob": 0.5022
           },
@@ -6985,7 +6989,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.8,
+        "mean": 0.79,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -7031,7 +7035,7 @@
           },
           {
             "line": 2.5,
-            "over_prob": 0.0099
+            "over_prob": 0.0093
           }
         ]
       },
@@ -7072,7 +7076,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.26,
+        "mean": 2.25,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -7193,7 +7197,7 @@
         "p10": 0.0,
         "p25": 1.0,
         "p75": 3.0,
-        "p90": 5.0,
+        "p90": 4.0,
         "lines": [
           {
             "line": 1.5,
@@ -7280,7 +7284,7 @@
         "p10": 0.0,
         "p25": 1.0,
         "p75": 2.0,
-        "p90": 4.0,
+        "p90": 3.0,
         "lines": [
           {
             "line": 0.5,
@@ -7418,7 +7422,7 @@
         "player": "Nick Suzuki",
         "team": "MTL",
         "pos": "C",
-        "starter": false,
+        "starter": true,
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
@@ -7447,7 +7451,7 @@
         "player": "Nick Suzuki",
         "team": "MTL",
         "pos": "C",
-        "starter": false,
+        "starter": true,
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
@@ -7476,7 +7480,7 @@
         "player": "Nick Suzuki",
         "team": "MTL",
         "pos": "C",
-        "starter": false,
+        "starter": true,
         "status": "Healthy",
         "stat": "goals",
         "label": "Goals",
@@ -7505,7 +7509,7 @@
         "player": "Nick Suzuki",
         "team": "MTL",
         "pos": "C",
-        "starter": false,
+        "starter": true,
         "status": "Healthy",
         "stat": "assists",
         "label": "Assists",
@@ -7534,7 +7538,7 @@
         "player": "Cole Caufield",
         "team": "MTL",
         "pos": "R",
-        "starter": true,
+        "starter": false,
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
@@ -7563,7 +7567,7 @@
         "player": "Cole Caufield",
         "team": "MTL",
         "pos": "R",
-        "starter": true,
+        "starter": false,
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
@@ -7592,7 +7596,7 @@
         "player": "Cole Caufield",
         "team": "MTL",
         "pos": "R",
-        "starter": true,
+        "starter": false,
         "status": "Healthy",
         "stat": "goals",
         "label": "Goals",
@@ -7621,7 +7625,7 @@
         "player": "Cole Caufield",
         "team": "MTL",
         "pos": "R",
-        "starter": true,
+        "starter": false,
         "status": "Healthy",
         "stat": "assists",
         "label": "Assists",
@@ -7667,7 +7671,7 @@
           },
           {
             "line": 2.5,
-            "over_prob": 0.2923
+            "over_prob": 0.2922
           },
           {
             "line": 3.5,
@@ -7737,7 +7741,7 @@
         "player": "Dylan Larkin",
         "team": "MTL",
         "pos": "C",
-        "starter": true,
+        "starter": false,
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
@@ -7766,7 +7770,7 @@
         "player": "Dylan Larkin",
         "team": "MTL",
         "pos": "C",
-        "starter": true,
+        "starter": false,
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
@@ -7795,7 +7799,7 @@
         "player": "Dylan Larkin",
         "team": "MTL",
         "pos": "C",
-        "starter": true,
+        "starter": false,
         "status": "Healthy",
         "stat": "assists",
         "label": "Assists",
@@ -7944,7 +7948,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.36,
+        "mean": 0.35,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -7998,7 +8002,7 @@
         "player": "Alex Newhook",
         "team": "MTL",
         "pos": "C",
-        "starter": false,
+        "starter": true,
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
@@ -8027,7 +8031,7 @@
         "player": "Alex Newhook",
         "team": "MTL",
         "pos": "C",
-        "starter": false,
+        "starter": true,
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
@@ -8056,7 +8060,7 @@
         "player": "Alex Newhook",
         "team": "MTL",
         "pos": "C",
-        "starter": false,
+        "starter": true,
         "status": "Healthy",
         "stat": "goals",
         "label": "Goals",
@@ -8205,7 +8209,7 @@
         "status": "Healthy",
         "stat": "goals",
         "label": "Goals",
-        "mean": 0.24,
+        "mean": 0.23,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -8292,7 +8296,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 1.31,
+        "mean": 1.33,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -8367,7 +8371,7 @@
           },
           {
             "line": 2.5,
-            "over_prob": 0.0404
+            "over_prob": 0.0397
           }
         ]
       },
@@ -8524,7 +8528,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.78,
+        "mean": 0.76,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -8553,7 +8557,7 @@
         "status": "Healthy",
         "stat": "goals",
         "label": "Goals",
-        "mean": 0.34,
+        "mean": 0.33,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -8582,7 +8586,7 @@
         "status": "Healthy",
         "stat": "assists",
         "label": "Assists",
-        "mean": 0.44,
+        "mean": 0.43,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -8698,12 +8702,12 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.23,
+        "mean": 2.22,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
         "p75": 3.0,
-        "p90": 5.0,
+        "p90": 4.0,
         "lines": [
           {
             "line": 1.5,
@@ -8756,7 +8760,7 @@
         "status": "Healthy",
         "stat": "assists",
         "label": "Assists",
-        "mean": 0.42,
+        "mean": 0.41,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -8790,7 +8794,7 @@
         "p10": 0.0,
         "p25": 1.0,
         "p75": 3.0,
-        "p90": 5.0,
+        "p90": 4.0,
         "lines": [
           {
             "line": 1.5,

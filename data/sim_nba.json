@@ -4,7 +4,7 @@
     "run_id": "20261130T212444",
     "generated_at": "2026-11-30T21:24:44+00:00",
     "iterations": 50000,
-    "schedule_date_et": "20261129",
+    "schedule_date_et": "20261130",
     "model_basis": "points_for_against_baseline",
     "constants": {
       "home_adv_net": 2.2,
@@ -12,35 +12,35 @@
       "team_sd": 9.3,
       "pace_sd": 0.04
     },
-    "league_avg_ppg": 112.89980786666666,
+    "league_avg_ppg": 112.78652406666669,
     "is_sample": false
   },
   "games": [
     {
-      "id": "nba-401910054",
+      "id": "nba-401910061",
       "sport": "NBA",
-      "start_time": "2026-11-29T20:30Z",
+      "start_time": "2026-12-01T00:00Z",
       "status": "pre",
       "venue": {
-        "name": "Rocket Arena",
-        "city": "Cleveland",
-        "state": "OH",
+        "name": "Spectrum Center",
+        "city": "Charlotte",
+        "state": "NC",
         "indoor": true
       },
       "teams": {
         "away": {
-          "espn_id": "14",
-          "name": "Miami Heat",
-          "abbr": "MIA",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-          "record": "11-7"
+          "espn_id": "27",
+          "name": "Washington Wizards",
+          "abbr": "WSH",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+          "record": "7-13"
         },
         "home": {
-          "espn_id": "5",
-          "name": "Cleveland Cavaliers",
-          "abbr": "CLE",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
-          "record": "9-10"
+          "espn_id": "30",
+          "name": "Charlotte Hornets",
+          "abbr": "CHA",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+          "record": "4-14"
         }
       },
       "simulation": {
@@ -485,7 +485,7 @@
             "p90": 120.0
           },
           "home_points": {
-            "p10": 96.0,
+            "p10": 95.0,
             "p25": 102.0,
             "p50": 110.0,
             "p75": 117.0,
@@ -921,11 +921,11 @@
             "p90": 240.0
           },
           "margin": {
-            "p10": -8.0,
-            "p25": 1.0,
-            "p50": 9.0,
-            "p75": 18.0,
-            "p90": 26.0
+            "p10": -17.0,
+            "p25": -9.0,
+            "p50": 1.0,
+            "p75": 9.0,
+            "p90": 17.0
           }
         },
         "game_script": {
@@ -1029,12 +1029,12 @@
         ],
         "inputs": {
           "expected_points_before_noise": {
-            "away": 103.96785035333332,
-            "home": 112.7400768533333
+            "away": 108.27928237333333,
+            "home": 108.53094437333331
           },
-          "league_avg_ppg": 112.89980786666666,
+          "league_avg_ppg": 112.78652406666669,
           "games_played": {
-            "away": 18,
+            "away": 20,
             "home": 18
           },
           "injury_adjustment": {
@@ -1066,29 +1066,29 @@
       ]
     },
     {
-      "id": "nba-401910056",
+      "id": "nba-401910062",
       "sport": "NBA",
-      "start_time": "2026-11-29T23:00Z",
+      "start_time": "2026-12-01T00:00Z",
       "status": "pre",
       "venue": {
-        "name": "Madison Square Garden",
-        "city": "New York",
-        "state": "NY",
+        "name": "Little Caesars Arena",
+        "city": "Detroit",
+        "state": "MI",
         "indoor": true
       },
       "teams": {
         "away": {
-          "espn_id": "1",
-          "name": "Atlanta Hawks",
-          "abbr": "ATL",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-          "record": "12-6"
+          "espn_id": "7",
+          "name": "Denver Nuggets",
+          "abbr": "DEN",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+          "record": "11-7"
         },
         "home": {
-          "espn_id": "18",
-          "name": "New York Knicks",
-          "abbr": "NY",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+          "espn_id": "8",
+          "name": "Detroit Pistons",
+          "abbr": "DET",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
           "record": "12-7"
         }
       },
@@ -1347,11 +1347,11 @@
             "p90": 251.0
           },
           "margin": {
-            "p10": -15.0,
-            "p25": -7.0,
-            "p50": 3.0,
-            "p75": 11.0,
-            "p90": 19.0
+            "p10": -22.0,
+            "p25": -14.0,
+            "p50": -5.0,
+            "p75": 4.0,
+            "p90": 12.0
           }
         },
         "game_script": {
@@ -1390,7 +1390,7 @@
         "total_distribution": [
           {
             "range": "160-169",
-            "prob": 8e-05
+            "prob": 0.0002
           },
           {
             "range": "170-179",
@@ -1451,8 +1451,8 @@
         ],
         "inputs": {
           "expected_points_before_noise": {
-            "away": 112.80477985333334,
-            "home": 114.99563085333332
+            "away": 116.11539037333333,
+            "home": 110.95065537333332
           },
           "league_avg_ppg": 112.89980786666666,
           "games_played": {
@@ -1697,30 +1697,30 @@
       ]
     },
     {
-      "id": "nba-401910059",
+      "id": "nba-401910064",
       "sport": "NBA",
-      "start_time": "2026-11-30T01:30Z",
+      "start_time": "2026-12-01T00:30Z",
       "status": "pre",
       "venue": {
-        "name": "Chase Center",
-        "city": "San Francisco",
-        "state": "CA",
+        "name": "Toyota Center (Houston)",
+        "city": "Houston",
+        "state": "TX",
         "indoor": true
       },
       "teams": {
         "away": {
-          "espn_id": "12",
-          "name": "LA Clippers",
-          "abbr": "LAC",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-          "record": "4-14"
+          "espn_id": "13",
+          "name": "Los Angeles Lakers",
+          "abbr": "LAL",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+          "record": "16-4"
         },
         "home": {
-          "espn_id": "9",
-          "name": "Golden State Warriors",
-          "abbr": "GS",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-          "record": "10-9"
+          "espn_id": "10",
+          "name": "Houston Rockets",
+          "abbr": "HOU",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+          "record": "15-5"
         }
       },
       "simulation": {
@@ -1737,8 +1737,8 @@
           "home": 116.21484
         },
         "score_median": {
-          "away": 109.0,
-          "home": 116.0
+          "away": 113.0,
+          "home": 117.0
         },
         "total_mean": 225.88158,
         "margin_mean": 6.5481,
@@ -1765,11 +1765,11 @@
             "p90": 248.0
           },
           "margin": {
-            "p10": -10.0,
-            "p25": -3.0,
-            "p50": 7.0,
-            "p75": 15.0,
-            "p90": 23.0
+            "p10": -12.0,
+            "p25": -4.0,
+            "p50": 5.0,
+            "p75": 14.0,
+            "p90": 21.0
           }
         },
         "game_script": {
@@ -1869,12 +1869,12 @@
         ],
         "inputs": {
           "expected_points_before_noise": {
-            "away": 108.93949885333333,
-            "home": 115.49095365333332
+            "away": 109.41933737333332,
+            "home": 107.24986037333332
           },
-          "league_avg_ppg": 112.89980786666666,
+          "league_avg_ppg": 112.78652406666669,
           "games_played": {
-            "away": 18,
+            "away": 20,
             "home": 19
           },
           "injury_adjustment": {
@@ -1906,9 +1906,206 @@
       ]
     },
     {
-      "id": "nba-401910060",
+      "id": "nba-401910066",
       "sport": "NBA",
-      "start_time": "2026-11-30T02:00Z",
+      "start_time": "2026-12-01T01:00Z",
+      "status": "pre",
+      "venue": {
+        "name": "Fiserv Forum",
+        "city": "Milwaukee",
+        "state": "WI",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "24",
+          "name": "San Antonio Spurs",
+          "abbr": "SA",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+          "record": "17-4"
+        },
+        "home": {
+          "espn_id": "15",
+          "name": "Milwaukee Bucks",
+          "abbr": "MIL",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+          "record": "3-18"
+        }
+      },
+      "simulation": {
+        "iterations": 50000,
+        "model_basis": "points_for_against_baseline",
+        "win_prob": {
+          "away": 0.84262,
+          "home": 0.15738,
+          "tie": 0.0
+        },
+        "overtime_prob": 0.01866,
+        "score_mean": {
+          "away": 119.40792,
+          "home": 106.26114
+        },
+        "score_median": {
+          "away": 119.0,
+          "home": 106.0
+        },
+        "total_mean": 225.66906,
+        "margin_mean": -13.14678,
+        "percentiles": {
+          "away_points": {
+            "p10": 106.0,
+            "p25": 112.0,
+            "p50": 119.0,
+            "p75": 127.0,
+            "p90": 133.0
+          },
+          "home_points": {
+            "p10": 93.0,
+            "p25": 99.0,
+            "p50": 106.0,
+            "p75": 113.0,
+            "p90": 120.0
+          },
+          "total_points": {
+            "p10": 205.0,
+            "p25": 215.0,
+            "p50": 225.0,
+            "p75": 237.0,
+            "p90": 247.0
+          },
+          "margin": {
+            "p10": -30.0,
+            "p25": -22.0,
+            "p50": -13.0,
+            "p75": -4.0,
+            "p90": 4.0
+          }
+        },
+        "game_script": {
+          "close_within_5": 0.19752,
+          "blowout_12_plus": 0.57916,
+          "blowout_15_plus": 0.47706,
+          "overtime": 0.01866
+        },
+        "top_scorelines": [
+          {
+            "away": 123,
+            "home": 107,
+            "prob": 0.00194
+          },
+          {
+            "away": 115,
+            "home": 106,
+            "prob": 0.00184
+          },
+          {
+            "away": 114,
+            "home": 102,
+            "prob": 0.0018
+          },
+          {
+            "away": 117,
+            "home": 104,
+            "prob": 0.0018
+          },
+          {
+            "away": 121,
+            "home": 108,
+            "prob": 0.00178
+          }
+        ],
+        "total_distribution": [
+          {
+            "range": "160-169",
+            "prob": 0.00016
+          },
+          {
+            "range": "170-179",
+            "prob": 0.0018
+          },
+          {
+            "range": "180-189",
+            "prob": 0.0106
+          },
+          {
+            "range": "190-199",
+            "prob": 0.03896
+          },
+          {
+            "range": "200-209",
+            "prob": 0.10782
+          },
+          {
+            "range": "210-219",
+            "prob": 0.19722
+          },
+          {
+            "range": "220-229",
+            "prob": 0.24308
+          },
+          {
+            "range": "230-239",
+            "prob": 0.20302
+          },
+          {
+            "range": "240-249",
+            "prob": 0.12496
+          },
+          {
+            "range": "250-259",
+            "prob": 0.05144
+          },
+          {
+            "range": "260-269",
+            "prob": 0.01552
+          },
+          {
+            "range": "270-279",
+            "prob": 0.00422
+          },
+          {
+            "range": "280-289",
+            "prob": 0.0008
+          },
+          {
+            "range": "290-299",
+            "prob": 0.0002
+          },
+          {
+            "range": "300-309",
+            "prob": 0.00014
+          }
+        ],
+        "inputs": {
+          "expected_points_before_noise": {
+            "away": 119.15205687333332,
+            "home": 106.11872337333332
+          },
+          "league_avg_ppg": 112.78652406666669,
+          "games_played": {
+            "away": 21,
+            "home": 21
+          }
+        }
+      },
+      "lineups": null,
+      "weather": {
+        "available": true,
+        "indoor": true,
+        "summary": "Indoor arena; weather has no model impact"
+      },
+      "props": [],
+      "news_ids": [],
+      "data_gaps": [
+        "Injuries and lineups not yet included",
+        "Rest days / back-to-backs not yet included",
+        "Pace and offensive/defensive rating unavailable from this source; using points for/against"
+      ]
+    },
+    {
+      "id": "nba-401910067",
+      "sport": "NBA",
+      "start_time": "2026-12-01T03:00Z",
       "status": "pre",
       "venue": {
         "name": "Golden 1 Center",
@@ -1918,18 +2115,18 @@
       },
       "teams": {
         "away": {
-          "espn_id": "16",
-          "name": "Minnesota Timberwolves",
-          "abbr": "MIN",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-          "record": "14-6"
+          "espn_id": "3",
+          "name": "New Orleans Pelicans",
+          "abbr": "NO",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+          "record": "6-15"
         },
         "home": {
           "espn_id": "23",
           "name": "Sacramento Kings",
           "abbr": "SAC",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
-          "record": "2-16"
+          "record": "2-17"
         }
       },
       "simulation": {
@@ -1946,8 +2143,8 @@
           "home": 105.7471
         },
         "score_median": {
-          "away": 119.0,
-          "home": 105.0
+          "away": 118.0,
+          "home": 116.0
         },
         "total_mean": 225.0397,
         "margin_mean": -13.5455,
@@ -2082,10 +2279,10 @@
         ],
         "inputs": {
           "expected_points_before_noise": {
-            "away": 118.75729635333332,
-            "home": 105.18007685333333
+            "away": 117.23100487333332,
+            "home": 115.35380937333332
           },
-          "league_avg_ppg": 112.89980786666666,
+          "league_avg_ppg": 112.78652406666669,
           "games_played": {
             "away": 20,
             "home": 18

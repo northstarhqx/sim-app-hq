@@ -8,10 +8,10 @@
     "total_props": 557
   },
   "games": {
-    "nfl-401873087": [
+    "nfl-401873094": [
       {
-        "player": "Tyler Shough",
-        "team": "NO",
+        "player": "Bryce Young",
+        "team": "CAR",
         "pos": "QB",
         "starter": true,
         "status": "Healthy",
@@ -3320,8 +3320,8 @@
         ]
       },
       {
-        "player": "Geno Smith",
-        "team": "NYJ",
+        "player": "Bryce Young",
+        "team": "CAR",
         "pos": "QB",
         "starter": true,
         "status": "Healthy",
@@ -7181,8 +7181,8 @@
         ]
       },
       {
-        "player": "Trevor Lawrence",
-        "team": "JAX",
+        "player": "Bryce Young",
+        "team": "CAR",
         "pos": "QB",
         "starter": true,
         "status": "Healthy",
@@ -7210,9 +7210,9 @@
         ]
       },
       {
-        "player": "Trevor Lawrence",
-        "team": "JAX",
-        "pos": "QB",
+        "player": "Chuba Hubbard",
+        "team": "CAR",
+        "pos": "RB",
         "starter": true,
         "status": "Healthy",
         "stat": "rushing_yards",
@@ -7384,9 +7384,9 @@
         ]
       },
       {
-        "player": "Jakobi Meyers",
-        "team": "JAX",
-        "pos": "WR",
+        "player": "Chuba Hubbard",
+        "team": "CAR",
+        "pos": "RB",
         "starter": true,
         "status": "Healthy",
         "stat": "receptions",
@@ -7616,10 +7616,10 @@
         ]
       },
       {
-        "player": "Josh Cameron",
-        "team": "JAX",
-        "pos": "WR",
-        "starter": false,
+        "player": "Chuba Hubbard",
+        "team": "CAR",
+        "pos": "RB",
+        "starter": true,
         "status": "Healthy",
         "stat": "receptions",
         "label": "Receptions",
@@ -7703,9 +7703,9 @@
         ]
       },
       {
-        "player": "Cam Little",
-        "team": "JAX",
-        "pos": "PK",
+        "player": "Chuba Hubbard",
+        "team": "CAR",
+        "pos": "RB",
         "starter": true,
         "status": "Healthy",
         "stat": "kicking_points",
@@ -7763,9 +7763,9 @@
         ]
       },
       {
-        "player": "Jacoby Brissett",
-        "team": "BAL",
-        "pos": "QB",
+        "player": "Chuba Hubbard",
+        "team": "CAR",
+        "pos": "RB",
         "starter": true,
         "status": "Healthy",
         "stat": "passing_tds",
@@ -7792,9 +7792,9 @@
         ]
       },
       {
-        "player": "Jacoby Brissett",
-        "team": "BAL",
-        "pos": "QB",
+        "player": "Chuba Hubbard",
+        "team": "CAR",
+        "pos": "RB",
         "starter": true,
         "status": "Healthy",
         "stat": "completions",
@@ -7850,10 +7850,10 @@
         ]
       },
       {
-        "player": "Derrick Henry",
-        "team": "BAL",
+        "player": "AJ Dillon",
+        "team": "CAR",
         "pos": "RB",
-        "starter": true,
+        "starter": false,
         "status": "Healthy",
         "stat": "rushing_yards",
         "label": "Rushing Yards",
@@ -7879,10 +7879,10 @@
         ]
       },
       {
-        "player": "Derrick Henry",
-        "team": "BAL",
+        "player": "AJ Dillon",
+        "team": "CAR",
         "pos": "RB",
-        "starter": true,
+        "starter": false,
         "status": "Healthy",
         "stat": "rush_attempts",
         "label": "Rush Attempts",
@@ -7908,10 +7908,10 @@
         ]
       },
       {
-        "player": "Derrick Henry",
-        "team": "BAL",
+        "player": "AJ Dillon",
+        "team": "CAR",
         "pos": "RB",
-        "starter": true,
+        "starter": false,
         "status": "Healthy",
         "stat": "receptions",
         "label": "Receptions",
@@ -7922,6 +7922,39 @@
         "p75": 3.0,
         "p90": 4.0,
         "lines": [
+          {
+            "line": 0.5,
+            "over_prob": 0.9994
+          },
+          {
+            "line": 9.5,
+            "over_prob": 0.4279
+          },
+          {
+            "line": 19.5,
+            "over_prob": 0.0574
+          }
+        ]
+      },
+      {
+        "player": "AJ Dillon",
+        "team": "CAR",
+        "pos": "RB",
+        "starter": false,
+        "status": "Healthy",
+        "stat": "anytime_td",
+        "label": "Anytime TD (Total TDs)",
+        "mean": 0.05,
+        "median": 0.0,
+        "p10": 0.0,
+        "p25": 0.0,
+        "p75": 0.0,
+        "p90": 0.0,
+        "lines": [
+          {
+            "line": 0.5,
+            "over_prob": 0.0484
+          },
           {
             "line": 1.5,
             "over_prob": 0.5378
@@ -7937,9 +7970,9 @@
         ]
       },
       {
-        "player": "Derrick Henry",
-        "team": "BAL",
-        "pos": "RB",
+        "player": "Tetairoa McMillan",
+        "team": "CAR",
+        "pos": "WR",
         "starter": true,
         "status": "Healthy",
         "stat": "receiving_yards",
@@ -7995,9 +8028,67 @@
         ]
       },
       {
-        "player": "Derrick Henry",
-        "team": "BAL",
-        "pos": "RB",
+        "player": "Tetairoa McMillan",
+        "team": "CAR",
+        "pos": "WR",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "receptions",
+        "label": "Receptions",
+        "mean": 4.83,
+        "median": 5.0,
+        "p10": 2.0,
+        "p25": 3.0,
+        "p75": 6.0,
+        "p90": 8.0,
+        "lines": [
+          {
+            "line": 4.5,
+            "over_prob": 0.5191
+          },
+          {
+            "line": 5.5,
+            "over_prob": 0.3554
+          },
+          {
+            "line": 6.5,
+            "over_prob": 0.2243
+          }
+        ]
+      },
+      {
+        "player": "Tetairoa McMillan",
+        "team": "CAR",
+        "pos": "WR",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "targets",
+        "label": "Targets",
+        "mean": 8.79,
+        "median": 9.0,
+        "p10": 5.0,
+        "p25": 7.0,
+        "p75": 11.0,
+        "p90": 13.0,
+        "lines": [
+          {
+            "line": 8.5,
+            "over_prob": 0.515
+          },
+          {
+            "line": 9.5,
+            "over_prob": 0.3883
+          },
+          {
+            "line": 10.5,
+            "over_prob": 0.2753
+          }
+        ]
+      },
+      {
+        "player": "Tetairoa McMillan",
+        "team": "CAR",
+        "pos": "WR",
         "starter": true,
         "status": "Healthy",
         "stat": "anytime_td",
@@ -8024,10 +8115,10 @@
         ]
       },
       {
-        "player": "Justice Hill",
-        "team": "BAL",
-        "pos": "RB",
-        "starter": false,
+        "player": "Jalen Coker",
+        "team": "CAR",
+        "pos": "WR",
+        "starter": true,
         "status": "Healthy",
         "stat": "rushing_yards",
         "label": "Rushing Yards",
@@ -8053,10 +8144,10 @@
         ]
       },
       {
-        "player": "Justice Hill",
-        "team": "BAL",
-        "pos": "RB",
-        "starter": false,
+        "player": "Jalen Coker",
+        "team": "CAR",
+        "pos": "WR",
+        "starter": true,
         "status": "Healthy",
         "stat": "rush_attempts",
         "label": "Rush Attempts",
@@ -8256,8 +8347,8 @@
         ]
       },
       {
-        "player": "Zay Flowers",
-        "team": "BAL",
+        "player": "Jalen Coker",
+        "team": "CAR",
         "pos": "WR",
         "starter": true,
         "status": "Healthy",
@@ -8270,6 +8361,14 @@
         "p75": 10.0,
         "p90": 12.0,
         "lines": [
+          {
+            "line": 5.5,
+            "over_prob": 0.6426
+          },
+          {
+            "line": 6.5,
+            "over_prob": 0.4921
+          },
           {
             "line": 7.5,
             "over_prob": 0.5774
@@ -8285,8 +8384,8 @@
         ]
       },
       {
-        "player": "Zay Flowers",
-        "team": "BAL",
+        "player": "Jalen Coker",
+        "team": "CAR",
         "pos": "WR",
         "starter": true,
         "status": "Healthy",
@@ -8546,10 +8645,10 @@
         ]
       },
       {
-        "player": "Riley Patterson",
-        "team": "BAL",
-        "pos": "PK",
-        "starter": true,
+        "player": "Darren Waller",
+        "team": "CAR",
+        "pos": "TE",
+        "starter": false,
         "status": "Healthy",
         "stat": "fg_made",
         "label": "Field Goals Made",
@@ -8575,10 +8674,10 @@
         ]
       },
       {
-        "player": "Riley Patterson",
-        "team": "BAL",
-        "pos": "PK",
-        "starter": true,
+        "player": "Darren Waller",
+        "team": "CAR",
+        "pos": "TE",
+        "starter": false,
         "status": "Healthy",
         "stat": "kicking_points",
         "label": "Kicking Points",
@@ -9257,6 +9356,10 @@
         "p90": 6.0,
         "lines": [
           {
+            "line": 1.5,
+            "over_prob": 0.6935
+          },
+          {
             "line": 2.5,
             "over_prob": 0.6115
           },
@@ -9271,9 +9374,9 @@
         ]
       },
       {
-        "player": "Tank Dell",
-        "team": "HOU",
-        "pos": "WR",
+        "player": "Darren Waller",
+        "team": "CAR",
+        "pos": "TE",
         "starter": false,
         "status": "Healthy",
         "stat": "targets",
@@ -9563,8 +9666,124 @@
         ]
       },
       {
-        "player": "Tommy DeVito",
-        "team": "NE",
+        "player": "Ryan Fitzgerald",
+        "team": "CAR",
+        "pos": "PK",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "fg_made",
+        "label": "Field Goals Made",
+        "mean": 1.49,
+        "median": 1.0,
+        "p10": 0.0,
+        "p25": 1.0,
+        "p75": 2.0,
+        "p90": 3.0,
+        "lines": [
+          {
+            "line": 0.5,
+            "over_prob": 0.7705
+          },
+          {
+            "line": 1.5,
+            "over_prob": 0.4367
+          },
+          {
+            "line": 2.5,
+            "over_prob": 0.1897
+          }
+        ]
+      },
+      {
+        "player": "Ryan Fitzgerald",
+        "team": "CAR",
+        "pos": "PK",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "kicking_points",
+        "label": "Kicking Points",
+        "mean": 6.3,
+        "median": 6.0,
+        "p10": 1.0,
+        "p25": 3.0,
+        "p75": 9.0,
+        "p90": 12.0,
+        "lines": [
+          {
+            "line": 5.5,
+            "over_prob": 0.5316
+          },
+          {
+            "line": 6.5,
+            "over_prob": 0.4342
+          },
+          {
+            "line": 7.5,
+            "over_prob": 0.3393
+          }
+        ]
+      },
+      {
+        "player": "Baker Mayfield",
+        "team": "TB",
+        "pos": "QB",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "passing_yards",
+        "label": "Passing Yards",
+        "mean": 183.07,
+        "median": 183.0,
+        "p10": 120.0,
+        "p25": 150.0,
+        "p75": 216.0,
+        "p90": 246.0,
+        "lines": [
+          {
+            "line": 164.5,
+            "over_prob": 0.6468
+          },
+          {
+            "line": 179.5,
+            "over_prob": 0.5275
+          },
+          {
+            "line": 194.5,
+            "over_prob": 0.4098
+          }
+        ]
+      },
+      {
+        "player": "Baker Mayfield",
+        "team": "TB",
+        "pos": "QB",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "passing_tds",
+        "label": "Passing TDs",
+        "mean": 0.82,
+        "median": 1.0,
+        "p10": 0.0,
+        "p25": 0.0,
+        "p75": 1.0,
+        "p90": 2.0,
+        "lines": [
+          {
+            "line": 0.5,
+            "over_prob": 0.5576
+          },
+          {
+            "line": 1.5,
+            "over_prob": 0.1983
+          },
+          {
+            "line": 2.5,
+            "over_prob": 0.0509
+          }
+        ]
+      },
+      {
+        "player": "Baker Mayfield",
+        "team": "TB",
         "pos": "QB",
         "starter": true,
         "status": "Healthy",
@@ -9592,8 +9811,8 @@
         ]
       },
       {
-        "player": "Tommy DeVito",
-        "team": "NE",
+        "player": "Baker Mayfield",
+        "team": "TB",
         "pos": "QB",
         "starter": true,
         "status": "Healthy",
@@ -9604,7 +9823,7 @@
         "p10": 0.0,
         "p25": 0.0,
         "p75": 1.0,
-        "p90": 1.0,
+        "p90": 2.0,
         "lines": [
           {
             "line": 0.5,
@@ -9621,8 +9840,37 @@
         ]
       },
       {
-        "player": "Rhamondre Stevenson",
-        "team": "NE",
+        "player": "Baker Mayfield",
+        "team": "TB",
+        "pos": "QB",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "rushing_yards",
+        "label": "Rushing Yards",
+        "mean": 16.48,
+        "median": 14.0,
+        "p10": 5.0,
+        "p25": 8.0,
+        "p75": 22.0,
+        "p90": 31.0,
+        "lines": [
+          {
+            "line": 9.5,
+            "over_prob": 0.6953
+          },
+          {
+            "line": 14.5,
+            "over_prob": 0.4834
+          },
+          {
+            "line": 19.5,
+            "over_prob": 0.3166
+          }
+        ]
+      },
+      {
+        "player": "Bucky Irving",
+        "team": "TB",
         "pos": "RB",
         "starter": true,
         "status": "Healthy",
@@ -9650,8 +9898,8 @@
         ]
       },
       {
-        "player": "Rhamondre Stevenson",
-        "team": "NE",
+        "player": "Bucky Irving",
+        "team": "TB",
         "pos": "RB",
         "starter": true,
         "status": "Healthy",
@@ -9679,8 +9927,8 @@
         ]
       },
       {
-        "player": "Rhamondre Stevenson",
-        "team": "NE",
+        "player": "Bucky Irving",
+        "team": "TB",
         "pos": "RB",
         "starter": true,
         "status": "Healthy",
@@ -9693,6 +9941,10 @@
         "p75": 4.0,
         "p90": 5.0,
         "lines": [
+          {
+            "line": 1.5,
+            "over_prob": 0.7085
+          },
           {
             "line": 2.5,
             "over_prob": 0.5286
@@ -9708,8 +9960,8 @@
         ]
       },
       {
-        "player": "Rhamondre Stevenson",
-        "team": "NE",
+        "player": "Bucky Irving",
+        "team": "TB",
         "pos": "RB",
         "starter": true,
         "status": "Healthy",
@@ -9722,6 +9974,14 @@
         "p75": 35.0,
         "p90": 51.0,
         "lines": [
+          {
+            "line": 4.5,
+            "over_prob": 0.8617
+          },
+          {
+            "line": 9.5,
+            "over_prob": 0.6002
+          },
           {
             "line": 14.5,
             "over_prob": 0.7016
@@ -9737,8 +9997,8 @@
         ]
       },
       {
-        "player": "Rhamondre Stevenson",
-        "team": "NE",
+        "player": "Bucky Irving",
+        "team": "TB",
         "pos": "RB",
         "starter": true,
         "status": "Healthy",
@@ -9766,8 +10026,8 @@
         ]
       },
       {
-        "player": "Rhamondre Stevenson",
-        "team": "NE",
+        "player": "Bucky Irving",
+        "team": "TB",
         "pos": "RB",
         "starter": true,
         "status": "Healthy",
@@ -9795,8 +10055,8 @@
         ]
       },
       {
-        "player": "Corey Kiner",
-        "team": "NE",
+        "player": "Kenny Gainwell",
+        "team": "TB",
         "pos": "RB",
         "starter": false,
         "status": "Healthy",
@@ -9824,8 +10084,8 @@
         ]
       },
       {
-        "player": "Corey Kiner",
-        "team": "NE",
+        "player": "Kenny Gainwell",
+        "team": "TB",
         "pos": "RB",
         "starter": false,
         "status": "Healthy",
@@ -9834,9 +10094,9 @@
         "mean": 6.08,
         "median": 6.0,
         "p10": 3.0,
-        "p25": 4.0,
+        "p25": 5.0,
         "p75": 8.0,
-        "p90": 9.0,
+        "p90": 10.0,
         "lines": [
           {
             "line": 4.5,
@@ -9853,8 +10113,66 @@
         ]
       },
       {
-        "player": "Corey Kiner",
-        "team": "NE",
+        "player": "Kenny Gainwell",
+        "team": "TB",
+        "pos": "RB",
+        "starter": false,
+        "status": "Healthy",
+        "stat": "receptions",
+        "label": "Receptions",
+        "mean": 1.91,
+        "median": 2.0,
+        "p10": 0.0,
+        "p25": 1.0,
+        "p75": 3.0,
+        "p90": 4.0,
+        "lines": [
+          {
+            "line": 1.5,
+            "over_prob": 0.5619
+          },
+          {
+            "line": 2.5,
+            "over_prob": 0.2981
+          },
+          {
+            "line": 3.5,
+            "over_prob": 0.1309
+          }
+        ]
+      },
+      {
+        "player": "Kenny Gainwell",
+        "team": "TB",
+        "pos": "RB",
+        "starter": false,
+        "status": "Healthy",
+        "stat": "receiving_yards",
+        "label": "Receiving Yards",
+        "mean": 16.37,
+        "median": 14.0,
+        "p10": 4.0,
+        "p25": 8.0,
+        "p75": 22.0,
+        "p90": 32.0,
+        "lines": [
+          {
+            "line": 9.5,
+            "over_prob": 0.6764
+          },
+          {
+            "line": 14.5,
+            "over_prob": 0.4701
+          },
+          {
+            "line": 19.5,
+            "over_prob": 0.3116
+          }
+        ]
+      },
+      {
+        "player": "Kenny Gainwell",
+        "team": "TB",
         "pos": "RB",
         "starter": false,
         "status": "Healthy",
@@ -9882,8 +10200,8 @@
         ]
       },
       {
-        "player": "Corey Kiner",
-        "team": "NE",
+        "player": "Kenny Gainwell",
+        "team": "TB",
         "pos": "RB",
         "starter": false,
         "status": "Healthy",
@@ -14528,10 +14846,10 @@
         ]
       },
       {
-        "player": "Kirk Cousins",
-        "team": "LV",
-        "pos": "QB",
-        "starter": false,
+        "player": "Ted Hurst III",
+        "team": "TB",
+        "pos": "WR",
+        "starter": true,
         "status": "Healthy",
         "stat": "completions",
         "label": "Completions",
@@ -14557,10 +14875,10 @@
         ]
       },
       {
-        "player": "Kirk Cousins",
-        "team": "LV",
-        "pos": "QB",
-        "starter": false,
+        "player": "Ted Hurst III",
+        "team": "TB",
+        "pos": "WR",
+        "starter": true,
         "status": "Healthy",
         "stat": "interceptions",
         "label": "Interceptions",
@@ -14569,7 +14887,7 @@
         "p10": 0.0,
         "p25": 0.0,
         "p75": 1.0,
-        "p90": 2.0,
+        "p90": 1.0,
         "lines": [
           {
             "line": 0.5,
@@ -14586,9 +14904,9 @@
         ]
       },
       {
-        "player": "Ashton Jeanty",
-        "team": "LV",
-        "pos": "RB",
+        "player": "Chase McLaughlin",
+        "team": "TB",
+        "pos": "PK",
         "starter": true,
         "status": "Healthy",
         "stat": "rushing_yards",
@@ -14615,9 +14933,9 @@
         ]
       },
       {
-        "player": "Ashton Jeanty",
-        "team": "LV",
-        "pos": "RB",
+        "player": "Chase McLaughlin",
+        "team": "TB",
+        "pos": "PK",
         "starter": true,
         "status": "Healthy",
         "stat": "rush_attempts",
