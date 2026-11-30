@@ -2,7 +2,8 @@ name: Daily Simulation Update
 
 on:
   schedule:
-    - cron: "0 14 * * *"
+    # 04:00 UTC = 6:00 AM Athens (winter, UTC+2). Change 4 -> 3 in summer (UTC+3).
+    - cron: "0 4 * * *"
   workflow_dispatch:
 
 permissions:
@@ -24,7 +25,10 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Run full simulation pipeline
-        run: python engine/run_update.py
+        run: |
+          TARGET_DATE=$(TZ="America/New_York" date -d "+2 hours" +%Y%m%d)
+          echo "Target US Eastern slate date: $TARGET_DATE"
+          python engine/run_update.py --date "$TARGET_DATE"
 
       - name: Commit updated data
         run: |

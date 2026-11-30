@@ -7,6 +7,7 @@ Usage:
 """
 import argparse
 import json
+import re
 import sys
 import time
 from datetime import datetime, timezone
@@ -30,7 +31,39 @@ OT_GOAL_RATE = 0.92         # expected total goals in a 5-min 3-on-3 OT (~60% en
 SHOOTOUT_HOME_PROB = 0.50   # shootouts are close to a coin flip
 
 # NHL API abbreviations that differ from ESPN's
-NHL_ABBR = {"LA": "LAK", "NJ": "NJD", "SJ": "SJS", "TB": "TBL"}
+OT_TIE_ONE_GOAL = 0.15     # 6-on-5 extra-attacker tie rate on 1-goal finishes (~22% OT/SO)
+SKATER_OUT_PEN = 0.11       # expected goals reduction per missing top-line starter
+SKATER_OUT_CAP = 0.33
+SKATER_Q_PEN = 0.04
+SKATER_Q_CAP = 0.12
+
+NHL_ABBR = {"LA": "LAK", "NJ": "NJD", "SJ": "SJS", "TB": "TBL", "UTAH": "UTA"}
+
+
+def load_rosters():
+    path = config.DATA_DIR / "rosters_nhl.json"
+    if not path.exists():
+        return {}
+    return json.loads(path.read_text()).get("teams", {})
+
+
+def _norm_name(s: str) -> str:
+    return re.sub(r"[^a-z]", "", (s or "").lower())
+
+
+def nhl_skater_injury_adj(rosters, abbr):
+    roster = (rosters.get(abbr) or {}).get("roster", [])
+    out_names, q_names = [], []
+    for p in roster:
+        if not p.get("starter") or (p.get("pos") or "").upper() == "G":
+            continue
+        st = (p.get("status") or "").strip()
+        if st in ("Out", "Injured Reserve"):
+            out_names.append(p.get("name") or "Starter")
+        elif st in ("Questionable", "Day-To-Day"):
+            q_names.append(p.get("name") or "Starter")
+    pen = min(SKATER_OUT_CAP, len(out_names) * SKATER_OUT_PEN) + min(SKATER_Q_CAP, len(q_names) * SKATER_Q_PEN)
+    return {"goals_delta": -round(pen, 3), "out_starters": out_names, "q_starters": q_names}
 
 
 def load(name: str) -> dict:
@@ -72,19 +105,35 @@ class League:
         self.scale = self.gf / (self.sf * (1 - self.sv))
 
 
-def pick_goalie(goalie_by_team, abbr, league):
+def pick_goalie(goalie_by_team, abbr, league, rosters=None):
     rows = goalie_by_team.get(NHL_ABBR.get(abbr, abbr)) or []
     if not rows:
-        return {"name": None, "sv_raw": None, "sv": league.sv, "sa": 0, "gs": 0}
-    g = rows[0]                                      # most games started
+        return {"name": None, "sv_raw": None, "sv": league.sv, "sa": 0, "gs": 0, "skipped_injured": []}
+    roster = ((rosters or {}).get(abbr) or {}).get("roster", [])
+    injured_g = {
+        _norm_name(p.get("name"))
+        for p in roster
+        if (p.get("pos") or "").upper() == "G" and (p.get("status") or "").strip() in ("Out", "Injured Reserve")
+    }
+    skipped = []
+    chosen = rows[0]
+    for g in rows:
+        nm = _norm_name(g.get("goalieFullName") or "")
+        if nm and nm in injured_g:
+            skipped.append(g.get("goalieFullName"))
+            continue
+        chosen = g
+        break
+    g = chosen
     sa = g.get("shotsAgainst") or 0
     sv_raw = g.get("savePct")
     if sv_raw is None or sa == 0:
         return {"name": g.get("goalieFullName"), "sv_raw": None, "sv": league.sv, "sa": sa,
-                "gs": g.get("gamesStarted")}
+                "gs": g.get("gamesStarted"), "skipped_injured": skipped}
     w = sa / (sa + GOALIE_K)
     return {"name": g.get("goalieFullName"), "sv_raw": sv_raw,
-            "sv": league.sv + w * (sv_raw - league.sv), "sa": sa, "gs": g.get("gamesStarted")}
+            "sv": league.sv + w * (sv_raw - league.sv), "sa": sa,
+            "gs": g.get("gamesStarted"), "skipped_injured": skipped}
 
 
 def st_edge(att, dfn, league):
@@ -121,6 +170,11 @@ def simulate_game(rng, shots_a, shots_h, p_a, p_h, n):
     sh_h = rng.poisson(shots_h * pace * np.exp(rng.normal(0, SHOT_NOISE_SD, n)))
     reg_a = rng.binomial(sh_a, p_a)
     reg_h = rng.binomial(sh_h, p_h)
+
+    # 6-on-5 extra-attacker late-tie adjustment on 1-goal regulation games
+    tie_6v5 = (np.abs(reg_h - reg_a) == 1) & (rng.random(n) < OT_TIE_ONE_GOAL)
+    reg_a = np.where(tie_6v5 & (reg_a < reg_h), reg_h, reg_a)
+    reg_h = np.where(tie_6v5 & (reg_h < reg_a), reg_a, reg_h)
 
     tie = reg_a == reg_h
     eg_a, eg_h = shots_a * p_a, shots_h * p_h
@@ -249,10 +303,21 @@ def main() -> None:
     schedule = load("schedule_nhl.json")
     games = schedule["games"]
     if not games:
-        print("The saved NHL schedule has no games. Re-run the schedule script for a day with games.")
+        empty_out = {
+            "meta": {
+                "league": "NHL",
+                "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                "schedule_date_et": schedule.get("meta", {}).get("date_et"),
+                "games": 0,
+            },
+            "games": [],
+        }
+        (config.DATA_DIR / "sim_nhl.json").write_text(json.dumps(empty_out, indent=2))
+        print("The saved NHL schedule has no games; wrote empty sim_nhl.json.")
         sys.exit(0)
 
     league = League(teams, goalie_by_team)
+    rosters = load_rosters()
     run_id = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S")
     t0 = time.time()
     results, skipped, labels = [], [], []
@@ -263,11 +328,12 @@ def main() -> None:
         if not away or not home:
             skipped.append(f"{a_abbr} @ {h_abbr}")
             continue
-        g_a = pick_goalie(goalie_by_team, a_abbr, league)
-        g_h = pick_goalie(goalie_by_team, h_abbr, league)
+        g_a = pick_goalie(goalie_by_team, a_abbr, league, rosters)
+        g_h = pick_goalie(goalie_by_team, h_abbr, league, rosters)
+        inj_a, inj_h = nhl_skater_injury_adj(rosters, a_abbr), nhl_skater_injury_adj(rosters, h_abbr)
         gaps = [
-            "Starting goalie is a projection (most games started), not confirmed",
-            "Injuries and lineups not yet included",
+            "Starting goalie is a projection (most games started among healthy goalies), not confirmed",
+            "Top-line skater injury penalties use per-starter goal heuristics rather than player GAR/WAR",
             "Rest days / back-to-backs / travel not yet included",
             f"Penalties per game not available from this source; assumed {PP_OPPS} per team",
             "Empty-net goals folded into a league-wide calibration factor",
@@ -277,9 +343,16 @@ def main() -> None:
                 gaps.append(f"No goalie data for {abbr}; used a league-average goalie")
 
         shots_a, shots_h, p_a, p_h, st_a, st_h = matchup_inputs(away, home, g_a, g_h, league)
+        p_a = float(np.clip(p_a + inj_a["goals_delta"] / max(shots_a, 1.0), 0.03, 0.30))
+        p_h = float(np.clip(p_h + inj_h["goals_delta"] / max(shots_h, 1.0), 0.03, 0.30))
         rng = config.rng_for_game(g["id"], run_id)
         s = simulate_game(rng, shots_a, shots_h, p_a, p_h, n)
-        results.append(summarize(g, s, n, shots_a, shots_h, p_a, p_h, st_a, st_h, g_a, g_h, league, gaps))
+        res = summarize(g, s, n, shots_a, shots_h, p_a, p_h, st_a, st_h, g_a, g_h, league, gaps)
+        res["simulation"]["inputs"]["injury_adjustment"] = {
+            "away": {**inj_a, "skipped_injured_goalies": g_a.get("skipped_injured", [])},
+            "home": {**inj_h, "skipped_injured_goalies": g_h.get("skipped_injured", [])},
+        }
+        results.append(res)
         labels.append((g_a["name"] or "league avg", g_h["name"] or "league avg"))
 
     out = {

@@ -24,8 +24,14 @@ PACE_SD = 0.04                     # shared game-pace variation (4%)
 OT_FRACTION = 5 / 48               # an overtime is 5 of 48 minutes
 MAX_OT_ROUNDS = 10
 
+CLUTCH_TIE_PROBS = {1: 0.24, 2: 0.18, 3: 0.11}  # late-game close-margin tie compression
+STARTER_OUT_PEN = 1.35             # pts per missing starter (Out / IR)
+STARTER_OUT_CAP = 4.50
+STARTER_Q_PEN = 0.45               # pts per Questionable / Day-To-Day starter
+STARTER_Q_CAP = 1.80
+
 DATA_GAPS = [
-    "Injuries and lineups not yet included",
+    "Starter injury adjustments use per-starter point heuristics rather than player RAPM/BPM",
     "Rest days / back-to-backs not yet included",
     "Pace and offensive/defensive rating unavailable from this source; using points for/against",
 ]
@@ -37,6 +43,28 @@ def load(name: str) -> dict:
         print(f"Missing {path}. Run the ingest script first.")
         sys.exit(1)
     return json.loads(path.read_text())
+
+
+def load_rosters():
+    path = config.DATA_DIR / "rosters_nba.json"
+    if not path.exists():
+        return {}
+    return json.loads(path.read_text()).get("teams", {})
+
+
+def nba_injury_adj(rosters, abbr):
+    roster = (rosters.get(abbr) or {}).get("roster", [])
+    out_names, q_names = [], []
+    for p in roster:
+        if not p.get("starter"):
+            continue
+        st = (p.get("status") or "").strip()
+        if st in ("Out", "Injured Reserve"):
+            out_names.append(p.get("name") or "Starter")
+        elif st in ("Questionable", "Day-To-Day"):
+            q_names.append(p.get("name") or "Starter")
+    pen = min(STARTER_OUT_CAP, len(out_names) * STARTER_OUT_PEN) + min(STARTER_Q_CAP, len(q_names) * STARTER_Q_PEN)
+    return {"pts_delta": -round(pen, 2), "out_starters": out_names, "q_starters": q_names}
 
 
 def team_rates(entry):
@@ -65,6 +93,15 @@ def simulate_game(rng, exp_away, exp_home, n):
     pace = rng.normal(1.0, PACE_SD, n)
     away = np.rint(rng.normal(exp_away * pace, TEAM_SD)).astype(int)
     home = np.rint(rng.normal(exp_home * pace, TEAM_SD)).astype(int)
+
+    # Late-game clutch compression on 1-3 pt regulation finishes (~6% OT overall)
+    diff = np.abs(home - away)
+    tie_p = np.where(diff == 1, CLUTCH_TIE_PROBS[1],
+            np.where(diff == 2, CLUTCH_TIE_PROBS[2],
+            np.where(diff == 3, CLUTCH_TIE_PROBS[3], 0.0)))
+    force_tie = rng.random(n) < tie_p
+    away = np.where(force_tie & (away < home), home, away)
+    home = np.where(force_tie & (home < away), away, home)
 
     went_ot = away == home
     tied = went_ot.copy()
@@ -173,11 +210,22 @@ def main() -> None:
     schedule = load("schedule_nba.json")
     games = schedule["games"]
     if not games:
-        print("The saved NBA schedule has no games. Re-run the schedule script for a day with games.")
+        empty_out = {
+            "meta": {
+                "league": "NBA",
+                "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                "schedule_date_et": schedule.get("meta", {}).get("date_et"),
+                "games": 0,
+            },
+            "games": [],
+        }
+        (config.DATA_DIR / "sim_nba.json").write_text(json.dumps(empty_out, indent=2))
+        print("The saved NBA schedule has no games; wrote empty sim_nba.json.")
         sys.exit(0)
 
     usable = [r["stats"]["avgPointsFor"] for r in ratings.values() if "avgPointsFor" in r.get("stats", {})]
     league_avg = float(np.mean(usable))
+    rosters = load_rosters()
 
     run_id = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S")
     results, skipped = [], []
@@ -191,9 +239,14 @@ def main() -> None:
             skipped.append(f"{a_abbr} @ {h_abbr}")
             continue
         exp_a, exp_h = expected_points(a, h, league_avg)
+        inj_a, inj_h = nba_injury_adj(rosters, a_abbr), nba_injury_adj(rosters, h_abbr)
+        exp_a = max(80.0, exp_a + inj_a["pts_delta"])
+        exp_h = max(80.0, exp_h + inj_h["pts_delta"])
         rng = config.rng_for_game(g["id"], run_id)
         away, home, went_ot, home_win = simulate_game(rng, exp_a, exp_h, n)
-        results.append(summarize(g, away, home, went_ot, home_win, exp_a, exp_h, n, a[2], h[2], league_avg))
+        res = summarize(g, away, home, went_ot, home_win, exp_a, exp_h, n, a[2], h[2], league_avg)
+        res["simulation"]["inputs"]["injury_adjustment"] = {"away": inj_a, "home": inj_h}
+        results.append(res)
 
     out = {
         "meta": {

@@ -44,13 +44,55 @@ WEATHER_CONSTANTS = {
     "total_cap": TOTAL_CAP, "calibrated": False,
 }
 
+LATE_FG_TIE_PROB = 0.14   # 2-minute drill tie chance on 1-3 pt margins (~6% OT)
+QB_OUT_PEN = 3.8          # starting QB Out / IR point penalty
+QB_Q_PEN = 1.1            # starting QB Questionable penalty
+NFL_STARTER_OUT_PEN = 0.45
+NFL_STARTER_OUT_CAP = 2.25
+NFL_STARTER_Q_PEN = 0.15
+NFL_STARTER_Q_CAP = 0.75
+
 DATA_GAPS = [
-    "Injuries, QB status and depth charts not yet included",
+    "QB and starter injury adjustments use heuristic point weights rather than player-level EPA",
     "Rest days / bye weeks / short weeks / travel not yet included",
     "Pass vs. rush matchup and turnover effects not modeled: opponent yardage allowed is "
     "unavailable from this source, so defense is measured by points allowed",
     f"Possessions per team per game assumed at {DRIVES_MEAN:.0f} (not in our data)",
 ]
+
+
+def load_rosters():
+    path = config.DATA_DIR / "rosters_nfl.json"
+    if not path.exists():
+        return {}
+    return json.loads(path.read_text()).get("teams", {})
+
+
+def nfl_injury_adj(rosters, abbr):
+    roster = (rosters.get(abbr) or {}).get("roster", [])
+    qb_out, qb_q, out_other, q_other = [], [], [], []
+    for p in roster:
+        if not p.get("starter"):
+            continue
+        st = (p.get("status") or "").strip()
+        is_qb = (p.get("pos") or "").upper() == "QB" or (p.get("depth_slot") or "").upper() == "QB"
+        name = p.get("name") or "Starter"
+        if st in ("Out", "Injured Reserve"):
+            (qb_out if is_qb else out_other).append(name)
+        elif st in ("Questionable", "Day-To-Day"):
+            (qb_q if is_qb else q_other).append(name)
+    pen = (
+        (QB_OUT_PEN if qb_out else (QB_Q_PEN if qb_q else 0.0))
+        + min(NFL_STARTER_OUT_CAP, len(out_other) * NFL_STARTER_OUT_PEN)
+        + min(NFL_STARTER_Q_CAP, len(q_other) * NFL_STARTER_Q_PEN)
+    )
+    return {
+        "pts_delta": -round(pen, 2),
+        "qb_out": qb_out,
+        "qb_q": qb_q,
+        "out_starters": out_other,
+        "q_starters": q_other,
+    }
 
 
 def load(name: str) -> dict:
@@ -187,6 +229,12 @@ def simulate_game(rng, a, h, exp_a, exp_h, n):
 
     reg_a = team_points(rng, drives, ptd_a, pfg_a)
     reg_h = team_points(rng, drives, ptd_h, pfg_h)
+
+    # 2-minute drill tie adjustment on 1-3 pt late margins (~6% OT)
+    ndiff = np.abs(reg_h - reg_a)
+    late_tie = (ndiff >= 1) & (ndiff <= 3) & (rng.random(n) < LATE_FG_TIE_PROB)
+    reg_a = np.where(late_tie & (reg_a < reg_h), reg_h, reg_a)
+    reg_h = np.where(late_tie & (reg_h < reg_a), reg_a, reg_h)
 
     tie = reg_a == reg_h
     fin_a, fin_h = reg_a.copy(), reg_h.copy()
@@ -331,11 +379,22 @@ def main() -> None:
     schedule = load("schedule_nfl.json")
     games = schedule["games"]
     if not games:
-        print("The saved NFL schedule has no games. Re-run the schedule script for a day with games.")
+        empty_out = {
+            "meta": {
+                "league": "NFL",
+                "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                "schedule_date_et": schedule.get("meta", {}).get("date_et"),
+                "games": 0,
+            },
+            "games": [],
+        }
+        (config.DATA_DIR / "sim_nfl.json").write_text(json.dumps(empty_out, indent=2))
+        print("The saved NFL schedule has no games; wrote empty sim_nfl.json.")
         sys.exit(0)
 
     teams, L = build_teams(ratings, stats)
     weather_lookup = load_weather()
+    rosters = load_rosters()
     run_id = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S")
     t0 = time.time()
     results, skipped = [], []
@@ -351,12 +410,16 @@ def main() -> None:
             if t["mix_estimated"]:
                 gaps.append(f"No TD/FG detail for {abbr}; used league-average scoring mix")
         exp_a, exp_h = expected_points(a, h, L)
+        inj_a, inj_h = nfl_injury_adj(rosters, a_abbr), nfl_injury_adj(rosters, h_abbr)
+        exp_a = max(6.0, exp_a + inj_a["pts_delta"])
+        exp_h = max(6.0, exp_h + inj_h["pts_delta"])
         wx = weather_lookup.get(g["id"])
         adj = weather_adjustment(wx)
         exp_a, exp_h = exp_a * adj["multiplier"], exp_h * adj["multiplier"]
         rng = config.rng_for_game(g["id"], run_id)
         reg_a, reg_h, fin_a, fin_h, tie = simulate_game(rng, a, h, exp_a, exp_h, n)
         res = summarize(g, reg_a, reg_h, fin_a, fin_h, tie, exp_a, exp_h, n, a, h, L, gaps)
+        res["simulation"]["inputs"]["injury_adjustment"] = {"away": inj_a, "home": inj_h}
         res["weather"] = weather_block(g["venue"], wx, adj)
         results.append(res)
 

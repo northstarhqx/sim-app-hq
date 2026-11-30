@@ -1,8 +1,8 @@
 {
   "meta": {
     "league": "NFL",
-    "run_id": "20261129T194526",
-    "generated_at": "2026-11-29T19:45:26+00:00",
+    "run_id": "20261130T212445",
+    "generated_at": "2026-11-30T21:24:45+00:00",
     "iterations": 50000,
     "schedule_date_et": "20261129",
     "model_basis": "drive_based_points_baseline",
@@ -60,32 +60,32 @@
         "iterations": 50000,
         "model_basis": "drive_based_points_baseline",
         "win_prob": {
-          "away": 0.26184,
-          "home": 0.73594,
-          "tie": 0.00222
+          "away": 0.2608,
+          "home": 0.7362,
+          "tie": 0.003
         },
-        "overtime_prob": 0.0344,
+        "overtime_prob": 0.05554,
         "score_mean": {
-          "away": 19.33496,
-          "home": 28.18392
+          "away": 19.3608,
+          "home": 28.2401
         },
         "score_median": {
           "away": 19.0,
           "home": 28.0
         },
         "regulation_score_mean": {
-          "away": 19.2686,
-          "home": 28.07994
+          "away": 19.25076,
+          "home": 28.06904
         },
-        "total_mean": 47.51888,
-        "margin_mean": 8.84896,
+        "total_mean": 47.6009,
+        "margin_mean": 8.8793,
         "percentiles": {
           "away_points": {
             "p10": 7.0,
             "p25": 13.0,
             "p50": 19.0,
             "p75": 26.0,
-            "p90": 31.0
+            "p90": 32.0
           },
           "home_points": {
             "p10": 14.0,
@@ -98,7 +98,7 @@
             "p10": 29.0,
             "p25": 37.0,
             "p50": 47.0,
-            "p75": 57.0,
+            "p75": 58.0,
             "p90": 67.0
           },
           "margin": {
@@ -110,83 +110,83 @@
           }
         },
         "game_script": {
-          "one_score_within_8": 0.3822,
-          "multi_score_9_plus": 0.6178,
-          "blowout_14_plus": 0.43434,
-          "blowout_17_plus": 0.34252,
-          "overtime": 0.0344
+          "one_score_within_8": 0.37946,
+          "multi_score_9_plus": 0.62054,
+          "blowout_14_plus": 0.4366,
+          "blowout_17_plus": 0.34156,
+          "overtime": 0.05554
         },
         "top_scorelines": [
           {
             "away": 17,
-            "home": 24,
-            "prob": 0.00648
-          },
-          {
-            "away": 17,
             "home": 27,
-            "prob": 0.00616
+            "prob": 0.00734
           },
           {
             "away": 17,
             "home": 23,
-            "prob": 0.00584
+            "prob": 0.00648
+          },
+          {
+            "away": 17,
+            "home": 24,
+            "prob": 0.00614
           },
           {
             "away": 17,
             "home": 31,
-            "prob": 0.0057
+            "prob": 0.00588
           },
           {
-            "away": 17,
-            "home": 20,
-            "prob": 0.00562
+            "away": 10,
+            "home": 24,
+            "prob": 0.00552
           }
         ],
         "total_distribution": [
           {
             "range": "0-9",
-            "prob": 0.0014
+            "prob": 0.0013
           },
           {
             "range": "10-19",
-            "prob": 0.01746
+            "prob": 0.01836
           },
           {
             "range": "20-29",
-            "prob": 0.0838
+            "prob": 0.08174
           },
           {
             "range": "30-39",
-            "prob": 0.19508
+            "prob": 0.19494
           },
           {
             "range": "40-49",
-            "prob": 0.2653
+            "prob": 0.2659
           },
           {
             "range": "50-59",
-            "prob": 0.23264
+            "prob": 0.22974
           },
           {
             "range": "60-69",
-            "prob": 0.13316
+            "prob": 0.13504
           },
           {
             "range": "70-79",
-            "prob": 0.05144
+            "prob": 0.05248
           },
           {
             "range": "80-89",
-            "prob": 0.01522
+            "prob": 0.01614
           },
           {
             "range": "90-99",
-            "prob": 0.00376
+            "prob": 0.00332
           },
           {
             "range": "100-109",
-            "prob": 0.00074
+            "prob": 0.00104
           }
         ],
         "inputs": {
@@ -206,6 +206,22 @@
           "games_played": {
             "away": 10.0,
             "home": 10.0
+          },
+          "injury_adjustment": {
+            "away": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            },
+            "home": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            }
           }
         }
       },
@@ -259,7 +275,7 @@
       "props": [],
       "news_ids": [],
       "data_gaps": [
-        "Injuries, QB status and depth charts not yet included",
+        "QB and starter injury adjustments use heuristic point weights rather than player-level EPA",
         "Rest days / bye weeks / short weeks / travel not yet included",
         "Pass vs. rush matchup and turnover effects not modeled: opponent yardage allowed is unavailable from this source, so defense is measured by points allowed",
         "Possessions per team per game assumed at 11 (not in our data)"
@@ -296,25 +312,25 @@
         "iterations": 50000,
         "model_basis": "drive_based_points_baseline",
         "win_prob": {
-          "away": 0.6103,
-          "home": 0.38786,
-          "tie": 0.00184
+          "away": 0.60962,
+          "home": 0.3873,
+          "tie": 0.00308
         },
-        "overtime_prob": 0.03976,
+        "overtime_prob": 0.06352,
         "score_mean": {
-          "away": 24.35896,
-          "home": 20.73592
+          "away": 24.46426,
+          "home": 20.80634
         },
         "score_median": {
           "away": 24.0,
           "home": 20.0
         },
         "regulation_score_mean": {
-          "away": 24.24916,
-          "home": 20.6506
+          "away": 24.29566,
+          "home": 20.66672
         },
-        "total_mean": 45.09488,
-        "margin_mean": -3.62304,
+        "total_mean": 45.2706,
+        "margin_mean": -3.65792,
         "percentiles": {
           "away_points": {
             "p10": 12.0,
@@ -338,7 +354,7 @@
             "p90": 63.0
           },
           "margin": {
-            "p10": -20.0,
+            "p10": -21.0,
             "p25": -13.0,
             "p50": -4.0,
             "p75": 6.0,
@@ -346,83 +362,83 @@
           }
         },
         "game_script": {
-          "one_score_within_8": 0.46876,
-          "multi_score_9_plus": 0.53124,
-          "blowout_14_plus": 0.32476,
-          "blowout_17_plus": 0.23078,
-          "overtime": 0.03976
+          "one_score_within_8": 0.46612,
+          "multi_score_9_plus": 0.53388,
+          "blowout_14_plus": 0.32702,
+          "blowout_17_plus": 0.23438,
+          "overtime": 0.06352
         },
         "top_scorelines": [
           {
             "away": 23,
             "home": 20,
+            "prob": 0.00648
+          },
+          {
+            "away": 20,
+            "home": 23,
             "prob": 0.00608
           },
           {
             "away": 20,
             "home": 13,
-            "prob": 0.0056
-          },
-          {
-            "away": 20,
-            "home": 23,
-            "prob": 0.00556
+            "prob": 0.00568
           },
           {
             "away": 20,
             "home": 16,
-            "prob": 0.00518
+            "prob": 0.00524
           },
           {
             "away": 27,
             "home": 20,
-            "prob": 0.00502
+            "prob": 0.00516
           }
         ],
         "total_distribution": [
           {
             "range": "0-9",
-            "prob": 0.0014
+            "prob": 0.00152
           },
           {
             "range": "10-19",
-            "prob": 0.02106
+            "prob": 0.02164
           },
           {
             "range": "20-29",
-            "prob": 0.10584
+            "prob": 0.10256
           },
           {
             "range": "30-39",
-            "prob": 0.22776
+            "prob": 0.22608
           },
           {
             "range": "40-49",
-            "prob": 0.27864
+            "prob": 0.27786
           },
           {
             "range": "50-59",
-            "prob": 0.21422
+            "prob": 0.21444
           },
           {
             "range": "60-69",
-            "prob": 0.10568
+            "prob": 0.1083
           },
           {
             "range": "70-79",
-            "prob": 0.03564
+            "prob": 0.03748
           },
           {
             "range": "80-89",
-            "prob": 0.00798
+            "prob": 0.00872
           },
           {
             "range": "90-99",
-            "prob": 0.00166
+            "prob": 0.00124
           },
           {
             "range": "100-109",
-            "prob": 0.00012
+            "prob": 0.00016
           }
         ],
         "inputs": {
@@ -442,6 +458,22 @@
           "games_played": {
             "away": 10.0,
             "home": 11.0
+          },
+          "injury_adjustment": {
+            "away": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            },
+            "home": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            }
           }
         }
       },
@@ -487,7 +519,7 @@
       "props": [],
       "news_ids": [],
       "data_gaps": [
-        "Injuries, QB status and depth charts not yet included",
+        "QB and starter injury adjustments use heuristic point weights rather than player-level EPA",
         "Rest days / bye weeks / short weeks / travel not yet included",
         "Pass vs. rush matchup and turnover effects not modeled: opponent yardage allowed is unavailable from this source, so defense is measured by points allowed",
         "Possessions per team per game assumed at 11 (not in our data)"
@@ -524,25 +556,25 @@
         "iterations": 50000,
         "model_basis": "drive_based_points_baseline",
         "win_prob": {
-          "away": 0.5228,
-          "home": 0.47484,
-          "tie": 0.00236
+          "away": 0.51986,
+          "home": 0.47662,
+          "tie": 0.00352
         },
-        "overtime_prob": 0.04288,
+        "overtime_prob": 0.0665,
         "score_mean": {
-          "away": 21.69174,
-          "home": 20.94072
+          "away": 21.65732,
+          "home": 21.04332
         },
         "score_median": {
           "away": 21.0,
           "home": 20.0
         },
         "regulation_score_mean": {
-          "away": 21.58884,
-          "home": 20.8419
+          "away": 21.49496,
+          "home": 20.89212
         },
-        "total_mean": 42.63246,
-        "margin_mean": -0.75102,
+        "total_mean": 42.70064,
+        "margin_mean": -0.614,
         "percentiles": {
           "away_points": {
             "p10": 10.0,
@@ -567,90 +599,90 @@
           },
           "margin": {
             "p10": -17.0,
-            "p25": -10.0,
+            "p25": -9.0,
             "p50": -1.0,
             "p75": 8.0,
             "p90": 16.0
           }
         },
         "game_script": {
-          "one_score_within_8": 0.4928,
-          "multi_score_9_plus": 0.5072,
-          "blowout_14_plus": 0.2935,
-          "blowout_17_plus": 0.20062,
-          "overtime": 0.04288
+          "one_score_within_8": 0.49316,
+          "multi_score_9_plus": 0.50684,
+          "blowout_14_plus": 0.29484,
+          "blowout_17_plus": 0.20232,
+          "overtime": 0.0665
         },
         "top_scorelines": [
           {
             "away": 23,
             "home": 20,
-            "prob": 0.00708
+            "prob": 0.00722
           },
           {
             "away": 16,
             "home": 13,
-            "prob": 0.00614
+            "prob": 0.00648
           },
           {
-            "away": 23,
+            "away": 19,
             "home": 13,
-            "prob": 0.00554
+            "prob": 0.00592
           },
           {
             "away": 13,
             "home": 20,
-            "prob": 0.0055
+            "prob": 0.0058
           },
           {
-            "away": 16,
+            "away": 26,
             "home": 20,
-            "prob": 0.00534
+            "prob": 0.00576
           }
         ],
         "total_distribution": [
           {
             "range": "0-9",
-            "prob": 0.00204
+            "prob": 0.00232
           },
           {
             "range": "10-19",
-            "prob": 0.0324
+            "prob": 0.03124
           },
           {
             "range": "20-29",
-            "prob": 0.13394
+            "prob": 0.13256
           },
           {
             "range": "30-39",
-            "prob": 0.25892
+            "prob": 0.25748
           },
           {
             "range": "40-49",
-            "prob": 0.27708
+            "prob": 0.28016
           },
           {
             "range": "50-59",
-            "prob": 0.18486
+            "prob": 0.1852
           },
           {
             "range": "60-69",
-            "prob": 0.08056
+            "prob": 0.08178
           },
           {
             "range": "70-79",
-            "prob": 0.02388
+            "prob": 0.02308
           },
           {
             "range": "80-89",
-            "prob": 0.00536
+            "prob": 0.00528
           },
           {
             "range": "90-99",
-            "prob": 0.00086
+            "prob": 0.00082
           },
           {
             "range": "100-109",
-            "prob": 0.0001
+            "prob": 8e-05
           }
         ],
         "inputs": {
@@ -670,6 +702,22 @@
           "games_played": {
             "away": 11.0,
             "home": 10.0
+          },
+          "injury_adjustment": {
+            "away": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            },
+            "home": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            }
           }
         }
       },
@@ -722,7 +770,7 @@
       "props": [],
       "news_ids": [],
       "data_gaps": [
-        "Injuries, QB status and depth charts not yet included",
+        "QB and starter injury adjustments use heuristic point weights rather than player-level EPA",
         "Rest days / bye weeks / short weeks / travel not yet included",
         "Pass vs. rush matchup and turnover effects not modeled: opponent yardage allowed is unavailable from this source, so defense is measured by points allowed",
         "Possessions per team per game assumed at 11 (not in our data)"
@@ -759,31 +807,31 @@
         "iterations": 50000,
         "model_basis": "drive_based_points_baseline",
         "win_prob": {
-          "away": 0.2917,
-          "home": 0.70642,
-          "tie": 0.00188
+          "away": 0.29,
+          "home": 0.70648,
+          "tie": 0.00352
         },
-        "overtime_prob": 0.0301,
+        "overtime_prob": 0.05332,
         "score_mean": {
-          "away": 16.22232,
-          "home": 23.05488
+          "away": 16.32078,
+          "home": 23.06626
         },
         "score_median": {
           "away": 16.0,
           "home": 23.0
         },
         "regulation_score_mean": {
-          "away": 16.16712,
-          "home": 22.97424
+          "away": 16.2243,
+          "home": 22.92094
         },
-        "total_mean": 39.2772,
-        "margin_mean": 6.83256,
+        "total_mean": 39.38704,
+        "margin_mean": 6.74548,
         "percentiles": {
           "away_points": {
             "p10": 6.0,
             "p25": 10.0,
             "p50": 16.0,
-            "p75": 22.0,
+            "p75": 23.0,
             "p90": 28.0
           },
           "home_points": {
@@ -797,91 +845,91 @@
             "p10": 23.0,
             "p25": 30.0,
             "p50": 39.0,
-            "p75": 47.0,
-            "p90": 56.0
+            "p75": 48.0,
+            "p90": 57.0
           },
           "margin": {
             "p10": -9.0,
             "p25": -2.0,
             "p50": 7.0,
-            "p75": 16.0,
+            "p75": 15.0,
             "p90": 23.0
           }
         },
         "game_script": {
-          "one_score_within_8": 0.43388,
-          "multi_score_9_plus": 0.56612,
-          "blowout_14_plus": 0.34786,
-          "blowout_17_plus": 0.25238,
-          "overtime": 0.0301
+          "one_score_within_8": 0.43894,
+          "multi_score_9_plus": 0.56106,
+          "blowout_14_plus": 0.34416,
+          "blowout_17_plus": 0.24784,
+          "overtime": 0.05332
         },
         "top_scorelines": [
           {
+            "away": 17,
+            "home": 23,
+            "prob": 0.00772
+          },
+          {
             "away": 10,
             "home": 16,
-            "prob": 0.0081
+            "prob": 0.00766
           },
           {
             "away": 10,
             "home": 23,
-            "prob": 0.00752
+            "prob": 0.00704
           },
           {
-            "away": 17,
-            "home": 23,
-            "prob": 0.00722
-          },
-          {
-            "away": 17,
-            "home": 26,
-            "prob": 0.00674
-          },
-          {
-            "away": 10,
+            "away": 13,
             "home": 19,
-            "prob": 0.00658
+            "prob": 0.00656
+          },
+          {
+            "away": 20,
+            "home": 23,
+            "prob": 0.0065
           }
         ],
         "total_distribution": [
           {
             "range": "0-9",
-            "prob": 0.00418
+            "prob": 0.00388
           },
           {
             "range": "10-19",
-            "prob": 0.05286
+            "prob": 0.0518
           },
           {
             "range": "20-29",
-            "prob": 0.17998
+            "prob": 0.17988
           },
           {
             "range": "30-39",
-            "prob": 0.28808
+            "prob": 0.2863
           },
           {
             "range": "40-49",
-            "prob": 0.26144
+            "prob": 0.25962
           },
           {
             "range": "50-59",
-            "prob": 0.1448
+            "prob": 0.14792
           },
           {
             "range": "60-69",
-            "prob": 0.0521
+            "prob": 0.05498
           },
           {
             "range": "70-79",
-            "prob": 0.01392
+            "prob": 0.0131
           },
           {
             "range": "80-89",
-            "prob": 0.00232
+            "prob": 0.00226
           },
           {
             "range": "90-99",
-            "prob": 0.00032
+            "prob": 0.00026
           }
         ],
         "inputs": {
@@ -901,6 +949,22 @@
           "games_played": {
             "away": 10.0,
             "home": 10.0
+          },
+          "injury_adjustment": {
+            "away": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            },
+            "home": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            }
           }
         }
       },
@@ -946,7 +1010,7 @@
       "props": [],
       "news_ids": [],
       "data_gaps": [
-        "Injuries, QB status and depth charts not yet included",
+        "QB and starter injury adjustments use heuristic point weights rather than player-level EPA",
         "Rest days / bye weeks / short weeks / travel not yet included",
         "Pass vs. rush matchup and turnover effects not modeled: opponent yardage allowed is unavailable from this source, so defense is measured by points allowed",
         "Possessions per team per game assumed at 11 (not in our data)"
@@ -983,25 +1047,25 @@
         "iterations": 50000,
         "model_basis": "drive_based_points_baseline",
         "win_prob": {
-          "away": 0.1375,
-          "home": 0.86186,
-          "tie": 0.00064
+          "away": 0.137,
+          "home": 0.86168,
+          "tie": 0.00132
         },
-        "overtime_prob": 0.02294,
+        "overtime_prob": 0.03698,
         "score_mean": {
-          "away": 16.39894,
-          "home": 30.91356
+          "away": 16.50022,
+          "home": 31.026
         },
         "score_median": {
           "away": 16.0,
           "home": 30.0
         },
         "regulation_score_mean": {
-          "away": 16.36132,
-          "home": 30.83568
+          "away": 16.44196,
+          "home": 30.89868
         },
-        "total_mean": 47.3125,
-        "margin_mean": 14.51462,
+        "total_mean": 47.52622,
+        "margin_mean": 14.52578,
         "percentiles": {
           "away_points": {
             "p10": 6.0,
@@ -1015,7 +1079,7 @@
             "p25": 23.0,
             "p50": 30.0,
             "p75": 38.0,
-            "p90": 44.0
+            "p90": 45.0
           },
           "total_points": {
             "p10": 30.0,
@@ -1033,83 +1097,83 @@
           }
         },
         "game_script": {
-          "one_score_within_8": 0.28312,
-          "multi_score_9_plus": 0.71688,
-          "blowout_14_plus": 0.54982,
-          "blowout_17_plus": 0.46022,
-          "overtime": 0.02294
+          "one_score_within_8": 0.28402,
+          "multi_score_9_plus": 0.71598,
+          "blowout_14_plus": 0.55052,
+          "blowout_17_plus": 0.45894,
+          "overtime": 0.03698
         },
         "top_scorelines": [
           {
             "away": 10,
-            "home": 27,
-            "prob": 0.00608
-          },
-          {
-            "away": 10,
             "home": 30,
-            "prob": 0.00586
+            "prob": 0.00636
           },
           {
             "away": 10,
-            "home": 34,
-            "prob": 0.00564
+            "home": 27,
+            "prob": 0.00618
           },
           {
-            "away": 17,
+            "away": 13,
+            "home": 27,
+            "prob": 0.00552
+          },
+          {
+            "away": 13,
             "home": 30,
             "prob": 0.00552
           },
           {
-            "away": 10,
-            "home": 37,
-            "prob": 0.00524
+            "away": 17,
+            "home": 23,
+            "prob": 0.0054
           }
         ],
         "total_distribution": [
           {
             "range": "0-9",
-            "prob": 0.00102
+            "prob": 0.00086
           },
           {
             "range": "10-19",
-            "prob": 0.01482
+            "prob": 0.01498
           },
           {
             "range": "20-29",
-            "prob": 0.08176
+            "prob": 0.07882
           },
           {
             "range": "30-39",
-            "prob": 0.19906
+            "prob": 0.19638
           },
           {
             "range": "40-49",
-            "prob": 0.2732
+            "prob": 0.2714
           },
           {
             "range": "50-59",
-            "prob": 0.23554
+            "prob": 0.2401
           },
           {
             "range": "60-69",
-            "prob": 0.13156
+            "prob": 0.13192
           },
           {
             "range": "70-79",
-            "prob": 0.0483
+            "prob": 0.04894
           },
           {
             "range": "80-89",
-            "prob": 0.01248
+            "prob": 0.01372
           },
           {
             "range": "90-99",
-            "prob": 0.00208
+            "prob": 0.00256
           },
           {
             "range": "100-109",
-            "prob": 0.00018
+            "prob": 0.00032
           }
         ],
         "inputs": {
@@ -1129,6 +1193,22 @@
           "games_played": {
             "away": 10.0,
             "home": 10.0
+          },
+          "injury_adjustment": {
+            "away": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            },
+            "home": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            }
           }
         }
       },
@@ -1181,7 +1261,7 @@
       "props": [],
       "news_ids": [],
       "data_gaps": [
-        "Injuries, QB status and depth charts not yet included",
+        "QB and starter injury adjustments use heuristic point weights rather than player-level EPA",
         "Rest days / bye weeks / short weeks / travel not yet included",
         "Pass vs. rush matchup and turnover effects not modeled: opponent yardage allowed is unavailable from this source, so defense is measured by points allowed",
         "Possessions per team per game assumed at 11 (not in our data)"
@@ -1218,25 +1298,25 @@
         "iterations": 50000,
         "model_basis": "drive_based_points_baseline",
         "win_prob": {
-          "away": 0.3094,
-          "home": 0.68922,
-          "tie": 0.00138
+          "away": 0.30828,
+          "home": 0.6892,
+          "tie": 0.00252
         },
-        "overtime_prob": 0.03642,
+        "overtime_prob": 0.0545,
         "score_mean": {
-          "away": 21.05214,
-          "home": 27.913
+          "away": 21.11994,
+          "home": 27.95112
         },
         "score_median": {
           "away": 20.0,
           "home": 27.0
         },
         "regulation_score_mean": {
-          "away": 20.97462,
-          "home": 27.80476
+          "away": 21.00858,
+          "home": 27.78996
         },
-        "total_mean": 48.96514,
-        "margin_mean": 6.86086,
+        "total_mean": 49.07106,
+        "margin_mean": 6.83118,
         "percentiles": {
           "away_points": {
             "p10": 9.0,
@@ -1246,7 +1326,7 @@
             "p90": 34.0
           },
           "home_points": {
-            "p10": 14.0,
+            "p10": 15.0,
             "p25": 20.0,
             "p50": 27.0,
             "p75": 34.0,
@@ -1263,88 +1343,88 @@
             "p10": -11.0,
             "p25": -3.0,
             "p50": 7.0,
-            "p75": 17.0,
+            "p75": 16.0,
             "p90": 24.0
           }
         },
         "game_script": {
-          "one_score_within_8": 0.40912,
-          "multi_score_9_plus": 0.59088,
-          "blowout_14_plus": 0.39576,
-          "blowout_17_plus": 0.29984,
-          "overtime": 0.03642
+          "one_score_within_8": 0.40942,
+          "multi_score_9_plus": 0.59058,
+          "blowout_14_plus": 0.3915,
+          "blowout_17_plus": 0.29624,
+          "overtime": 0.0545
         },
         "top_scorelines": [
           {
             "away": 17,
-            "home": 20,
-            "prob": 0.00644
-          },
-          {
-            "away": 17,
             "home": 23,
-            "prob": 0.00592
+            "prob": 0.00612
           },
           {
             "away": 17,
             "home": 27,
-            "prob": 0.00562
+            "prob": 0.00582
+          },
+          {
+            "away": 24,
+            "home": 30,
+            "prob": 0.00566
+          },
+          {
+            "away": 17,
+            "home": 20,
+            "prob": 0.00554
           },
           {
             "away": 20,
             "home": 27,
-            "prob": 0.00518
-          },
-          {
-            "away": 20,
-            "home": 26,
-            "prob": 0.005
+            "prob": 0.00532
           }
         ],
         "total_distribution": [
           {
             "range": "0-9",
-            "prob": 0.00088
+            "prob": 0.0008
           },
           {
             "range": "10-19",
-            "prob": 0.01398
+            "prob": 0.01286
           },
           {
             "range": "20-29",
-            "prob": 0.06822
+            "prob": 0.06942
           },
           {
             "range": "30-39",
-            "prob": 0.17982
+            "prob": 0.17702
           },
           {
             "range": "40-49",
-            "prob": 0.25882
+            "prob": 0.26244
           },
           {
             "range": "50-59",
-            "prob": 0.24558
+            "prob": 0.24134
           },
           {
             "range": "60-69",
-            "prob": 0.14776
+            "prob": 0.14868
           },
           {
             "range": "70-79",
-            "prob": 0.06238
+            "prob": 0.06374
           },
           {
             "range": "80-89",
-            "prob": 0.01826
+            "prob": 0.01828
           },
           {
             "range": "90-99",
-            "prob": 0.00354
+            "prob": 0.00442
           },
           {
             "range": "100-109",
-            "prob": 0.00076
+            "prob": 0.001
           }
         ],
         "inputs": {
@@ -1364,6 +1444,22 @@
           "games_played": {
             "away": 11.0,
             "home": 10.0
+          },
+          "injury_adjustment": {
+            "away": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            },
+            "home": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            }
           }
         }
       },
@@ -1409,7 +1505,7 @@
       "props": [],
       "news_ids": [],
       "data_gaps": [
-        "Injuries, QB status and depth charts not yet included",
+        "QB and starter injury adjustments use heuristic point weights rather than player-level EPA",
         "Rest days / bye weeks / short weeks / travel not yet included",
         "Pass vs. rush matchup and turnover effects not modeled: opponent yardage allowed is unavailable from this source, so defense is measured by points allowed",
         "Possessions per team per game assumed at 11 (not in our data)"
@@ -1446,25 +1542,25 @@
         "iterations": 50000,
         "model_basis": "drive_based_points_baseline",
         "win_prob": {
-          "away": 0.5835,
-          "home": 0.4143,
-          "tie": 0.0022
+          "away": 0.5816,
+          "home": 0.41488,
+          "tie": 0.00352
         },
-        "overtime_prob": 0.03662,
+        "overtime_prob": 0.05828,
         "score_mean": {
-          "away": 23.77214,
-          "home": 20.95634
+          "away": 23.83936,
+          "home": 21.0558
         },
         "score_median": {
           "away": 24.0,
           "home": 20.0
         },
         "regulation_score_mean": {
-          "away": 23.67734,
-          "home": 20.87366
+          "away": 23.69176,
+          "home": 20.92182
         },
-        "total_mean": 44.72848,
-        "margin_mean": -2.8158,
+        "total_mean": 44.89516,
+        "margin_mean": -2.78356,
         "percentiles": {
           "away_points": {
             "p10": 10.0,
@@ -1474,7 +1570,7 @@
             "p90": 38.0
           },
           "home_points": {
-            "p10": 9.0,
+            "p10": 10.0,
             "p25": 14.0,
             "p50": 20.0,
             "p75": 27.0,
@@ -1485,94 +1581,94 @@
             "p25": 35.0,
             "p50": 44.0,
             "p75": 54.0,
-            "p90": 63.0
+            "p90": 64.0
           },
           "margin": {
-            "p10": -21.0,
+            "p10": -20.0,
             "p25": -12.0,
-            "p50": -3.0,
+            "p50": -4.0,
             "p75": 6.0,
             "p90": 14.0
           }
         },
         "game_script": {
-          "one_score_within_8": 0.46332,
-          "multi_score_9_plus": 0.53668,
-          "blowout_14_plus": 0.33438,
-          "blowout_17_plus": 0.23862,
-          "overtime": 0.03662
+          "one_score_within_8": 0.46406,
+          "multi_score_9_plus": 0.53594,
+          "blowout_14_plus": 0.33316,
+          "blowout_17_plus": 0.23694,
+          "overtime": 0.05828
         },
         "top_scorelines": [
           {
             "away": 17,
-            "home": 20,
-            "prob": 0.00704
-          },
-          {
-            "away": 24,
-            "home": 13,
-            "prob": 0.00608
-          },
-          {
-            "away": 17,
             "home": 23,
-            "prob": 0.00592
+            "prob": 0.0072
+          },
+          {
+            "away": 17,
+            "home": 20,
+            "prob": 0.00614
+          },
+          {
+            "away": 24,
+            "home": 13,
+            "prob": 0.00604
+          },
+          {
+            "away": 24,
+            "home": 16,
+            "prob": 0.0058
           },
           {
             "away": 17,
             "home": 13,
-            "prob": 0.00568
-          },
-          {
-            "away": 24,
-            "home": 20,
-            "prob": 0.00568
+            "prob": 0.00572
           }
         ],
         "total_distribution": [
           {
             "range": "0-9",
-            "prob": 0.00244
+            "prob": 0.00172
           },
           {
             "range": "10-19",
-            "prob": 0.02566
+            "prob": 0.02592
           },
           {
             "range": "20-29",
-            "prob": 0.10926
+            "prob": 0.10696
           },
           {
             "range": "30-39",
-            "prob": 0.22736
+            "prob": 0.227
           },
           {
             "range": "40-49",
-            "prob": 0.27302
+            "prob": 0.27122
           },
           {
             "range": "50-59",
-            "prob": 0.21132
+            "prob": 0.2111
           },
           {
             "range": "60-69",
-            "prob": 0.10346
+            "prob": 0.10756
           },
           {
             "range": "70-79",
-            "prob": 0.03656
+            "prob": 0.03766
           },
           {
             "range": "80-89",
-            "prob": 0.00902
+            "prob": 0.00912
           },
           {
             "range": "90-99",
-            "prob": 0.00174
+            "prob": 0.00156
           },
           {
             "range": "100-109",
-            "prob": 0.00016
+            "prob": 0.00018
           }
         ],
         "inputs": {
@@ -1592,6 +1688,22 @@
           "games_played": {
             "away": 10.0,
             "home": 10.0
+          },
+          "injury_adjustment": {
+            "away": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            },
+            "home": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            }
           }
         }
       },
@@ -1644,7 +1756,7 @@
       "props": [],
       "news_ids": [],
       "data_gaps": [
-        "Injuries, QB status and depth charts not yet included",
+        "QB and starter injury adjustments use heuristic point weights rather than player-level EPA",
         "Rest days / bye weeks / short weeks / travel not yet included",
         "Pass vs. rush matchup and turnover effects not modeled: opponent yardage allowed is unavailable from this source, so defense is measured by points allowed",
         "Possessions per team per game assumed at 11 (not in our data)"
@@ -1681,31 +1793,31 @@
         "iterations": 50000,
         "model_basis": "drive_based_points_baseline",
         "win_prob": {
-          "away": 0.61826,
-          "home": 0.38034,
-          "tie": 0.0014
+          "away": 0.61976,
+          "home": 0.37774,
+          "tie": 0.0025
         },
-        "overtime_prob": 0.0393,
+        "overtime_prob": 0.06058,
         "score_mean": {
-          "away": 25.2298,
-          "home": 21.30326
+          "away": 25.39494,
+          "home": 21.39292
         },
         "score_median": {
           "away": 25.0,
           "home": 20.0
         },
         "regulation_score_mean": {
-          "away": 25.1272,
-          "home": 21.21212
+          "away": 25.2375,
+          "home": 21.25594
         },
-        "total_mean": 46.53306,
-        "margin_mean": -3.92654,
+        "total_mean": 46.78786,
+        "margin_mean": -4.00202,
         "percentiles": {
           "away_points": {
             "p10": 13.0,
             "p25": 19.0,
             "p50": 25.0,
-            "p75": 31.0,
+            "p75": 32.0,
             "p90": 38.0
           },
           "home_points": {
@@ -1720,7 +1832,7 @@
             "p25": 37.0,
             "p50": 46.0,
             "p75": 56.0,
-            "p90": 64.0
+            "p90": 65.0
           },
           "margin": {
             "p10": -21.0,
@@ -1731,17 +1843,17 @@
           }
         },
         "game_script": {
-          "one_score_within_8": 0.46452,
-          "multi_score_9_plus": 0.53548,
-          "blowout_14_plus": 0.32728,
-          "blowout_17_plus": 0.23214,
-          "overtime": 0.0393
+          "one_score_within_8": 0.46316,
+          "multi_score_9_plus": 0.53684,
+          "blowout_14_plus": 0.3267,
+          "blowout_17_plus": 0.23378,
+          "overtime": 0.06058
         },
         "top_scorelines": [
           {
             "away": 23,
             "home": 20,
-            "prob": 0.00618
+            "prob": 0.00598
           },
           {
             "away": 26,
@@ -1749,65 +1861,65 @@
             "prob": 0.00548
           },
           {
-            "away": 20,
-            "home": 23,
-            "prob": 0.00516
-          },
-          {
             "away": 23,
             "home": 16,
             "prob": 0.00504
           },
           {
-            "away": 26,
+            "away": 23,
+            "home": 13,
+            "prob": 0.00496
+          },
+          {
+            "away": 20,
             "home": 23,
-            "prob": 0.00476
+            "prob": 0.00496
           }
         ],
         "total_distribution": [
           {
             "range": "0-9",
-            "prob": 0.00104
+            "prob": 0.00086
           },
           {
             "range": "10-19",
-            "prob": 0.01694
+            "prob": 0.01684
           },
           {
             "range": "20-29",
-            "prob": 0.09032
+            "prob": 0.08566
           },
           {
             "range": "30-39",
-            "prob": 0.21052
+            "prob": 0.20974
           },
           {
             "range": "40-49",
-            "prob": 0.27924
+            "prob": 0.27644
           },
           {
             "range": "50-59",
-            "prob": 0.22714
+            "prob": 0.23006
           },
           {
             "range": "60-69",
-            "prob": 0.11896
+            "prob": 0.12308
           },
           {
             "range": "70-79",
-            "prob": 0.04288
+            "prob": 0.04428
           },
           {
             "range": "80-89",
-            "prob": 0.01096
+            "prob": 0.011
           },
           {
             "range": "90-99",
-            "prob": 0.00172
+            "prob": 0.00174
           },
           {
             "range": "100-109",
-            "prob": 0.00028
+            "prob": 0.0003
           }
         ],
         "inputs": {
@@ -1827,6 +1939,22 @@
           "games_played": {
             "away": 10.0,
             "home": 11.0
+          },
+          "injury_adjustment": {
+            "away": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            },
+            "home": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            }
           }
         }
       },
@@ -1872,7 +2000,7 @@
       "props": [],
       "news_ids": [],
       "data_gaps": [
-        "Injuries, QB status and depth charts not yet included",
+        "QB and starter injury adjustments use heuristic point weights rather than player-level EPA",
         "Rest days / bye weeks / short weeks / travel not yet included",
         "Pass vs. rush matchup and turnover effects not modeled: opponent yardage allowed is unavailable from this source, so defense is measured by points allowed",
         "Possessions per team per game assumed at 11 (not in our data)"
@@ -1909,25 +2037,25 @@
         "iterations": 50000,
         "model_basis": "drive_based_points_baseline",
         "win_prob": {
-          "away": 0.34692,
-          "home": 0.65002,
-          "tie": 0.00306
+          "away": 0.34328,
+          "home": 0.65192,
+          "tie": 0.0048
         },
-        "overtime_prob": 0.04196,
+        "overtime_prob": 0.05944,
         "score_mean": {
-          "away": 19.74632,
-          "home": 25.15024
+          "away": 19.79604,
+          "home": 25.26092
         },
         "score_median": {
           "away": 20.0,
           "home": 24.0
         },
         "regulation_score_mean": {
-          "away": 19.6535,
-          "home": 25.03132
+          "away": 19.66998,
+          "home": 25.09376
         },
-        "total_mean": 44.89656,
-        "margin_mean": 5.40392,
+        "total_mean": 45.05696,
+        "margin_mean": 5.46488,
         "percentiles": {
           "away_points": {
             "p10": 7.0,
@@ -1937,10 +2065,10 @@
             "p90": 33.0
           },
           "home_points": {
-            "p10": 12.0,
+            "p10": 13.0,
             "p25": 17.0,
             "p50": 24.0,
-            "p75": 32.0,
+            "p75": 33.0,
             "p90": 40.0
           },
           "total_points": {
@@ -1959,83 +2087,83 @@
           }
         },
         "game_script": {
-          "one_score_within_8": 0.42732,
-          "multi_score_9_plus": 0.57268,
-          "blowout_14_plus": 0.39098,
-          "blowout_17_plus": 0.29088,
-          "overtime": 0.04196
+          "one_score_within_8": 0.42854,
+          "multi_score_9_plus": 0.57146,
+          "blowout_14_plus": 0.3863,
+          "blowout_17_plus": 0.288,
+          "overtime": 0.05944
         },
         "top_scorelines": [
           {
             "away": 17,
             "home": 21,
-            "prob": 0.00898
-          },
-          {
-            "away": 17,
-            "home": 14,
-            "prob": 0.00784
-          },
-          {
-            "away": 10,
-            "home": 21,
-            "prob": 0.00778
+            "prob": 0.00912
           },
           {
             "away": 17,
             "home": 28,
-            "prob": 0.00748
+            "prob": 0.00848
+          },
+          {
+            "away": 10,
+            "home": 21,
+            "prob": 0.00808
+          },
+          {
+            "away": 20,
+            "home": 14,
+            "prob": 0.00776
           },
           {
             "away": 13,
             "home": 21,
-            "prob": 0.00744
+            "prob": 0.00694
           }
         ],
         "total_distribution": [
           {
             "range": "0-9",
-            "prob": 0.00274
+            "prob": 0.00266
           },
           {
             "range": "10-19",
-            "prob": 0.02668
+            "prob": 0.02806
           },
           {
             "range": "20-29",
-            "prob": 0.10844
+            "prob": 0.10578
           },
           {
             "range": "30-39",
-            "prob": 0.22858
+            "prob": 0.2256
           },
           {
             "range": "40-49",
-            "prob": 0.27022
+            "prob": 0.27066
           },
           {
             "range": "50-59",
-            "prob": 0.20338
+            "prob": 0.2056
           },
           {
             "range": "60-69",
-            "prob": 0.10786
+            "prob": 0.10806
           },
           {
             "range": "70-79",
-            "prob": 0.03776
+            "prob": 0.03944
           },
           {
             "range": "80-89",
-            "prob": 0.01194
+            "prob": 0.01096
           },
           {
             "range": "90-99",
-            "prob": 0.00216
+            "prob": 0.0025
           },
           {
             "range": "100-109",
-            "prob": 0.00024
+            "prob": 0.00068
           }
         ],
         "inputs": {
@@ -2055,6 +2183,22 @@
           "games_played": {
             "away": 10.0,
             "home": 10.0
+          },
+          "injury_adjustment": {
+            "away": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            },
+            "home": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            }
           }
         }
       },
@@ -2107,7 +2251,7 @@
       "props": [],
       "news_ids": [],
       "data_gaps": [
-        "Injuries, QB status and depth charts not yet included",
+        "QB and starter injury adjustments use heuristic point weights rather than player-level EPA",
         "Rest days / bye weeks / short weeks / travel not yet included",
         "Pass vs. rush matchup and turnover effects not modeled: opponent yardage allowed is unavailable from this source, so defense is measured by points allowed",
         "Possessions per team per game assumed at 11 (not in our data)"
@@ -2144,29 +2288,29 @@
         "iterations": 50000,
         "model_basis": "drive_based_points_baseline",
         "win_prob": {
-          "away": 0.4256,
-          "home": 0.57264,
-          "tie": 0.00176
+          "away": 0.42008,
+          "home": 0.57734,
+          "tie": 0.00258
         },
-        "overtime_prob": 0.03828,
+        "overtime_prob": 0.061,
         "score_mean": {
-          "away": 21.9041,
-          "home": 24.46012
+          "away": 22.0401,
+          "home": 24.61936
         },
         "score_median": {
           "away": 21.0,
           "home": 24.0
         },
         "regulation_score_mean": {
-          "away": 21.81518,
-          "home": 24.361
+          "away": 21.90162,
+          "home": 24.4588
         },
-        "total_mean": 46.36422,
-        "margin_mean": 2.55602,
+        "total_mean": 46.65946,
+        "margin_mean": 2.57926,
         "percentiles": {
           "away_points": {
             "p10": 10.0,
-            "p25": 15.0,
+            "p25": 16.0,
             "p50": 21.0,
             "p75": 28.0,
             "p90": 34.0
@@ -2175,7 +2319,7 @@
             "p10": 13.0,
             "p25": 17.0,
             "p50": 24.0,
-            "p75": 30.0,
+            "p75": 31.0,
             "p90": 37.0
           },
           "total_points": {
@@ -2183,94 +2327,94 @@
             "p25": 37.0,
             "p50": 46.0,
             "p75": 56.0,
-            "p90": 64.0
+            "p90": 65.0
           },
           "margin": {
             "p10": -14.0,
             "p25": -7.0,
             "p50": 3.0,
-            "p75": 12.0,
+            "p75": 11.0,
             "p90": 20.0
           }
         },
         "game_script": {
-          "one_score_within_8": 0.47066,
-          "multi_score_9_plus": 0.52934,
-          "blowout_14_plus": 0.32136,
-          "blowout_17_plus": 0.22796,
-          "overtime": 0.03828
+          "one_score_within_8": 0.46726,
+          "multi_score_9_plus": 0.53274,
+          "blowout_14_plus": 0.3223,
+          "blowout_17_plus": 0.2292,
+          "overtime": 0.061
         },
         "top_scorelines": [
           {
             "away": 20,
             "home": 23,
-            "prob": 0.00708
-          },
-          {
-            "away": 17,
-            "home": 23,
-            "prob": 0.0062
-          },
-          {
-            "away": 17,
-            "home": 20,
-            "prob": 0.00584
-          },
-          {
-            "away": 23,
-            "home": 20,
-            "prob": 0.00552
+            "prob": 0.00648
           },
           {
             "away": 20,
             "home": 26,
-            "prob": 0.00512
+            "prob": 0.00612
+          },
+          {
+            "away": 17,
+            "home": 23,
+            "prob": 0.00564
+          },
+          {
+            "away": 17,
+            "home": 20,
+            "prob": 0.00536
+          },
+          {
+            "away": 20,
+            "home": 27,
+            "prob": 0.00474
           }
         ],
         "total_distribution": [
           {
             "range": "0-9",
-            "prob": 0.00134
+            "prob": 0.00108
           },
           {
             "range": "10-19",
-            "prob": 0.01876
+            "prob": 0.01778
           },
           {
             "range": "20-29",
-            "prob": 0.0913
+            "prob": 0.08834
           },
           {
             "range": "30-39",
-            "prob": 0.20986
+            "prob": 0.2096
           },
           {
             "range": "40-49",
-            "prob": 0.27618
+            "prob": 0.27316
           },
           {
             "range": "50-59",
-            "prob": 0.2274
+            "prob": 0.22884
           },
           {
             "range": "60-69",
-            "prob": 0.11934
+            "prob": 0.1215
           },
           {
             "range": "70-79",
-            "prob": 0.0424
+            "prob": 0.04554
           },
           {
             "range": "80-89",
-            "prob": 0.01128
+            "prob": 0.0119
           },
           {
             "range": "90-99",
-            "prob": 0.0019
+            "prob": 0.00184
           },
           {
             "range": "100-109",
-            "prob": 0.00024
+            "prob": 0.00042
           }
         ],
         "inputs": {
@@ -2290,6 +2434,22 @@
           "games_played": {
             "away": 11.0,
             "home": 10.0
+          },
+          "injury_adjustment": {
+            "away": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            },
+            "home": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            }
           }
         }
       },
@@ -2343,7 +2503,7 @@
       "props": [],
       "news_ids": [],
       "data_gaps": [
-        "Injuries, QB status and depth charts not yet included",
+        "QB and starter injury adjustments use heuristic point weights rather than player-level EPA",
         "Rest days / bye weeks / short weeks / travel not yet included",
         "Pass vs. rush matchup and turnover effects not modeled: opponent yardage allowed is unavailable from this source, so defense is measured by points allowed",
         "Possessions per team per game assumed at 11 (not in our data)"
