@@ -2,41 +2,20 @@
   "meta": {
     "league": "NFL",
     "source": "ESPN public news feed",
-    "fetched_at": "2026-11-30T14:59:39+00:00",
+    "fetched_at": "2026-11-30T21:46:32+00:00",
     "count": 35,
-    "matched_to_schedule": 3
+    "matched_to_schedule": 5
   },
   "articles": [
     {
-      "id": "nfl-50644672",
+      "id": "nfl-50646225",
       "sport": "NFL",
-      "headline": "Do the Giants have a chance to win the NFC East?",
-      "summary": "Do the Giants have a chance to win the NFC East?",
-      "published": "2026-11-30T14:49:57Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50644672/do-giants-chance-win-nfc-east",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/ss_20261130_094404330_3769435588/ss_20261130_094404330_3769435588.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "19",
-          "abbr": "NYG",
-          "name": "New York Giants"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50641755",
-      "sport": "NFL",
-      "headline": "Sources: Deshaun Watson expected to miss rest of season, faces 'long road' back",
-      "summary": "Browns quarterback Deshaun Watson suffered a left knee injury that is expected to end his season, sources told NFL Network and ESPN.",
-      "published": "2026-11-30T14:39:51Z",
+      "headline": "Can Shedeur Sanders dissuade Browns from adding another QB this offseason?",
+      "summary": "With Deshaun Watson out for the year, the second-year QB will have a six-game runway to present a convincing body of work to Cleveland's brass.",
+      "published": "2026-11-30T21:44:14Z",
       "byline": "Daniel Oyefusi",
-      "url": "https://www.espn.com/nfl/story/_/id/50641755/browns-qb-deshaun-watson-suffers-significant-leg-injury",
-      "image": "https://a.espncdn.com/photo/2026/1130/r1753438_600x600_1-1.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/50646225/cleveland-browns-shedeur-sanders-deshaun-watson-draft",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753714_608x342_16-9.jpg",
       "premium": false,
       "source": "ESPN",
       "teams": [
@@ -53,12 +32,196 @@
       "game_ids": []
     },
     {
+      "id": "nfl-50646261",
+      "sport": "NFL",
+      "headline": "Commanders rookie WR Antonio Williams to have surgery on meniscus",
+      "summary": "Commanders rookie wide receiver Antonio Williams is expected to have surgery on his meniscus in his right knee in the coming days.",
+      "published": "2026-11-30T21:27:51Z",
+      "byline": "John Keim",
+      "url": "https://www.espn.com/nfl/story/_/id/50646261/sources-commanders-wr-williams-surgery-meniscus",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753658_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "28",
+          "abbr": "WSH",
+          "name": "Washington Commanders"
+        }
+      ],
+      "players": [
+        "Antonio Williams",
+        "Brandon Aiyuk"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50647418",
+      "sport": "NFL",
+      "headline": "Bengals' Joe Burrow (ankle) in line to face Browns, coach Zac Taylor says",
+      "summary": "Zac Taylor said there isn't any concern from his end that Joe Burrow won't be able to play against the Browns in Cleveland this weekend.",
+      "published": "2026-11-30T21:27:30Z",
+      "byline": "Ben Baby",
+      "url": "https://www.espn.com/nfl/story/_/id/50647418/bengals-joe-burrow-ankle-line-face-browns",
+      "image": "https://a.espncdn.com/photo/2026/1129/r1753161_2_600x600_1-1.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "4",
+          "abbr": "CIN",
+          "name": "Cincinnati Bengals"
+        }
+      ],
+      "players": [
+        "Joe Burrow",
+        "Tee Higgins"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50646697",
+      "sport": "NFL",
+      "headline": "Broncos defensive line coach Jamar Cain dies at 46",
+      "summary": "Denver Broncos defensive line coach Jamar Cain has died, the team announced Monday. He was 46 years old.",
+      "published": "2026-11-30T21:10:30Z",
+      "byline": "Jeff Legwold",
+      "url": "https://www.espn.com/nfl/story/_/id/50646697/broncos-defensive-line-coach-jamar-cain-dies-46",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753679_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "7",
+          "abbr": "DEN",
+          "name": "Denver Broncos"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50646751",
+      "sport": "NFL",
+      "headline": "Browns QB Deshaun Watson has tibial fracture, ligament damage, team says",
+      "summary": "Browns quarterback Deshaun Watson suffered a fractured left tibial plateau and ligament damage to his knee during Sunday night's loss.",
+      "published": "2026-11-30T20:59:25Z",
+      "byline": "Daniel Oyefusi",
+      "url": "https://www.espn.com/nfl/story/_/id/50646751/browns-qb-deshaun-watson-tibial-fracture-ligament-damage",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753586_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "5",
+          "abbr": "CLE",
+          "name": "Cleveland Browns"
+        }
+      ],
+      "players": [
+        "Deshaun Watson"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50646900",
+      "sport": "NFL",
+      "headline": "Seahawks' Macdonald not ready to make call on QB but says OC Fleury's job safe",
+      "summary": "Seahawks coach Mike Macdonald says he's not ready to make a decision about whether to stick with QB Sam Darnold but he's sure he's not firing OC Brian Fleury.",
+      "published": "2026-11-30T20:29:13Z",
+      "byline": "Brady Henderson",
+      "url": "https://www.espn.com/nfl/story/_/id/50646900/macdonald-not-ready-make-qb-call-says-oc-fleury-safe",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753686_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "26",
+          "abbr": "SEA",
+          "name": "Seattle Seahawks"
+        }
+      ],
+      "players": [
+        "Sam Darnold",
+        "Drew Lock"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50646527",
+      "sport": "NFL",
+      "headline": "Former Colts QB Daniel Jones signing with Falcons, sources say",
+      "summary": "The Falcons are signing free agent quarterback Daniel Jones, sources told ESPN's Adam Schefter and NFL Network's Ian Rapoport.",
+      "published": "2026-11-30T20:05:53Z",
+      "byline": "Marc Raimondi",
+      "url": "https://www.espn.com/nfl/story/_/id/50646527/former-colts-qb-daniel-jones-signing-falcons-sources-say",
+      "image": "https://a.espncdn.com/photo/2026/1119/r1747894_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "1",
+          "abbr": "ATL",
+          "name": "Atlanta Falcons"
+        }
+      ],
+      "players": [
+        "Daniel Jones",
+        "Michael Penix Jr"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50646955",
+      "sport": "NFL",
+      "headline": "Why Schefter considers Daniel Jones to Falcons an interesting move",
+      "summary": "Why Schefter considers Daniel Jones to Falcons an interesting move",
+      "published": "2026-11-30T19:54:27Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50646955/why-schefter-considers-daniel-jones-falcons-interesting-move",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/ss_20261130_144303995_3769650885/ss_20261130_144303995_3769650885.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "1",
+          "abbr": "ATL",
+          "name": "Atlanta Falcons"
+        }
+      ],
+      "players": [
+        "Daniel Jones"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50646972",
+      "sport": "NFL",
+      "headline": "Daniel Jones signs with Atlanta Falcons",
+      "summary": "Ian Rapoport details Jones move to the Falcons' practice squad ten days after his release from the Colts.",
+      "published": "2026-11-30T19:52:48Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50646972/daniel-jones-signs-atlanta-falcons",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/dm_261130_Rapoport_Daniel_Jones_Collab/dm_261130_Rapoport_Daniel_Jones_Collab.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "1",
+          "abbr": "ATL",
+          "name": "Atlanta Falcons"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
       "id": "nfl-50644007",
       "sport": "NFL",
-      "headline": "Sources: Jaguars fear starting LT Walker Little will miss rest of season",
-      "summary": "Jaguars left tackle Walker Little is feared to have suffered a season-ending knee injury, sources told NFL Network.",
-      "published": "2026-11-30T14:23:04Z",
-      "byline": null,
+      "headline": "Jaguars LT Walker Little, CB Jarrian Jones to miss remainder of season",
+      "summary": "Jaguars left tackle Walker Little and cornerback Jarrian Jones will miss the remainder of the season due to knee injuries they suffered in Sunday's win over the Titans.",
+      "published": "2026-11-30T19:29:48Z",
+      "byline": "Michael Dirocco",
       "url": "https://www.espn.com/nfl/story/_/id/50644007/sources-walker-little-feared-season-ending-injury",
       "image": "https://a.espncdn.com/photo/2026/1129/r1753286_1296x729_16-9.jpg",
       "premium": false,
@@ -71,31 +234,152 @@
         }
       ],
       "players": [
-        "Walker Little"
+        "Walker Little",
+        "Jarrian Jones"
       ],
       "game_ids": []
     },
     {
-      "id": "nfl-50644465",
+      "id": "nfl-50643841",
       "sport": "NFL",
-      "headline": "Why Rex Ryan isn't ruling out the Browns after Deshaun Watson's injury",
-      "summary": "Why Rex Ryan isn't ruling out the Browns after Deshaun Watson's injury",
-      "published": "2026-11-30T13:54:13Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50644465/why-rex-ryan-ruling-browns-deshaun-watson-injury",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/ss_20261130_084948021_3769424/ss_20261130_084948021_3769424.jpg",
+      "headline": "Fantasy football free agent pickups: Can Joe Milton repeat Week 12's success?",
+      "summary": "Eric Karabell lists the top available players worth adding for the week ahead.",
+      "published": "2026-11-30T19:07:03Z",
+      "byline": "Eric Karabell",
+      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50643841/fantasy-football-waivers-free-agent-pickups-nfl-week-13",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753546_576x324_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [
+        "Joe Milton",
+        "Sam Darnold",
+        "Cam Ward",
+        "Anthony Richardson Sr",
+        "Mac Jones",
+        "Fernando Mendoza",
+        "Shedeur Sanders",
+        "Chris Rodriguez Jr",
+        "Justice Hill",
+        "Tyler Allgeier",
+        "Samaje Perine",
+        "Dylan Sampson",
+        "Josh Cameron",
+        "Konata Mumpfield",
+        "Makai Lemon",
+        "Malachi Fields",
+        "Greg Dulcich",
+        "Dalton Schultz"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50646626",
+      "sport": "NFL",
+      "headline": "Texans 'optimistic' DE Anderson will play vs. Steelers",
+      "summary": "Texans coach DeMeco Ryans is \"optimistic\" that All-Pro defensive end Will Anderson Jr. will be available to play against the Steelers.",
+      "published": "2026-11-30T19:01:12Z",
+      "byline": "DJ Bien-Aime",
+      "url": "https://www.espn.com/nfl/story/_/id/50646626/texans-optimistic-de-anderson-plays-vs-steelers",
+      "image": "https://a.espncdn.com/photo/2026/1129/r1753158_600x400_3-2.jpg",
       "premium": false,
       "source": "ESPN",
       "teams": [
         {
-          "espn_id": "5",
-          "abbr": "CLE",
-          "name": "Cleveland Browns"
+          "espn_id": "34",
+          "abbr": "HOU",
+          "name": "Houston Texans"
         }
       ],
       "players": [
-        "Deshaun Watson",
-        "Shedeur Sanders"
+        "Will Anderson Jr"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50644668",
+      "sport": "NFL",
+      "headline": "Early bets for Week 13: Vikings stay in NFC North hunt, Cowboys hang with Seahawks?",
+      "summary": "Which Week 13 lines offered immediate value once odds came out? Here are two games we're jumping on now.",
+      "published": "2026-11-30T18:02:27Z",
+      "byline": "ESPN",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50644668/nfl-week-13-betting-odds-props-early-picks-predictions",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753569_608x342_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "6",
+          "abbr": "DAL",
+          "name": "Dallas Cowboys"
+        },
+        {
+          "espn_id": "16",
+          "abbr": "MIN",
+          "name": "Minnesota Vikings"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50645695",
+      "sport": "NFL",
+      "headline": "Dolphins 3rd-year WR Malik Washington suffered torn ACL in loss to Jets",
+      "summary": "Dolphins wide receiver Malik Washington tore an ACL in Sunday's 23-12 loss to the Jets, coach Jeff Hafley announced Monday.",
+      "published": "2026-11-30T17:34:13Z",
+      "byline": null,
+      "url": "https://www.espn.com/nfl/story/_/id/50645695/dolphins-third-year-wr-malik-washington-suffered-torn-acl",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753625_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "15",
+          "abbr": "MIA",
+          "name": "Miami Dolphins"
+        }
+      ],
+      "players": [
+        "Malik Washington"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50645064",
+      "sport": "NFL",
+      "headline": "Michael Irvin's Cowboys' loyalty has him seeking help in skit on Stephen A.'s couch",
+      "summary": "Michael Irvin's Cowboys' loyalty has him seeking help in skit on Stephen A.'s couch",
+      "published": "2026-11-30T17:23:37Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50645064/michael-irvin-cowboys-loyalty-seeking-help-skit-stephen-couch",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/ss_20261130_104020951_3769470645/ss_20261130_104020951_3769470645.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "6",
+          "abbr": "DAL",
+          "name": "Dallas Cowboys"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50645457",
+      "sport": "NFL",
+      "headline": "Why Field Yates thinks Rhamondre Stevenson just does 'well' for fantasy",
+      "summary": "Why Field Yates thinks Rhamondre Stevenson just does 'well' for fantasy",
+      "published": "2026-11-30T17:19:37Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50645457/why-field-yates-thinks-rhamondre-stevenson-just-does-well-fantasy",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/ss_20261130_115029757_3769521/ss_20261130_115029757_3769521.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [
+        "Rhamondre Stevenson"
       ],
       "game_ids": []
     },
@@ -104,7 +388,7 @@
       "sport": "NFL",
       "headline": "11 NFL teams that might need a new QB in 2027: Seahawks? Steelers? Falcons?",
       "summary": "Should Seattle move on from Sam Darnold? Is it time for Atlanta to give up on Michael Penix Jr.? Where do the Steelers, Broncos and Saints go from here?",
-      "published": "2026-11-30T13:41:50Z",
+      "published": "2026-11-30T17:10:03Z",
       "byline": "Bill Barnwell",
       "url": "https://www.espn.com/nfl/story/_/id/50634773/week-12-quarterback-changes-2027-seahawks-steelers-broncos",
       "image": "https://a.espncdn.com/photo/2026/1130/r1753357_1296x729_16-9.jpg",
@@ -169,6 +453,649 @@
       ],
       "players": [
         "Sam Darnold"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50645395",
+      "sport": "NFL",
+      "headline": "Field Yates: This season has been too rollercoastery for Ja'Marr Chase",
+      "summary": "Field Yates: This season has been too rollercoastery for Ja'Marr Chase",
+      "published": "2026-11-30T17:05:08Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50645395/season-too-rollercoastery-jamarr-chase",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/ss_20261130_113451944_3769510/ss_20261130_113451944_3769510.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [
+        "Ja'Marr Chase"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50645373",
+      "sport": "NFL",
+      "headline": "Has Josh Allen been worth a high fantasy draft pick this season?",
+      "summary": "Has Josh Allen been worth a high fantasy draft pick this season?",
+      "published": "2026-11-30T17:00:00Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50645373/has-josh-allen-worth-high-fantasy-draft-pick-season",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/ss_20261130_112613104_3769503/ss_20261130_112613104_3769503.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [
+        "Josh Allen"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50645311",
+      "sport": "NFL",
+      "headline": "Why Jahmyr Gibbs has been the best player in fantasy this season",
+      "summary": "Why Jahmyr Gibbs has been the best player in fantasy this season",
+      "published": "2026-11-30T16:52:25Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50645311/why-jahmyr-gibbs-best-player-fantasy-season",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/ss_20261130_112111986_3769496/ss_20261130_112111986_3769496.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [
+        "Jahmyr Gibbs"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-49545945",
+      "sport": "NFL",
+      "headline": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+      "published": "2026-11-30T16:49:34Z",
+      "byline": "Sarah Barshop",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
+      "image": "https://a.espncdn.com/photo/2026/0828/nfl_data_viz_garrett_cr_16x9_608x342.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "14",
+          "abbr": "LAR",
+          "name": "Los Angeles Rams"
+        },
+        {
+          "espn_id": "23",
+          "abbr": "PIT",
+          "name": "Pittsburgh Steelers"
+        },
+        {
+          "espn_id": "6",
+          "abbr": "DAL",
+          "name": "Dallas Cowboys"
+        },
+        {
+          "espn_id": "18",
+          "abbr": "NO",
+          "name": "New Orleans Saints"
+        },
+        {
+          "espn_id": "33",
+          "abbr": "BAL",
+          "name": "Baltimore Ravens"
+        },
+        {
+          "espn_id": "22",
+          "abbr": "ARI",
+          "name": "Arizona Cardinals"
+        },
+        {
+          "espn_id": "1",
+          "abbr": "ATL",
+          "name": "Atlanta Falcons"
+        },
+        {
+          "espn_id": "2",
+          "abbr": "BUF",
+          "name": "Buffalo Bills"
+        },
+        {
+          "espn_id": "29",
+          "abbr": "CAR",
+          "name": "Carolina Panthers"
+        },
+        {
+          "espn_id": "3",
+          "abbr": "CHI",
+          "name": "Chicago Bears"
+        },
+        {
+          "espn_id": "4",
+          "abbr": "CIN",
+          "name": "Cincinnati Bengals"
+        },
+        {
+          "espn_id": "5",
+          "abbr": "CLE",
+          "name": "Cleveland Browns"
+        },
+        {
+          "espn_id": "7",
+          "abbr": "DEN",
+          "name": "Denver Broncos"
+        },
+        {
+          "espn_id": "8",
+          "abbr": "DET",
+          "name": "Detroit Lions"
+        },
+        {
+          "espn_id": "9",
+          "abbr": "GB",
+          "name": "Green Bay Packers"
+        },
+        {
+          "espn_id": "34",
+          "abbr": "HOU",
+          "name": "Houston Texans"
+        },
+        {
+          "espn_id": "11",
+          "abbr": "IND",
+          "name": "Indianapolis Colts"
+        },
+        {
+          "espn_id": "30",
+          "abbr": "JAX",
+          "name": "Jacksonville Jaguars"
+        },
+        {
+          "espn_id": "12",
+          "abbr": "KC",
+          "name": "Kansas City Chiefs"
+        },
+        {
+          "espn_id": "13",
+          "abbr": "LV",
+          "name": "Las Vegas Raiders"
+        },
+        {
+          "espn_id": "24",
+          "abbr": "LAC",
+          "name": "Los Angeles Chargers"
+        },
+        {
+          "espn_id": "15",
+          "abbr": "MIA",
+          "name": "Miami Dolphins"
+        },
+        {
+          "espn_id": "16",
+          "abbr": "MIN",
+          "name": "Minnesota Vikings"
+        },
+        {
+          "espn_id": "17",
+          "abbr": "NE",
+          "name": "New England Patriots"
+        },
+        {
+          "espn_id": "19",
+          "abbr": "NYG",
+          "name": "New York Giants"
+        },
+        {
+          "espn_id": "20",
+          "abbr": "NYJ",
+          "name": "New York Jets"
+        },
+        {
+          "espn_id": "21",
+          "abbr": "PHI",
+          "name": "Philadelphia Eagles"
+        },
+        {
+          "espn_id": "25",
+          "abbr": "SF",
+          "name": "San Francisco 49ers"
+        },
+        {
+          "espn_id": "26",
+          "abbr": "SEA",
+          "name": "Seattle Seahawks"
+        },
+        {
+          "espn_id": "27",
+          "abbr": "TB",
+          "name": "Tampa Bay Buccaneers"
+        },
+        {
+          "espn_id": "10",
+          "abbr": "TEN",
+          "name": "Tennessee Titans"
+        },
+        {
+          "espn_id": "28",
+          "abbr": "WSH",
+          "name": "Washington Commanders"
+        }
+      ],
+      "players": [
+        "Myles Garrett",
+        "TJ Watt",
+        "Aaron Donald",
+        "Von Miller",
+        "Cameron Jordan",
+        "Calais Campbell",
+        "Danielle Hunter",
+        "Khalil Mack"
+      ],
+      "game_ids": [
+        "nfl-401873094"
+      ]
+    },
+    {
+      "id": "nfl-50645313",
+      "sport": "NFL",
+      "headline": "Stephen A. doubts Shedeur Sanders can carry the Browns to the postseason",
+      "summary": "Stephen A. doubts Shedeur Sanders can carry the Browns to the postseason",
+      "published": "2026-11-30T16:48:52Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50645313/stephen-doubts-shedeur-sanders-carry-browns-postseason",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/ss_20261130_112140084_3769497684/ss_20261130_112140084_3769497684.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "5",
+          "abbr": "CLE",
+          "name": "Cleveland Browns"
+        }
+      ],
+      "players": [
+        "Shedeur Sanders"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50645394",
+      "sport": "NFL",
+      "headline": "Why Stephen A.'s takeaway for Steelers is misery after win vs. Broncos",
+      "summary": "Why Stephen A.'s takeaway for Steelers is misery after win vs. Broncos",
+      "published": "2026-11-30T16:47:58Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50645394/why-stephen-takeaway-steelers-misery-win-vs-broncos",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/ss_20261130_113435349_3769509/ss_20261130_113435349_3769509.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "23",
+          "abbr": "PIT",
+          "name": "Pittsburgh Steelers"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50645025",
+      "sport": "NFL",
+      "headline": "NFL Week 13 odds for every game: Nine road teams favored",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 13.",
+      "published": "2026-11-30T16:25:11Z",
+      "byline": "ESPN",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50645025/2026-nfl-week-13-schedule-odds-point-spreads-totals",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753602_608x342_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "22",
+          "abbr": "ARI",
+          "name": "Arizona Cardinals"
+        },
+        {
+          "espn_id": "1",
+          "abbr": "ATL",
+          "name": "Atlanta Falcons"
+        },
+        {
+          "espn_id": "33",
+          "abbr": "BAL",
+          "name": "Baltimore Ravens"
+        },
+        {
+          "espn_id": "2",
+          "abbr": "BUF",
+          "name": "Buffalo Bills"
+        },
+        {
+          "espn_id": "29",
+          "abbr": "CAR",
+          "name": "Carolina Panthers"
+        },
+        {
+          "espn_id": "3",
+          "abbr": "CHI",
+          "name": "Chicago Bears"
+        },
+        {
+          "espn_id": "4",
+          "abbr": "CIN",
+          "name": "Cincinnati Bengals"
+        },
+        {
+          "espn_id": "5",
+          "abbr": "CLE",
+          "name": "Cleveland Browns"
+        },
+        {
+          "espn_id": "6",
+          "abbr": "DAL",
+          "name": "Dallas Cowboys"
+        },
+        {
+          "espn_id": "7",
+          "abbr": "DEN",
+          "name": "Denver Broncos"
+        },
+        {
+          "espn_id": "8",
+          "abbr": "DET",
+          "name": "Detroit Lions"
+        },
+        {
+          "espn_id": "9",
+          "abbr": "GB",
+          "name": "Green Bay Packers"
+        },
+        {
+          "espn_id": "34",
+          "abbr": "HOU",
+          "name": "Houston Texans"
+        },
+        {
+          "espn_id": "11",
+          "abbr": "IND",
+          "name": "Indianapolis Colts"
+        },
+        {
+          "espn_id": "30",
+          "abbr": "JAX",
+          "name": "Jacksonville Jaguars"
+        },
+        {
+          "espn_id": "12",
+          "abbr": "KC",
+          "name": "Kansas City Chiefs"
+        },
+        {
+          "espn_id": "13",
+          "abbr": "LV",
+          "name": "Las Vegas Raiders"
+        },
+        {
+          "espn_id": "24",
+          "abbr": "LAC",
+          "name": "Los Angeles Chargers"
+        },
+        {
+          "espn_id": "14",
+          "abbr": "LAR",
+          "name": "Los Angeles Rams"
+        },
+        {
+          "espn_id": "15",
+          "abbr": "MIA",
+          "name": "Miami Dolphins"
+        },
+        {
+          "espn_id": "16",
+          "abbr": "MIN",
+          "name": "Minnesota Vikings"
+        },
+        {
+          "espn_id": "17",
+          "abbr": "NE",
+          "name": "New England Patriots"
+        },
+        {
+          "espn_id": "18",
+          "abbr": "NO",
+          "name": "New Orleans Saints"
+        },
+        {
+          "espn_id": "19",
+          "abbr": "NYG",
+          "name": "New York Giants"
+        },
+        {
+          "espn_id": "20",
+          "abbr": "NYJ",
+          "name": "New York Jets"
+        },
+        {
+          "espn_id": "21",
+          "abbr": "PHI",
+          "name": "Philadelphia Eagles"
+        },
+        {
+          "espn_id": "23",
+          "abbr": "PIT",
+          "name": "Pittsburgh Steelers"
+        },
+        {
+          "espn_id": "25",
+          "abbr": "SF",
+          "name": "San Francisco 49ers"
+        },
+        {
+          "espn_id": "26",
+          "abbr": "SEA",
+          "name": "Seattle Seahawks"
+        },
+        {
+          "espn_id": "27",
+          "abbr": "TB",
+          "name": "Tampa Bay Buccaneers"
+        },
+        {
+          "espn_id": "10",
+          "abbr": "TEN",
+          "name": "Tennessee Titans"
+        },
+        {
+          "espn_id": "28",
+          "abbr": "WSH",
+          "name": "Washington Commanders"
+        }
+      ],
+      "players": [],
+      "game_ids": [
+        "nfl-401873094"
+      ]
+    },
+    {
+      "id": "nfl-40699880",
+      "sport": "NFL",
+      "headline": "Fantasy football buzz: Who got the ball in Week 12?",
+      "summary": "Which players saw more opportunities in Week 12 and which running backs in split backfields can you trust?",
+      "published": "2026-11-30T16:24:30Z",
+      "byline": "ESPN Fantasy",
+      "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753572_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [
+        "Travis Etienne Jr",
+        "D'Andre Swift",
+        "Jordyn Tyson",
+        "DeVonta Smith",
+        "Omarion Hampton",
+        "Jonah Coleman",
+        "Samaje Perine",
+        "Stefon Diggs",
+        "Rome Odunze",
+        "Emmett Johnson",
+        "Blake Corum",
+        "Jonathan Taylor",
+        "Konata Mumpfield",
+        "Sam Roush",
+        "Luther Burden III",
+        "Will Shipley",
+        "Makai Lemon",
+        "Rashee Rice",
+        "Jaylen Warren",
+        "DK Metcalf",
+        "Braelon Allen",
+        "Drake London",
+        "Aaron Jones Sr",
+        "Josh Cameron",
+        "David Montgomery",
+        "Woody Marks",
+        "Zach Charbonnet",
+        "Dylan Sampson"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50645005",
+      "sport": "NFL",
+      "headline": "Stephen A. and Orlovsky get heated during Sam Darnold debate",
+      "summary": "Stephen A. and Orlovsky get heated during Sam Darnold debate",
+      "published": "2026-11-30T15:35:19Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50645005/stephen-orlovsky-get-heated-sam-darnold-debate",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/ss_20261130_102829028_3769461/ss_20261130_102829028_3769461.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "26",
+          "abbr": "SEA",
+          "name": "Seattle Seahawks"
+        }
+      ],
+      "players": [
+        "Sam Darnold"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50639460",
+      "sport": "NFL",
+      "headline": "Steelers' confidence in QB Mason Rudolph born from experience, history",
+      "summary": "The Pittsburgh backup-turned-starter has had to step up in the past, and after the Aaron Rodgers chaos, he's doing it again.",
+      "published": "2026-11-30T15:21:21Z",
+      "byline": "Brooke Pryor",
+      "url": "https://www.espn.com/nfl/story/_/id/50639460/pittsburgh-steelers-confidence-qb-mason-rudolph-history",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753325_608x342_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "23",
+          "abbr": "PIT",
+          "name": "Pittsburgh Steelers"
+        }
+      ],
+      "players": [
+        "Mason Rudolph",
+        "Aaron Rodgers"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50453286",
+      "sport": "NFL",
+      "headline": "Panthers-Buccaneers betting: Give edge to Tampa Bay defense in NFC South tilt?",
+      "summary": "Odds, analysis and recommended plays to help you bet the Panthers-Buccaneers matchup Monday night.",
+      "published": "2026-11-30T15:19:28Z",
+      "byline": "Liz Loza",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50453286/nfl-week-12-odds-panthers-buccaneers-betting-preview-props",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753538_608x342_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "29",
+          "abbr": "CAR",
+          "name": "Carolina Panthers"
+        },
+        {
+          "espn_id": "27",
+          "abbr": "TB",
+          "name": "Tampa Bay Buccaneers"
+        }
+      ],
+      "players": [
+        "Baker Mayfield",
+        "Darren Waller",
+        "Bucky Irving"
+      ],
+      "game_ids": [
+        "nfl-401873094"
+      ]
+    },
+    {
+      "id": "nfl-47879613",
+      "sport": "NFL",
+      "headline": "Fantasy football 2026 offensive depth charts",
+      "summary": "Your guide to each NFL team's most valuable offensive players from a fantasy standpoint for the 2026 season.",
+      "published": "2026-11-30T15:14:01Z",
+      "byline": "Mike Clay",
+      "url": "https://www.espn.com/fantasy/football/story/_/id/47879613/fantasy-football-2026-offensive-depth-charts",
+      "image": "https://a.espncdn.com/photo/2026/0121/r1603677_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50644672",
+      "sport": "NFL",
+      "headline": "Do the Giants have a chance to win the NFC East?",
+      "summary": "Do the Giants have a chance to win the NFC East?",
+      "published": "2026-11-30T14:49:57Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50644672/do-giants-chance-win-nfc-east",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/ss_20261130_094404330_3769435588/ss_20261130_094404330_3769435588.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "19",
+          "abbr": "NYG",
+          "name": "New York Giants"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50644465",
+      "sport": "NFL",
+      "headline": "Why Rex Ryan isn't ruling out the Browns after Deshaun Watson's injury",
+      "summary": "Why Rex Ryan isn't ruling out the Browns after Deshaun Watson's injury",
+      "published": "2026-11-30T13:54:13Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50644465/why-rex-ryan-ruling-browns-deshaun-watson-injury",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/ss_20261130_084948021_3769424/ss_20261130_084948021_3769424.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "5",
+          "abbr": "CLE",
+          "name": "Cleveland Browns"
+        }
+      ],
+      "players": [
+        "Deshaun Watson",
+        "Shedeur Sanders"
       ],
       "game_ids": []
     },
@@ -393,30 +1320,6 @@
       ]
     },
     {
-      "id": "nfl-50639460",
-      "sport": "NFL",
-      "headline": "Steelers' confidence in QB Mason Rudolph born from experience, history",
-      "summary": "The Pittsburgh backup-turned-starter has had to step up in the past, and after the Aaron Rodgers chaos, he's doing it again.",
-      "published": "2026-11-30T11:00:03Z",
-      "byline": "Brooke Pryor",
-      "url": "https://www.espn.com/nfl/story/_/id/50639460/pittsburgh-steelers-confidence-qb-mason-rudolph-history",
-      "image": "https://a.espncdn.com/photo/2026/1130/r1753325_608x342_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "23",
-          "abbr": "PIT",
-          "name": "Pittsburgh Steelers"
-        }
-      ],
-      "players": [
-        "Mason Rudolph",
-        "Aaron Rodgers"
-      ],
-      "game_ids": []
-    },
-    {
       "id": "nfl-50634829",
       "sport": "NFL",
       "headline": "Dak Prescott's red-hot November goes to waste for Cowboys",
@@ -436,932 +1339,6 @@
       ],
       "players": [
         "Dak Prescott"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-49745176",
-      "sport": "NFL",
-      "headline": "2026 NFL playoff picture: AFC, NFC seed projections, chances to make postseason",
-      "summary": "We're looking ahead to how the 14-team playoff picture could line up -- and who will win divisions -- en route to the Super Bowl.",
-      "published": "2026-11-30T11:00:01Z",
-      "byline": "ESPN staff",
-      "url": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
-      "image": "https://a.espncdn.com/photo/2026/0806/nfl_probs_v1_1296x729.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50642409",
-      "sport": "NFL",
-      "headline": "Raiders QB Fernando Mendoza leads comeback vs. Browns for first win as starter",
-      "summary": "Raiders rookie QB Fernando Mendoza led a second-half comeback in primetime Sunday at Cleveland to earn his first career win as a starter.",
-      "published": "2026-11-30T07:42:03Z",
-      "byline": "Ryan McFadden",
-      "url": "https://www.espn.com/nfl/story/_/id/50642409/raiders-qb-fernando-mendoza-leads-second-half-comeback-vs-browns-first-win-starter",
-      "image": "https://a.espncdn.com/photo/2026/1130/r1753460_600x400_3-2.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "13",
-          "abbr": "LV",
-          "name": "Las Vegas Raiders"
-        }
-      ],
-      "players": [
-        "Fernando Mendoza"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50641691",
-      "sport": "NFL",
-      "headline": "Mendoza gets 1st win as NFL quarterback as Raiders edge Browns 16-13, Watson injured late",
-      "summary": "\u2014 Fernando Mendoza got his first victory as an NFL quarterback Sunday night with plenty of support from his Las Vegas teammates.",
-      "published": "2026-11-30T06:47:40Z",
-      "byline": null,
-      "url": "http://www.espn.com/nfl/recap?gameId=401873086",
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873086.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "5",
-          "abbr": "CLE",
-          "name": "Cleveland Browns"
-        },
-        {
-          "espn_id": "13",
-          "abbr": "LV",
-          "name": "Las Vegas Raiders"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-40699880",
-      "sport": "NFL",
-      "headline": "Fantasy buzz: Leading scorers for Week 12 through 'Sunday Night Football'",
-      "summary": "Here's a look at the top 10 fantasy scorers from Week 12, with Rhamondre Stevenson one of three to reach 40 points.",
-      "published": "2026-11-30T05:52:30Z",
-      "byline": "ESPN Fantasy",
-      "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-      "image": "https://a.espncdn.com/photo/2026/1129/r1753226_1296x729_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [
-        "Khalil Shakir",
-        "Caleb Douglas",
-        "Travis Etienne Jr",
-        "D'Andre Swift",
-        "Jordyn Tyson",
-        "Tony Pollard",
-        "Chimere Dike",
-        "Ted Hurst III",
-        "Josh Downs",
-        "Saquon Barkley",
-        "DeVonta Smith",
-        "Zay Flowers",
-        "Breece Hall",
-        "Ladd McConkey",
-        "Omarion Hampton",
-        "Jonah Coleman",
-        "Ashton Jeanty",
-        "Cam Skattebo",
-        "Bhayshul Tuten",
-        "Mike Evans",
-        "Antonio Williams",
-        "Jacory Croskey-Merritt",
-        "Jayden Daniels",
-        "Ja'Marr Chase",
-        "Tee Higgins",
-        "Joe Burrow",
-        "Samaje Perine",
-        "Chase Brown",
-        "Mike Gesicki",
-        "Chig Okonkwo",
-        "Stefon Diggs",
-        "Aaron Rodgers",
-        "Rome Odunze",
-        "Justin Herbert",
-        "Denzel Boston",
-        "Mason Rudolph",
-        "Joe Milton",
-        "Jahmyr Gibbs",
-        "Javonte Williams",
-        "Josh Allen",
-        "Emmett Johnson",
-        "Blake Corum",
-        "Jonathan Taylor",
-        "Bijan Robinson",
-        "Dak Prescott"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50641049",
-      "sport": "NFL",
-      "headline": "Fed up with 'unnecessary talk,' Juszczyk, 49ers confront Seahawks after game",
-      "summary": "After San Francisco topped Seattle 20-17 on Sunday, tensions boiled over, and 49ers fullback Kyle Juszczyk confronted some Seahawks in a direct response to what he called some \"unnecessary talk\" from the opposition that he believes \"crossed the line.\"",
-      "published": "2026-11-30T05:48:21Z",
-      "byline": "Nick Wagoner",
-      "url": "https://www.espn.com/nfl/story/_/id/50641049/fed-unnecessary-talk-juszczyk-49ers-confront-seahawks",
-      "image": "https://a.espncdn.com/photo/2026/1130/r1753404_600x600_1-1.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "25",
-          "abbr": "SF",
-          "name": "San Francisco 49ers"
-        },
-        {
-          "espn_id": "26",
-          "abbr": "SEA",
-          "name": "Seattle Seahawks"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50641591",
-      "sport": "NFL",
-      "headline": "Macdonald noncommittal on Sam Darnold remaining Seahawks' QB",
-      "summary": "The Seahawks coach sounded like he could be approaching the end of his rope after Sam Darnold was sacked nine times and threw two more picks in Sunday's loss.",
-      "published": "2026-11-30T05:47:53Z",
-      "byline": "Brady Henderson",
-      "url": "https://www.espn.com/nfl/story/_/id/50641591/macdonald-noncommittal-darnold-remaining-seahawks-qb",
-      "image": "https://a.espncdn.com/photo/2026/1130/r1753357_600x400_3-2.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "26",
-          "abbr": "SEA",
-          "name": "Seattle Seahawks"
-        }
-      ],
-      "players": [
-        "Sam Darnold",
-        "Drew Lock"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50640287",
-      "sport": "NFL",
-      "headline": "Washington Commanders vs Arizona Cardinals: Game Highlights",
-      "summary": "Washington Commanders vs Arizona Cardinals: Game Highlights",
-      "published": "2026-11-30T05:41:28Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50640287/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1130/defec622-87a8-454d-926b-87b135801ee7/defec622-87a8-454d-926b-87b135801ee7.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "28",
-          "abbr": "WSH",
-          "name": "Washington Commanders"
-        },
-        {
-          "espn_id": "22",
-          "abbr": "ARI",
-          "name": "Arizona Cardinals"
-        }
-      ],
-      "players": [
-        "Jordan Magee",
-        "Jacory Croskey-Merritt",
-        "Tyler Allgeier",
-        "Trey McBride"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50641553",
-      "sport": "NFL",
-      "headline": "Rhamondre Stevenson (4 TDs) helps Patriots end skid, take down Chargers",
-      "summary": "Rhamondre Stevenson totaled 109 rushing yards and 31 receiving yards, becoming the fourth Patriots player to score four TDs in a game.",
-      "published": "2026-11-30T05:23:39Z",
-      "byline": "Mike Reiss",
-      "url": "https://www.espn.com/nfl/story/_/id/50641553/rhamondre-stevenson-4-tds-helps-patriots-end-skid",
-      "image": "https://a.espncdn.com/photo/2026/1130/r1753416_600x600_1-1.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "17",
-          "abbr": "NE",
-          "name": "New England Patriots"
-        }
-      ],
-      "players": [
-        "Rhamondre Stevenson"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50634590",
-      "sport": "NFL",
-      "headline": "NFL Week 12: Big takeaways, questions and fantasy spin from Sunday's games",
-      "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 12.",
-      "published": "2026-11-30T05:02:24Z",
-      "byline": "NFL Nation",
-      "url": "https://www.espn.com/nfl/story/_/id/50634590/week-12-sunday-games-takeaways-questions-2026",
-      "image": "https://a.espncdn.com/photo/2026/1130/r1753426_608x342_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "1",
-          "abbr": "ATL",
-          "name": "Atlanta Falcons"
-        },
-        {
-          "espn_id": "16",
-          "abbr": "MIN",
-          "name": "Minnesota Vikings"
-        },
-        {
-          "espn_id": "19",
-          "abbr": "NYG",
-          "name": "New York Giants"
-        },
-        {
-          "espn_id": "11",
-          "abbr": "IND",
-          "name": "Indianapolis Colts"
-        },
-        {
-          "espn_id": "30",
-          "abbr": "JAX",
-          "name": "Jacksonville Jaguars"
-        },
-        {
-          "espn_id": "10",
-          "abbr": "TEN",
-          "name": "Tennessee Titans"
-        },
-        {
-          "espn_id": "20",
-          "abbr": "NYJ",
-          "name": "New York Jets"
-        },
-        {
-          "espn_id": "15",
-          "abbr": "MIA",
-          "name": "Miami Dolphins"
-        },
-        {
-          "espn_id": "33",
-          "abbr": "BAL",
-          "name": "Baltimore Ravens"
-        },
-        {
-          "espn_id": "34",
-          "abbr": "HOU",
-          "name": "Houston Texans"
-        },
-        {
-          "espn_id": "4",
-          "abbr": "CIN",
-          "name": "Cincinnati Bengals"
-        },
-        {
-          "espn_id": "18",
-          "abbr": "NO",
-          "name": "New Orleans Saints"
-        },
-        {
-          "espn_id": "22",
-          "abbr": "ARI",
-          "name": "Arizona Cardinals"
-        },
-        {
-          "espn_id": "28",
-          "abbr": "WSH",
-          "name": "Washington Commanders"
-        },
-        {
-          "espn_id": "14",
-          "abbr": "LAR",
-          "name": "Los Angeles Rams"
-        },
-        {
-          "espn_id": "17",
-          "abbr": "NE",
-          "name": "New England Patriots"
-        },
-        {
-          "espn_id": "25",
-          "abbr": "SF",
-          "name": "San Francisco 49ers"
-        },
-        {
-          "espn_id": "26",
-          "abbr": "SEA",
-          "name": "Seattle Seahawks"
-        },
-        {
-          "espn_id": "13",
-          "abbr": "LV",
-          "name": "Las Vegas Raiders"
-        },
-        {
-          "espn_id": "5",
-          "abbr": "CLE",
-          "name": "Cleveland Browns"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50641740",
-      "sport": "NFL",
-      "headline": "New York Jets vs. Miami Dolphins: Game Highlights",
-      "summary": "New York Jets vs. Miami Dolphins: Game Highlights",
-      "published": "2026-11-30T04:54:50Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50641740/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1130/88ae97b8-4da8-4d14-ba2b-a15e69fbbb5a/88ae97b8-4da8-4d14-ba2b-a15e69fbbb5a.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "15",
-          "abbr": "MIA",
-          "name": "Miami Dolphins"
-        },
-        {
-          "espn_id": "20",
-          "abbr": "NYJ",
-          "name": "New York Jets"
-        }
-      ],
-      "players": [
-        "Geno Smith",
-        "David Bailey",
-        "Minkah Fitzpatrick",
-        "Kyle McCord"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50641720",
-      "sport": "NFL",
-      "headline": "Mendoza gets first win as the Raiders beat the Browns on the road",
-      "summary": "Mendoza gets first win as the Raiders beat the Browns on the road",
-      "published": "2026-11-30T04:40:26Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50641720/mendoza-gets-first-win-raiders-beat-browns-road",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1130/3915c8bc-9fec-487c-82df-83c74f8155a1/3915c8bc-9fec-487c-82df-83c74f8155a1.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "13",
-          "abbr": "LV",
-          "name": "Las Vegas Raiders"
-        },
-        {
-          "espn_id": "5",
-          "abbr": "CLE",
-          "name": "Cleveland Browns"
-        }
-      ],
-      "players": [
-        "Jeremy Chinn",
-        "Deshaun Watson",
-        "Jerry Jeudy",
-        "Tristin McCollum",
-        "Michael Mayer"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50633042",
-      "sport": "NFL",
-      "headline": "Week 12 NFL highlights: Best plays, moments, touchdowns, more",
-      "summary": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
-      "published": "2026-11-30T04:24:46Z",
-      "byline": "NFL Nation",
-      "url": "https://www.espn.com/nfl/story/_/id/50633042/week-12-highlights-sunday-best-plays-touchdowns-2026",
-      "image": "https://a.espncdn.com/photo/2026/1130/r1753412_608x342_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "22",
-          "abbr": "ARI",
-          "name": "Arizona Cardinals"
-        },
-        {
-          "espn_id": "33",
-          "abbr": "BAL",
-          "name": "Baltimore Ravens"
-        },
-        {
-          "espn_id": "29",
-          "abbr": "CAR",
-          "name": "Carolina Panthers"
-        },
-        {
-          "espn_id": "4",
-          "abbr": "CIN",
-          "name": "Cincinnati Bengals"
-        },
-        {
-          "espn_id": "34",
-          "abbr": "HOU",
-          "name": "Houston Texans"
-        },
-        {
-          "espn_id": "11",
-          "abbr": "IND",
-          "name": "Indianapolis Colts"
-        },
-        {
-          "espn_id": "30",
-          "abbr": "JAX",
-          "name": "Jacksonville Jaguars"
-        },
-        {
-          "espn_id": "13",
-          "abbr": "LV",
-          "name": "Las Vegas Raiders"
-        },
-        {
-          "espn_id": "24",
-          "abbr": "LAC",
-          "name": "Los Angeles Chargers"
-        },
-        {
-          "espn_id": "15",
-          "abbr": "MIA",
-          "name": "Miami Dolphins"
-        },
-        {
-          "espn_id": "16",
-          "abbr": "MIN",
-          "name": "Minnesota Vikings"
-        },
-        {
-          "espn_id": "18",
-          "abbr": "NO",
-          "name": "New Orleans Saints"
-        },
-        {
-          "espn_id": "19",
-          "abbr": "NYG",
-          "name": "New York Giants"
-        },
-        {
-          "espn_id": "20",
-          "abbr": "NYJ",
-          "name": "New York Jets"
-        },
-        {
-          "espn_id": "25",
-          "abbr": "SF",
-          "name": "San Francisco 49ers"
-        },
-        {
-          "espn_id": "27",
-          "abbr": "TB",
-          "name": "Tampa Bay Buccaneers"
-        },
-        {
-          "espn_id": "10",
-          "abbr": "TEN",
-          "name": "Tennessee Titans"
-        },
-        {
-          "espn_id": "28",
-          "abbr": "WSH",
-          "name": "Washington Commanders"
-        },
-        {
-          "espn_id": "26",
-          "abbr": "SEA",
-          "name": "Seattle Seahawks"
-        }
-      ],
-      "players": [],
-      "game_ids": [
-        "nfl-401873094"
-      ]
-    },
-    {
-      "id": "nfl-50641517",
-      "sport": "NFL",
-      "headline": "Kyle Juszczyk discusses events that led up to postgame scuffle",
-      "summary": "Kyle Juszczyk discusses events that led up to postgame scuffle",
-      "published": "2026-11-30T04:10:03Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50641517/kyle-juszczyk-discusses-events-led-postgame-scuffle",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1129/dm_261129_juice_presser/dm_261129_juice_presser.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "25",
-          "abbr": "SF",
-          "name": "San Francisco 49ers"
-        },
-        {
-          "espn_id": "26",
-          "abbr": "SEA",
-          "name": "Seattle Seahawks"
-        }
-      ],
-      "players": [
-        "Kyle Juszczyk",
-        "Nick Emmanwori"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50641399",
-      "sport": "NFL",
-      "headline": "T.J. Watt breaks down tumultuous week with Steelers, win over Broncos",
-      "summary": "T.J. Watt breaks down tumultuous week with Steelers, win over Broncos",
-      "published": "2026-11-30T03:56:51Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50641399/tj-watt-breaks-tumultuous-week-steelers-win-broncos",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1129/ss_20261129_225418836_3769250/ss_20261129_225418836_3769250.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "23",
-          "abbr": "PIT",
-          "name": "Pittsburgh Steelers"
-        }
-      ],
-      "players": [
-        "TJ Watt"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50640898",
-      "sport": "NFL",
-      "headline": "Commanders' Antonio Williams set for MRI on right knee",
-      "summary": "Commanders WR Antonio Williams will undergo an MRI on his right knee Monday.",
-      "published": "2026-11-30T03:21:00Z",
-      "byline": "John Keim",
-      "url": "https://www.espn.com/nfl/story/_/id/50640898/commanders-antonio-williams-set-mri-right-knee",
-      "image": "https://a.espncdn.com/photo/2026/1130/r1753399_600x600_1-1.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "28",
-          "abbr": "WSH",
-          "name": "Washington Commanders"
-        }
-      ],
-      "players": [
-        "Antonio Williams"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50640692",
-      "sport": "NFL",
-      "headline": "Cardinals QB situation 'week-to-week' after Johnson benched, Slovis comes in",
-      "summary": "The Arizona Cardinals' quarterback situation went from worse to even worse Sunday during a 27-17 loss to the Washington Commanders.",
-      "published": "2026-11-30T03:18:06Z",
-      "byline": "Josh Weinfuss",
-      "url": "https://www.espn.com/nfl/story/_/id/50640692/cardinals-qb-situation-johnson-benched-slovis-comes-in",
-      "image": "https://a.espncdn.com/photo/2026/1130/r1753389_1296x729_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "22",
-          "abbr": "ARI",
-          "name": "Arizona Cardinals"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50634702",
-      "sport": "NFL",
-      "headline": "Judging overreactions to NFL Week 12: Could the Texans, Pats be playoff-bound?",
-      "summary": "Are the Texans suddenly on course to make the playoffs? Should the Ravens regret firing John Harbaugh? Are the Pats still alive? We're judging overreactions.",
-      "published": "2026-11-30T02:29:35Z",
-      "byline": "Dan Graziano",
-      "url": "https://www.espn.com/nfl/story/_/id/50634702/week-12-overreactions-2026-graziano-texans-john-harbaugh",
-      "image": "https://a.espncdn.com/photo/2026/1129/r1753279_2_608x342_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "34",
-          "abbr": "HOU",
-          "name": "Houston Texans"
-        },
-        {
-          "espn_id": "23",
-          "abbr": "PIT",
-          "name": "Pittsburgh Steelers"
-        },
-        {
-          "espn_id": "33",
-          "abbr": "BAL",
-          "name": "Baltimore Ravens"
-        },
-        {
-          "espn_id": "3",
-          "abbr": "CHI",
-          "name": "Chicago Bears"
-        },
-        {
-          "espn_id": "16",
-          "abbr": "MIN",
-          "name": "Minnesota Vikings"
-        },
-        {
-          "espn_id": "8",
-          "abbr": "DET",
-          "name": "Detroit Lions"
-        },
-        {
-          "espn_id": "17",
-          "abbr": "NE",
-          "name": "New England Patriots"
-        }
-      ],
-      "players": [
-        "Joe Milton",
-        "Anthony Richardson Sr",
-        "Blake Corum",
-        "Marvin Harrison Jr",
-        "Jaylen Warren",
-        "TJ Hockenson"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50639935",
-      "sport": "NFL",
-      "headline": "Mac Jones rallies the 49ers from 14 points down to beat the Seahawks 20-17",
-      "summary": "\u2014 The San Francisco 49ers had spent most of this season as front-runners, riding a dynamic offense that consistently built big leads and helped them win nine of their first 10 games.",
-      "published": "2026-11-30T02:28:33Z",
-      "byline": null,
-      "url": "http://www.espn.com/nfl/recap?gameId=401873091",
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873091.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "25",
-          "abbr": "SF",
-          "name": "San Francisco 49ers"
-        },
-        {
-          "espn_id": "26",
-          "abbr": "SEA",
-          "name": "Seattle Seahawks"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-49466506",
-      "sport": "NFL",
-      "headline": "Betting buzz: New York the Giant favorite in a new NFC East",
-      "summary": "The Giants have surged as the NFC East favorites, while the Commanders are drawing a lot of futures action.",
-      "published": "2026-11-30T02:10:50Z",
-      "byline": "ESPN",
-      "url": "https://www.espn.com/espn/betting/story/_/id/49466506/nfl-betting-buzz-odds-updates-line-moves-spreads",
-      "image": "https://a.espncdn.com/photo/2026/1130/r1753375_1296x729_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "19",
-          "abbr": "NYG",
-          "name": "New York Giants"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50638586",
-      "sport": "NFL",
-      "headline": "New York Giants jab Indianapolis Colts multiple times to lead NFL trolls",
-      "summary": "NFL teams around the league stayed petty during the holiday week, led by the New York Giants.",
-      "published": "2026-11-30T02:07:58Z",
-      "byline": "Anthony Gharib",
-      "url": "https://www.espn.com/nfl/story/_/id/50638586/nfl-week-12-trolls",
-      "image": "https://a.espncdn.com/photo/2026/1129/r1753276_608x342_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "19",
-          "abbr": "NYG",
-          "name": "New York Giants"
-        },
-        {
-          "espn_id": "11",
-          "abbr": "IND",
-          "name": "Indianapolis Colts"
-        },
-        {
-          "espn_id": "21",
-          "abbr": "PHI",
-          "name": "Philadelphia Eagles"
-        },
-        {
-          "espn_id": "6",
-          "abbr": "DAL",
-          "name": "Dallas Cowboys"
-        },
-        {
-          "espn_id": "23",
-          "abbr": "PIT",
-          "name": "Pittsburgh Steelers"
-        },
-        {
-          "espn_id": "7",
-          "abbr": "DEN",
-          "name": "Denver Broncos"
-        },
-        {
-          "espn_id": "14",
-          "abbr": "LAR",
-          "name": "Los Angeles Rams"
-        },
-        {
-          "espn_id": "9",
-          "abbr": "GB",
-          "name": "Green Bay Packers"
-        },
-        {
-          "espn_id": "28",
-          "abbr": "WSH",
-          "name": "Washington Commanders"
-        },
-        {
-          "espn_id": "22",
-          "abbr": "ARI",
-          "name": "Arizona Cardinals"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50639795",
-      "sport": "NFL",
-      "headline": "Commanders shake off slow start, force 6 turnovers in 27-17 win over Cardinals",
-      "summary": "\u2014 Quarterback Jayden Daniels needed just a few plays to figure out that something was wrong with the Washington Commanders' offense on Sunday. The group was sluggish, struggling to convert through the air or on the ground.",
-      "published": "2026-11-30T02:00:33Z",
-      "byline": null,
-      "url": "http://www.espn.com/nfl/recap?gameId=401873092",
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873092.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "22",
-          "abbr": "ARI",
-          "name": "Arizona Cardinals"
-        },
-        {
-          "espn_id": "28",
-          "abbr": "WSH",
-          "name": "Washington Commanders"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50636092",
-      "sport": "NFL",
-      "headline": "Week 12 winners and losers: Taylor, Robinson deliver while Chase, Allen struggle",
-      "summary": "Jahmyr Gibbs, DeVonta Smith and Jonathan Taylor put fantasy teams on their backs in Week 12, while Ja'Marr Chase, Josh Allen and Derrick Henry disappointed.",
-      "published": "2026-11-30T01:39:45Z",
-      "byline": "Matt Bowen and Tristan H. Cockcroft",
-      "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50636092/nfl-week-12-fantasy-football-winners-losers-injuries-rankings-more",
-      "image": "https://a.espncdn.com/photo/2026/1129/r1753296_1296x729_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [
-        "Jahmyr Gibbs",
-        "Josh Allen",
-        "Cam Ward",
-        "Carnell Tate",
-        "Bijan Robinson",
-        "D'Andre Swift",
-        "Blake Corum",
-        "Javonte Williams",
-        "Jonathan Taylor",
-        "Joe Milton",
-        "DeVonta Smith",
-        "Zay Flowers",
-        "Ja'Marr Chase",
-        "Kirk Cousins",
-        "Derrick Henry",
-        "Chase Brown",
-        "Matthew Golden",
-        "Cam Skattebo",
-        "Patrick Mahomes",
-        "Jaylen Warren",
-        "Rhamondre Stevenson",
-        "Omarion Hampton",
-        "Jayden Daniels"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50043976",
-      "sport": "NFL",
-      "headline": "Tracking Jaguars CB/WR Travis Hunter's 2026 season: Snaps on offense, defense",
-      "summary": "Every week, we will look at how many snaps the two-way corner/receiver plays on offense and defense. Is there a trend in his usage?",
-      "published": "2026-11-30T00:57:10Z",
-      "byline": "Michael DiRocco",
-      "url": "https://www.espn.com/nfl/story/_/id/50043976/jacksonville-jaguars-travis-hunter-stats-snaps-tracker",
-      "image": "https://a.espncdn.com/photo/2026/1130/r1753346_608x342_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "30",
-          "abbr": "JAX",
-          "name": "Jacksonville Jaguars"
-        }
-      ],
-      "players": [
-        "Travis Hunter"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50639938",
-      "sport": "NFL",
-      "headline": "49ers erase 14-point deficit for thrilling win over the Seahawks",
-      "summary": "49ers erase 14-point deficit for thrilling win over the Seahawks",
-      "published": "2026-11-30T00:51:05Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50639938/49ers-erase-14-point-deficit-thrilling-win-seahawks",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1130/2a994ce8-4d0b-4544-bbe9-b072e1f26ed6/2a994ce8-4d0b-4544-bbe9-b072e1f26ed6.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "25",
-          "abbr": "SF",
-          "name": "San Francisco 49ers"
-        },
-        {
-          "espn_id": "26",
-          "abbr": "SEA",
-          "name": "Seattle Seahawks"
-        }
-      ],
-      "players": [
-        "George Kittle",
-        "Sam Darnold",
-        "Christian McCaffrey",
-        "Ji'Ayir Brown",
-        "DeForest Buckner",
-        "Cooper Kupp"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50639780",
-      "sport": "NFL",
-      "headline": "Why fantasy managers should start Chris Olave as their WR1",
-      "summary": "Why fantasy managers should start Chris Olave as their WR1",
-      "published": "2026-11-30T00:38:54Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50639780/why-fantasy-managers-start-chris-olave-their-wr1",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1129/dm_261129_Chris_Olave_Moody/dm_261129_Chris_Olave_Moody.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [
-        "Chris Olave"
       ],
       "game_ids": []
     }

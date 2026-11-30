@@ -104,7 +104,22 @@ def main() -> None:
         print(f"FETCH FAILED for {league.upper()} on {date}: {e}")
         sys.exit(1)
 
-    games = [g for g in (normalize(league, ev) for ev in raw.get("events", [])) if g]
+    all_games = [g for g in (normalize(league, ev) for ev in raw.get("events", [])) if g]
+    now_utc = datetime.now(timezone.utc)
+    games = []
+    skipped_past = 0
+    for g in all_games:
+        if g.get("status") == "post":
+            skipped_past += 1
+            continue
+        try:
+            st_dt = datetime.fromisoformat((g.get("start_time") or "").replace("Z", "+00:00"))
+            if (now_utc - st_dt).total_seconds() > 4.5 * 3600:
+                skipped_past += 1
+                continue
+        except Exception:
+            pass
+        games.append(g)
 
     out = {
         "meta": {
@@ -121,7 +136,7 @@ def main() -> None:
     path = config.DATA_DIR / f"schedule_{league}.json"
     path.write_text(json.dumps(out, indent=2))
 
-    print(f"{league.upper()} slate for {date} (US Eastern date): {len(games)} game(s)")
+    print(f"{league.upper()} slate for {date} (US Eastern date): {len(games)} upcoming/live game(s) (removed {skipped_past} past/final)")
     if not games:
         print("No games on this date. That is normal on off-days. Try another date, e.g. tomorrow.")
     for g in games:

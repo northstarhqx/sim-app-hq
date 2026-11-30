@@ -2,16 +2,40 @@
   "meta": {
     "league": "NFL",
     "source": "Open-Meteo (free, no key)",
-    "fetched_at": "2026-11-30T14:59:30+00:00"
+    "fetched_at": "2026-11-30T21:45:58+00:00"
   },
   "games": {
     "nfl-401873094": {
       "game_id": "nfl-401873094",
-      "available": false,
-      "roof": "unknown",
+      "venue": "Raymond James Stadium",
+      "city": "Tampa",
+      "state": "FL",
+      "roof": "outdoor",
+      "indoor": false,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": true,
+      "forecast_hour_utc": "2026-12-01T01:00",
+      "location_match": {
+        "lat": 27.94752,
+        "lon": -82.45843,
+        "state_match": true,
+        "matched": "Tampa, Florida, US"
+      },
+      "temp_f": 70.8,
+      "feels_like_f": 78.0,
+      "wind_mph": 1.2,
+      "gust_mph": 7.6,
+      "wind_dir_deg": 301,
+      "wind_dir": "WNW",
+      "precip_prob_pct": 17,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
       "notes": [
-        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
-      ]
+        "Mild conditions: no meaningful weather penalty expected."
+      ],
+      "fetched_at": "2026-11-30T21:45:58+00:00"
     }
   }
 }

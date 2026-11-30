@@ -2,7 +2,7 @@
   "meta": {
     "league": "NFL",
     "source": "ESPN public roster, depthchart & injuries feeds",
-    "fetched_at": "2026-11-30T14:59:38+00:00",
+    "fetched_at": "2026-11-30T21:46:30+00:00",
     "teams": 2
   },
   "teams": {
@@ -13,7 +13,7 @@
       "counts": {
         "total": 83,
         "starters": 28,
-        "injured_or_flagged": 16
+        "injured_or_flagged": 15
       },
       "players": [
         {
@@ -521,20 +521,6 @@
           "note": null
         },
         {
-          "espn_id": "4875592",
-          "name": "Jackson Kuwatch",
-          "short_name": "J. Kuwatch",
-          "jersey": "46",
-          "pos": "LB",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4875592.png",
-          "starter": false,
-          "depth_slot": "LILB",
-          "depth_rank": 2,
-          "pp_unit": null,
-          "status": "Questionable",
-          "note": "questionable"
-        },
-        {
           "espn_id": "4362847",
           "name": "Jaycee Horn",
           "short_name": "J. Horn",
@@ -560,7 +546,7 @@
           "depth_rank": null,
           "pp_unit": null,
           "status": "Injured Reserve",
-          "note": "Brooks (groin) is listed as questionable for Monday's game against the Buccaneers, Sheena Quick of Fox Sports Radio 1340 reports."
+          "note": "Brooks (groin) wasn't activated from injured reserve and has been downgraded to out for Monday's game against the Buccaneers, Mike Kaye of ESPN.com reports."
         },
         {
           "espn_id": "4833355",
@@ -601,8 +587,8 @@
           "depth_slot": null,
           "depth_rank": null,
           "pp_unit": null,
-          "status": "Injured Reserve",
-          "note": "The Panthers designated Incoom (calf) to return from injured reserve Wednesday, Mike Kaye of ESPN.com reports."
+          "status": "Questionable",
+          "note": "questionable"
         },
         {
           "espn_id": "4239934",
@@ -866,6 +852,20 @@
           "starter": false,
           "depth_slot": null,
           "depth_rank": null,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": null
+        },
+        {
+          "espn_id": "4875592",
+          "name": "Jackson Kuwatch",
+          "short_name": "J. Kuwatch",
+          "jersey": "46",
+          "pos": "LB",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4875592.png",
+          "starter": false,
+          "depth_slot": "LILB",
+          "depth_rank": 2,
           "pp_unit": null,
           "status": "Healthy",
           "note": null
@@ -1187,7 +1187,7 @@
       "counts": {
         "total": 73,
         "starters": 28,
-        "injured_or_flagged": 9
+        "injured_or_flagged": 8
       },
       "players": [
         {
@@ -1607,22 +1607,8 @@
           "depth_slot": "LILB",
           "depth_rank": 2,
           "pp_unit": null,
-          "status": "Injured Reserve",
-          "note": "The Buccaneers opened the 21-day practice window for Rozeboom (finger) on Wednesday, Scott Smith of the team's official site reports."
-        },
-        {
-          "espn_id": "4430478",
-          "name": "Elijah Simmons",
-          "short_name": "E. Simmons",
-          "jersey": "92",
-          "pos": "DT",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430478.png",
-          "starter": false,
-          "depth_slot": "NT",
-          "depth_rank": 2,
-          "pp_unit": null,
           "status": "Questionable",
-          "note": "Simmons is in concussion protocol following Sunday's loss to the Lions, Brianna Dix of the Buccaneers' official site reports."
+          "note": "questionable"
         },
         {
           "espn_id": "4430834",
@@ -1636,7 +1622,7 @@
           "depth_rank": 2,
           "pp_unit": null,
           "status": "Injured Reserve",
-          "note": "McMillan (knee) is listed as questionable for Monday's game against the Panthers, Scott Smith of the Buccaneers' official site reports."
+          "note": "McMillan (knee/calf) wasn't activated from injured reserve and has been downgraded to out for Monday's game against the Panthers."
         },
         {
           "espn_id": "4248533",
@@ -1646,8 +1632,8 @@
           "pos": "CB",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4248533.png",
           "starter": false,
-          "depth_slot": "RCB",
-          "depth_rank": 2,
+          "depth_slot": null,
+          "depth_rank": null,
           "pp_unit": null,
           "status": "Injured Reserve",
           "note": "The Bucs have ruled out Hayes (knee) for Monday night's game against the Panthers."
@@ -1716,8 +1702,8 @@
           "pos": "CB",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4890885.png",
           "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
+          "depth_slot": "RCB",
+          "depth_rank": 2,
           "pp_unit": null,
           "status": "Healthy",
           "note": null
@@ -1899,6 +1885,20 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4690795.png",
           "starter": false,
           "depth_slot": "LDE",
+          "depth_rank": 2,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": null
+        },
+        {
+          "espn_id": "4430478",
+          "name": "Elijah Simmons",
+          "short_name": "E. Simmons",
+          "jersey": "92",
+          "pos": "DT",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430478.png",
+          "starter": false,
+          "depth_slot": "NT",
           "depth_rank": 2,
           "pp_unit": null,
           "status": "Healthy",

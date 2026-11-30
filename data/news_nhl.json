@@ -2,11 +2,161 @@
   "meta": {
     "league": "NHL",
     "source": "ESPN public news feed",
-    "fetched_at": "2026-11-30T14:59:38+00:00",
+    "fetched_at": "2026-11-30T21:46:31+00:00",
     "count": 35,
-    "matched_to_schedule": 15
+    "matched_to_schedule": 11
   },
   "articles": [
+    {
+      "id": "nhl-50647279",
+      "sport": "NHL",
+      "headline": "Ottawa Senators vs. Nashville Predators: Game Highlights",
+      "summary": "Ottawa Senators vs. Nashville Predators: Game Highlights",
+      "published": "2026-11-30T20:59:29Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50647279/game-highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1130/d1948db7-4ae4-4c82-8025-37c9532a527b/d1948db7-4ae4-4c82-8025-37c9532a527b.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "14",
+          "abbr": "OTT",
+          "name": "Ottawa Senators"
+        },
+        {
+          "espn_id": "27",
+          "abbr": "NSH",
+          "name": "Nashville Predators"
+        }
+      ],
+      "players": [
+        "Philip Tomasino",
+        "Brady Skjei",
+        "Linus Ullmark",
+        "Nikolas Matinpalo",
+        "Tim Stutzle",
+        "Steven Stamkos"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nhl-50647233",
+      "sport": "NHL",
+      "headline": "Penguins put Andrei Kuzmenko on waivers",
+      "summary": "Penguins place forward Andrei Kuzmenko on waivers just over two months after father was killed in bear attack.",
+      "published": "2026-11-30T20:58:56Z",
+      "byline": "Greg Wyshynski",
+      "url": "https://www.espn.com/nhl/story/_/id/50647233/penguins-put-andrei-kuzmenko-waivers",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753711_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "16",
+          "abbr": "PIT",
+          "name": "Pittsburgh Penguins"
+        }
+      ],
+      "players": [
+        "Andrei Kuzmenko"
+      ],
+      "game_ids": [
+        "nhl-401892827"
+      ]
+    },
+    {
+      "id": "nhl-50647273",
+      "sport": "NHL",
+      "headline": "Matinpalo scores to lift Senators past Predators 3-2",
+      "summary": "\u2014 Nikolas Matinpalo scored on a tip-in with 1:23 remaining and the Ottawa Senators overcame a two-goal deficit to beat the Nashville Predators 3-2 on Monday.",
+      "published": "2026-11-30T20:58:33Z",
+      "byline": null,
+      "url": "http://www.espn.com/nhl/recap?gameId=401892825",
+      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892825.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "27",
+          "abbr": "NSH",
+          "name": "Nashville Predators"
+        },
+        {
+          "espn_id": "14",
+          "abbr": "OTT",
+          "name": "Ottawa Senators"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nhl-50646689",
+      "sport": "NHL",
+      "headline": "Bruins place top 2 scorers David Pastrnak, Elias Lindholm on injured reserve",
+      "summary": "The Bruins have placed their top two scorers -- David Pastrnak and Elias Lindholm -- on injured reserve, the team announced on Monday.",
+      "published": "2026-11-30T19:27:16Z",
+      "byline": null,
+      "url": "https://www.espn.com/nhl/story/_/id/50646689/bruins-place-top-2-scorers-pastrnak-lindholm-injured-reserve",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753680_600x400_3-2.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "1",
+          "abbr": "BOS",
+          "name": "Boston Bruins"
+        }
+      ],
+      "players": [
+        "David Pastrnak",
+        "Elias Lindholm"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nhl-50645600",
+      "sport": "NHL",
+      "headline": "Fantasy hockey adds: Matchups, momentum favor Blackhawks scorers to add",
+      "summary": "Begin your fantasy hockey week with forwards, defensemen, goalies and streamers to add to your lineup.",
+      "published": "2026-11-30T17:28:21Z",
+      "byline": "Victoria Matiash",
+      "url": "https://www.espn.com/fantasy/hockey/story/_/id/50645600/fantasy-hockey-picks-forwards-defense-goalies-streamers",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753623_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [
+        "Pavel Buchnevich",
+        "Ben Kindel",
+        "Jiri Kulich",
+        "Luke Hughes",
+        "Stuart Skinner",
+        "Joonas Korpisalo",
+        "James Hagens",
+        "Trevor Connelly",
+        "Ivan Demidov"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nhl-50574606",
+      "sport": "NHL",
+      "headline": "Amanda, Phil Kessel share a Hall moment as she chases a new hockey dream",
+      "summary": "Neither Amanda nor Phil particularly likes attention, so it feels fitting that they get to share it together at the 2026 induction ceremony.",
+      "published": "2026-11-30T15:36:58Z",
+      "byline": "Emily Kaplan",
+      "url": "https://www.espn.com/olympics/story/_/id/50574606/amanda-kessel-phil-kessel-us-hockey-hall-fame",
+      "image": "https://a.espncdn.com/photo/2026/1123/r1750222_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [
+        "Phil Kessel"
+      ],
+      "game_ids": []
+    },
     {
       "id": "nhl-50633397",
       "sport": "NHL",
@@ -82,7 +232,6 @@
       ],
       "players": [],
       "game_ids": [
-        "nhl-401892825",
         "nhl-401892826",
         "nhl-401892827",
         "nhl-401892828",
@@ -604,9 +753,7 @@
         }
       ],
       "players": [],
-      "game_ids": [
-        "nhl-401892825"
-      ]
+      "game_ids": []
     },
     {
       "id": "nhl-50630750",
@@ -860,183 +1007,6 @@
         "Brock Nelson"
       ],
       "game_ids": []
-    },
-    {
-      "id": "nhl-50629733",
-      "sport": "NHL",
-      "headline": "Brock Nelson has a hat trick as the Avalanche top the Sharks 6-3",
-      "summary": "\u2014 Brock Nelson had his sixth career hat trick, Artturi Lehkonen had his team-leading 18th goal and T.J. Hughes had two assists as the Colorado Avalanche defeated the San Jose Sharks 6-3 on Saturday night.",
-      "published": "2026-11-29T05:08:33Z",
-      "byline": null,
-      "url": "http://www.espn.com/nhl/recap?gameId=401892820",
-      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892820.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "17",
-          "abbr": "COL",
-          "name": "Colorado Avalanche"
-        },
-        {
-          "espn_id": "18",
-          "abbr": "SJ",
-          "name": "San Jose Sharks"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nhl-50629667",
-      "sport": "NHL",
-      "headline": "Cutter Gauthier scores 20th goal of November, but Laferriere's 4 points lead Kings past Ducks 5-4",
-      "summary": "\u2014 Erik Haula scored the tiebreaking goal with 5:48 to play, Alex Laferriere had a goal and three assists, and the Los Angeles Kings overcame Cutter Gauthier's NHL record-tying 20th goal in November for a 5-4 victory over the Anaheim Ducks on Saturday...",
-      "published": "2026-11-29T05:00:33Z",
-      "byline": null,
-      "url": "http://www.espn.com/nhl/recap?gameId=401892821",
-      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892821.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "8",
-          "abbr": "LA",
-          "name": "Los Angeles Kings"
-        },
-        {
-          "espn_id": "25",
-          "abbr": "ANA",
-          "name": "Anaheim Ducks"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nhl-50629302",
-      "sport": "NHL",
-      "headline": "Utah Mammoth vs. Dallas Stars: Game Highlights",
-      "summary": "Utah Mammoth vs. Dallas Stars: Game Highlights",
-      "published": "2026-11-29T04:17:05Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50629302/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/c8236a21-4f2c-48b4-ace5-d3f98c02ee81/c8236a21-4f2c-48b4-ace5-d3f98c02ee81.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "129764",
-          "abbr": "UTA",
-          "name": "Utah Mammoth"
-        },
-        {
-          "espn_id": "9",
-          "abbr": "DAL",
-          "name": "Dallas Stars"
-        }
-      ],
-      "players": [
-        "Miro Heiskanen",
-        "Mikko Rantanen",
-        "Jamie Benn",
-        "Jack McBain",
-        "Jason Robertson",
-        "Logan Cooley"
-      ],
-      "game_ids": [
-        "nhl-401892830"
-      ]
-    },
-    {
-      "id": "nhl-50629290",
-      "sport": "NHL",
-      "headline": "Robertson and Rantanen each score twice as the Stars beat the Mammoth 7-4",
-      "summary": "\u2014 Jason Robertson had two goals and matched a season high with four points, and Mikko Rantanen added two goals as the Dallas Stars beat the Utah Mammoth 7-4 on Saturday night.",
-      "published": "2026-11-29T04:13:32Z",
-      "byline": null,
-      "url": "http://www.espn.com/nhl/recap?gameId=401892819",
-      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892819.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "9",
-          "abbr": "DAL",
-          "name": "Dallas Stars"
-        },
-        {
-          "espn_id": "129764",
-          "abbr": "UTA",
-          "name": "Utah Mammoth"
-        }
-      ],
-      "players": [],
-      "game_ids": [
-        "nhl-401892830"
-      ]
-    },
-    {
-      "id": "nhl-50629176",
-      "sport": "NHL",
-      "headline": "Ilya Sorokin makes 21 saves as Islanders beat Flyers 2-1",
-      "summary": "\u2014 Ilya Sorokin has been a nemesis for the Flyers in his career, and he continued that by backstopping the New York Islanders to a 2-1 victory over Philadelphia on Saturday night.",
-      "published": "2026-11-29T03:50:32Z",
-      "byline": null,
-      "url": "http://www.espn.com/nhl/recap?gameId=401892818",
-      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892818.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "15",
-          "abbr": "PHI",
-          "name": "Philadelphia Flyers"
-        },
-        {
-          "espn_id": "12",
-          "abbr": "NYI",
-          "name": "New York Islanders"
-        }
-      ],
-      "players": [],
-      "game_ids": [
-        "nhl-401892828"
-      ]
-    },
-    {
-      "id": "nhl-50629172",
-      "sport": "NHL",
-      "headline": "Montreal Canadiens vs. Vegas Golden Knights: Game Highlights",
-      "summary": "Montreal Canadiens vs. Vegas Golden Knights: Game Highlights",
-      "published": "2026-11-29T03:49:03Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50629172/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/3c420e6a-b057-461e-9dab-b745cae7a58c/3c420e6a-b057-461e-9dab-b745cae7a58c.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "10",
-          "abbr": "MTL",
-          "name": "Montreal Canadiens"
-        },
-        {
-          "espn_id": "37",
-          "abbr": "VGK",
-          "name": "Vegas Golden Knights"
-        }
-      ],
-      "players": [
-        "William Karlsson",
-        "Nick Suzuki",
-        "Trevor Connelly",
-        "Tomas Hertl",
-        "Victor Olofsson"
-      ],
-      "game_ids": [
-        "nhl-401892830"
-      ]
     }
   ]
 }

@@ -2,7 +2,7 @@
   "meta": {
     "league": "NBA",
     "source": "ESPN public roster, depthchart & injuries feeds",
-    "fetched_at": "2026-11-30T14:59:34+00:00",
+    "fetched_at": "2026-11-30T21:46:15+00:00",
     "teams": 14
   },
   "teams": {
@@ -277,9 +277,23 @@
       "counts": {
         "total": 17,
         "starters": 5,
-        "injured_or_flagged": 1
+        "injured_or_flagged": 2
       },
       "players": [
+        {
+          "espn_id": "4251",
+          "name": "Paul George",
+          "short_name": "P. George",
+          "jersey": "13",
+          "pos": "F",
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4251.png",
+          "starter": true,
+          "depth_slot": "PF",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "George (rest) has been ruled out for Monday's game against the Mavericks, Justin Turpin of WEEI.com reports."
+        },
         {
           "espn_id": "3078576",
           "name": "Derrick White",
@@ -337,20 +351,6 @@
           "note": null
         },
         {
-          "espn_id": "4251",
-          "name": "Paul George",
-          "short_name": "P. George",
-          "jersey": "13",
-          "pos": "F",
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4251.png",
-          "starter": true,
-          "depth_slot": "PF",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
           "espn_id": "4351852",
           "name": "Mitchell Robinson",
           "short_name": "M. Robinson",
@@ -362,7 +362,7 @@
           "depth_rank": 2,
           "pp_unit": null,
           "status": "Out",
-          "note": "Robinson (illness) has been ruled out for Sunday's game against the Spurs, Zack Cox of the Boston Herald reports."
+          "note": "Robinson (illness) is questionable for Monday's game against Dallas, Justin Turpin of WEEI.com reports."
         },
         {
           "espn_id": "4702745",
@@ -820,7 +820,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Day-To-Day",
-          "note": "Gafford (shoulder) is questionable for Monday's game against the Celtics."
+          "note": "Gafford (shoulder) has been upgraded to probable for Monday's game against Boston."
         },
         {
           "espn_id": "5041939",
@@ -1055,7 +1055,7 @@
       "counts": {
         "total": 17,
         "starters": 5,
-        "injured_or_flagged": 1
+        "injured_or_flagged": 5
       },
       "players": [
         {
@@ -1069,22 +1069,8 @@
           "depth_slot": "PF",
           "depth_rank": 1,
           "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "3138196",
-          "name": "Cameron Johnson",
-          "short_name": "C. Johnson",
-          "jersey": "23",
-          "pos": "F",
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3138196.png",
-          "starter": true,
-          "depth_slot": "SF",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
+          "status": "Day-To-Day",
+          "note": "Gordon (knee/rest) is questionable for Monday's game against the Pistons."
         },
         {
           "espn_id": "4431767",
@@ -1097,8 +1083,8 @@
           "depth_slot": "SG",
           "depth_rank": 1,
           "pp_unit": null,
-          "status": "Healthy",
-          "note": null
+          "status": "Day-To-Day",
+          "note": "Braun is questionable for Monday's game against the Pistons due to an illness."
         },
         {
           "espn_id": "3936299",
@@ -1109,6 +1095,20 @@
           "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3936299.png",
           "starter": true,
           "depth_slot": "PG",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Day-To-Day",
+          "note": "Murray (knee) is questionable for Monday's game against Detroit due to left knee injury management."
+        },
+        {
+          "espn_id": "3138196",
+          "name": "Cameron Johnson",
+          "short_name": "C. Johnson",
+          "jersey": "23",
+          "pos": "F",
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3138196.png",
+          "starter": true,
+          "depth_slot": "SF",
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Healthy",
@@ -1129,6 +1129,20 @@
           "note": null
         },
         {
+          "espn_id": "3978",
+          "name": "DeMar DeRozan",
+          "short_name": "D. DeRozan",
+          "jersey": "10",
+          "pos": "G",
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3978.png",
+          "starter": false,
+          "depth_slot": "SG",
+          "depth_rank": 2,
+          "pp_unit": null,
+          "status": "Day-To-Day",
+          "note": "DeRozan (back) is listed as questionable for Monday's game against Detroit."
+        },
+        {
           "espn_id": "4592427",
           "name": "Spencer Jones",
           "short_name": "S. Jones",
@@ -1139,8 +1153,8 @@
           "depth_slot": "SF",
           "depth_rank": 2,
           "pp_unit": null,
-          "status": "Day-To-Day",
-          "note": "Jones (thumb) has been ruled out for the remainder of Sunday's game against the Raptors, Bennett Durando of The Denver Post reports."
+          "status": "Out",
+          "note": "Jones (thumb) has been ruled out for Monday's game at Detroit."
         },
         {
           "espn_id": "4065813",
@@ -1194,20 +1208,6 @@
           "starter": false,
           "depth_slot": null,
           "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "3978",
-          "name": "DeMar DeRozan",
-          "short_name": "D. DeRozan",
-          "jersey": "10",
-          "pos": "G",
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3978.png",
-          "starter": false,
-          "depth_slot": "SG",
-          "depth_rank": 2,
           "pp_unit": null,
           "status": "Healthy",
           "note": null
@@ -1305,7 +1305,7 @@
       "counts": {
         "total": 18,
         "starters": 5,
-        "injured_or_flagged": 5
+        "injured_or_flagged": 7
       },
       "players": [
         {
@@ -1320,7 +1320,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Out",
-          "note": "Cunningham (knee) has been ruled out for Sunday's game against Orlando, Eric Vincent of ClutchPoints.com reports."
+          "note": "Cunningham (knee) has been ruled out for Monday's game against Denver."
         },
         {
           "espn_id": "3157465",
@@ -1334,7 +1334,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Out",
-          "note": "Robinson (quadriceps) has been ruled out for Sunday's game against the Magic."
+          "note": "Robinson (quadriceps) is listed as questionable for Monday's game against Denver."
         },
         {
           "espn_id": "4684742",
@@ -1404,7 +1404,35 @@
           "depth_rank": null,
           "pp_unit": null,
           "status": "Out",
-          "note": "Detroit recalled Duren (hamstring) from the G League's Motor City Cruise on Saturday."
+          "note": "Duren (hamstring) has been ruled out for Monday's game against the Nuggets."
+        },
+        {
+          "espn_id": "4066372",
+          "name": "Kevin Huerter",
+          "short_name": "K. Huerter",
+          "jersey": "27",
+          "pos": "G",
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066372.png",
+          "starter": false,
+          "depth_slot": "SF",
+          "depth_rank": 2,
+          "pp_unit": null,
+          "status": "Day-To-Day",
+          "note": "Huerter (calf) is questionable for Monday's game against Denver."
+        },
+        {
+          "espn_id": "4278562",
+          "name": "Paul Reed",
+          "short_name": "P. Reed",
+          "jersey": "7",
+          "pos": "F",
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278562.png",
+          "starter": false,
+          "depth_slot": "C",
+          "depth_rank": 2,
+          "pp_unit": null,
+          "status": "Day-To-Day",
+          "note": "Reed (wrist) is listed as questionable for Monday's game against the Nuggets."
         },
         {
           "espn_id": "2990962",
@@ -1485,34 +1513,6 @@
           "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2596112.png",
           "starter": false,
           "depth_slot": "PF",
-          "depth_rank": 2,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "4066372",
-          "name": "Kevin Huerter",
-          "short_name": "K. Huerter",
-          "jersey": "27",
-          "pos": "G",
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066372.png",
-          "starter": false,
-          "depth_slot": "SF",
-          "depth_rank": 2,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "4278562",
-          "name": "Paul Reed",
-          "short_name": "P. Reed",
-          "jersey": "7",
-          "pos": "F",
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278562.png",
-          "starter": false,
-          "depth_slot": "C",
           "depth_rank": 2,
           "pp_unit": null,
           "status": "Healthy",
@@ -1643,18 +1643,18 @@
           "note": null
         },
         {
-          "espn_id": "2991235",
-          "name": "Steven Adams",
-          "short_name": "S. Adams",
-          "jersey": "12",
-          "pos": "C",
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2991235.png",
+          "espn_id": "4592857",
+          "name": "Isaiah Crawford",
+          "short_name": "I. Crawford",
+          "jersey": "27",
+          "pos": "F",
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4592857.png",
           "starter": false,
-          "depth_slot": "C",
-          "depth_rank": 2,
+          "depth_slot": null,
+          "depth_rank": null,
           "pp_unit": null,
           "status": "Out",
-          "note": "Adams (knee) won't play in Monday's game against the Lakers."
+          "note": "Crawford (knee) has been ruled out for Monday's game against the Lakers due to a left knee hyperextension."
         },
         {
           "espn_id": "3037789",
@@ -1691,20 +1691,6 @@
           "jersey": "30",
           "pos": "C",
           "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3102529.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "4592857",
-          "name": "Isaiah Crawford",
-          "short_name": "I. Crawford",
-          "jersey": "27",
-          "pos": "F",
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4592857.png",
           "starter": false,
           "depth_slot": null,
           "depth_rank": null,
@@ -1791,6 +1777,20 @@
           "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4711272.png",
           "starter": false,
           "depth_slot": "SG",
+          "depth_rank": 2,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": null
+        },
+        {
+          "espn_id": "2991235",
+          "name": "Steven Adams",
+          "short_name": "S. Adams",
+          "jersey": "12",
+          "pos": "C",
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2991235.png",
+          "starter": false,
+          "depth_slot": "C",
           "depth_rank": 2,
           "pp_unit": null,
           "status": "Healthy",
@@ -2097,9 +2097,23 @@
       "counts": {
         "total": 18,
         "starters": 5,
-        "injured_or_flagged": 1
+        "injured_or_flagged": 3
       },
       "players": [
+        {
+          "espn_id": "4432848",
+          "name": "Jaime Jaquez Jr.",
+          "short_name": "J. Jaquez Jr.",
+          "jersey": "24",
+          "pos": "F",
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432848.png",
+          "starter": true,
+          "depth_slot": "SF",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Day-To-Day",
+          "note": "Jaquez (ankle) has been downgraded to questionable for Monday's game against the Spurs."
+        },
         {
           "espn_id": "3133628",
           "name": "Myles Turner",
@@ -2112,21 +2126,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Out",
-          "note": "Turner (knee) won't play in Monday's game against the Spurs."
-        },
-        {
-          "espn_id": "4432848",
-          "name": "Jaime Jaquez Jr.",
-          "short_name": "J. Jaquez Jr.",
-          "jersey": "24",
-          "pos": "F",
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432848.png",
-          "starter": true,
-          "depth_slot": "SF",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
+          "note": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks."
         },
         {
           "espn_id": "3134907",
@@ -2169,6 +2169,20 @@
           "pp_unit": null,
           "status": "Healthy",
           "note": null
+        },
+        {
+          "espn_id": "5214640",
+          "name": "Kasparas Jakucionis",
+          "short_name": "K. Jakucionis",
+          "jersey": "25",
+          "pos": "G",
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5214640.png",
+          "starter": false,
+          "depth_slot": "SF",
+          "depth_rank": 2,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "Jakucionis (ankle) has been ruled out for Monday's game against the Spurs."
         },
         {
           "espn_id": "4397475",
@@ -2283,20 +2297,6 @@
           "note": null
         },
         {
-          "espn_id": "5214640",
-          "name": "Kasparas Jakucionis",
-          "short_name": "K. Jakucionis",
-          "jersey": "25",
-          "pos": "G",
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5214640.png",
-          "starter": false,
-          "depth_slot": "SF",
-          "depth_rank": 2,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
           "espn_id": "5105623",
           "name": "Kel'el Ware",
           "short_name": "K. Ware",
@@ -2361,23 +2361,9 @@
       "counts": {
         "total": 18,
         "starters": 5,
-        "injured_or_flagged": 4
+        "injured_or_flagged": 6
       },
       "players": [
-        {
-          "espn_id": "4395628",
-          "name": "Zion Williamson",
-          "short_name": "Z. Williamson",
-          "jersey": "1",
-          "pos": "F",
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395628.png",
-          "starter": true,
-          "depth_slot": "PF",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Day-To-Day",
-          "note": "Williamson (thigh) is out for Sunday's game against the Trail Blazers."
-        },
         {
           "espn_id": "4277813",
           "name": "Herbert Jones",
@@ -2389,8 +2375,36 @@
           "depth_slot": "SF",
           "depth_rank": 1,
           "pp_unit": null,
-          "status": "Healthy",
-          "note": null
+          "status": "Out",
+          "note": "Jones (knee) has been ruled out for Monday's game against the Kings."
+        },
+        {
+          "espn_id": "4397688",
+          "name": "Trey Murphy III",
+          "short_name": "T. Murphy III",
+          "jersey": "25",
+          "pos": "F",
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397688.png",
+          "starter": true,
+          "depth_slot": "SG",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "Murphy (knees) has been ruled out for Monday's game against the Kings."
+        },
+        {
+          "espn_id": "5061589",
+          "name": "Yves Missi",
+          "short_name": "Y. Missi",
+          "jersey": "21",
+          "pos": "C",
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5061589.png",
+          "starter": true,
+          "depth_slot": "C",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "Missi has been ruled out for Monday's game against the Kings due to left knee soreness."
         },
         {
           "espn_id": "5144091",
@@ -2407,28 +2421,14 @@
           "note": null
         },
         {
-          "espn_id": "4397688",
-          "name": "Trey Murphy III",
-          "short_name": "T. Murphy III",
-          "jersey": "25",
+          "espn_id": "4395628",
+          "name": "Zion Williamson",
+          "short_name": "Z. Williamson",
+          "jersey": "1",
           "pos": "F",
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397688.png",
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395628.png",
           "starter": true,
-          "depth_slot": "SG",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "5061589",
-          "name": "Yves Missi",
-          "short_name": "Y. Missi",
-          "jersey": "21",
-          "pos": "C",
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5061589.png",
-          "starter": true,
-          "depth_slot": "C",
+          "depth_slot": "PF",
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Healthy",
@@ -2446,7 +2446,7 @@
           "depth_rank": null,
           "pp_unit": null,
           "status": "Out",
-          "note": "Mathurin (foot) has been ruled out for Sunday's game against Portland."
+          "note": "Mathurin (foot) is probable for Monday's game against the Kings."
         },
         {
           "espn_id": "3907497",
@@ -2889,9 +2889,37 @@
       "counts": {
         "total": 17,
         "starters": 5,
-        "injured_or_flagged": 2
+        "injured_or_flagged": 5
       },
       "players": [
+        {
+          "espn_id": "5037871",
+          "name": "Dylan Harper",
+          "short_name": "D. Harper",
+          "jersey": "2",
+          "pos": "G",
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5037871.png",
+          "starter": true,
+          "depth_slot": "SF",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "Harper (hip) has been ruled out for Monday's game against Milwaukee due to left hip external rotator management."
+        },
+        {
+          "espn_id": "5104157",
+          "name": "Victor Wembanyama",
+          "short_name": "V. Wembanyama",
+          "jersey": "1",
+          "pos": "F",
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5104157.png",
+          "starter": true,
+          "depth_slot": "C",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "Wembanyama (back) has been ruled out for Monday's game against Milwaukee."
+        },
         {
           "espn_id": "4066259",
           "name": "De'Aaron Fox",
@@ -2914,20 +2942,6 @@
           "pos": "G",
           "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395630.png",
           "starter": true,
-          "depth_slot": "SF",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "4592479",
-          "name": "Julian Champagnie",
-          "short_name": "J. Champagnie",
-          "jersey": "30",
-          "pos": "F",
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4592479.png",
-          "starter": true,
           "depth_slot": "PF",
           "depth_rank": 1,
           "pp_unit": null,
@@ -2949,20 +2963,6 @@
           "note": null
         },
         {
-          "espn_id": "5104157",
-          "name": "Victor Wembanyama",
-          "short_name": "V. Wembanyama",
-          "jersey": "1",
-          "pos": "F",
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5104157.png",
-          "starter": true,
-          "depth_slot": "C",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
           "espn_id": "5101845",
           "name": "Jayden Quaintance",
           "short_name": "J. Quaintance",
@@ -2975,6 +2975,20 @@
           "pp_unit": null,
           "status": "Out",
           "note": "Quaintance has been around the team but has not yet been cleared for basketball activities, Matt Guzman of SI.com reports."
+        },
+        {
+          "espn_id": "4395723",
+          "name": "Keldon Johnson",
+          "short_name": "K. Johnson",
+          "jersey": "3",
+          "pos": "F",
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395723.png",
+          "starter": false,
+          "depth_slot": "SG",
+          "depth_rank": 2,
+          "pp_unit": null,
+          "status": "Day-To-Day",
+          "note": "Johnson (knee) is questionable for Monday's game against Milwaukee due to left knee soreness."
         },
         {
           "espn_id": "6440",
@@ -2998,8 +3012,8 @@
           "pos": "F",
           "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5061568.png",
           "starter": false,
-          "depth_slot": "PF",
-          "depth_rank": 2,
+          "depth_slot": null,
+          "depth_rank": null,
           "pp_unit": null,
           "status": "Healthy",
           "note": null
@@ -3011,20 +3025,6 @@
           "jersey": "25",
           "pos": "F",
           "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4713010.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "5037871",
-          "name": "Dylan Harper",
-          "short_name": "D. Harper",
-          "jersey": "2",
-          "pos": "G",
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5037871.png",
           "starter": false,
           "depth_slot": null,
           "depth_rank": null,
@@ -3075,14 +3075,14 @@
           "note": null
         },
         {
-          "espn_id": "4395723",
-          "name": "Keldon Johnson",
-          "short_name": "K. Johnson",
-          "jersey": "3",
+          "espn_id": "4592479",
+          "name": "Julian Champagnie",
+          "short_name": "J. Champagnie",
+          "jersey": "30",
           "pos": "F",
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395723.png",
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4592479.png",
           "starter": false,
-          "depth_slot": "SG",
+          "depth_slot": "PF",
           "depth_rank": 2,
           "pp_unit": null,
           "status": "Healthy",
@@ -3153,8 +3153,8 @@
           "depth_slot": "SG",
           "depth_rank": 1,
           "pp_unit": null,
-          "status": "Day-To-Day",
-          "note": "LaVine (knee) has been ruled out for Sunday's game against Minnesota."
+          "status": "Out",
+          "note": "LaVine (knee) has been ruled out for Monday's game against the Pelicans."
         },
         {
           "espn_id": "5142620",
@@ -3238,7 +3238,7 @@
           "depth_rank": null,
           "pp_unit": null,
           "status": "Out",
-          "note": "Raynaud (knee) was recalled from the G League's Stockton Kings on Wednesday, Marc J. Spears of ESPN.com reports."
+          "note": "Raynaud (knee) was recalled from the G League's Stockton Kings on Monday, James Ham of ESPN 1320 Sacramento reports."
         },
         {
           "espn_id": "4917149",
@@ -3403,7 +3403,7 @@
       "counts": {
         "total": 18,
         "starters": 5,
-        "injured_or_flagged": 5
+        "injured_or_flagged": 4
       },
       "players": [
         {
@@ -3519,20 +3519,6 @@
           "note": "Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic."
         },
         {
-          "espn_id": "4432187",
-          "name": "Reece Beekman",
-          "short_name": "R. Beekman",
-          "jersey": "26",
-          "pos": "G",
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432187.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Out",
-          "note": "The Wizards announced Monday that Beekman sustained a right acromioclavicular joint injury and will be re-evaluated in approximately three weeks."
-        },
-        {
           "espn_id": "4997537",
           "name": "Tristan Vukcevic",
           "short_name": "T. Vukcevic",
@@ -3612,6 +3598,20 @@
           "starter": false,
           "depth_slot": "PF",
           "depth_rank": 2,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": null
+        },
+        {
+          "espn_id": "4432187",
+          "name": "Reece Beekman",
+          "short_name": "R. Beekman",
+          "jersey": "26",
+          "pos": "G",
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432187.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
           "pp_unit": null,
           "status": "Healthy",
           "note": null
