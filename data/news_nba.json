@@ -2,617 +2,52 @@
   "meta": {
     "league": "NBA",
     "source": "ESPN public news feed",
-    "fetched_at": "2026-11-29T19:17:35+00:00",
+    "fetched_at": "2026-11-30T14:59:38+00:00",
     "count": 35,
-    "matched_to_schedule": 14
+    "matched_to_schedule": 15
   },
   "articles": [
     {
-      "id": "nba-50635048",
+      "id": "nba-50598400",
       "sport": "NBA",
-      "headline": "Wizards prez cites lack of effort, accountability as reason for coaching change",
-      "summary": "Wizards president Michael Winger cited effort, accountability and team identity for reasons the team fired coach Brian Keefe.",
-      "published": "2026-11-29T19:10:02Z",
-      "byline": null,
-      "url": "https://www.espn.com/nba/story/_/id/50635048/wizards-cite-lack-effort-accountability-coaching-change",
-      "image": "https://a.espncdn.com/photo/2026/1129/r1753113_1296x729_16-9.jpg",
+      "headline": "The seven biggest surprises, trends of the 2026-27 NBA season",
+      "summary": "The Grizzlies' hot start, Thunder's injuries and prominent veteran players struggling are some of the early surprises this season.",
+      "published": "2026-11-30T11:55:45Z",
+      "byline": "Zach Kram",
+      "url": "https://www.espn.com/nba/story/_/id/50598400/nba-biggest-surprises-trends-2026-27-season",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753365_608x342_16-9.jpg",
       "premium": false,
       "source": "ESPN",
       "teams": [
         {
-          "espn_id": "27",
-          "abbr": "WSH",
-          "name": "Washington Wizards"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nba-50629974",
-      "sport": "NBA",
-      "headline": "Thunder falter vs. Bucks, continue freefall with 4th straight loss",
-      "summary": "The Bucks handed the Thunder their fourth straight loss, the longest streak the franchise has had in four years.",
-      "published": "2026-11-29T16:07:24Z",
-      "byline": null,
-      "url": "https://www.espn.com/nba/story/_/id/50629974/thunder-falter-vs-bucks-lose-fourth-straight-game",
-      "image": "https://a.espncdn.com/photo/2026/1129/r1752839_600x400_3-2.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "15",
-          "abbr": "MIL",
-          "name": "Milwaukee Bucks"
+          "espn_id": "29",
+          "abbr": "MEM",
+          "name": "Memphis Grizzlies"
         },
-        {
-          "espn_id": "25",
-          "abbr": "OKC",
-          "name": "Oklahoma City Thunder"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nba-50631436",
-      "sport": "NBA",
-      "headline": "Fantasy basketball adds and NBA bets: McDaniels should shine tonight for Wolves",
-      "summary": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-      "published": "2026-11-29T15:51:40Z",
-      "byline": "Jim McCormick",
-      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50631436/fantasy-basketball-tips-nba-betting-picks-today",
-      "image": "https://a.espncdn.com/photo/2026/1129/r1752969_576x324_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [
-        "Jusuf Nurkic",
-        "Tristan da Silva",
-        "Jakob Poeltl",
-        "Cam Spencer",
-        "Jordan Poole",
-        "Davion Mitchell",
-        "Austin Reaves",
-        "Jaden McDaniels"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nba-50629103",
-      "sport": "NBA",
-      "headline": "Wizards fire coach Brian Keefe after latest blowout loss",
-      "summary": "The Wizards fired coach Brian Keefe following a blowout loss to the Magic. He ends his tenure 50-173 across four seasons.",
-      "published": "2026-11-29T14:08:18Z",
-      "byline": null,
-      "url": "https://www.espn.com/nba/story/_/id/50629103/wizards-fire-head-coach-brian-keefe-sources-say",
-      "image": "https://a.espncdn.com/photo/2026/1129/r1752813_600x400_3-2.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "27",
-          "abbr": "WSH",
-          "name": "Washington Wizards"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nba-50630419",
-      "sport": "NBA",
-      "headline": "Oklahoma City faces Brooklyn, aims to end 4-game skid",
-      "summary": "Oklahoma City Thunder (10-10, 10th in the Western Conference) vs. Brooklyn Nets (5-14, 13th in the Eastern Conference)",
-      "published": "2026-11-29T07:03:34Z",
-      "byline": null,
-      "url": "http://www.espn.com/nba/preview?gameId=401910063",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910063.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "17",
-          "abbr": "BKN",
-          "name": "Brooklyn Nets"
-        },
-        {
-          "espn_id": "25",
-          "abbr": "OKC",
-          "name": "Oklahoma City Thunder"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nba-50630417",
-      "sport": "NBA",
-      "headline": "Hornets take on the Wizards on 7-game losing streak",
-      "summary": "Washington Wizards (7-13, 11th in the Eastern Conference) vs. Charlotte Hornets (4-14, 14th in the Eastern Conference)",
-      "published": "2026-11-29T07:03:32Z",
-      "byline": null,
-      "url": "http://www.espn.com/nba/preview?gameId=401910061",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910061.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "30",
-          "abbr": "CHA",
-          "name": "Charlotte Hornets"
-        },
-        {
-          "espn_id": "27",
-          "abbr": "WSH",
-          "name": "Washington Wizards"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nba-50628974",
-      "sport": "NBA",
-      "headline": "Oklahoma City Thunder vs. Milwaukee Bucks: Game Highlights",
-      "summary": "Oklahoma City Thunder vs. Milwaukee Bucks: Game Highlights",
-      "published": "2026-11-29T04:37:53Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50628974/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/a3ad3c21-0e7f-4766-8995-84a68b46925c/a3ad3c21-0e7f-4766-8995-84a68b46925c.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "25",
-          "abbr": "OKC",
-          "name": "Oklahoma City Thunder"
-        }
-      ],
-      "players": [
-        "Myles Turner",
-        "Kel'el Ware",
-        "Brayden Burries",
-        "Shai Gilgeous-Alexander"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nba-50629197",
-      "sport": "NBA",
-      "headline": "Philadelphia 76ers vs. Houston Rockets: Game Highlights",
-      "summary": "Philadelphia 76ers vs. Houston Rockets: Game Highlights",
-      "published": "2026-11-29T04:11:01Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50629197/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/e2f7b528-f419-4b3d-810c-2790228cf3e8/e2f7b528-f419-4b3d-810c-2790228cf3e8.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "20",
-          "abbr": "PHI",
-          "name": "Philadelphia 76ers"
-        },
-        {
-          "espn_id": "10",
-          "abbr": "HOU",
-          "name": "Houston Rockets"
-        }
-      ],
-      "players": [
-        "Marcus Smart",
-        "Tyrese Maxey",
-        "Alperen Sengun"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nba-50629058",
-      "sport": "NBA",
-      "headline": "Kel\u2019el Ware scores career-high 30 points as the Bucks beat the Thunder 119-111",
-      "summary": "\u2014 Kel\u2019el Ware had a career-high 30 points with 13 rebounds, Ryan Rollins had a season-high 28 points and Brayden Burries added 20 as the Milwaukee Bucks defeated the Oklahoma City Thunder 119-111 on Saturday night in a matchup of short-handed teams.",
-      "published": "2026-11-29T04:02:44Z",
-      "byline": null,
-      "url": "http://www.espn.com/nba/recap?gameId=401910049",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910049.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "15",
-          "abbr": "MIL",
-          "name": "Milwaukee Bucks"
-        },
-        {
-          "espn_id": "25",
-          "abbr": "OKC",
-          "name": "Oklahoma City Thunder"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nba-50629217",
-      "sport": "NBA",
-      "headline": "Rockets rout the short-handed 76ers 131-93 behind Alperen Sengun and Amen Thompson",
-      "summary": "\u2014 Alperen Sengun scored 21 points, Amen Thompson added 20 points, and the Houston Rockets beat a Philadelphia 76ers team without its three biggest stars, 131-93 on Saturday night.",
-      "published": "2026-11-29T03:59:47Z",
-      "byline": null,
-      "url": "http://www.espn.com/nba/recap?gameId=401910050",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910050.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "10",
-          "abbr": "HOU",
-          "name": "Houston Rockets"
-        },
-        {
-          "espn_id": "20",
-          "abbr": "PHI",
-          "name": "Philadelphia 76ers"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nba-50628996",
-      "sport": "NBA",
-      "headline": "Indiana Pacers vs. Chicago Bulls: Game Highlights",
-      "summary": "Indiana Pacers vs. Chicago Bulls: Game Highlights",
-      "published": "2026-11-29T03:55:44Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50628996/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/749868e8-d310-4c65-8bbc-ed473adbdd5f/749868e8-d310-4c65-8bbc-ed473adbdd5f.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "11",
-          "abbr": "IND",
-          "name": "Indiana Pacers"
-        },
-        {
-          "espn_id": "4",
-          "abbr": "CHI",
-          "name": "Chicago Bulls"
-        }
-      ],
-      "players": [
-        "Buddy Hield",
-        "Kelly Oubre Jr",
-        "Matas Buzelis",
-        "Aaron Nesmith"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nba-50028196",
-      "sport": "NBA",
-      "headline": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
-      "summary": "The NBA is back. The buzz never left. Bookmark this page for the latest news, rumblings and analysis from ESPN's insiders.",
-      "published": "2026-11-29T03:44:34Z",
-      "byline": "ESPN staff",
-      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
-      "image": "https://a.espncdn.com/photo/2026/1112/r1744663_1296x729_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nba-50629117",
-      "sport": "NBA",
-      "headline": "Matas Buzelis scores 22 and makes go-ahead basket in final minute as Bulls beat Pacers 108-107",
-      "summary": "\u2014 Matas Buzelis scored 22 points, including a go-ahead finger-roll with 55.1 seconds left, and the Chicago Bulls hung on for their third straight victory, 108-107 over the Indiana Pacers on Saturday night.",
-      "published": "2026-11-29T03:43:32Z",
-      "byline": null,
-      "url": "http://www.espn.com/nba/recap?gameId=401910048",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910048.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "4",
-          "abbr": "CHI",
-          "name": "Chicago Bulls"
-        },
-        {
-          "espn_id": "11",
-          "abbr": "IND",
-          "name": "Indiana Pacers"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nba-50627552",
-      "sport": "NBA",
-      "headline": "Jevon Carter has season-high 17 points in perfect first half as Magic rout Wizards 116-91",
-      "summary": "\u2014 Jevon Carter scored a season-high 17 points \u2014 all during a first half in which he was perfect from the field \u2014 and the Orlando Magic took a 30-point halftime lead en route to a 116-91 win over the Washington Wizards on Saturday night.",
-      "published": "2026-11-29T02:49:32Z",
-      "byline": null,
-      "url": "http://www.espn.com/nba/recap?gameId=401910046",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910046.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "27",
-          "abbr": "WSH",
-          "name": "Washington Wizards"
-        },
-        {
-          "espn_id": "19",
-          "abbr": "ORL",
-          "name": "Orlando Magic"
-        }
-      ],
-      "players": [],
-      "game_ids": [
-        "nba-401910055"
-      ]
-    },
-    {
-      "id": "nba-50628014",
-      "sport": "NBA",
-      "headline": "Brooklyn Nets vs. Charlotte Hornets: Game Highlights",
-      "summary": "Brooklyn Nets vs. Charlotte Hornets: Game Highlights",
-      "published": "2026-11-29T02:16:18Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50628014/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/853713c9-a7fc-40e4-b5fb-7e526b29ed66/853713c9-a7fc-40e4-b5fb-7e526b29ed66.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "30",
-          "abbr": "CHA",
-          "name": "Charlotte Hornets"
-        }
-      ],
-      "players": [
-        "Julius Randle",
-        "Coby White",
-        "Grant Nelson"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nba-50628147",
-      "sport": "NBA",
-      "headline": "Julius Randle scores 28 as Nets hang on to beat Hornets 118-116",
-      "summary": "\u2014 Julius Randle scored 28 points, Michael Porter Jr. added 23 and the Brooklyn Nets raced out to a 27-point lead in the first half and held on to beat the Charlotte Hornets 118-116 on Saturday night.",
-      "published": "2026-11-29T01:58:34Z",
-      "byline": null,
-      "url": "http://www.espn.com/nba/recap?gameId=401910047",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910047.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "30",
-          "abbr": "CHA",
-          "name": "Charlotte Hornets"
-        },
-        {
-          "espn_id": "17",
-          "abbr": "BKN",
-          "name": "Brooklyn Nets"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nba-50627654",
-      "sport": "NBA",
-      "headline": "G League bans Felix Okpara 5 games for punching ex-lottery pick Rob Dillingham",
-      "summary": "Washington Wizards rookie Felix Okpara was suspended five games for throwing a punch that \"made significant contact with the face\" of former Hornets guard Rob Dillingham during a G League game.",
-      "published": "2026-11-29T01:12:14Z",
-      "byline": null,
-      "url": "https://www.espn.com/nba/story/_/id/50627654/g-league-bans-wizards-rookie-felix-okpara-punching-rob-dillingham",
-      "image": "https://a.espncdn.com/photo/2026/1129/r1752759_600x400_3-2.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "27",
-          "abbr": "WSH",
-          "name": "Washington Wizards"
-        }
-      ],
-      "players": [
-        "Rob Dillingham",
-        "Felix Okpara"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nba-50627399",
-      "sport": "NBA",
-      "headline": "Orlando Magic vs. Washington Wizards: Game Highlights",
-      "summary": "Orlando Magic vs. Washington Wizards: Game Highlights",
-      "published": "2026-11-29T00:48:49Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50627399/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/6d114c05-b76d-4fb1-94e8-7acedfcb6091/6d114c05-b76d-4fb1-94e8-7acedfcb6091.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "27",
-          "abbr": "WSH",
-          "name": "Washington Wizards"
-        },
-        {
-          "espn_id": "19",
-          "abbr": "ORL",
-          "name": "Orlando Magic"
-        }
-      ],
-      "players": [
-        "Trae Young",
-        "Franz Wagner",
-        "Wendell Carter Jr"
-      ],
-      "game_ids": [
-        "nba-401910055"
-      ]
-    },
-    {
-      "id": "nba-50621894",
-      "sport": "NBA",
-      "headline": "Fantasy basketball adds and NBA bets: Go with Myles Turner, Tre Jones on Saturday",
-      "summary": "Jim McCormick breaks down Saturday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-      "published": "2026-11-29T00:39:52Z",
-      "byline": "Jim McCormick",
-      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50621894/fantasy-basketball-tips-nba-betting-picks-today",
-      "image": "https://a.espncdn.com/photo/2026/1129/r1752750_1296x729_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [
-        "Myles Turner",
-        "Alex Caruso",
-        "Kenrich Williams",
-        "Tre Jones"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nba-50619658",
-      "sport": "NBA",
-      "headline": "Lakers' Luka Doncic has altercation with fan after NBA Cup loss to Spurs",
-      "summary": "Lakers star Luka Doncic was shoved by a fan following Friday's loss to the Spurs in a brief altercation that he chalked up as a postgame ritual gone awry.",
-      "published": "2026-11-28T14:19:27Z",
-      "byline": "Michael C. Wright",
-      "url": "https://www.espn.com/nba/story/_/id/50619658/lakers-luka-doncic-altercation-fan-loss-spurs",
-      "image": "https://a.espncdn.com/photo/2026/1128/r1752354_600x400_3-2.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "13",
-          "abbr": "LAL",
-          "name": "Los Angeles Lakers"
-        },
-        {
-          "espn_id": "24",
-          "abbr": "SA",
-          "name": "San Antonio Spurs"
-        }
-      ],
-      "players": [
-        "Luka Doncic"
-      ],
-      "game_ids": [
-        "nba-401910051",
-        "nba-401910052"
-      ]
-    },
-    {
-      "id": "nba-50619806",
-      "sport": "NBA",
-      "headline": "Wemby tops Luka in MVP duel, Spurs teach Lakers valuable playoff lesson",
-      "summary": "Victor Wembanyama's Spurs got the better of Luka Doncic's Lakers in an NBA Cup game with playoff-like intensity on Friday night.",
-      "published": "2026-11-28T14:15:02Z",
-      "byline": "Ben Golliver",
-      "url": "https://www.espn.com/nba/story/_/id/50619806/lakers-spurs-luka-wemby-playoff-lesson-mvp",
-      "image": "https://a.espncdn.com/photo/2026/1128/r1752362_608x342_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "24",
-          "abbr": "SA",
-          "name": "San Antonio Spurs"
-        },
-        {
-          "espn_id": "13",
-          "abbr": "LAL",
-          "name": "Los Angeles Lakers"
-        }
-      ],
-      "players": [
-        "Luka Doncic",
-        "Austin Reaves",
-        "Stephon Castle",
-        "Victor Wembanyama"
-      ],
-      "game_ids": [
-        "nba-401910052",
-        "nba-401910051"
-      ]
-    },
-    {
-      "id": "nba-50620775",
-      "sport": "NBA",
-      "headline": "New Orleans Pelicans vs. LA Clippers: Game Highlights",
-      "summary": "New Orleans Pelicans vs. LA Clippers: Game Highlights",
-      "published": "2026-11-28T13:18:51Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50620775/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1128/2f30ca6c-a357-4cb5-ba9e-27cf0f428808/2f30ca6c-a357-4cb5-ba9e-27cf0f428808.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "3",
-          "abbr": "NO",
-          "name": "New Orleans Pelicans"
-        },
-        {
-          "espn_id": "12",
-          "abbr": "LAC",
-          "name": "LA Clippers"
-        }
-      ],
-      "players": [
-        "Jordan Poole",
-        "Darius Garland",
-        "Yves Missi",
-        "Zion Williamson",
-        "Rui Hachimura",
-        "Trey Murphy III"
-      ],
-      "game_ids": [
-        "nba-401910058",
-        "nba-401910059"
-      ]
-    },
-    {
-      "id": "nba-49577473",
-      "sport": "NBA",
-      "headline": "2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates",
-      "summary": "Here's everything you need to know about the fourth annual in-season tournament, including which teams are headed to the quarterfinals.",
-      "published": "2026-11-28T11:23:11Z",
-      "byline": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
-      "image": "https://a.espncdn.com/photo/2026/1128/r1752340_1296x729_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
         {
           "espn_id": "2",
           "abbr": "BOS",
           "name": "Boston Celtics"
         },
         {
+          "espn_id": "25",
+          "abbr": "OKC",
+          "name": "Oklahoma City Thunder"
+        },
+        {
+          "espn_id": "24",
+          "abbr": "SA",
+          "name": "San Antonio Spurs"
+        },
+        {
+          "espn_id": "19",
+          "abbr": "ORL",
+          "name": "Orlando Magic"
+        },
+        {
           "espn_id": "1",
           "abbr": "ATL",
           "name": "Atlanta Hawks"
-        },
-        {
-          "espn_id": "6",
-          "abbr": "DAL",
-          "name": "Dallas Mavericks"
         },
         {
           "espn_id": "8",
@@ -620,14 +55,9 @@
           "name": "Detroit Pistons"
         },
         {
-          "espn_id": "29",
-          "abbr": "MEM",
-          "name": "Memphis Grizzlies"
-        },
-        {
-          "espn_id": "20",
-          "abbr": "PHI",
-          "name": "Philadelphia 76ers"
+          "espn_id": "7",
+          "abbr": "DEN",
+          "name": "Denver Nuggets"
         },
         {
           "espn_id": "22",
@@ -635,36 +65,123 @@
           "name": "Portland Trail Blazers"
         },
         {
-          "espn_id": "24",
-          "abbr": "SA",
-          "name": "San Antonio Spurs"
+          "espn_id": "20",
+          "abbr": "PHI",
+          "name": "Philadelphia 76ers"
         }
       ],
-      "players": [],
+      "players": [
+        "LeBron James",
+        "Scoot Henderson",
+        "Joel Embiid",
+        "Derrick White",
+        "Ausar Thompson",
+        "Dyson Daniels",
+        "Franz Wagner"
+      ],
       "game_ids": [
-        "nba-401910052",
-        "nba-401910056",
-        "nba-401910055",
-        "nba-401910051",
-        "nba-401910058"
+        "nba-401910065",
+        "nba-401910063",
+        "nba-401910066",
+        "nba-401910062"
       ]
     },
     {
-      "id": "nba-50619619",
+      "id": "nba-50642489",
       "sport": "NBA",
-      "headline": "Atlanta plays New York on 5-game win streak",
-      "summary": "Atlanta Hawks (12-6, second in the Eastern Conference) vs. New York Knicks (12-7, fifth in the Eastern Conference)",
-      "published": "2026-11-28T07:03:46Z",
+      "headline": "Suns face the Clippers on 3-game losing streak",
+      "summary": "Los Angeles Clippers (4-15, 13th in the Western Conference) vs. Phoenix Suns (9-10, 11th in the Western Conference)",
+      "published": "2026-11-30T07:03:45Z",
       "byline": null,
-      "url": "http://www.espn.com/nba/preview?gameId=401910056",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910056.png?templateId=espn.applewatch.awayhome.1",
+      "url": "http://www.espn.com/nba/preview?gameId=401910073",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910073.png?templateId=espn.applewatch.awayhome.1",
       "premium": false,
       "source": "ESPN",
       "teams": [
         {
-          "espn_id": "18",
-          "abbr": "NY",
-          "name": "New York Knicks"
+          "espn_id": "21",
+          "abbr": "PHX",
+          "name": "Phoenix Suns"
+        },
+        {
+          "espn_id": "12",
+          "abbr": "LAC",
+          "name": "LA Clippers"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50642488",
+      "sport": "NBA",
+      "headline": "Thompson and the Pistons take on Jokic and the Nuggets",
+      "summary": "Denver Nuggets (11-7, eighth in the Western Conference) vs. Detroit Pistons (12-7, third in the Eastern Conference)",
+      "published": "2026-11-30T07:03:44Z",
+      "byline": null,
+      "url": "http://www.espn.com/nba/preview?gameId=401910062",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910062.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "8",
+          "abbr": "DET",
+          "name": "Detroit Pistons"
+        },
+        {
+          "espn_id": "7",
+          "abbr": "DEN",
+          "name": "Denver Nuggets"
+        }
+      ],
+      "players": [],
+      "game_ids": [
+        "nba-401910062"
+      ]
+    },
+    {
+      "id": "nba-50642487",
+      "sport": "NBA",
+      "headline": "Cavaliers face the Pacers on 3-game skid",
+      "summary": "Indiana Pacers (6-14, 12th in the Eastern Conference) vs. Cleveland Cavaliers (9-11, eighth in the Eastern Conference)",
+      "published": "2026-11-30T07:03:43Z",
+      "byline": null,
+      "url": "http://www.espn.com/nba/preview?gameId=401910068",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910068.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "5",
+          "abbr": "CLE",
+          "name": "Cleveland Cavaliers"
+        },
+        {
+          "espn_id": "11",
+          "abbr": "IND",
+          "name": "Indiana Pacers"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50642486",
+      "sport": "NBA",
+      "headline": "Hawks face the Heat, look for 7th straight victory",
+      "summary": "Atlanta Hawks (13-6, second in the Eastern Conference) vs. Miami Heat (12-7, fourth in the Eastern Conference)",
+      "published": "2026-11-30T07:03:41Z",
+      "byline": null,
+      "url": "http://www.espn.com/nba/preview?gameId=401910070",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910070.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "14",
+          "abbr": "MIA",
+          "name": "Miami Heat"
         },
         {
           "espn_id": "1",
@@ -673,45 +190,17 @@
         }
       ],
       "players": [],
-      "game_ids": [
-        "nba-401910056"
-      ]
-    },
-    {
-      "id": "nba-50619618",
-      "sport": "NBA",
-      "headline": "Hornets take on the Nets on 6-game slide",
-      "summary": "Brooklyn Nets (4-14, 14th in the Eastern Conference) vs. Charlotte Hornets (4-13, 13th in the Eastern Conference)",
-      "published": "2026-11-28T07:03:45Z",
-      "byline": null,
-      "url": "http://www.espn.com/nba/preview?gameId=401910047",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910047.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "30",
-          "abbr": "CHA",
-          "name": "Charlotte Hornets"
-        },
-        {
-          "espn_id": "17",
-          "abbr": "BKN",
-          "name": "Brooklyn Nets"
-        }
-      ],
-      "players": [],
       "game_ids": []
     },
     {
-      "id": "nba-50619617",
+      "id": "nba-50642485",
       "sport": "NBA",
-      "headline": "Milwaukee hosts Oklahoma City on home slide",
-      "summary": "Oklahoma City Thunder (10-9, ninth in the Western Conference) vs. Milwaukee Bucks (2-18, 15th in the Eastern Conference)",
-      "published": "2026-11-28T07:03:44Z",
+      "headline": "San Antonio faces Milwaukee following Wembanyama's 40-point game",
+      "summary": "San Antonio Spurs (17-4, first in the Western Conference) vs. Milwaukee Bucks (3-18, 15th in the Eastern Conference)",
+      "published": "2026-11-30T07:03:40Z",
       "byline": null,
-      "url": "http://www.espn.com/nba/preview?gameId=401910049",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910049.png?templateId=espn.applewatch.awayhome.1",
+      "url": "http://www.espn.com/nba/preview?gameId=401910066",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910066.png?templateId=espn.applewatch.awayhome.1",
       "premium": false,
       "source": "ESPN",
       "teams": [
@@ -721,22 +210,258 @@
           "name": "Milwaukee Bucks"
         },
         {
-          "espn_id": "25",
-          "abbr": "OKC",
-          "name": "Oklahoma City Thunder"
+          "espn_id": "24",
+          "abbr": "SA",
+          "name": "San Antonio Spurs"
+        }
+      ],
+      "players": [],
+      "game_ids": [
+        "nba-401910066"
+      ]
+    },
+    {
+      "id": "nba-50642484",
+      "sport": "NBA",
+      "headline": "Portland plays Minnesota, looks for 6th straight home win",
+      "summary": "Minnesota Timberwolves (15-6, fourth in the Western Conference) vs. Portland Trail Blazers (14-6, sixth in the Western Conference)",
+      "published": "2026-11-30T07:03:39Z",
+      "byline": null,
+      "url": "http://www.espn.com/nba/preview?gameId=401910074",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910074.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "22",
+          "abbr": "POR",
+          "name": "Portland Trail Blazers"
+        },
+        {
+          "espn_id": "16",
+          "abbr": "MIN",
+          "name": "Minnesota Timberwolves"
         }
       ],
       "players": [],
       "game_ids": []
     },
     {
-      "id": "nba-50619616",
+      "id": "nba-50642483",
       "sport": "NBA",
-      "headline": "Minnesota takes on Sacramento, looks for 4th straight road win",
-      "summary": "Minnesota Timberwolves (14-6, fifth in the Western Conference) vs. Sacramento Kings (2-16, 15th in the Western Conference)",
-      "published": "2026-11-28T07:03:43Z",
+      "headline": "Golden State plays Utah, seeks 10th straight home win",
+      "summary": "Utah Jazz (4-17, 14th in the Western Conference) vs. Golden State Warriors (11-9, ninth in the Western Conference)",
+      "published": "2026-11-30T07:03:38Z",
       "byline": null,
-      "url": "http://www.espn.com/nba/preview?gameId=401910060",
+      "url": "http://www.espn.com/nba/preview?gameId=401910075",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910075.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "9",
+          "abbr": "GS",
+          "name": "Golden State Warriors"
+        },
+        {
+          "espn_id": "26",
+          "abbr": "UTAH",
+          "name": "Utah Jazz"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50642482",
+      "sport": "NBA",
+      "headline": "Dallas takes on Boston, aims for 6th straight victory",
+      "summary": "Boston Celtics (12-8, fifth in the Eastern Conference) vs. Dallas Mavericks (12-7, seventh in the Western Conference)",
+      "published": "2026-11-30T07:03:37Z",
+      "byline": null,
+      "url": "http://www.espn.com/nba/preview?gameId=401910065",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910065.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "6",
+          "abbr": "DAL",
+          "name": "Dallas Mavericks"
+        },
+        {
+          "espn_id": "2",
+          "abbr": "BOS",
+          "name": "Boston Celtics"
+        }
+      ],
+      "players": [],
+      "game_ids": [
+        "nba-401910065"
+      ]
+    },
+    {
+      "id": "nba-50642481",
+      "sport": "NBA",
+      "headline": "New York faces Chicago, aims for 4th straight road win",
+      "summary": "New York Knicks (12-8, sixth in the Eastern Conference) vs. Chicago Bulls (7-12, 10th in the Eastern Conference)",
+      "published": "2026-11-30T07:03:36Z",
+      "byline": null,
+      "url": "http://www.espn.com/nba/preview?gameId=401910071",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910071.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "4",
+          "abbr": "CHI",
+          "name": "Chicago Bulls"
+        },
+        {
+          "espn_id": "18",
+          "abbr": "NY",
+          "name": "New York Knicks"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50642480",
+      "sport": "NBA",
+      "headline": "Kings take on the Pelicans on 3-game slide",
+      "summary": "New Orleans Pelicans (6-15, 12th in the Western Conference) vs. Sacramento Kings (2-17, 15th in the Western Conference)",
+      "published": "2026-11-30T07:03:35Z",
+      "byline": null,
+      "url": "http://www.espn.com/nba/preview?gameId=401910067",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910067.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "23",
+          "abbr": "SAC",
+          "name": "Sacramento Kings"
+        },
+        {
+          "espn_id": "3",
+          "abbr": "NO",
+          "name": "New Orleans Pelicans"
+        }
+      ],
+      "players": [],
+      "game_ids": [
+        "nba-401910067"
+      ]
+    },
+    {
+      "id": "nba-50642479",
+      "sport": "NBA",
+      "headline": "Philadelphia takes on Memphis in non-conference action",
+      "summary": "Memphis Grizzlies (15-6, fifth in the Western Conference) vs. Philadelphia 76ers (16-5, first in the Eastern Conference)",
+      "published": "2026-11-30T07:03:33Z",
+      "byline": null,
+      "url": "http://www.espn.com/nba/preview?gameId=401910069",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910069.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "20",
+          "abbr": "PHI",
+          "name": "Philadelphia 76ers"
+        },
+        {
+          "espn_id": "29",
+          "abbr": "MEM",
+          "name": "Memphis Grizzlies"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50642478",
+      "sport": "NBA",
+      "headline": "Rockets face the Lakers on 3-game win streak",
+      "summary": "Los Angeles Lakers (16-4, second in the Western Conference) vs. Houston Rockets (15-5, third in the Western Conference)",
+      "published": "2026-11-30T07:03:32Z",
+      "byline": null,
+      "url": "http://www.espn.com/nba/preview?gameId=401910064",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910064.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "10",
+          "abbr": "HOU",
+          "name": "Houston Rockets"
+        },
+        {
+          "espn_id": "13",
+          "abbr": "LAL",
+          "name": "Los Angeles Lakers"
+        }
+      ],
+      "players": [],
+      "game_ids": [
+        "nba-401910064"
+      ]
+    },
+    {
+      "id": "nba-50640635",
+      "sport": "NBA",
+      "headline": "Warriors' Stephen Curry targeting Dec. 7 or 10 return from oblique injury",
+      "summary": "Warriors star Stephen Curry, who has been sidelined because of a torn oblique, said Sunday he is targeting a Dec. 7 return at New Orleans, and if not that, then Dec. 10 at home against Denver.",
+      "published": "2026-11-30T05:10:37Z",
+      "byline": "Anthony Slater",
+      "url": "https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753386_600x400_3-2.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "9",
+          "abbr": "GS",
+          "name": "Golden State Warriors"
+        }
+      ],
+      "players": [
+        "Stephen Curry"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50641548",
+      "sport": "NBA",
+      "headline": "Giannis Antetokounmpo comes off bench in win, says he needed extra warm-up time",
+      "summary": "Giannis Antetokounmpo started Sunday's game off the bench, explaining after the win that he needed more time to loosen up his body before checking in.",
+      "published": "2026-11-30T05:06:18Z",
+      "byline": null,
+      "url": "https://www.espn.com/nba/story/_/id/50641548/giannis-comes-bench-win-needed-extra-warm",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753435_600x400_3-2.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "14",
+          "abbr": "MIA",
+          "name": "Miami Heat"
+        }
+      ],
+      "players": [
+        "Giannis Antetokounmpo"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50641728",
+      "sport": "NBA",
+      "headline": "Dosunmu scores season-high 34 points as Timberwolves handle Kings 116-98",
+      "summary": "\u2014 Ayo Dosunmu scored a season-high 34 points and had six rebounds and six assists in the Minnesota Timberwolves' 116-98 win over the Sacramento Kings on Sunday despite being without LaMelo Ball for a second straight game.",
+      "published": "2026-11-30T04:56:32Z",
+      "byline": null,
+      "url": "http://www.espn.com/nba/recap?gameId=401910060",
       "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910060.png?templateId=espn.applewatch.awayhome.1",
       "premium": false,
       "source": "ESPN",
@@ -754,97 +479,73 @@
       ],
       "players": [],
       "game_ids": [
-        "nba-401910060"
+        "nba-401910067"
       ]
     },
     {
-      "id": "nba-50619615",
+      "id": "nba-50641700",
       "sport": "NBA",
-      "headline": "Indiana plays Chicago, looks to end road skid",
-      "summary": "Indiana Pacers (6-13, 12th in the Eastern Conference) vs. Chicago Bulls (6-12, 11th in the Eastern Conference)",
-      "published": "2026-11-28T07:03:41Z",
+      "headline": "Minnesota Timberwolves vs. Sacramento Kings: Game Highlights",
+      "summary": "Minnesota Timberwolves vs. Sacramento Kings: Game Highlights",
+      "published": "2026-11-30T04:39:52Z",
       "byline": null,
-      "url": "http://www.espn.com/nba/preview?gameId=401910048",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910048.png?templateId=espn.applewatch.awayhome.1",
+      "url": "https://www.espn.com/video/clip/_/id/50641700/game-highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1130/941fa552-0433-47e9-93e2-26928be3a2b8/941fa552-0433-47e9-93e2-26928be3a2b8.jpg",
       "premium": false,
       "source": "ESPN",
       "teams": [
         {
-          "espn_id": "4",
-          "abbr": "CHI",
-          "name": "Chicago Bulls"
-        },
-        {
-          "espn_id": "11",
-          "abbr": "IND",
-          "name": "Indiana Pacers"
+          "espn_id": "16",
+          "abbr": "MIN",
+          "name": "Minnesota Timberwolves"
         }
       ],
-      "players": [],
+      "players": [
+        "Darius Acuff Jr",
+        "Precious Achiuwa",
+        "Ayo Dosunmu"
+      ],
       "game_ids": []
     },
     {
-      "id": "nba-50619614",
+      "id": "nba-50641423",
       "sport": "NBA",
-      "headline": "Philadelphia takes road win streak into matchup with Houston",
-      "summary": "Philadelphia 76ers (16-4, first in the Eastern Conference) vs. Houston Rockets (14-5, fourth in the Western Conference)",
-      "published": "2026-11-28T07:03:40Z",
+      "headline": "LA Clippers vs. Golden State Warriors: Game Highlights",
+      "summary": "LA Clippers vs. Golden State Warriors: Game Highlights",
+      "published": "2026-11-30T04:38:07Z",
       "byline": null,
-      "url": "http://www.espn.com/nba/preview?gameId=401910050",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910050.png?templateId=espn.applewatch.awayhome.1",
+      "url": "https://www.espn.com/video/clip/_/id/50641423/game-highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1130/0759be02-c2a6-4b36-948f-e2117c094188/0759be02-c2a6-4b36-948f-e2117c094188.jpg",
       "premium": false,
       "source": "ESPN",
       "teams": [
         {
-          "espn_id": "10",
-          "abbr": "HOU",
-          "name": "Houston Rockets"
+          "espn_id": "9",
+          "abbr": "GS",
+          "name": "Golden State Warriors"
         },
         {
-          "espn_id": "20",
-          "abbr": "PHI",
-          "name": "Philadelphia 76ers"
+          "espn_id": "12",
+          "abbr": "LAC",
+          "name": "LA Clippers"
         }
       ],
-      "players": [],
+      "players": [
+        "Yaxel Lendeborg",
+        "Darius Garland",
+        "Rui Hachimura",
+        "Derrick Jones Jr"
+      ],
       "game_ids": []
     },
     {
-      "id": "nba-50619613",
+      "id": "nba-50641429",
       "sport": "NBA",
-      "headline": "Mitchell, Cavaliers to host Antetokounmpo and the Heat",
-      "summary": "Miami Heat (11-7, sixth in the Eastern Conference) vs. Cleveland Cavaliers (9-10, seventh in the Eastern Conference)",
-      "published": "2026-11-28T07:03:39Z",
+      "headline": "Gui Santos beats buzzer with layup as Warriors beat Clippers 105-103",
+      "summary": "\u2014 Gui Santos made a layup as the final buzzer sounded and the Golden State Warriors beat the Los Angeles Clippers 105-103 on Sunday night after trailing by 16 early.",
+      "published": "2026-11-30T04:01:33Z",
       "byline": null,
-      "url": "http://www.espn.com/nba/preview?gameId=401910054",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910054.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "5",
-          "abbr": "CLE",
-          "name": "Cleveland Cavaliers"
-        },
-        {
-          "espn_id": "14",
-          "abbr": "MIA",
-          "name": "Miami Heat"
-        }
-      ],
-      "players": [],
-      "game_ids": [
-        "nba-401910054"
-      ]
-    },
-    {
-      "id": "nba-50619611",
-      "sport": "NBA",
-      "headline": "Golden State plays Los Angeles, seeks 9th straight home win",
-      "summary": "Los Angeles Clippers (4-14, 13th in the Western Conference) vs. Golden State Warriors (10-9, 10th in the Western Conference)",
-      "published": "2026-11-28T07:03:38Z",
-      "byline": null,
-      "url": "http://www.espn.com/nba/preview?gameId=401910059",
+      "url": "http://www.espn.com/nba/recap?gameId=401910059",
       "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910059.png?templateId=espn.applewatch.awayhome.1",
       "premium": false,
       "source": "ESPN",
@@ -861,46 +562,127 @@
         }
       ],
       "players": [],
-      "game_ids": [
-        "nba-401910059"
-      ]
+      "game_ids": []
     },
     {
-      "id": "nba-50619609",
+      "id": "nba-50641144",
       "sport": "NBA",
-      "headline": "Memphis plays Los Angeles, seeks 4th straight home win",
-      "summary": "Los Angeles Lakers (15-4, second in the Western Conference) vs. Memphis Grizzlies (15-5, third in the Western Conference)",
-      "published": "2026-11-28T07:03:37Z",
-      "byline": null,
-      "url": "http://www.espn.com/nba/preview?gameId=401910051",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910051.png?templateId=espn.applewatch.awayhome.1",
+      "headline": "Spurs' Victor Wembanyama valuing consistency with fourth 40-10-5 game",
+      "summary": "Victor Wembanyama on Sunday logged his fourth performance this season with at least 40 points, 10 rebounds and five blocks.",
+      "published": "2026-11-30T03:34:39Z",
+      "byline": "Michael C. Wright",
+      "url": "https://www.espn.com/nba/story/_/id/50641144/spurs-victor-wembanyama-consistency-fourth-40-10-5-game",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753410_600x400_3-2.jpg",
       "premium": false,
       "source": "ESPN",
       "teams": [
         {
-          "espn_id": "29",
-          "abbr": "MEM",
-          "name": "Memphis Grizzlies"
-        },
+          "espn_id": "24",
+          "abbr": "SA",
+          "name": "San Antonio Spurs"
+        }
+      ],
+      "players": [
+        "Victor Wembanyama"
+      ],
+      "game_ids": [
+        "nba-401910066"
+      ]
+    },
+    {
+      "id": "nba-50640607",
+      "sport": "NBA",
+      "headline": "Ja Morant returns with 24 points, 10 assists to key Blazers' rally",
+      "summary": "Ja Morant had 24 points and 10 assists, including two key ones in the clutch, to lead the Blazers to a comeback win in his first action in nearly a month.",
+      "published": "2026-11-30T03:00:18Z",
+      "byline": null,
+      "url": "https://www.espn.com/nba/story/_/id/50640607/ja-returns-24-points-10-assists-key-blazers-rally",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753379_600x400_3-2.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "22",
+          "abbr": "POR",
+          "name": "Portland Trail Blazers"
+        }
+      ],
+      "players": [
+        "Ja Morant"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50640781",
+      "sport": "NBA",
+      "headline": "Luka Doncic makes cameo on 'The Simpsons' with mock jersey retirement",
+      "summary": "The Los Angeles Lakers star voiced himself and donned a purple Lakers jersey in Sunday's episode.",
+      "published": "2026-11-30T03:00:09Z",
+      "byline": "Anthony Gharib",
+      "url": "https://www.espn.com/nba/story/_/id/50640781/luka-doncic-simpsons-cameo",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753382_608x342_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
         {
           "espn_id": "13",
           "abbr": "LAL",
           "name": "Los Angeles Lakers"
         }
       ],
-      "players": [],
+      "players": [
+        "Luka Doncic"
+      ],
       "game_ids": [
-        "nba-401910051"
+        "nba-401910064"
       ]
     },
     {
-      "id": "nba-50619608",
+      "id": "nba-50028196",
       "sport": "NBA",
-      "headline": "Portland plays New Orleans, looks for 5th straight home win",
-      "summary": "New Orleans Pelicans (6-14, 12th in the Western Conference) vs. Portland Trail Blazers (13-6, sixth in the Western Conference)",
-      "published": "2026-11-28T07:03:35Z",
+      "headline": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
+      "summary": "The NBA is back. The buzz never left. Bookmark this page for the latest news, rumblings and analysis from ESPN's insiders.",
+      "published": "2026-11-30T02:33:13Z",
+      "byline": "ESPN staff",
+      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+      "image": "https://a.espncdn.com/photo/2026/1112/r1744663_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50640065",
+      "sport": "NBA",
+      "headline": "Blazers' leading scorer Avdija suffers quad contusion in win",
+      "summary": "Portland Trail Blazers scoring leader Deni Avdija left Sunday against the New Orleans Pelicans with a leg injury.",
+      "published": "2026-11-30T02:31:48Z",
+      "byline": "Associated Press",
+      "url": "https://www.espn.com/nba/story/_/id/50640065/avdija-departs-blazers-game-pelicans-injury",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753353_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "22",
+          "abbr": "POR",
+          "name": "Portland Trail Blazers"
+        }
+      ],
+      "players": [
+        "Deni Avdija"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50640549",
+      "sport": "NBA",
+      "headline": "Morant returns with 24 points in Portland's 112-109 victory over New Orleans",
+      "summary": "\u2014 Ja Morant returned from injury with 24 points and 10 assists, and the Portland Trail Blazers staged a late comeback for a 112-109 victory over the New Orleans Pelicans on Sunday.",
+      "published": "2026-11-30T02:05:48Z",
       "byline": null,
-      "url": "http://www.espn.com/nba/preview?gameId=401910058",
+      "url": "http://www.espn.com/nba/recap?gameId=401910058",
       "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910058.png?templateId=espn.applewatch.awayhome.1",
       "premium": false,
       "source": "ESPN",
@@ -918,45 +700,177 @@
       ],
       "players": [],
       "game_ids": [
-        "nba-401910058"
+        "nba-401910067"
       ]
     },
     {
-      "id": "nba-50619607",
+      "id": "nba-50640544",
       "sport": "NBA",
-      "headline": "San Antonio plays Boston, seeks 4th straight home win",
-      "summary": "Boston Celtics (12-7, fourth in the Eastern Conference) vs. San Antonio Spurs (16-4, first in the Western Conference)",
-      "published": "2026-11-28T07:03:34Z",
+      "headline": "New Orleans Pelicans vs. Portland Trail Blazers: Game Highlights",
+      "summary": "New Orleans Pelicans vs. Portland Trail Blazers: Game Highlights",
+      "published": "2026-11-30T02:05:33Z",
       "byline": null,
-      "url": "http://www.espn.com/nba/preview?gameId=401910052",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910052.png?templateId=espn.applewatch.awayhome.1",
+      "url": "https://www.espn.com/video/clip/_/id/50640544/game-highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1130/d647f6c8-785e-4dd7-9c54-afd2fdaccee2/d647f6c8-785e-4dd7-9c54-afd2fdaccee2.jpg",
       "premium": false,
       "source": "ESPN",
       "teams": [
         {
-          "espn_id": "24",
-          "abbr": "SA",
-          "name": "San Antonio Spurs"
+          "espn_id": "22",
+          "abbr": "POR",
+          "name": "Portland Trail Blazers"
         },
         {
-          "espn_id": "2",
-          "abbr": "BOS",
-          "name": "Boston Celtics"
+          "espn_id": "3",
+          "abbr": "NO",
+          "name": "New Orleans Pelicans"
+        }
+      ],
+      "players": [
+        "Ja Morant",
+        "Jrue Holiday",
+        "Derik Queen",
+        "Trey Murphy III"
+      ],
+      "game_ids": [
+        "nba-401910067"
+      ]
+    },
+    {
+      "id": "nba-50640365",
+      "sport": "NBA",
+      "headline": "Denver Nuggets vs. Toronto Raptors: Game Highlights",
+      "summary": "Denver Nuggets vs. Toronto Raptors: Game Highlights",
+      "published": "2026-11-30T02:05:29Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50640365/game-highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1130/3c15edd3-7db0-415e-b27d-17f1be6a1e07/3c15edd3-7db0-415e-b27d-17f1be6a1e07.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "28",
+          "abbr": "TOR",
+          "name": "Toronto Raptors"
+        },
+        {
+          "espn_id": "7",
+          "abbr": "DEN",
+          "name": "Denver Nuggets"
+        }
+      ],
+      "players": [
+        "Aaron Gordon",
+        "Trayce Jackson-Davis",
+        "Scottie Barnes",
+        "Nikola Jokic",
+        "Collin Murray-Boyles"
+      ],
+      "game_ids": [
+        "nba-401910062"
+      ]
+    },
+    {
+      "id": "nba-50640329",
+      "sport": "NBA",
+      "headline": "Atlanta Hawks vs. New York Knicks: Game Highlights",
+      "summary": "Atlanta Hawks vs. New York Knicks: Game Highlights",
+      "published": "2026-11-30T02:03:44Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50640329/game-highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1130/492b63ba-2bce-406c-8118-747615163da8/492b63ba-2bce-406c-8118-747615163da8.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "18",
+          "abbr": "NY",
+          "name": "New York Knicks"
+        },
+        {
+          "espn_id": "1",
+          "abbr": "ATL",
+          "name": "Atlanta Hawks"
+        }
+      ],
+      "players": [
+        "Jalen Johnson",
+        "Karl-Anthony Towns",
+        "Tyler Kolek",
+        "Jalen Brunson",
+        "Corey Kispert"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50640433",
+      "sport": "NBA",
+      "headline": "Orlando Magic vs. Detroit Pistons: Game Highlights",
+      "summary": "Orlando Magic vs. Detroit Pistons: Game Highlights",
+      "published": "2026-11-30T02:02:52Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50640433/game-highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1130/f4f8b554-c445-4a21-b419-96c3b61a2e92/f4f8b554-c445-4a21-b419-96c3b61a2e92.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "19",
+          "abbr": "ORL",
+          "name": "Orlando Magic"
+        },
+        {
+          "espn_id": "8",
+          "abbr": "DET",
+          "name": "Detroit Pistons"
+        }
+      ],
+      "players": [
+        "Isaiah Joe",
+        "Franz Wagner",
+        "Ausar Thompson",
+        "Wendell Carter Jr"
+      ],
+      "game_ids": [
+        "nba-401910062"
+      ]
+    },
+    {
+      "id": "nba-50640445",
+      "sport": "NBA",
+      "headline": "Franz Wagner's 31 points and Desmond Bane's 27 lead Magic to 108-101 win over Pistons",
+      "summary": "\u2014 Franz Wagner scored 31 points and Desmond Bane added 27 as the Orlando Magic beat the Detroit Pistons 108-101 on Sunday.",
+      "published": "2026-11-30T01:51:33Z",
+      "byline": null,
+      "url": "http://www.espn.com/nba/recap?gameId=401910055",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910055.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "8",
+          "abbr": "DET",
+          "name": "Detroit Pistons"
+        },
+        {
+          "espn_id": "19",
+          "abbr": "ORL",
+          "name": "Orlando Magic"
         }
       ],
       "players": [],
       "game_ids": [
-        "nba-401910052"
+        "nba-401910062"
       ]
     },
     {
-      "id": "nba-50619606",
+      "id": "nba-50640425",
       "sport": "NBA",
-      "headline": "Denver plays Toronto, aims for 5th straight road win",
-      "summary": "Denver Nuggets (11-6, seventh in the Western Conference) vs. Toronto Raptors (7-11, ninth in the Eastern Conference)",
-      "published": "2026-11-28T07:03:33Z",
+      "headline": "Barnes matches career high with 41 points as Raptors beat Nuggets 118-105",
+      "summary": "\u2014 Scottie Barnes matched his career high with 41 points and added 10 rebounds, Collin Murray-Boyles scored 18 points and the Toronto Raptors beat Denver 118-105 on Sunday night, snapping a seven-game losing streak against the Nuggets.",
+      "published": "2026-11-30T01:49:32Z",
       "byline": null,
-      "url": "http://www.espn.com/nba/preview?gameId=401910057",
+      "url": "http://www.espn.com/nba/recap?gameId=401910057",
       "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910057.png?templateId=espn.applewatch.awayhome.1",
       "premium": false,
       "source": "ESPN",
@@ -974,8 +888,114 @@
       ],
       "players": [],
       "game_ids": [
-        "nba-401910057"
+        "nba-401910062"
       ]
+    },
+    {
+      "id": "nba-50640404",
+      "sport": "NBA",
+      "headline": "Hawks never trail in a 132-108 victory over the Knicks",
+      "summary": "\u2014 Jalen Johnson scored 26 points and the Atlanta Hawks never trailed in a 132-108 victory over the New York Knicks on Sunday night.",
+      "published": "2026-11-30T01:41:32Z",
+      "byline": null,
+      "url": "http://www.espn.com/nba/recap?gameId=401910056",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910056.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "18",
+          "abbr": "NY",
+          "name": "New York Knicks"
+        },
+        {
+          "espn_id": "1",
+          "abbr": "ATL",
+          "name": "Atlanta Hawks"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50639777",
+      "sport": "NBA",
+      "headline": "Phoenix Suns vs. Utah Jazz: Game Highlights",
+      "summary": "Phoenix Suns vs. Utah Jazz: Game Highlights",
+      "published": "2026-11-30T01:17:20Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50639777/game-highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1130/1639dcdd-f666-4a8f-af08-39a686ee5ebd/1639dcdd-f666-4a8f-af08-39a686ee5ebd.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "26",
+          "abbr": "UTAH",
+          "name": "Utah Jazz"
+        },
+        {
+          "espn_id": "21",
+          "abbr": "PHX",
+          "name": "Phoenix Suns"
+        }
+      ],
+      "players": [
+        "Khaman Maluach",
+        "Jusuf Nurkic",
+        "Keyonte George",
+        "Devin Booker"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50640024",
+      "sport": "NBA",
+      "headline": "Sources: Jazz signing free agent guard Cam Thomas to 2-year deal",
+      "summary": "Free agent guard Cam Thomas is signing a two-year deal with the Utah Jazz, sources told ESPN's Shams Charania on Sunday.",
+      "published": "2026-11-30T01:10:44Z",
+      "byline": null,
+      "url": "https://www.espn.com/nba/story/_/id/50640024/sources-jazz-signing-free-agent-guard-thomas-2-year-deal",
+      "image": "https://a.espncdn.com/photo/2026/0324/r1632984_600x400_3-2.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "26",
+          "abbr": "UTAH",
+          "name": "Utah Jazz"
+        }
+      ],
+      "players": [
+        "Cam Thomas"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50639792",
+      "sport": "NBA",
+      "headline": "Keyonte George scores 33 points to help the struggling Jazz beat the Suns",
+      "summary": "\u2014 Keyonte George scored 33 points and the Utah Jazz beat the Phoenix Suns 112-105 on Sunday to end a four-game losing streak and improve to 4-17.",
+      "published": "2026-11-30T00:35:32Z",
+      "byline": null,
+      "url": "http://www.espn.com/nba/recap?gameId=401910053",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910053.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "26",
+          "abbr": "UTAH",
+          "name": "Utah Jazz"
+        },
+        {
+          "espn_id": "21",
+          "abbr": "PHX",
+          "name": "Phoenix Suns"
+        }
+      ],
+      "players": [],
+      "game_ids": []
     }
   ]
 }

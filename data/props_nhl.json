@@ -1,11 +1,11 @@
 {
   "meta": {
     "league": "NHL",
-    "run_id": "20261129T194526",
-    "generated_at": "2026-11-29T19:45:48+00:00",
+    "run_id": "20261130T145940",
+    "generated_at": "2026-11-30T14:59:49+00:00",
     "iterations": 50000,
     "games": 6,
-    "total_props": 304
+    "total_props": 307
   },
   "games": {
     "nhl-401892825": [
@@ -17,7 +17,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.08,
+        "mean": 2.09,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -26,15 +26,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.5815
+            "over_prob": 0.5796
           },
           {
             "line": 2.5,
-            "over_prob": 0.3396
+            "over_prob": 0.3425
           },
           {
             "line": 3.5,
-            "over_prob": 0.1754
+            "over_prob": 0.1788
           }
         ]
       },
@@ -46,7 +46,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 1.18,
+        "mean": 1.19,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -55,15 +55,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.6732
+            "over_prob": 0.6744
           },
           {
             "line": 1.5,
-            "over_prob": 0.3253
+            "over_prob": 0.3298
           },
           {
             "line": 2.5,
-            "over_prob": 0.1241
+            "over_prob": 0.1262
           }
         ]
       },
@@ -84,15 +84,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3999
+            "over_prob": 0.4044
           },
           {
             "line": 1.5,
-            "over_prob": 0.1075
+            "over_prob": 0.1086
           },
           {
             "line": 2.5,
-            "over_prob": 0.0236
+            "over_prob": 0.0237
           }
         ]
       },
@@ -113,7 +113,7 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4539
+            "over_prob": 0.4558
           },
           {
             "line": 1.5,
@@ -121,7 +121,7 @@
           },
           {
             "line": 2.5,
-            "over_prob": 0.0352
+            "over_prob": 0.0356
           }
         ]
       },
@@ -133,7 +133,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.14,
+        "mean": 2.13,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -142,15 +142,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.593
+            "over_prob": 0.5911
           },
           {
             "line": 2.5,
-            "over_prob": 0.3565
+            "over_prob": 0.3512
           },
           {
             "line": 3.5,
-            "over_prob": 0.1874
+            "over_prob": 0.1864
           }
         ]
       },
@@ -171,15 +171,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.547
+            "over_prob": 0.5525
           },
           {
             "line": 1.5,
-            "over_prob": 0.2044
+            "over_prob": 0.2057
           },
           {
             "line": 2.5,
-            "over_prob": 0.058
+            "over_prob": 0.0571
           }
         ]
       },
@@ -191,7 +191,7 @@
         "status": "Healthy",
         "stat": "goals",
         "label": "Goals",
-        "mean": 0.45,
+        "mean": 0.46,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -200,15 +200,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3512
+            "over_prob": 0.3563
           },
           {
             "line": 1.5,
-            "over_prob": 0.0812
+            "over_prob": 0.0821
           },
           {
             "line": 2.5,
-            "over_prob": 0.0149
+            "over_prob": 0.0144
           }
         ]
       },
@@ -229,15 +229,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3062
+            "over_prob": 0.307
           },
           {
             "line": 1.5,
-            "over_prob": 0.0601
+            "over_prob": 0.059
           },
           {
             "line": 2.5,
-            "over_prob": 0.0092
+            "over_prob": 0.0087
           }
         ]
       },
@@ -258,15 +258,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.5143
+            "over_prob": 0.5149
           },
           {
             "line": 2.5,
-            "over_prob": 0.2778
+            "over_prob": 0.2791
           },
           {
             "line": 3.5,
-            "over_prob": 0.1316
+            "over_prob": 0.1313
           }
         ]
       },
@@ -287,15 +287,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5495
+            "over_prob": 0.5519
           },
           {
             "line": 1.5,
-            "over_prob": 0.2134
+            "over_prob": 0.2115
           },
           {
             "line": 2.5,
-            "over_prob": 0.0643
+            "over_prob": 0.0655
           }
         ]
       },
@@ -316,15 +316,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5256
+            "over_prob": 0.5274
           },
           {
             "line": 1.5,
-            "over_prob": 0.1949
+            "over_prob": 0.1933
           },
           {
             "line": 2.5,
-            "over_prob": 0.0572
+            "over_prob": 0.0581
           }
         ]
       },
@@ -336,7 +336,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.03,
+        "mean": 2.02,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -345,15 +345,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.5694
+            "over_prob": 0.5669
           },
           {
             "line": 2.5,
-            "over_prob": 0.3273
+            "over_prob": 0.3298
           },
           {
             "line": 3.5,
-            "over_prob": 0.1664
+            "over_prob": 0.1659
           }
         ]
       },
@@ -365,7 +365,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.73,
+        "mean": 0.72,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -374,15 +374,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5063
+            "over_prob": 0.5026
           },
           {
             "line": 1.5,
-            "over_prob": 0.1686
+            "over_prob": 0.167
           },
           {
             "line": 2.5,
-            "over_prob": 0.0431
+            "over_prob": 0.0421
           }
         ]
       },
@@ -394,7 +394,7 @@
         "status": "Healthy",
         "stat": "goals",
         "label": "Goals",
-        "mean": 0.43,
+        "mean": 0.42,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -403,15 +403,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.337
+            "over_prob": 0.3313
           },
           {
             "line": 1.5,
-            "over_prob": 0.0736
+            "over_prob": 0.0716
           },
           {
             "line": 2.5,
-            "over_prob": 0.0127
+            "over_prob": 0.0123
           }
         ]
       },
@@ -423,7 +423,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.18,
+        "mean": 2.17,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -432,15 +432,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.6037
+            "over_prob": 0.6004
           },
           {
             "line": 2.5,
-            "over_prob": 0.3641
+            "over_prob": 0.3608
           },
           {
             "line": 3.5,
-            "over_prob": 0.1924
+            "over_prob": 0.1904
           }
         ]
       },
@@ -461,15 +461,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4805
+            "over_prob": 0.484
           },
           {
             "line": 1.5,
-            "over_prob": 0.1547
+            "over_prob": 0.153
           },
           {
             "line": 2.5,
-            "over_prob": 0.0376
+            "over_prob": 0.0366
           }
         ]
       },
@@ -481,7 +481,7 @@
         "status": "Healthy",
         "stat": "goals",
         "label": "Goals",
-        "mean": 0.27,
+        "mean": 0.26,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -490,15 +490,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2264
+            "over_prob": 0.2263
           },
           {
             "line": 1.5,
-            "over_prob": 0.0341
+            "over_prob": 0.0331
           },
           {
             "line": 2.5,
-            "over_prob": 0.0045
+            "over_prob": 0.0036
           }
         ]
       },
@@ -519,15 +519,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3301
+            "over_prob": 0.3338
           },
           {
             "line": 1.5,
-            "over_prob": 0.0725
+            "over_prob": 0.0711
           },
           {
             "line": 2.5,
-            "over_prob": 0.0122
+            "over_prob": 0.0121
           }
         ]
       },
@@ -539,24 +539,24 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 1.7,
+        "mean": 1.71,
         "median": 1.0,
         "p10": 0.0,
         "p25": 1.0,
-        "p75": 2.0,
+        "p75": 3.0,
         "p90": 4.0,
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.7841
+            "over_prob": 0.7829
           },
           {
             "line": 1.5,
-            "over_prob": 0.4832
+            "over_prob": 0.4846
           },
           {
             "line": 2.5,
-            "over_prob": 0.2491
+            "over_prob": 0.253
           }
         ]
       },
@@ -577,15 +577,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4287
+            "over_prob": 0.4298
           },
           {
             "line": 1.5,
-            "over_prob": 0.1225
+            "over_prob": 0.1182
           },
           {
             "line": 2.5,
-            "over_prob": 0.0269
+            "over_prob": 0.0259
           }
         ]
       },
@@ -606,15 +606,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3797
+            "over_prob": 0.3808
           },
           {
             "line": 1.5,
-            "over_prob": 0.0982
+            "over_prob": 0.0932
           },
           {
             "line": 2.5,
-            "over_prob": 0.0196
+            "over_prob": 0.0182
           }
         ]
       },
@@ -635,15 +635,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.7075
+            "over_prob": 0.7071
           },
           {
             "line": 1.5,
-            "over_prob": 0.3705
+            "over_prob": 0.3717
           },
           {
             "line": 2.5,
-            "over_prob": 0.1615
+            "over_prob": 0.1606
           }
         ]
       },
@@ -664,15 +664,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4613
+            "over_prob": 0.4635
           },
           {
             "line": 1.5,
-            "over_prob": 0.1376
+            "over_prob": 0.1374
           },
           {
             "line": 2.5,
-            "over_prob": 0.0323
+            "over_prob": 0.0322
           }
         ]
       },
@@ -693,15 +693,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2908
+            "over_prob": 0.2923
           },
           {
             "line": 1.5,
-            "over_prob": 0.0559
+            "over_prob": 0.0542
           },
           {
             "line": 2.5,
-            "over_prob": 0.0082
+            "over_prob": 0.0083
           }
         ]
       },
@@ -713,24 +713,24 @@
         "status": "Healthy",
         "stat": "saves",
         "label": "Goalie Saves",
-        "mean": 24.0,
-        "median": 24.0,
-        "p10": 16.0,
+        "mean": 23.9,
+        "median": 23.0,
+        "p10": 15.0,
         "p25": 19.0,
         "p75": 28.0,
         "p90": 33.0,
         "lines": [
           {
-            "line": 22.5,
-            "over_prob": 0.5593
+            "line": 21.5,
+            "over_prob": 0.6147
           },
           {
-            "line": 24.5,
-            "over_prob": 0.4415
+            "line": 23.5,
+            "over_prob": 0.4967
           },
           {
-            "line": 26.5,
-            "over_prob": 0.335
+            "line": 25.5,
+            "over_prob": 0.3837
           }
         ]
       },
@@ -751,15 +751,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.7218
+            "over_prob": 0.7229
           },
           {
             "line": 2.5,
-            "over_prob": 0.4818
+            "over_prob": 0.4827
           },
           {
             "line": 3.5,
-            "over_prob": 0.2744
+            "over_prob": 0.2737
           }
         ]
       },
@@ -771,7 +771,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.61,
+        "mean": 2.59,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -780,15 +780,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.6868
+            "over_prob": 0.6815
           },
           {
             "line": 2.5,
-            "over_prob": 0.4587
+            "over_prob": 0.4559
           },
           {
             "line": 3.5,
-            "over_prob": 0.2757
+            "over_prob": 0.2735
           }
         ]
       },
@@ -809,15 +809,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.6721
+            "over_prob": 0.6749
           },
           {
             "line": 1.5,
-            "over_prob": 0.3267
+            "over_prob": 0.327
           },
           {
             "line": 2.5,
-            "over_prob": 0.1246
+            "over_prob": 0.1264
           }
         ]
       },
@@ -838,15 +838,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3529
+            "over_prob": 0.3504
           },
           {
             "line": 1.5,
-            "over_prob": 0.0801
+            "over_prob": 0.0785
           },
           {
             "line": 2.5,
-            "over_prob": 0.0147
+            "over_prob": 0.0144
           }
         ]
       },
@@ -858,8 +858,8 @@
         "status": "Healthy",
         "stat": "assists",
         "label": "Assists",
-        "mean": 0.73,
-        "median": 0.0,
+        "mean": 0.74,
+        "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
         "p75": 1.0,
@@ -867,15 +867,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.496
+            "over_prob": 0.5012
           },
           {
             "line": 1.5,
-            "over_prob": 0.1715
+            "over_prob": 0.1735
           },
           {
             "line": 2.5,
-            "over_prob": 0.0477
+            "over_prob": 0.0482
           }
         ]
       },
@@ -887,7 +887,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.59,
+        "mean": 2.58,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -896,15 +896,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.6842
+            "over_prob": 0.6822
           },
           {
             "line": 2.5,
-            "over_prob": 0.4568
+            "over_prob": 0.4552
           },
           {
             "line": 3.5,
-            "over_prob": 0.2699
+            "over_prob": 0.2696
           }
         ]
       },
@@ -916,7 +916,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 1.06,
+        "mean": 1.07,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -925,15 +925,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.6265
+            "over_prob": 0.6282
           },
           {
             "line": 1.5,
-            "over_prob": 0.283
+            "over_prob": 0.2878
           },
           {
             "line": 2.5,
-            "over_prob": 0.1033
+            "over_prob": 0.1046
           }
         ]
       },
@@ -954,15 +954,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5798
+            "over_prob": 0.579
           },
           {
             "line": 1.5,
-            "over_prob": 0.2412
+            "over_prob": 0.2455
           },
           {
             "line": 2.5,
-            "over_prob": 0.0815
+            "over_prob": 0.0837
           }
         ]
       },
@@ -983,15 +983,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.6076
+            "over_prob": 0.6108
           },
           {
             "line": 2.5,
-            "over_prob": 0.3716
+            "over_prob": 0.3691
           },
           {
             "line": 3.5,
-            "over_prob": 0.2005
+            "over_prob": 0.1999
           }
         ]
       },
@@ -1012,15 +1012,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.6215
+            "over_prob": 0.6248
           },
           {
             "line": 1.5,
-            "over_prob": 0.2707
+            "over_prob": 0.2717
           },
           {
             "line": 2.5,
-            "over_prob": 0.0924
+            "over_prob": 0.0913
           }
         ]
       },
@@ -1041,15 +1041,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3955
+            "over_prob": 0.399
           },
           {
             "line": 1.5,
-            "over_prob": 0.106
+            "over_prob": 0.1053
           },
           {
             "line": 2.5,
-            "over_prob": 0.0223
+            "over_prob": 0.0211
           }
         ]
       },
@@ -1070,15 +1070,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3754
+            "over_prob": 0.3759
           },
           {
             "line": 1.5,
-            "over_prob": 0.0929
+            "over_prob": 0.0931
           },
           {
             "line": 2.5,
-            "over_prob": 0.0181
+            "over_prob": 0.018
           }
         ]
       },
@@ -1090,7 +1090,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 1.6,
+        "mean": 1.61,
         "median": 1.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -1099,15 +1099,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.7669
+            "over_prob": 0.7689
           },
           {
             "line": 1.5,
-            "over_prob": 0.4576
+            "over_prob": 0.4561
           },
           {
             "line": 2.5,
-            "over_prob": 0.2266
+            "over_prob": 0.2275
           }
         ]
       },
@@ -1119,7 +1119,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.98,
+        "mean": 0.99,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -1128,15 +1128,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.6079
+            "over_prob": 0.6107
           },
           {
             "line": 1.5,
-            "over_prob": 0.2569
+            "over_prob": 0.2586
           },
           {
             "line": 2.5,
-            "over_prob": 0.087
+            "over_prob": 0.0858
           }
         ]
       },
@@ -1157,15 +1157,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2993
+            "over_prob": 0.2997
           },
           {
             "line": 1.5,
-            "over_prob": 0.0583
+            "over_prob": 0.0576
           },
           {
             "line": 2.5,
-            "over_prob": 0.0084
+            "over_prob": 0.0089
           }
         ]
       },
@@ -1186,15 +1186,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4407
+            "over_prob": 0.4448
           },
           {
             "line": 1.5,
-            "over_prob": 0.1328
+            "over_prob": 0.1334
           },
           {
             "line": 2.5,
-            "over_prob": 0.0336
+            "over_prob": 0.0325
           }
         ]
       },
@@ -1206,7 +1206,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.2,
+        "mean": 2.19,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -1215,15 +1215,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.6069
+            "over_prob": 0.6052
           },
           {
             "line": 2.5,
-            "over_prob": 0.3674
+            "over_prob": 0.3662
           },
           {
             "line": 3.5,
-            "over_prob": 0.1993
+            "over_prob": 0.1961
           }
         ]
       },
@@ -1244,15 +1244,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.357
+            "over_prob": 0.3555
           },
           {
             "line": 1.5,
-            "over_prob": 0.0777
+            "over_prob": 0.0788
           },
           {
             "line": 2.5,
-            "over_prob": 0.013
+            "over_prob": 0.0129
           }
         ]
       },
@@ -1273,15 +1273,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.7164
+            "over_prob": 0.714
           },
           {
             "line": 1.5,
-            "over_prob": 0.3859
+            "over_prob": 0.3845
           },
           {
             "line": 2.5,
-            "over_prob": 0.1698
+            "over_prob": 0.1708
           }
         ]
       },
@@ -1302,15 +1302,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3648
+            "over_prob": 0.3647
           },
           {
             "line": 1.5,
-            "over_prob": 0.0804
+            "over_prob": 0.0818
           },
           {
             "line": 2.5,
-            "over_prob": 0.0136
+            "over_prob": 0.0139
           }
         ]
       },
@@ -1331,15 +1331,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2032
+            "over_prob": 0.2037
           },
           {
             "line": 1.5,
-            "over_prob": 0.0262
+            "over_prob": 0.0251
           },
           {
             "line": 2.5,
-            "over_prob": 0.0025
+            "over_prob": 0.0026
           }
         ]
       },
@@ -1360,15 +1360,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.5418
+            "over_prob": 0.5407
           },
           {
             "line": 2.5,
-            "over_prob": 0.3002
+            "over_prob": 0.3007
           },
           {
             "line": 3.5,
-            "over_prob": 0.1482
+            "over_prob": 0.1474
           }
         ]
       },
@@ -1389,15 +1389,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2665
+            "over_prob": 0.268
           },
           {
             "line": 1.5,
-            "over_prob": 0.0421
+            "over_prob": 0.0446
           },
           {
             "line": 2.5,
-            "over_prob": 0.0059
+            "over_prob": 0.0057
           }
         ]
       },
@@ -1409,7 +1409,7 @@
         "status": "Healthy",
         "stat": "saves",
         "label": "Goalie Saves",
-        "mean": 24.9,
+        "mean": 24.88,
         "median": 24.0,
         "p10": 16.0,
         "p25": 20.0,
@@ -1418,15 +1418,15 @@
         "lines": [
           {
             "line": 22.5,
-            "over_prob": 0.6076
+            "over_prob": 0.6089
           },
           {
             "line": 24.5,
-            "over_prob": 0.4915
+            "over_prob": 0.4923
           },
           {
             "line": 26.5,
-            "over_prob": 0.3833
+            "over_prob": 0.3814
           }
         ]
       },
@@ -1438,7 +1438,7 @@
         "status": "Healthy",
         "stat": "goals_allowed",
         "label": "Goals Allowed",
-        "mean": 2.81,
+        "mean": 2.8,
         "median": 3.0,
         "p10": 1.0,
         "p25": 2.0,
@@ -1447,15 +1447,15 @@
         "lines": [
           {
             "line": 2.5,
-            "over_prob": 0.5251
+            "over_prob": 0.5217
           },
           {
             "line": 3.5,
-            "over_prob": 0.3126
+            "over_prob": 0.3099
           },
           {
             "line": 4.5,
-            "over_prob": 0.1621
+            "over_prob": 0.16
           }
         ]
       }
@@ -1469,7 +1469,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 3.13,
+        "mean": 3.12,
         "median": 3.0,
         "p10": 1.0,
         "p25": 2.0,
@@ -1478,15 +1478,15 @@
         "lines": [
           {
             "line": 2.5,
-            "over_prob": 0.5636
+            "over_prob": 0.5629
           },
           {
             "line": 3.5,
-            "over_prob": 0.3752
+            "over_prob": 0.3733
           },
           {
             "line": 4.5,
-            "over_prob": 0.2282
+            "over_prob": 0.2271
           }
         ]
       },
@@ -1498,7 +1498,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 1.43,
+        "mean": 1.42,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -1507,15 +1507,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.7379
+            "over_prob": 0.7383
           },
           {
             "line": 1.5,
-            "over_prob": 0.4063
+            "over_prob": 0.4099
           },
           {
             "line": 2.5,
-            "over_prob": 0.1796
+            "over_prob": 0.1786
           }
         ]
       },
@@ -1536,15 +1536,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.421
+            "over_prob": 0.4209
           },
           {
             "line": 1.5,
-            "over_prob": 0.1172
+            "over_prob": 0.1179
           },
           {
             "line": 2.5,
-            "over_prob": 0.026
+            "over_prob": 0.0267
           }
         ]
       },
@@ -1565,15 +1565,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5477
+            "over_prob": 0.5498
           },
           {
             "line": 1.5,
-            "over_prob": 0.2142
+            "over_prob": 0.2134
           },
           {
             "line": 2.5,
-            "over_prob": 0.0679
+            "over_prob": 0.0659
           }
         ]
       },
@@ -1585,7 +1585,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.99,
+        "mean": 3.0,
         "median": 3.0,
         "p10": 1.0,
         "p25": 1.0,
@@ -1594,15 +1594,15 @@
         "lines": [
           {
             "line": 2.5,
-            "over_prob": 0.5364
+            "over_prob": 0.5375
           },
           {
             "line": 3.5,
-            "over_prob": 0.3474
+            "over_prob": 0.3517
           },
           {
             "line": 4.5,
-            "over_prob": 0.2067
+            "over_prob": 0.2096
           }
         ]
       },
@@ -1614,7 +1614,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 1.02,
+        "mean": 1.03,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -1623,15 +1623,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.6168
+            "over_prob": 0.6232
           },
           {
             "line": 1.5,
-            "over_prob": 0.2698
+            "over_prob": 0.2735
           },
           {
             "line": 2.5,
-            "over_prob": 0.0927
+            "over_prob": 0.0961
           }
         ]
       },
@@ -1652,15 +1652,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2703
+            "over_prob": 0.2748
           },
           {
             "line": 1.5,
-            "over_prob": 0.0483
+            "over_prob": 0.0472
           },
           {
             "line": 2.5,
-            "over_prob": 0.0065
+            "over_prob": 0.007
           }
         ]
       },
@@ -1672,7 +1672,7 @@
         "status": "Healthy",
         "stat": "assists",
         "label": "Assists",
-        "mean": 0.69,
+        "mean": 0.7,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -1681,15 +1681,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4779
+            "over_prob": 0.4816
           },
           {
             "line": 1.5,
-            "over_prob": 0.1574
+            "over_prob": 0.161
           },
           {
             "line": 2.5,
-            "over_prob": 0.042
+            "over_prob": 0.0443
           }
         ]
       },
@@ -1710,15 +1710,15 @@
         "lines": [
           {
             "line": 2.5,
-            "over_prob": 0.5348
+            "over_prob": 0.535
           },
           {
             "line": 3.5,
-            "over_prob": 0.3456
+            "over_prob": 0.3472
           },
           {
             "line": 4.5,
-            "over_prob": 0.2048
+            "over_prob": 0.2071
           }
         ]
       },
@@ -1739,15 +1739,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5883
+            "over_prob": 0.5885
           },
           {
             "line": 1.5,
-            "over_prob": 0.2373
+            "over_prob": 0.2402
           },
           {
             "line": 2.5,
-            "over_prob": 0.0748
+            "over_prob": 0.0756
           }
         ]
       },
@@ -1759,7 +1759,7 @@
         "status": "Healthy",
         "stat": "goals",
         "label": "Goals",
-        "mean": 0.42,
+        "mean": 0.43,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -1768,15 +1768,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3354
+            "over_prob": 0.3386
           },
           {
             "line": 1.5,
-            "over_prob": 0.0735
+            "over_prob": 0.0745
           },
           {
             "line": 2.5,
-            "over_prob": 0.0131
+            "over_prob": 0.0128
           }
         ]
       },
@@ -1797,11 +1797,11 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3821
+            "over_prob": 0.3802
           },
           {
             "line": 1.5,
-            "over_prob": 0.0955
+            "over_prob": 0.0975
           },
           {
             "line": 2.5,
@@ -1817,7 +1817,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 3.06,
+        "mean": 3.1,
         "median": 3.0,
         "p10": 1.0,
         "p25": 2.0,
@@ -1826,15 +1826,15 @@
         "lines": [
           {
             "line": 2.5,
-            "over_prob": 0.5494
+            "over_prob": 0.5591
           },
           {
             "line": 3.5,
-            "over_prob": 0.3607
+            "over_prob": 0.3653
           },
           {
             "line": 4.5,
-            "over_prob": 0.2173
+            "over_prob": 0.2243
           }
         ]
       },
@@ -1846,7 +1846,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.97,
+        "mean": 0.98,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -1855,15 +1855,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.6076
+            "over_prob": 0.6066
           },
           {
             "line": 1.5,
-            "over_prob": 0.2543
+            "over_prob": 0.2558
           },
           {
             "line": 2.5,
-            "over_prob": 0.0814
+            "over_prob": 0.0843
           }
         ]
       },
@@ -1875,7 +1875,7 @@
         "status": "Healthy",
         "stat": "goals",
         "label": "Goals",
-        "mean": 0.52,
+        "mean": 0.53,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -1884,15 +1884,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3951
+            "over_prob": 0.3946
           },
           {
             "line": 1.5,
-            "over_prob": 0.1031
+            "over_prob": 0.1054
           },
           {
             "line": 2.5,
-            "over_prob": 0.0214
+            "over_prob": 0.0223
           }
         ]
       },
@@ -1913,15 +1913,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.352
+            "over_prob": 0.35
           },
           {
             "line": 1.5,
-            "over_prob": 0.0796
+            "over_prob": 0.0816
           },
           {
             "line": 2.5,
-            "over_prob": 0.0143
+            "over_prob": 0.0154
           }
         ]
       },
@@ -1933,7 +1933,7 @@
         "status": "Day-To-Day",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.44,
+        "mean": 2.45,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -1942,15 +1942,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.6563
+            "over_prob": 0.6569
           },
           {
             "line": 2.5,
-            "over_prob": 0.422
+            "over_prob": 0.4263
           },
           {
             "line": 3.5,
-            "over_prob": 0.2416
+            "over_prob": 0.2447
           }
         ]
       },
@@ -1966,20 +1966,20 @@
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
-        "p75": 1.0,
+        "p75": 2.0,
         "p90": 2.0,
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5993
+            "over_prob": 0.5952
           },
           {
             "line": 1.5,
-            "over_prob": 0.2482
+            "over_prob": 0.2502
           },
           {
             "line": 2.5,
-            "over_prob": 0.0813
+            "over_prob": 0.0827
           }
         ]
       },
@@ -2000,15 +2000,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.223
+            "over_prob": 0.2247
           },
           {
             "line": 1.5,
-            "over_prob": 0.0315
+            "over_prob": 0.0317
           },
           {
             "line": 2.5,
-            "over_prob": 0.0036
+            "over_prob": 0.0039
           }
         ]
       },
@@ -2029,15 +2029,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4853
+            "over_prob": 0.4796
           },
           {
             "line": 1.5,
-            "over_prob": 0.1585
+            "over_prob": 0.1619
           },
           {
             "line": 2.5,
-            "over_prob": 0.0428
+            "over_prob": 0.0435
           }
         ]
       },
@@ -2053,20 +2053,20 @@
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
-        "p75": 4.0,
+        "p75": 3.0,
         "p90": 5.0,
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.6659
+            "over_prob": 0.6629
           },
           {
             "line": 2.5,
-            "over_prob": 0.4323
+            "over_prob": 0.4317
           },
           {
             "line": 3.5,
-            "over_prob": 0.2508
+            "over_prob": 0.2491
           }
         ]
       },
@@ -2078,7 +2078,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.77,
+        "mean": 0.78,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -2087,15 +2087,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5196
+            "over_prob": 0.5211
           },
           {
             "line": 1.5,
-            "over_prob": 0.1838
+            "over_prob": 0.1874
           },
           {
             "line": 2.5,
-            "over_prob": 0.0522
+            "over_prob": 0.053
           }
         ]
       },
@@ -2116,15 +2116,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4495
+            "over_prob": 0.4518
           },
           {
             "line": 1.5,
-            "over_prob": 0.1387
+            "over_prob": 0.1397
           },
           {
             "line": 2.5,
-            "over_prob": 0.034
+            "over_prob": 0.0343
           }
         ]
       },
@@ -2145,15 +2145,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.7776
+            "over_prob": 0.7784
           },
           {
             "line": 1.5,
-            "over_prob": 0.4779
+            "over_prob": 0.4773
           },
           {
             "line": 2.5,
-            "over_prob": 0.2401
+            "over_prob": 0.2433
           }
         ]
       },
@@ -2174,15 +2174,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5632
+            "over_prob": 0.5628
           },
           {
             "line": 1.5,
-            "over_prob": 0.2135
+            "over_prob": 0.213
           },
           {
             "line": 2.5,
-            "over_prob": 0.0626
+            "over_prob": 0.0616
           }
         ]
       },
@@ -2203,15 +2203,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3407
+            "over_prob": 0.3401
           },
           {
             "line": 1.5,
-            "over_prob": 0.0756
+            "over_prob": 0.075
           },
           {
             "line": 2.5,
-            "over_prob": 0.0132
+            "over_prob": 0.0135
           }
         ]
       },
@@ -2232,15 +2232,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3391
+            "over_prob": 0.3375
           },
           {
             "line": 1.5,
-            "over_prob": 0.0734
+            "over_prob": 0.0745
           },
           {
             "line": 2.5,
-            "over_prob": 0.0127
+            "over_prob": 0.0123
           }
         ]
       },
@@ -2261,15 +2261,15 @@
         "lines": [
           {
             "line": 18.5,
-            "over_prob": 0.6083
+            "over_prob": 0.6085
           },
           {
             "line": 20.5,
-            "over_prob": 0.4779
+            "over_prob": 0.4801
           },
           {
             "line": 22.5,
-            "over_prob": 0.354
+            "over_prob": 0.3562
           }
         ]
       },
@@ -2290,15 +2290,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.6777
+            "over_prob": 0.6755
           },
           {
             "line": 2.5,
-            "over_prob": 0.4249
+            "over_prob": 0.4243
           },
           {
             "line": 3.5,
-            "over_prob": 0.2278
+            "over_prob": 0.2252
           }
         ]
       },
@@ -2319,15 +2319,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.7289
+            "over_prob": 0.7243
           },
           {
             "line": 1.5,
-            "over_prob": 0.4023
+            "over_prob": 0.4029
           },
           {
             "line": 2.5,
-            "over_prob": 0.1832
+            "over_prob": 0.1829
           }
         ]
       },
@@ -2339,7 +2339,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 1.13,
+        "mean": 1.14,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -2348,15 +2348,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.6486
+            "over_prob": 0.6466
           },
           {
             "line": 1.5,
-            "over_prob": 0.3083
+            "over_prob": 0.3125
           },
           {
             "line": 2.5,
-            "over_prob": 0.119
+            "over_prob": 0.1217
           }
         ]
       },
@@ -2368,7 +2368,7 @@
         "status": "Healthy",
         "stat": "assists",
         "label": "Assists",
-        "mean": 1.05,
+        "mean": 1.06,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -2377,15 +2377,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.6181
+            "over_prob": 0.618
           },
           {
             "line": 1.5,
-            "over_prob": 0.2812
+            "over_prob": 0.2864
           },
           {
             "line": 2.5,
-            "over_prob": 0.1035
+            "over_prob": 0.1063
           }
         ]
       },
@@ -2397,7 +2397,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 1.86,
+        "mean": 1.85,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -2406,15 +2406,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.5278
+            "over_prob": 0.5229
           },
           {
             "line": 2.5,
-            "over_prob": 0.2863
+            "over_prob": 0.2866
           },
           {
             "line": 3.5,
-            "over_prob": 0.1378
+            "over_prob": 0.1362
           }
         ]
       },
@@ -2435,15 +2435,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5599
+            "over_prob": 0.5569
           },
           {
             "line": 1.5,
-            "over_prob": 0.2101
+            "over_prob": 0.2116
           },
           {
             "line": 2.5,
-            "over_prob": 0.06
+            "over_prob": 0.0624
           }
         ]
       },
@@ -2464,15 +2464,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3099
+            "over_prob": 0.3105
           },
           {
             "line": 1.5,
-            "over_prob": 0.0609
+            "over_prob": 0.0629
           },
           {
             "line": 2.5,
-            "over_prob": 0.0096
+            "over_prob": 0.0098
           }
         ]
       },
@@ -2493,15 +2493,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3621
+            "over_prob": 0.3592
           },
           {
             "line": 1.5,
-            "over_prob": 0.0856
+            "over_prob": 0.0864
           },
           {
             "line": 2.5,
-            "over_prob": 0.0153
+            "over_prob": 0.0161
           }
         ]
       },
@@ -2522,15 +2522,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.503
+            "over_prob": 0.5003
           },
           {
             "line": 2.5,
-            "over_prob": 0.2648
+            "over_prob": 0.2642
           },
           {
             "line": 3.5,
-            "over_prob": 0.1227
+            "over_prob": 0.1212
           }
         ]
       },
@@ -2551,15 +2551,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5594
+            "over_prob": 0.5629
           },
           {
             "line": 1.5,
-            "over_prob": 0.2121
+            "over_prob": 0.2124
           },
           {
             "line": 2.5,
-            "over_prob": 0.0642
+            "over_prob": 0.0622
           }
         ]
       },
@@ -2571,7 +2571,7 @@
         "status": "Healthy",
         "stat": "goals",
         "label": "Goals",
-        "mean": 0.29,
+        "mean": 0.28,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -2580,15 +2580,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2438
+            "over_prob": 0.2417
           },
           {
             "line": 1.5,
-            "over_prob": 0.0369
+            "over_prob": 0.0378
           },
           {
             "line": 2.5,
-            "over_prob": 0.0044
+            "over_prob": 0.004
           }
         ]
       },
@@ -2609,15 +2609,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4191
+            "over_prob": 0.4234
           },
           {
             "line": 1.5,
-            "over_prob": 0.1175
+            "over_prob": 0.118
           },
           {
             "line": 2.5,
-            "over_prob": 0.0274
+            "over_prob": 0.0258
           }
         ]
       },
@@ -2629,7 +2629,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 1.88,
+        "mean": 1.87,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -2638,15 +2638,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.5304
+            "over_prob": 0.531
           },
           {
             "line": 2.5,
-            "over_prob": 0.2956
+            "over_prob": 0.2902
           },
           {
             "line": 3.5,
-            "over_prob": 0.1414
+            "over_prob": 0.1415
           }
         ]
       },
@@ -2658,7 +2658,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.81,
+        "mean": 0.82,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -2667,15 +2667,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5402
+            "over_prob": 0.5479
           },
           {
             "line": 1.5,
-            "over_prob": 0.1987
+            "over_prob": 0.2032
           },
           {
             "line": 2.5,
-            "over_prob": 0.0562
+            "over_prob": 0.0575
           }
         ]
       },
@@ -2687,7 +2687,7 @@
         "status": "Healthy",
         "stat": "assists",
         "label": "Assists",
-        "mean": 0.61,
+        "mean": 0.62,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -2696,15 +2696,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4388
+            "over_prob": 0.4468
           },
           {
             "line": 1.5,
-            "over_prob": 0.1305
+            "over_prob": 0.1343
           },
           {
             "line": 2.5,
-            "over_prob": 0.0303
+            "over_prob": 0.0314
           }
         ]
       },
@@ -2716,7 +2716,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 1.73,
+        "mean": 1.72,
         "median": 1.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -2725,15 +2725,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.7894
+            "over_prob": 0.787
           },
           {
             "line": 1.5,
-            "over_prob": 0.4927
+            "over_prob": 0.4898
           },
           {
             "line": 2.5,
-            "over_prob": 0.2554
+            "over_prob": 0.254
           }
         ]
       },
@@ -2745,7 +2745,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.58,
+        "mean": 0.57,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -2754,15 +2754,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4315
+            "over_prob": 0.4251
           },
           {
             "line": 1.5,
-            "over_prob": 0.1173
+            "over_prob": 0.1135
           },
           {
             "line": 2.5,
-            "over_prob": 0.0247
+            "over_prob": 0.0246
           }
         ]
       },
@@ -2774,7 +2774,7 @@
         "status": "Healthy",
         "stat": "goals",
         "label": "Goals",
-        "mean": 0.29,
+        "mean": 0.28,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -2783,15 +2783,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2457
+            "over_prob": 0.2421
           },
           {
             "line": 1.5,
-            "over_prob": 0.0381
+            "over_prob": 0.0363
           },
           {
             "line": 2.5,
-            "over_prob": 0.0047
+            "over_prob": 0.0049
           }
         ]
       },
@@ -2803,7 +2803,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 1.9,
+        "mean": 1.89,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -2812,15 +2812,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.5371
+            "over_prob": 0.5324
           },
           {
             "line": 2.5,
-            "over_prob": 0.2986
+            "over_prob": 0.2948
           },
           {
             "line": 3.5,
-            "over_prob": 0.1444
+            "over_prob": 0.1432
           }
         ]
       },
@@ -2841,15 +2841,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3405
+            "over_prob": 0.34
           },
           {
             "line": 1.5,
-            "over_prob": 0.0703
+            "over_prob": 0.0706
           },
           {
             "line": 2.5,
-            "over_prob": 0.0114
+            "over_prob": 0.0113
           }
         ]
       },
@@ -2870,15 +2870,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2034
+            "over_prob": 0.2018
           },
           {
             "line": 1.5,
-            "over_prob": 0.0259
+            "over_prob": 0.0264
           },
           {
             "line": 2.5,
-            "over_prob": 0.0025
+            "over_prob": 0.0024
           }
         ]
       },
@@ -2899,15 +2899,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.6742
+            "over_prob": 0.6727
           },
           {
             "line": 1.5,
-            "over_prob": 0.3334
+            "over_prob": 0.3368
           },
           {
             "line": 2.5,
-            "over_prob": 0.1334
+            "over_prob": 0.136
           }
         ]
       },
@@ -2919,7 +2919,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.3,
+        "mean": 0.31,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -2928,15 +2928,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2591
+            "over_prob": 0.262
           },
           {
             "line": 1.5,
-            "over_prob": 0.0396
+            "over_prob": 0.0416
           },
           {
             "line": 2.5,
-            "over_prob": 0.0049
+            "over_prob": 0.0051
           }
         ]
       },
@@ -2948,7 +2948,7 @@
         "status": "Healthy",
         "stat": "saves",
         "label": "Goalie Saves",
-        "mean": 27.65,
+        "mean": 27.63,
         "median": 27.0,
         "p10": 18.0,
         "p25": 22.0,
@@ -2957,15 +2957,15 @@
         "lines": [
           {
             "line": 25.5,
-            "over_prob": 0.5826
+            "over_prob": 0.5845
           },
           {
             "line": 27.5,
-            "over_prob": 0.4793
+            "over_prob": 0.4774
           },
           {
             "line": 29.5,
-            "over_prob": 0.3793
+            "over_prob": 0.3773
           }
         ]
       },
@@ -2977,7 +2977,7 @@
         "status": "Healthy",
         "stat": "goals_allowed",
         "label": "Goals Allowed",
-        "mean": 3.24,
+        "mean": 3.23,
         "median": 3.0,
         "p10": 1.0,
         "p25": 2.0,
@@ -2986,15 +2986,15 @@
         "lines": [
           {
             "line": 2.5,
-            "over_prob": 0.6132
+            "over_prob": 0.6104
           },
           {
             "line": 3.5,
-            "over_prob": 0.404
+            "over_prob": 0.4006
           },
           {
             "line": 4.5,
-            "over_prob": 0.2346
+            "over_prob": 0.2309
           }
         ]
       }
@@ -3008,7 +3008,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 3.17,
+        "mean": 3.19,
         "median": 3.0,
         "p10": 1.0,
         "p25": 2.0,
@@ -3017,15 +3017,15 @@
         "lines": [
           {
             "line": 2.5,
-            "over_prob": 0.5696
+            "over_prob": 0.5737
           },
           {
             "line": 3.5,
-            "over_prob": 0.3817
+            "over_prob": 0.3865
           },
           {
             "line": 4.5,
-            "over_prob": 0.2357
+            "over_prob": 0.2399
           }
         ]
       },
@@ -3037,7 +3037,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.93,
+        "mean": 0.92,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -3046,15 +3046,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5856
+            "over_prob": 0.5813
           },
           {
             "line": 1.5,
-            "over_prob": 0.2391
+            "over_prob": 0.2362
           },
           {
             "line": 2.5,
-            "over_prob": 0.0764
+            "over_prob": 0.0769
           }
         ]
       },
@@ -3075,15 +3075,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4859
+            "over_prob": 0.4833
           },
           {
             "line": 1.5,
-            "over_prob": 0.1646
+            "over_prob": 0.1629
           },
           {
             "line": 2.5,
-            "over_prob": 0.0438
+            "over_prob": 0.0457
           }
         ]
       },
@@ -3095,24 +3095,24 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.21,
+        "mean": 2.22,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
         "p75": 3.0,
-        "p90": 4.0,
+        "p90": 5.0,
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.6117
+            "over_prob": 0.6091
           },
           {
             "line": 2.5,
-            "over_prob": 0.3718
+            "over_prob": 0.375
           },
           {
             "line": 3.5,
-            "over_prob": 0.1999
+            "over_prob": 0.2022
           }
         ]
       },
@@ -3124,7 +3124,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 1.01,
+        "mean": 1.02,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -3133,15 +3133,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.6209
+            "over_prob": 0.6215
           },
           {
             "line": 1.5,
-            "over_prob": 0.268
+            "over_prob": 0.2695
           },
           {
             "line": 2.5,
-            "over_prob": 0.0911
+            "over_prob": 0.0906
           }
         ]
       },
@@ -3162,15 +3162,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3229
+            "over_prob": 0.3175
           },
           {
             "line": 1.5,
-            "over_prob": 0.0656
+            "over_prob": 0.0655
           },
           {
             "line": 2.5,
-            "over_prob": 0.0109
+            "over_prob": 0.0106
           }
         ]
       },
@@ -3182,7 +3182,7 @@
         "status": "Healthy",
         "stat": "assists",
         "label": "Assists",
-        "mean": 0.61,
+        "mean": 0.62,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -3191,15 +3191,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4406
+            "over_prob": 0.4452
           },
           {
             "line": 1.5,
-            "over_prob": 0.1329
+            "over_prob": 0.1337
           },
           {
             "line": 2.5,
-            "over_prob": 0.0319
+            "over_prob": 0.0321
           }
         ]
       },
@@ -3211,7 +3211,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.1,
+        "mean": 2.09,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -3220,7 +3220,7 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.5839
+            "over_prob": 0.586
           },
           {
             "line": 2.5,
@@ -3228,7 +3228,7 @@
           },
           {
             "line": 3.5,
-            "over_prob": 0.1809
+            "over_prob": 0.1775
           }
         ]
       },
@@ -3249,15 +3249,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4698
+            "over_prob": 0.4743
           },
           {
             "line": 1.5,
-            "over_prob": 0.1447
+            "over_prob": 0.1469
           },
           {
             "line": 2.5,
-            "over_prob": 0.0353
+            "over_prob": 0.0349
           }
         ]
       },
@@ -3269,7 +3269,7 @@
         "status": "Healthy",
         "stat": "assists",
         "label": "Assists",
-        "mean": 0.48,
+        "mean": 0.49,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -3278,15 +3278,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3711
+            "over_prob": 0.3748
           },
           {
             "line": 1.5,
-            "over_prob": 0.091
+            "over_prob": 0.0916
           },
           {
             "line": 2.5,
-            "over_prob": 0.0172
+            "over_prob": 0.018
           }
         ]
       },
@@ -3298,7 +3298,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.88,
+        "mean": 2.85,
         "median": 3.0,
         "p10": 1.0,
         "p25": 1.0,
@@ -3307,15 +3307,15 @@
         "lines": [
           {
             "line": 2.5,
-            "over_prob": 0.5191
+            "over_prob": 0.5107
           },
           {
             "line": 3.5,
-            "over_prob": 0.3265
+            "over_prob": 0.3217
           },
           {
             "line": 4.5,
-            "over_prob": 0.1881
+            "over_prob": 0.1855
           }
         ]
       },
@@ -3336,15 +3336,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3758
+            "over_prob": 0.3755
           },
           {
             "line": 1.5,
-            "over_prob": 0.0893
+            "over_prob": 0.0898
           },
           {
             "line": 2.5,
-            "over_prob": 0.0156
+            "over_prob": 0.0158
           }
         ]
       },
@@ -3365,15 +3365,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2603
+            "over_prob": 0.2578
           },
           {
             "line": 1.5,
-            "over_prob": 0.0428
+            "over_prob": 0.0432
           },
           {
             "line": 2.5,
-            "over_prob": 0.0053
+            "over_prob": 0.0057
           }
         ]
       },
@@ -3394,15 +3394,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.5135
+            "over_prob": 0.5177
           },
           {
             "line": 2.5,
-            "over_prob": 0.2783
+            "over_prob": 0.2766
           },
           {
             "line": 3.5,
-            "over_prob": 0.1322
+            "over_prob": 0.1306
           }
         ]
       },
@@ -3414,7 +3414,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.62,
+        "mean": 0.61,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -3423,15 +3423,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.457
+            "over_prob": 0.4491
           },
           {
             "line": 1.5,
-            "over_prob": 0.1305
+            "over_prob": 0.1283
           },
           {
             "line": 2.5,
-            "over_prob": 0.0302
+            "over_prob": 0.0282
           }
         ]
       },
@@ -3443,7 +3443,7 @@
         "status": "Healthy",
         "stat": "goals",
         "label": "Goals",
-        "mean": 0.27,
+        "mean": 0.26,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -3452,15 +3452,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.232
+            "over_prob": 0.227
           },
           {
             "line": 1.5,
-            "over_prob": 0.0333
+            "over_prob": 0.0315
           },
           {
             "line": 2.5,
-            "over_prob": 0.0041
+            "over_prob": 0.0031
           }
         ]
       },
@@ -3481,15 +3481,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2919
+            "over_prob": 0.2879
           },
           {
             "line": 1.5,
-            "over_prob": 0.0536
+            "over_prob": 0.0528
           },
           {
             "line": 2.5,
-            "over_prob": 0.0083
+            "over_prob": 0.0077
           }
         ]
       },
@@ -3510,15 +3510,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.7243
+            "over_prob": 0.7262
           },
           {
             "line": 1.5,
-            "over_prob": 0.3998
+            "over_prob": 0.3963
           },
           {
             "line": 2.5,
-            "over_prob": 0.1806
+            "over_prob": 0.1788
           }
         ]
       },
@@ -3539,15 +3539,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3616
+            "over_prob": 0.3603
           },
           {
             "line": 1.5,
-            "over_prob": 0.0814
+            "over_prob": 0.0824
           },
           {
             "line": 2.5,
-            "over_prob": 0.0144
+            "over_prob": 0.0139
           }
         ]
       },
@@ -3568,15 +3568,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.306
+            "over_prob": 0.3062
           },
           {
             "line": 1.5,
-            "over_prob": 0.0596
+            "over_prob": 0.0597
           },
           {
             "line": 2.5,
-            "over_prob": 0.0096
+            "over_prob": 0.0086
           }
         ]
       },
@@ -3597,15 +3597,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.6957
+            "over_prob": 0.6951
           },
           {
             "line": 1.5,
-            "over_prob": 0.3606
+            "over_prob": 0.3617
           },
           {
             "line": 2.5,
-            "over_prob": 0.1527
+            "over_prob": 0.1507
           }
         ]
       },
@@ -3617,7 +3617,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.42,
+        "mean": 0.41,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -3626,11 +3626,11 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3363
+            "over_prob": 0.332
           },
           {
             "line": 1.5,
-            "over_prob": 0.0712
+            "over_prob": 0.067
           },
           {
             "line": 2.5,
@@ -3646,7 +3646,7 @@
         "status": "Healthy",
         "stat": "saves",
         "label": "Goalie Saves",
-        "mean": 26.18,
+        "mean": 26.13,
         "median": 26.0,
         "p10": 17.0,
         "p25": 21.0,
@@ -3655,15 +3655,15 @@
         "lines": [
           {
             "line": 24.5,
-            "over_prob": 0.563
+            "over_prob": 0.5625
           },
           {
             "line": 26.5,
-            "over_prob": 0.4555
+            "over_prob": 0.4508
           },
           {
             "line": 28.5,
-            "over_prob": 0.3531
+            "over_prob": 0.3519
           }
         ]
       },
@@ -3684,15 +3684,15 @@
         "lines": [
           {
             "line": 2.5,
-            "over_prob": 0.5766
+            "over_prob": 0.5784
           },
           {
             "line": 3.5,
-            "over_prob": 0.3668
+            "over_prob": 0.3657
           },
           {
             "line": 4.5,
-            "over_prob": 0.2045
+            "over_prob": 0.2043
           }
         ]
       },
@@ -3704,7 +3704,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.37,
+        "mean": 2.38,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -3713,15 +3713,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.6436
+            "over_prob": 0.6445
           },
           {
             "line": 2.5,
-            "over_prob": 0.4082
+            "over_prob": 0.4106
           },
           {
             "line": 3.5,
-            "over_prob": 0.2303
+            "over_prob": 0.2316
           }
         ]
       },
@@ -3733,24 +3733,24 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 1.05,
+        "mean": 1.06,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
         "p75": 2.0,
-        "p90": 2.0,
+        "p90": 3.0,
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.6328
+            "over_prob": 0.6343
           },
           {
             "line": 1.5,
-            "over_prob": 0.2839
+            "over_prob": 0.284
           },
           {
             "line": 2.5,
-            "over_prob": 0.0992
+            "over_prob": 0.1001
           }
         ]
       },
@@ -3762,7 +3762,7 @@
         "status": "Healthy",
         "stat": "goals",
         "label": "Goals",
-        "mean": 0.38,
+        "mean": 0.39,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -3771,15 +3771,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3067
+            "over_prob": 0.3136
           },
           {
             "line": 1.5,
-            "over_prob": 0.0619
+            "over_prob": 0.0618
           },
           {
             "line": 2.5,
-            "over_prob": 0.0094
+            "over_prob": 0.0098
           }
         ]
       },
@@ -3791,7 +3791,7 @@
         "status": "Healthy",
         "stat": "assists",
         "label": "Assists",
-        "mean": 0.68,
+        "mean": 0.67,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -3800,15 +3800,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4709
+            "over_prob": 0.4691
           },
           {
             "line": 1.5,
-            "over_prob": 0.154
+            "over_prob": 0.1533
           },
           {
             "line": 2.5,
-            "over_prob": 0.0398
+            "over_prob": 0.0385
           }
         ]
       },
@@ -3820,7 +3820,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.23,
+        "mean": 2.22,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -3829,15 +3829,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.6144
+            "over_prob": 0.6132
           },
           {
             "line": 2.5,
-            "over_prob": 0.3769
+            "over_prob": 0.3746
           },
           {
             "line": 3.5,
-            "over_prob": 0.2041
+            "over_prob": 0.2029
           }
         ]
       },
@@ -3858,15 +3858,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5725
+            "over_prob": 0.5726
           },
           {
             "line": 1.5,
-            "over_prob": 0.228
+            "over_prob": 0.2291
           },
           {
             "line": 2.5,
-            "over_prob": 0.0712
+            "over_prob": 0.0734
           }
         ]
       },
@@ -3887,15 +3887,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.518
+            "over_prob": 0.5187
           },
           {
             "line": 1.5,
-            "over_prob": 0.1857
+            "over_prob": 0.1862
           },
           {
             "line": 2.5,
-            "over_prob": 0.0543
+            "over_prob": 0.0548
           }
         ]
       },
@@ -3907,7 +3907,7 @@
         "status": "Day-To-Day",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.75,
+        "mean": 2.74,
         "median": 2.0,
         "p10": 1.0,
         "p25": 1.0,
@@ -3916,15 +3916,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.7119
+            "over_prob": 0.7068
           },
           {
             "line": 2.5,
-            "over_prob": 0.4898
+            "over_prob": 0.4857
           },
           {
             "line": 3.5,
-            "over_prob": 0.3013
+            "over_prob": 0.3018
           }
         ]
       },
@@ -3945,15 +3945,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4409
+            "over_prob": 0.4395
           },
           {
             "line": 1.5,
-            "over_prob": 0.124
+            "over_prob": 0.1256
           },
           {
             "line": 2.5,
-            "over_prob": 0.0272
+            "over_prob": 0.0268
           }
         ]
       },
@@ -3974,15 +3974,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2936
+            "over_prob": 0.2951
           },
           {
             "line": 1.5,
-            "over_prob": 0.0559
+            "over_prob": 0.0561
           },
           {
             "line": 2.5,
-            "over_prob": 0.0087
+            "over_prob": 0.0086
           }
         ]
       },
@@ -3994,7 +3994,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 1.92,
+        "mean": 1.94,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -4003,15 +4003,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.5394
+            "over_prob": 0.5473
           },
           {
             "line": 2.5,
-            "over_prob": 0.304
+            "over_prob": 0.3068
           },
           {
             "line": 3.5,
-            "over_prob": 0.1475
+            "over_prob": 0.1513
           }
         ]
       },
@@ -4023,7 +4023,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.77,
+        "mean": 0.78,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -4032,15 +4032,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5257
+            "over_prob": 0.5311
           },
           {
             "line": 1.5,
-            "over_prob": 0.1839
+            "over_prob": 0.1846
           },
           {
             "line": 2.5,
-            "over_prob": 0.0494
+            "over_prob": 0.0496
           }
         ]
       },
@@ -4061,15 +4061,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3239
+            "over_prob": 0.3296
           },
           {
             "line": 1.5,
-            "over_prob": 0.0677
+            "over_prob": 0.0687
           },
           {
             "line": 2.5,
-            "over_prob": 0.0116
+            "over_prob": 0.0115
           }
         ]
       },
@@ -4090,11 +4090,11 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2992
+            "over_prob": 0.2982
           },
           {
             "line": 1.5,
-            "over_prob": 0.0583
+            "over_prob": 0.0587
           },
           {
             "line": 2.5,
@@ -4110,7 +4110,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.37,
+        "mean": 2.36,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -4119,15 +4119,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.6385
+            "over_prob": 0.6408
           },
           {
             "line": 2.5,
-            "over_prob": 0.4064
+            "over_prob": 0.4078
           },
           {
             "line": 3.5,
-            "over_prob": 0.2309
+            "over_prob": 0.2298
           }
         ]
       },
@@ -4148,15 +4148,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4622
+            "over_prob": 0.4613
           },
           {
             "line": 1.5,
-            "over_prob": 0.1376
+            "over_prob": 0.1395
           },
           {
             "line": 2.5,
-            "over_prob": 0.0319
+            "over_prob": 0.0326
           }
         ]
       },
@@ -4177,15 +4177,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.331
+            "over_prob": 0.3279
           },
           {
             "line": 1.5,
-            "over_prob": 0.0697
+            "over_prob": 0.0704
           },
           {
             "line": 2.5,
-            "over_prob": 0.0115
+            "over_prob": 0.0117
           }
         ]
       },
@@ -4206,15 +4206,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.5947
+            "over_prob": 0.5948
           },
           {
             "line": 2.5,
-            "over_prob": 0.3552
+            "over_prob": 0.3572
           },
           {
             "line": 3.5,
-            "over_prob": 0.1856
+            "over_prob": 0.1865
           }
         ]
       },
@@ -4226,7 +4226,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.66,
+        "mean": 0.64,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -4235,15 +4235,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4711
+            "over_prob": 0.4626
           },
           {
             "line": 1.5,
-            "over_prob": 0.1441
+            "over_prob": 0.1399
           },
           {
             "line": 2.5,
-            "over_prob": 0.0346
+            "over_prob": 0.0327
           }
         ]
       },
@@ -4255,7 +4255,7 @@
         "status": "Healthy",
         "stat": "goals",
         "label": "Goals",
-        "mean": 0.25,
+        "mean": 0.24,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -4264,15 +4264,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.215
+            "over_prob": 0.2107
           },
           {
             "line": 1.5,
-            "over_prob": 0.0287
+            "over_prob": 0.0289
           },
           {
             "line": 2.5,
-            "over_prob": 0.0034
+            "over_prob": 0.003
           }
         ]
       },
@@ -4284,7 +4284,7 @@
         "status": "Healthy",
         "stat": "assists",
         "label": "Assists",
-        "mean": 0.41,
+        "mean": 0.4,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -4293,15 +4293,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3273
+            "over_prob": 0.3198
           },
           {
             "line": 1.5,
-            "over_prob": 0.0694
+            "over_prob": 0.0671
           },
           {
             "line": 2.5,
-            "over_prob": 0.0118
+            "over_prob": 0.0112
           }
         ]
       },
@@ -4326,11 +4326,11 @@
           },
           {
             "line": 2.5,
-            "over_prob": 0.3144
+            "over_prob": 0.3155
           },
           {
             "line": 3.5,
-            "over_prob": 0.1588
+            "over_prob": 0.1576
           }
         ]
       },
@@ -4351,15 +4351,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3854
+            "over_prob": 0.3816
           },
           {
             "line": 1.5,
-            "over_prob": 0.0935
+            "over_prob": 0.0936
           },
           {
             "line": 2.5,
-            "over_prob": 0.0186
+            "over_prob": 0.0181
           }
         ]
       },
@@ -4371,7 +4371,7 @@
         "status": "Healthy",
         "stat": "assists",
         "label": "Assists",
-        "mean": 0.39,
+        "mean": 0.38,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -4380,15 +4380,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3115
+            "over_prob": 0.3098
           },
           {
             "line": 1.5,
-            "over_prob": 0.0625
+            "over_prob": 0.0623
           },
           {
             "line": 2.5,
-            "over_prob": 0.0098
+            "over_prob": 0.0102
           }
         ]
       },
@@ -4400,7 +4400,7 @@
         "status": "Healthy",
         "stat": "saves",
         "label": "Goalie Saves",
-        "mean": 23.42,
+        "mean": 23.47,
         "median": 23.0,
         "p10": 15.0,
         "p25": 19.0,
@@ -4409,15 +4409,15 @@
         "lines": [
           {
             "line": 21.5,
-            "over_prob": 0.5876
+            "over_prob": 0.5918
           },
           {
             "line": 23.5,
-            "over_prob": 0.4669
+            "over_prob": 0.4711
           },
           {
             "line": 25.5,
-            "over_prob": 0.3552
+            "over_prob": 0.3571
           }
         ]
       },
@@ -4429,7 +4429,7 @@
         "status": "Healthy",
         "stat": "goals_allowed",
         "label": "Goals Allowed",
-        "mean": 2.98,
+        "mean": 2.99,
         "median": 3.0,
         "p10": 1.0,
         "p25": 2.0,
@@ -4438,15 +4438,15 @@
         "lines": [
           {
             "line": 2.5,
-            "over_prob": 0.5613
+            "over_prob": 0.5607
           },
           {
             "line": 3.5,
-            "over_prob": 0.3499
+            "over_prob": 0.349
           },
           {
             "line": 4.5,
-            "over_prob": 0.1895
+            "over_prob": 0.1906
           }
         ]
       }
@@ -4460,7 +4460,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.04,
+        "mean": 2.05,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -4469,15 +4469,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.5699
+            "over_prob": 0.5724
           },
           {
             "line": 2.5,
-            "over_prob": 0.3323
+            "over_prob": 0.3334
           },
           {
             "line": 3.5,
-            "over_prob": 0.1704
+            "over_prob": 0.1708
           }
         ]
       },
@@ -4498,11 +4498,11 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5538
+            "over_prob": 0.553
           },
           {
             "line": 1.5,
-            "over_prob": 0.208
+            "over_prob": 0.2064
           },
           {
             "line": 2.5,
@@ -4527,15 +4527,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2405
+            "over_prob": 0.2375
           },
           {
             "line": 1.5,
-            "over_prob": 0.0362
+            "over_prob": 0.0354
           },
           {
             "line": 2.5,
-            "over_prob": 0.0039
+            "over_prob": 0.0042
           }
         ]
       },
@@ -4556,15 +4556,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4136
+            "over_prob": 0.4133
           },
           {
             "line": 1.5,
-            "over_prob": 0.1142
+            "over_prob": 0.1161
           },
           {
             "line": 2.5,
-            "over_prob": 0.0243
+            "over_prob": 0.0249
           }
         ]
       },
@@ -4585,15 +4585,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.6852
+            "over_prob": 0.6831
           },
           {
             "line": 1.5,
-            "over_prob": 0.3485
+            "over_prob": 0.3464
           },
           {
             "line": 2.5,
-            "over_prob": 0.1439
+            "over_prob": 0.1436
           }
         ]
       },
@@ -4614,15 +4614,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5098
+            "over_prob": 0.5134
           },
           {
             "line": 1.5,
-            "over_prob": 0.1738
+            "over_prob": 0.174
           },
           {
             "line": 2.5,
-            "over_prob": 0.0448
+            "over_prob": 0.0445
           }
         ]
       },
@@ -4643,15 +4643,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3265
+            "over_prob": 0.3296
           },
           {
             "line": 1.5,
-            "over_prob": 0.0713
+            "over_prob": 0.0692
           },
           {
             "line": 2.5,
-            "over_prob": 0.0118
+            "over_prob": 0.011
           }
         ]
       },
@@ -4672,15 +4672,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.273
+            "over_prob": 0.2758
           },
           {
             "line": 1.5,
-            "over_prob": 0.049
+            "over_prob": 0.0484
           },
           {
             "line": 2.5,
-            "over_prob": 0.006
+            "over_prob": 0.0063
           }
         ]
       },
@@ -4701,15 +4701,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.7857
+            "over_prob": 0.7859
           },
           {
             "line": 1.5,
-            "over_prob": 0.4906
+            "over_prob": 0.488
           },
           {
             "line": 2.5,
-            "over_prob": 0.2542
+            "over_prob": 0.2532
           }
         ]
       },
@@ -4721,7 +4721,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.59,
+        "mean": 0.58,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -4730,11 +4730,11 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4379
+            "over_prob": 0.4301
           },
           {
             "line": 1.5,
-            "over_prob": 0.1212
+            "over_prob": 0.1191
           },
           {
             "line": 2.5,
@@ -4750,7 +4750,7 @@
         "status": "Healthy",
         "stat": "assists",
         "label": "Assists",
-        "mean": 0.41,
+        "mean": 0.4,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -4759,15 +4759,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3251
+            "over_prob": 0.3188
           },
           {
             "line": 1.5,
-            "over_prob": 0.0682
+            "over_prob": 0.0671
           },
           {
             "line": 2.5,
-            "over_prob": 0.0112
+            "over_prob": 0.011
           }
         ]
       },
@@ -4779,7 +4779,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 1.48,
+        "mean": 1.46,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -4788,15 +4788,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.7407
+            "over_prob": 0.7382
           },
           {
             "line": 1.5,
-            "over_prob": 0.4179
+            "over_prob": 0.4113
           },
           {
             "line": 2.5,
-            "over_prob": 0.1979
+            "over_prob": 0.1913
           }
         ]
       },
@@ -4808,7 +4808,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.62,
+        "mean": 0.61,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -4817,15 +4817,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4505
+            "over_prob": 0.4481
           },
           {
             "line": 1.5,
-            "over_prob": 0.1316
+            "over_prob": 0.1303
           },
           {
             "line": 2.5,
-            "over_prob": 0.0288
+            "over_prob": 0.0298
           }
         ]
       },
@@ -4846,7 +4846,7 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3422
+            "over_prob": 0.3409
           },
           {
             "line": 1.5,
@@ -4854,7 +4854,7 @@
           },
           {
             "line": 2.5,
-            "over_prob": 0.013
+            "over_prob": 0.0131
           }
         ]
       },
@@ -4875,7 +4875,7 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.5243
+            "over_prob": 0.5262
           },
           {
             "line": 2.5,
@@ -4883,7 +4883,7 @@
           },
           {
             "line": 3.5,
-            "over_prob": 0.1347
+            "over_prob": 0.1364
           }
         ]
       },
@@ -4904,15 +4904,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4034
+            "over_prob": 0.4038
           },
           {
             "line": 1.5,
-            "over_prob": 0.1031
+            "over_prob": 0.101
           },
           {
             "line": 2.5,
-            "over_prob": 0.02
+            "over_prob": 0.019
           }
         ]
       },
@@ -4924,7 +4924,7 @@
         "status": "Day-To-Day",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.05,
+        "mean": 2.04,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -4933,15 +4933,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.5716
+            "over_prob": 0.5708
           },
           {
             "line": 2.5,
-            "over_prob": 0.3327
+            "over_prob": 0.3305
           },
           {
             "line": 3.5,
-            "over_prob": 0.1711
+            "over_prob": 0.1693
           }
         ]
       },
@@ -4962,15 +4962,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3444
+            "over_prob": 0.3432
           },
           {
             "line": 1.5,
-            "over_prob": 0.0723
+            "over_prob": 0.0718
           },
           {
             "line": 2.5,
-            "over_prob": 0.011
+            "over_prob": 0.0109
           }
         ]
       },
@@ -4991,15 +4991,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.6761
+            "over_prob": 0.674
           },
           {
             "line": 1.5,
-            "over_prob": 0.3342
+            "over_prob": 0.3337
           },
           {
             "line": 2.5,
-            "over_prob": 0.1367
+            "over_prob": 0.1329
           }
         ]
       },
@@ -5020,15 +5020,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4324
+            "over_prob": 0.4337
           },
           {
             "line": 1.5,
-            "over_prob": 0.1218
+            "over_prob": 0.1229
           },
           {
             "line": 2.5,
-            "over_prob": 0.0265
+            "over_prob": 0.0274
           }
         ]
       },
@@ -5049,15 +5049,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3653
+            "over_prob": 0.3669
           },
           {
             "line": 1.5,
-            "over_prob": 0.0895
+            "over_prob": 0.0894
           },
           {
             "line": 2.5,
-            "over_prob": 0.0173
+            "over_prob": 0.0162
           }
         ]
       },
@@ -5069,7 +5069,7 @@
         "status": "Healthy",
         "stat": "saves",
         "label": "Goalie Saves",
-        "mean": 24.94,
+        "mean": 24.88,
         "median": 24.0,
         "p10": 16.0,
         "p25": 20.0,
@@ -5078,15 +5078,15 @@
         "lines": [
           {
             "line": 22.5,
-            "over_prob": 0.6141
+            "over_prob": 0.6075
           },
           {
             "line": 24.5,
-            "over_prob": 0.4965
+            "over_prob": 0.4932
           },
           {
             "line": 26.5,
-            "over_prob": 0.3848
+            "over_prob": 0.3819
           }
         ]
       },
@@ -5103,19 +5103,19 @@
         "p10": 1.0,
         "p25": 2.0,
         "p75": 4.0,
-        "p90": 6.0,
+        "p90": 5.0,
         "lines": [
           {
             "line": 2.5,
-            "over_prob": 0.5745
+            "over_prob": 0.5803
           },
           {
             "line": 3.5,
-            "over_prob": 0.3662
+            "over_prob": 0.3665
           },
           {
             "line": 4.5,
-            "over_prob": 0.2048
+            "over_prob": 0.2022
           }
         ]
       },
@@ -5127,7 +5127,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 3.15,
+        "mean": 3.16,
         "median": 3.0,
         "p10": 1.0,
         "p25": 2.0,
@@ -5136,15 +5136,15 @@
         "lines": [
           {
             "line": 2.5,
-            "over_prob": 0.5662
+            "over_prob": 0.5684
           },
           {
             "line": 3.5,
-            "over_prob": 0.3792
+            "over_prob": 0.3794
           },
           {
             "line": 4.5,
-            "over_prob": 0.2335
+            "over_prob": 0.2334
           }
         ]
       },
@@ -5165,15 +5165,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.7018
+            "over_prob": 0.7013
           },
           {
             "line": 1.5,
-            "over_prob": 0.3631
+            "over_prob": 0.3615
           },
           {
             "line": 2.5,
-            "over_prob": 0.1483
+            "over_prob": 0.1484
           }
         ]
       },
@@ -5194,15 +5194,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3959
+            "over_prob": 0.3996
           },
           {
             "line": 1.5,
-            "over_prob": 0.1066
+            "over_prob": 0.1036
           },
           {
             "line": 2.5,
-            "over_prob": 0.0221
+            "over_prob": 0.0218
           }
         ]
       },
@@ -5214,7 +5214,7 @@
         "status": "Healthy",
         "stat": "assists",
         "label": "Assists",
-        "mean": 0.75,
+        "mean": 0.76,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -5223,15 +5223,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5082
+            "over_prob": 0.5061
           },
           {
             "line": 1.5,
-            "over_prob": 0.1799
+            "over_prob": 0.1803
           },
           {
             "line": 2.5,
-            "over_prob": 0.0508
+            "over_prob": 0.0519
           }
         ]
       },
@@ -5260,7 +5260,7 @@
           },
           {
             "line": 3.5,
-            "over_prob": 0.2375
+            "over_prob": 0.2352
           }
         ]
       },
@@ -5272,7 +5272,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.92,
+        "mean": 0.93,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -5281,15 +5281,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5876
+            "over_prob": 0.5912
           },
           {
             "line": 1.5,
-            "over_prob": 0.2373
+            "over_prob": 0.2391
           },
           {
             "line": 2.5,
-            "over_prob": 0.0736
+            "over_prob": 0.0773
           }
         ]
       },
@@ -5301,7 +5301,7 @@
         "status": "Healthy",
         "stat": "goals",
         "label": "Goals",
-        "mean": 0.37,
+        "mean": 0.36,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -5310,15 +5310,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2991
+            "over_prob": 0.297
           },
           {
             "line": 1.5,
-            "over_prob": 0.0572
+            "over_prob": 0.0564
           },
           {
             "line": 2.5,
-            "over_prob": 0.0093
+            "over_prob": 0.0082
           }
         ]
       },
@@ -5330,7 +5330,7 @@
         "status": "Healthy",
         "stat": "assists",
         "label": "Assists",
-        "mean": 0.56,
+        "mean": 0.57,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -5339,15 +5339,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4115
+            "over_prob": 0.418
           },
           {
             "line": 1.5,
-            "over_prob": 0.1137
+            "over_prob": 0.1186
           },
           {
             "line": 2.5,
-            "over_prob": 0.0253
+            "over_prob": 0.0269
           }
         ]
       },
@@ -5359,7 +5359,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.41,
+        "mean": 2.44,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -5368,15 +5368,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.6491
+            "over_prob": 0.6539
           },
           {
             "line": 2.5,
-            "over_prob": 0.4168
+            "over_prob": 0.4241
           },
           {
             "line": 3.5,
-            "over_prob": 0.2377
+            "over_prob": 0.2431
           }
         ]
       },
@@ -5388,7 +5388,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.99,
+        "mean": 1.0,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -5397,15 +5397,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.6145
+            "over_prob": 0.6144
           },
           {
             "line": 1.5,
-            "over_prob": 0.2617
+            "over_prob": 0.2636
           },
           {
             "line": 2.5,
-            "over_prob": 0.0875
+            "over_prob": 0.0889
           }
         ]
       },
@@ -5426,15 +5426,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.322
+            "over_prob": 0.3195
           },
           {
             "line": 1.5,
-            "over_prob": 0.0674
+            "over_prob": 0.0671
           },
           {
             "line": 2.5,
-            "over_prob": 0.0107
+            "over_prob": 0.0112
           }
         ]
       },
@@ -5446,7 +5446,7 @@
         "status": "Healthy",
         "stat": "assists",
         "label": "Assists",
-        "mean": 0.59,
+        "mean": 0.6,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -5455,15 +5455,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4323
+            "over_prob": 0.4326
           },
           {
             "line": 1.5,
-            "over_prob": 0.1254
+            "over_prob": 0.1283
           },
           {
             "line": 2.5,
-            "over_prob": 0.0285
+            "over_prob": 0.0309
           }
         ]
       },
@@ -5475,7 +5475,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.34,
+        "mean": 2.35,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -5484,15 +5484,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.633
+            "over_prob": 0.6421
           },
           {
             "line": 2.5,
-            "over_prob": 0.4025
+            "over_prob": 0.4042
           },
           {
             "line": 3.5,
-            "over_prob": 0.2263
+            "over_prob": 0.2237
           }
         ]
       },
@@ -5504,7 +5504,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.9,
+        "mean": 0.89,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -5513,15 +5513,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5783
+            "over_prob": 0.574
           },
           {
             "line": 1.5,
-            "over_prob": 0.2316
+            "over_prob": 0.2264
           },
           {
             "line": 2.5,
-            "over_prob": 0.0703
+            "over_prob": 0.0698
           }
         ]
       },
@@ -5533,7 +5533,7 @@
         "status": "Healthy",
         "stat": "goals",
         "label": "Goals",
-        "mean": 0.4,
+        "mean": 0.39,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -5542,15 +5542,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3206
+            "over_prob": 0.3144
           },
           {
             "line": 1.5,
-            "over_prob": 0.0668
+            "over_prob": 0.0645
           },
           {
             "line": 2.5,
-            "over_prob": 0.0107
+            "over_prob": 0.0112
           }
         ]
       },
@@ -5571,15 +5571,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3798
+            "over_prob": 0.3811
           },
           {
             "line": 1.5,
-            "over_prob": 0.0991
+            "over_prob": 0.0964
           },
           {
             "line": 2.5,
-            "over_prob": 0.0196
+            "over_prob": 0.0198
           }
         ]
       },
@@ -5591,7 +5591,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.65,
+        "mean": 2.68,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -5600,15 +5600,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.6948
+            "over_prob": 0.6984
           },
           {
             "line": 2.5,
-            "over_prob": 0.4704
+            "over_prob": 0.4749
           },
           {
             "line": 3.5,
-            "over_prob": 0.2839
+            "over_prob": 0.2889
           }
         ]
       },
@@ -5629,15 +5629,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5138
+            "over_prob": 0.511
           },
           {
             "line": 1.5,
-            "over_prob": 0.1808
+            "over_prob": 0.1812
           },
           {
             "line": 2.5,
-            "over_prob": 0.0497
+            "over_prob": 0.0504
           }
         ]
       },
@@ -5658,15 +5658,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4748
+            "over_prob": 0.473
           },
           {
             "line": 1.5,
-            "over_prob": 0.1557
+            "over_prob": 0.1555
           },
           {
             "line": 2.5,
-            "over_prob": 0.0403
+            "over_prob": 0.0408
           }
         ]
       },
@@ -5678,7 +5678,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.39,
+        "mean": 2.38,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -5687,15 +5687,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.6446
+            "over_prob": 0.6449
           },
           {
             "line": 2.5,
-            "over_prob": 0.4125
+            "over_prob": 0.4116
           },
           {
             "line": 3.5,
-            "over_prob": 0.2323
+            "over_prob": 0.2356
           }
         ]
       },
@@ -5716,15 +5716,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4953
+            "over_prob": 0.4968
           },
           {
             "line": 1.5,
-            "over_prob": 0.162
+            "over_prob": 0.1633
           },
           {
             "line": 2.5,
-            "over_prob": 0.0407
+            "over_prob": 0.0403
           }
         ]
       },
@@ -5745,15 +5745,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2514
+            "over_prob": 0.2537
           },
           {
             "line": 1.5,
-            "over_prob": 0.0395
+            "over_prob": 0.0405
           },
           {
             "line": 2.5,
-            "over_prob": 0.0049
+            "over_prob": 0.0048
           }
         ]
       },
@@ -5774,15 +5774,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3275
+            "over_prob": 0.328
           },
           {
             "line": 1.5,
-            "over_prob": 0.0707
+            "over_prob": 0.0695
           },
           {
             "line": 2.5,
-            "over_prob": 0.0123
+            "over_prob": 0.0111
           }
         ]
       },
@@ -5803,15 +5803,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.5263
+            "over_prob": 0.5246
           },
           {
             "line": 2.5,
-            "over_prob": 0.2884
+            "over_prob": 0.2868
           },
           {
             "line": 3.5,
-            "over_prob": 0.1383
+            "over_prob": 0.1388
           }
         ]
       },
@@ -5832,15 +5832,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.479
+            "over_prob": 0.4841
           },
           {
             "line": 1.5,
-            "over_prob": 0.1501
+            "over_prob": 0.1519
           },
           {
             "line": 2.5,
-            "over_prob": 0.0375
+            "over_prob": 0.036
           }
         ]
       },
@@ -5861,15 +5861,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2671
+            "over_prob": 0.2705
           },
           {
             "line": 1.5,
-            "over_prob": 0.0458
+            "over_prob": 0.0467
           },
           {
             "line": 2.5,
-            "over_prob": 0.006
+            "over_prob": 0.0063
           }
         ]
       },
@@ -5890,15 +5890,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2922
+            "over_prob": 0.2928
           },
           {
             "line": 1.5,
-            "over_prob": 0.0549
+            "over_prob": 0.0546
           },
           {
             "line": 2.5,
-            "over_prob": 0.0077
+            "over_prob": 0.008
           }
         ]
       },
@@ -5910,7 +5910,7 @@
         "status": "Healthy",
         "stat": "saves",
         "label": "Goalie Saves",
-        "mean": 22.94,
+        "mean": 22.96,
         "median": 22.0,
         "p10": 15.0,
         "p25": 18.0,
@@ -5919,15 +5919,15 @@
         "lines": [
           {
             "line": 20.5,
-            "over_prob": 0.6205
+            "over_prob": 0.6195
           },
           {
             "line": 22.5,
-            "over_prob": 0.4991
+            "over_prob": 0.4989
           },
           {
             "line": 24.5,
-            "over_prob": 0.3803
+            "over_prob": 0.3818
           }
         ]
       },
@@ -5939,7 +5939,7 @@
         "status": "Healthy",
         "stat": "goals_allowed",
         "label": "Goals Allowed",
-        "mean": 2.9,
+        "mean": 2.89,
         "median": 3.0,
         "p10": 1.0,
         "p25": 2.0,
@@ -5948,15 +5948,15 @@
         "lines": [
           {
             "line": 2.5,
-            "over_prob": 0.5419
+            "over_prob": 0.5384
           },
           {
             "line": 3.5,
-            "over_prob": 0.3318
+            "over_prob": 0.3289
           },
           {
             "line": 4.5,
-            "over_prob": 0.1787
+            "over_prob": 0.1783
           }
         ]
       }
@@ -5970,24 +5970,24 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 1.57,
+        "mean": 1.45,
         "median": 1.0,
         "p10": 0.0,
-        "p25": 1.0,
+        "p25": 0.0,
         "p75": 2.0,
         "p90": 3.0,
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.7583
+            "over_prob": 0.7302
           },
           {
             "line": 1.5,
-            "over_prob": 0.4458
+            "over_prob": 0.4133
           },
           {
             "line": 2.5,
-            "over_prob": 0.2183
+            "over_prob": 0.1907
           }
         ]
       },
@@ -5999,7 +5999,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.81,
+        "mean": 0.74,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -6008,15 +6008,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5386
+            "over_prob": 0.51
           },
           {
             "line": 1.5,
-            "over_prob": 0.1954
+            "over_prob": 0.1753
           },
           {
             "line": 2.5,
-            "over_prob": 0.0549
+            "over_prob": 0.046
           }
         ]
       },
@@ -6028,7 +6028,7 @@
         "status": "Healthy",
         "stat": "goals",
         "label": "Goals",
-        "mean": 0.6,
+        "mean": 0.56,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -6037,15 +6037,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4361
+            "over_prob": 0.4114
           },
           {
             "line": 1.5,
-            "over_prob": 0.1277
+            "over_prob": 0.1149
           },
           {
             "line": 2.5,
-            "over_prob": 0.0302
+            "over_prob": 0.026
           }
         ]
       },
@@ -6057,7 +6057,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 1.86,
+        "mean": 1.81,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -6066,15 +6066,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.5275
+            "over_prob": 0.5154
           },
           {
             "line": 2.5,
-            "over_prob": 0.2865
+            "over_prob": 0.2777
           },
           {
             "line": 3.5,
-            "over_prob": 0.1383
+            "over_prob": 0.1298
           }
         ]
       },
@@ -6086,8 +6086,8 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.71,
-        "median": 0.0,
+        "mean": 0.72,
+        "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
         "p75": 1.0,
@@ -6095,15 +6095,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4956
+            "over_prob": 0.5024
           },
           {
             "line": 1.5,
-            "over_prob": 0.1614
+            "over_prob": 0.1662
           },
           {
             "line": 2.5,
-            "over_prob": 0.0412
+            "over_prob": 0.0417
           }
         ]
       },
@@ -6115,24 +6115,24 @@
         "status": "Healthy",
         "stat": "goals",
         "label": "Goals",
-        "mean": 0.53,
+        "mean": 0.51,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
         "p75": 1.0,
-        "p90": 2.0,
+        "p90": 1.0,
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3989
+            "over_prob": 0.3877
           },
           {
             "line": 1.5,
-            "over_prob": 0.1048
+            "over_prob": 0.0985
           },
           {
             "line": 2.5,
-            "over_prob": 0.0222
+            "over_prob": 0.0195
           }
         ]
       },
@@ -6144,7 +6144,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 1.44,
+        "mean": 1.37,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -6153,15 +6153,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.7322
+            "over_prob": 0.7141
           },
           {
             "line": 1.5,
-            "over_prob": 0.4086
+            "over_prob": 0.386
           },
           {
             "line": 2.5,
-            "over_prob": 0.1875
+            "over_prob": 0.1706
           }
         ]
       },
@@ -6173,7 +6173,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.77,
+        "mean": 0.74,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -6182,15 +6182,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5156
+            "over_prob": 0.5029
           },
           {
             "line": 1.5,
-            "over_prob": 0.184
+            "over_prob": 0.1734
           },
           {
             "line": 2.5,
-            "over_prob": 0.0513
+            "over_prob": 0.0468
           }
         ]
       },
@@ -6202,7 +6202,7 @@
         "status": "Healthy",
         "stat": "assists",
         "label": "Assists",
-        "mean": 0.68,
+        "mean": 0.66,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -6211,27 +6211,27 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4739
+            "over_prob": 0.4625
           },
           {
             "line": 1.5,
-            "over_prob": 0.1557
+            "over_prob": 0.1476
           },
           {
             "line": 2.5,
-            "over_prob": 0.0403
+            "over_prob": 0.0365
           }
         ]
       },
       {
-        "player": "Anton Frondell",
+        "player": "Tyler Bertuzzi",
         "team": "CHI",
-        "pos": "C",
-        "starter": true,
-        "status": "Healthy",
+        "pos": "L",
+        "starter": false,
+        "status": "Day-To-Day",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 1.54,
+        "mean": 1.17,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -6240,227 +6240,53 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.7483
+            "over_prob": 0.6629
           },
           {
             "line": 1.5,
-            "over_prob": 0.4389
+            "over_prob": 0.3229
           },
           {
             "line": 2.5,
-            "over_prob": 0.2123
+            "over_prob": 0.1256
           }
         ]
       },
       {
-        "player": "Anton Frondell",
+        "player": "Tyler Bertuzzi",
         "team": "CHI",
-        "pos": "C",
-        "starter": true,
-        "status": "Healthy",
+        "pos": "L",
+        "starter": false,
+        "status": "Day-To-Day",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.47,
+        "mean": 0.58,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
         "p75": 1.0,
-        "p90": 1.0,
-        "lines": [
-          {
-            "line": 0.5,
-            "over_prob": 0.37
-          },
-          {
-            "line": 1.5,
-            "over_prob": 0.0841
-          },
-          {
-            "line": 2.5,
-            "over_prob": 0.0144
-          }
-        ]
-      },
-      {
-        "player": "Oliver Moore",
-        "team": "CHI",
-        "pos": "C",
-        "starter": false,
-        "status": "Healthy",
-        "stat": "sog",
-        "label": "Shots on Goal",
-        "mean": 1.23,
-        "median": 1.0,
-        "p10": 0.0,
-        "p25": 0.0,
-        "p75": 2.0,
-        "p90": 3.0,
-        "lines": [
-          {
-            "line": 0.5,
-            "over_prob": 0.6792
-          },
-          {
-            "line": 1.5,
-            "over_prob": 0.3403
-          },
-          {
-            "line": 2.5,
-            "over_prob": 0.1368
-          }
-        ]
-      },
-      {
-        "player": "Oliver Moore",
-        "team": "CHI",
-        "pos": "C",
-        "starter": false,
-        "status": "Healthy",
-        "stat": "points",
-        "label": "Points (G+A)",
-        "mean": 0.32,
-        "median": 0.0,
-        "p10": 0.0,
-        "p25": 0.0,
-        "p75": 1.0,
-        "p90": 1.0,
-        "lines": [
-          {
-            "line": 0.5,
-            "over_prob": 0.2696
-          },
-          {
-            "line": 1.5,
-            "over_prob": 0.0457
-          },
-          {
-            "line": 2.5,
-            "over_prob": 0.0051
-          }
-        ]
-      },
-      {
-        "player": "Ryan Donato",
-        "team": "CHI",
-        "pos": "C",
-        "starter": false,
-        "status": "Healthy",
-        "stat": "sog",
-        "label": "Shots on Goal",
-        "mean": 0.98,
-        "median": 1.0,
-        "p10": 0.0,
-        "p25": 0.0,
-        "p75": 2.0,
         "p90": 2.0,
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5988
+            "over_prob": 0.4314
           },
           {
             "line": 1.5,
-            "over_prob": 0.2597
+            "over_prob": 0.1195
           },
           {
             "line": 2.5,
-            "over_prob": 0.0865
+            "over_prob": 0.0243
           }
         ]
       },
       {
-        "player": "Ryan Donato",
+        "player": "Tyler Bertuzzi",
         "team": "CHI",
-        "pos": "C",
+        "pos": "L",
         "starter": false,
-        "status": "Healthy",
-        "stat": "points",
-        "label": "Points (G+A)",
-        "mean": 0.34,
-        "median": 0.0,
-        "p10": 0.0,
-        "p25": 0.0,
-        "p75": 1.0,
-        "p90": 1.0,
-        "lines": [
-          {
-            "line": 0.5,
-            "over_prob": 0.2875
-          },
-          {
-            "line": 1.5,
-            "over_prob": 0.05
-          },
-          {
-            "line": 2.5,
-            "over_prob": 0.0065
-          }
-        ]
-      },
-      {
-        "player": "Dominic Toninato",
-        "team": "CHI",
-        "pos": "C",
-        "starter": false,
-        "status": "Healthy",
-        "stat": "sog",
-        "label": "Shots on Goal",
-        "mean": 1.27,
-        "median": 1.0,
-        "p10": 0.0,
-        "p25": 0.0,
-        "p75": 2.0,
-        "p90": 3.0,
-        "lines": [
-          {
-            "line": 0.5,
-            "over_prob": 0.6941
-          },
-          {
-            "line": 1.5,
-            "over_prob": 0.354
-          },
-          {
-            "line": 2.5,
-            "over_prob": 0.1478
-          }
-        ]
-      },
-      {
-        "player": "Dominic Toninato",
-        "team": "CHI",
-        "pos": "C",
-        "starter": false,
-        "status": "Healthy",
-        "stat": "points",
-        "label": "Points (G+A)",
-        "mean": 0.28,
-        "median": 0.0,
-        "p10": 0.0,
-        "p25": 0.0,
-        "p75": 0.0,
-        "p90": 1.0,
-        "lines": [
-          {
-            "line": 0.5,
-            "over_prob": 0.243
-          },
-          {
-            "line": 1.5,
-            "over_prob": 0.0355
-          },
-          {
-            "line": 2.5,
-            "over_prob": 0.0042
-          }
-        ]
-      },
-      {
-        "player": "Dominic Toninato",
-        "team": "CHI",
-        "pos": "C",
-        "starter": false,
-        "status": "Healthy",
+        "status": "Day-To-Day",
         "stat": "goals",
         "label": "Goals",
         "mean": 0.25,
@@ -6472,15 +6298,276 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2197
+            "over_prob": 0.2158
           },
           {
             "line": 1.5,
-            "over_prob": 0.0295
+            "over_prob": 0.0296
           },
           {
             "line": 2.5,
-            "over_prob": 0.0031
+            "over_prob": 0.003
+          }
+        ]
+      },
+      {
+        "player": "Tyler Bertuzzi",
+        "team": "CHI",
+        "pos": "L",
+        "starter": false,
+        "status": "Day-To-Day",
+        "stat": "assists",
+        "label": "Assists",
+        "mean": 0.33,
+        "median": 0.0,
+        "p10": 0.0,
+        "p25": 0.0,
+        "p75": 1.0,
+        "p90": 1.0,
+        "lines": [
+          {
+            "line": 0.5,
+            "over_prob": 0.2745
+          },
+          {
+            "line": 1.5,
+            "over_prob": 0.049
+          },
+          {
+            "line": 2.5,
+            "over_prob": 0.007
+          }
+        ]
+      },
+      {
+        "player": "Anton Frondell",
+        "team": "CHI",
+        "pos": "C",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "sog",
+        "label": "Shots on Goal",
+        "mean": 1.51,
+        "median": 1.0,
+        "p10": 0.0,
+        "p25": 0.0,
+        "p75": 2.0,
+        "p90": 3.0,
+        "lines": [
+          {
+            "line": 0.5,
+            "over_prob": 0.7432
+          },
+          {
+            "line": 1.5,
+            "over_prob": 0.4276
+          },
+          {
+            "line": 2.5,
+            "over_prob": 0.2049
+          }
+        ]
+      },
+      {
+        "player": "Anton Frondell",
+        "team": "CHI",
+        "pos": "C",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "points",
+        "label": "Points (G+A)",
+        "mean": 0.46,
+        "median": 0.0,
+        "p10": 0.0,
+        "p25": 0.0,
+        "p75": 1.0,
+        "p90": 1.0,
+        "lines": [
+          {
+            "line": 0.5,
+            "over_prob": 0.361
+          },
+          {
+            "line": 1.5,
+            "over_prob": 0.082
+          },
+          {
+            "line": 2.5,
+            "over_prob": 0.0149
+          }
+        ]
+      },
+      {
+        "player": "Anton Frondell",
+        "team": "CHI",
+        "pos": "C",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "assists",
+        "label": "Assists",
+        "mean": 0.31,
+        "median": 0.0,
+        "p10": 0.0,
+        "p25": 0.0,
+        "p75": 1.0,
+        "p90": 1.0,
+        "lines": [
+          {
+            "line": 0.5,
+            "over_prob": 0.2571
+          },
+          {
+            "line": 1.5,
+            "over_prob": 0.0429
+          },
+          {
+            "line": 2.5,
+            "over_prob": 0.0057
+          }
+        ]
+      },
+      {
+        "player": "Teuvo Teravainen",
+        "team": "CHI",
+        "pos": "C",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "sog",
+        "label": "Shots on Goal",
+        "mean": 0.7,
+        "median": 0.0,
+        "p10": 0.0,
+        "p25": 0.0,
+        "p75": 1.0,
+        "p90": 2.0,
+        "lines": [
+          {
+            "line": 0.5,
+            "over_prob": 0.4893
+          },
+          {
+            "line": 1.5,
+            "over_prob": 0.161
+          },
+          {
+            "line": 2.5,
+            "over_prob": 0.042
+          }
+        ]
+      },
+      {
+        "player": "Teuvo Teravainen",
+        "team": "CHI",
+        "pos": "C",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "points",
+        "label": "Points (G+A)",
+        "mean": 0.51,
+        "median": 0.0,
+        "p10": 0.0,
+        "p25": 0.0,
+        "p75": 1.0,
+        "p90": 1.0,
+        "lines": [
+          {
+            "line": 0.5,
+            "over_prob": 0.3917
+          },
+          {
+            "line": 1.5,
+            "over_prob": 0.0956
+          },
+          {
+            "line": 2.5,
+            "over_prob": 0.0171
+          }
+        ]
+      },
+      {
+        "player": "Teuvo Teravainen",
+        "team": "CHI",
+        "pos": "C",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "assists",
+        "label": "Assists",
+        "mean": 0.32,
+        "median": 0.0,
+        "p10": 0.0,
+        "p25": 0.0,
+        "p75": 1.0,
+        "p90": 1.0,
+        "lines": [
+          {
+            "line": 0.5,
+            "over_prob": 0.2714
+          },
+          {
+            "line": 1.5,
+            "over_prob": 0.046
+          },
+          {
+            "line": 2.5,
+            "over_prob": 0.006
+          }
+        ]
+      },
+      {
+        "player": "Oliver Moore",
+        "team": "CHI",
+        "pos": "C",
+        "starter": false,
+        "status": "Healthy",
+        "stat": "sog",
+        "label": "Shots on Goal",
+        "mean": 1.36,
+        "median": 1.0,
+        "p10": 0.0,
+        "p25": 0.0,
+        "p75": 2.0,
+        "p90": 3.0,
+        "lines": [
+          {
+            "line": 0.5,
+            "over_prob": 0.7124
+          },
+          {
+            "line": 1.5,
+            "over_prob": 0.3826
+          },
+          {
+            "line": 2.5,
+            "over_prob": 0.1692
+          }
+        ]
+      },
+      {
+        "player": "Oliver Moore",
+        "team": "CHI",
+        "pos": "C",
+        "starter": false,
+        "status": "Healthy",
+        "stat": "points",
+        "label": "Points (G+A)",
+        "mean": 0.33,
+        "median": 0.0,
+        "p10": 0.0,
+        "p25": 0.0,
+        "p75": 1.0,
+        "p90": 1.0,
+        "lines": [
+          {
+            "line": 0.5,
+            "over_prob": 0.2774
+          },
+          {
+            "line": 1.5,
+            "over_prob": 0.0451
+          },
+          {
+            "line": 2.5,
+            "over_prob": 0.0055
           }
         ]
       },
@@ -6492,24 +6579,24 @@
         "status": "Healthy",
         "stat": "saves",
         "label": "Goalie Saves",
-        "mean": 27.12,
-        "median": 27.0,
+        "mean": 26.91,
+        "median": 26.0,
         "p10": 18.0,
         "p25": 22.0,
         "p75": 32.0,
         "p90": 37.0,
         "lines": [
           {
-            "line": 25.5,
-            "over_prob": 0.5561
+            "line": 24.5,
+            "over_prob": 0.5994
           },
           {
-            "line": 27.5,
-            "over_prob": 0.4501
+            "line": 26.5,
+            "over_prob": 0.4932
           },
           {
-            "line": 29.5,
-            "over_prob": 0.3504
+            "line": 28.5,
+            "over_prob": 0.3915
           }
         ]
       },
@@ -6521,7 +6608,7 @@
         "status": "Healthy",
         "stat": "goals_allowed",
         "label": "Goals Allowed",
-        "mean": 3.26,
+        "mean": 3.23,
         "median": 3.0,
         "p10": 1.0,
         "p25": 2.0,
@@ -6530,15 +6617,15 @@
         "lines": [
           {
             "line": 2.5,
-            "over_prob": 0.6154
+            "over_prob": 0.6124
           },
           {
             "line": 3.5,
-            "over_prob": 0.4068
+            "over_prob": 0.3996
           },
           {
             "line": 4.5,
-            "over_prob": 0.2357
+            "over_prob": 0.2299
           }
         ]
       },
@@ -6550,7 +6637,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 4.6,
+        "mean": 4.58,
         "median": 4.0,
         "p10": 1.0,
         "p25": 3.0,
@@ -6559,15 +6646,15 @@
         "lines": [
           {
             "line": 3.5,
-            "over_prob": 0.6107
+            "over_prob": 0.6078
           },
           {
             "line": 4.5,
-            "over_prob": 0.4576
+            "over_prob": 0.4554
           },
           {
             "line": 5.5,
-            "over_prob": 0.3259
+            "over_prob": 0.3228
           }
         ]
       },
@@ -6579,7 +6666,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 1.43,
+        "mean": 1.44,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -6588,15 +6675,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.7407
+            "over_prob": 0.7403
           },
           {
             "line": 1.5,
-            "over_prob": 0.4092
+            "over_prob": 0.4121
           },
           {
             "line": 2.5,
-            "over_prob": 0.1822
+            "over_prob": 0.1849
           }
         ]
       },
@@ -6617,15 +6704,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5394
+            "over_prob": 0.5382
           },
           {
             "line": 1.5,
-            "over_prob": 0.2049
+            "over_prob": 0.2045
           },
           {
             "line": 2.5,
-            "over_prob": 0.0627
+            "over_prob": 0.0652
           }
         ]
       },
@@ -6646,15 +6733,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4368
+            "over_prob": 0.44
           },
           {
             "line": 1.5,
-            "over_prob": 0.1302
+            "over_prob": 0.1324
           },
           {
             "line": 2.5,
-            "over_prob": 0.0314
+            "over_prob": 0.0309
           }
         ]
       },
@@ -6666,7 +6753,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.37,
+        "mean": 2.35,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -6675,15 +6762,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.6422
+            "over_prob": 0.6404
           },
           {
             "line": 2.5,
-            "over_prob": 0.4077
+            "over_prob": 0.4036
           },
           {
             "line": 3.5,
-            "over_prob": 0.2299
+            "over_prob": 0.2289
           }
         ]
       },
@@ -6704,15 +6791,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.6967
+            "over_prob": 0.7021
           },
           {
             "line": 1.5,
-            "over_prob": 0.3618
+            "over_prob": 0.3612
           },
           {
             "line": 2.5,
-            "over_prob": 0.1518
+            "over_prob": 0.149
           }
         ]
       },
@@ -6733,15 +6820,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2826
+            "over_prob": 0.2844
           },
           {
             "line": 1.5,
-            "over_prob": 0.0507
+            "over_prob": 0.05
           },
           {
             "line": 2.5,
-            "over_prob": 0.0075
+            "over_prob": 0.0072
           }
         ]
       },
@@ -6762,15 +6849,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5794
+            "over_prob": 0.5841
           },
           {
             "line": 1.5,
-            "over_prob": 0.2457
+            "over_prob": 0.2463
           },
           {
             "line": 2.5,
-            "over_prob": 0.0862
+            "over_prob": 0.0835
           }
         ]
       },
@@ -6791,15 +6878,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.6789
+            "over_prob": 0.6781
           },
           {
             "line": 2.5,
-            "over_prob": 0.4538
+            "over_prob": 0.4501
           },
           {
             "line": 3.5,
-            "over_prob": 0.2704
+            "over_prob": 0.2685
           }
         ]
       },
@@ -6811,7 +6898,7 @@
         "status": "Day-To-Day",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.85,
+        "mean": 0.83,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -6820,15 +6907,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5551
+            "over_prob": 0.5478
           },
           {
             "line": 1.5,
-            "over_prob": 0.2106
+            "over_prob": 0.2052
           },
           {
             "line": 2.5,
-            "over_prob": 0.0636
+            "over_prob": 0.06
           }
         ]
       },
@@ -6840,7 +6927,7 @@
         "status": "Day-To-Day",
         "stat": "assists",
         "label": "Assists",
-        "mean": 0.7,
+        "mean": 0.68,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -6849,15 +6936,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4817
+            "over_prob": 0.474
           },
           {
             "line": 1.5,
-            "over_prob": 0.159
+            "over_prob": 0.155
           },
           {
             "line": 2.5,
-            "over_prob": 0.042
+            "over_prob": 0.0395
           }
         ]
       },
@@ -6869,24 +6956,24 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.82,
-        "median": 3.0,
+        "mean": 2.8,
+        "median": 2.0,
         "p10": 1.0,
         "p25": 1.0,
         "p75": 4.0,
         "p90": 5.0,
         "lines": [
           {
+            "line": 1.5,
+            "over_prob": 0.7189
+          },
+          {
             "line": 2.5,
-            "over_prob": 0.5023
+            "over_prob": 0.4989
           },
           {
             "line": 3.5,
-            "over_prob": 0.3176
-          },
-          {
-            "line": 4.5,
-            "over_prob": 0.1824
+            "over_prob": 0.3132
           }
         ]
       },
@@ -6898,7 +6985,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.8,
+        "mean": 0.79,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -6907,15 +6994,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5381
+            "over_prob": 0.5349
           },
           {
             "line": 1.5,
-            "over_prob": 0.1956
+            "over_prob": 0.1916
           },
           {
             "line": 2.5,
-            "over_prob": 0.0546
+            "over_prob": 0.0524
           }
         ]
       },
@@ -6936,15 +7023,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3109
+            "over_prob": 0.3061
           },
           {
             "line": 1.5,
-            "over_prob": 0.0614
+            "over_prob": 0.0612
           },
           {
             "line": 2.5,
-            "over_prob": 0.0099
+            "over_prob": 0.0093
           }
         ]
       },
@@ -6965,15 +7052,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3318
+            "over_prob": 0.3296
           },
           {
             "line": 1.5,
-            "over_prob": 0.0743
+            "over_prob": 0.0723
           },
           {
             "line": 2.5,
-            "over_prob": 0.012
+            "over_prob": 0.0118
           }
         ]
       },
@@ -6985,7 +7072,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.26,
+        "mean": 2.25,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -6994,15 +7081,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.6186
+            "over_prob": 0.6173
           },
           {
             "line": 2.5,
-            "over_prob": 0.3817
+            "over_prob": 0.3784
           },
           {
             "line": 3.5,
-            "over_prob": 0.2061
+            "over_prob": 0.2059
           }
         ]
       },
@@ -7023,15 +7110,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.53
+            "over_prob": 0.5318
           },
           {
             "line": 1.5,
-            "over_prob": 0.1907
+            "over_prob": 0.1932
           },
           {
             "line": 2.5,
-            "over_prob": 0.0526
+            "over_prob": 0.0533
           }
         ]
       },
@@ -7052,11 +7139,11 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2268
+            "over_prob": 0.226
           },
           {
             "line": 1.5,
-            "over_prob": 0.0329
+            "over_prob": 0.0327
           },
           {
             "line": 2.5,
@@ -7072,7 +7159,7 @@
         "status": "Healthy",
         "stat": "assists",
         "label": "Assists",
-        "mean": 0.52,
+        "mean": 0.53,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -7081,15 +7168,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3942
+            "over_prob": 0.397
           },
           {
             "line": 1.5,
-            "over_prob": 0.1044
+            "over_prob": 0.106
           },
           {
             "line": 2.5,
-            "over_prob": 0.0218
+            "over_prob": 0.0229
           }
         ]
       },
@@ -7101,24 +7188,24 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.23,
+        "mean": 2.2,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
         "p75": 3.0,
-        "p90": 5.0,
+        "p90": 4.0,
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.6112
+            "over_prob": 0.6055
           },
           {
             "line": 2.5,
-            "over_prob": 0.3742
+            "over_prob": 0.3693
           },
           {
             "line": 3.5,
-            "over_prob": 0.2055
+            "over_prob": 0.1996
           }
         ]
       },
@@ -7139,15 +7226,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4009
+            "over_prob": 0.4056
           },
           {
             "line": 1.5,
-            "over_prob": 0.1021
+            "over_prob": 0.1038
           },
           {
             "line": 2.5,
-            "over_prob": 0.02
+            "over_prob": 0.0201
           }
         ]
       },
@@ -7168,15 +7255,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3054
+            "over_prob": 0.309
           },
           {
             "line": 1.5,
-            "over_prob": 0.0608
+            "over_prob": 0.0601
           },
           {
             "line": 2.5,
-            "over_prob": 0.0094
+            "over_prob": 0.0093
           }
         ]
       },
@@ -7188,24 +7275,24 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 1.62,
+        "mean": 1.61,
         "median": 1.0,
         "p10": 0.0,
         "p25": 1.0,
         "p75": 2.0,
-        "p90": 4.0,
+        "p90": 3.0,
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.7694
+            "over_prob": 0.7667
           },
           {
             "line": 1.5,
-            "over_prob": 0.4602
+            "over_prob": 0.4587
           },
           {
             "line": 2.5,
-            "over_prob": 0.2302
+            "over_prob": 0.2271
           }
         ]
       },
@@ -7226,15 +7313,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3896
+            "over_prob": 0.3882
           },
           {
             "line": 1.5,
-            "over_prob": 0.094
+            "over_prob": 0.0945
           },
           {
             "line": 2.5,
-            "over_prob": 0.0167
+            "over_prob": 0.0169
           }
         ]
       },
@@ -7259,7 +7346,7 @@
           },
           {
             "line": 1.5,
-            "over_prob": 0.0345
+            "over_prob": 0.0363
           },
           {
             "line": 2.5,
@@ -7275,7 +7362,7 @@
         "status": "Healthy",
         "stat": "saves",
         "label": "Goalie Saves",
-        "mean": 21.42,
+        "mean": 21.37,
         "median": 21.0,
         "p10": 14.0,
         "p25": 17.0,
@@ -7284,15 +7371,15 @@
         "lines": [
           {
             "line": 19.5,
-            "over_prob": 0.5942
+            "over_prob": 0.5898
           },
           {
             "line": 21.5,
-            "over_prob": 0.4643
+            "over_prob": 0.4598
           },
           {
             "line": 23.5,
-            "over_prob": 0.3448
+            "over_prob": 0.343
           }
         ]
       },
@@ -7313,15 +7400,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.7201
+            "over_prob": 0.7211
           },
           {
             "line": 2.5,
-            "over_prob": 0.4757
+            "over_prob": 0.4768
           },
           {
             "line": 3.5,
-            "over_prob": 0.2709
+            "over_prob": 0.2711
           }
         ]
       }
@@ -7331,11 +7418,11 @@
         "player": "Nick Suzuki",
         "team": "MTL",
         "pos": "C",
-        "starter": false,
+        "starter": true,
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.37,
+        "mean": 2.36,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -7344,15 +7431,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.6446
+            "over_prob": 0.6413
           },
           {
             "line": 2.5,
-            "over_prob": 0.4077
+            "over_prob": 0.4068
           },
           {
             "line": 3.5,
-            "over_prob": 0.2306
+            "over_prob": 0.2282
           }
         ]
       },
@@ -7360,28 +7447,28 @@
         "player": "Nick Suzuki",
         "team": "MTL",
         "pos": "C",
-        "starter": false,
+        "starter": true,
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 1.06,
+        "mean": 1.05,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
         "p75": 2.0,
-        "p90": 3.0,
+        "p90": 2.0,
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.6331
+            "over_prob": 0.6314
           },
           {
             "line": 1.5,
-            "over_prob": 0.2859
+            "over_prob": 0.2826
           },
           {
             "line": 2.5,
-            "over_prob": 0.1018
+            "over_prob": 0.0984
           }
         ]
       },
@@ -7389,7 +7476,7 @@
         "player": "Nick Suzuki",
         "team": "MTL",
         "pos": "C",
-        "starter": false,
+        "starter": true,
         "status": "Healthy",
         "stat": "goals",
         "label": "Goals",
@@ -7402,15 +7489,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3801
+            "over_prob": 0.3833
           },
           {
             "line": 1.5,
-            "over_prob": 0.0983
+            "over_prob": 0.0976
           },
           {
             "line": 2.5,
-            "over_prob": 0.0205
+            "over_prob": 0.0201
           }
         ]
       },
@@ -7418,11 +7505,11 @@
         "player": "Nick Suzuki",
         "team": "MTL",
         "pos": "C",
-        "starter": false,
+        "starter": true,
         "status": "Healthy",
         "stat": "assists",
         "label": "Assists",
-        "mean": 0.56,
+        "mean": 0.55,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -7431,15 +7518,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4088
+            "over_prob": 0.4058
           },
           {
             "line": 1.5,
-            "over_prob": 0.1163
+            "over_prob": 0.1109
           },
           {
             "line": 2.5,
-            "over_prob": 0.0254
+            "over_prob": 0.0244
           }
         ]
       },
@@ -7447,11 +7534,11 @@
         "player": "Cole Caufield",
         "team": "MTL",
         "pos": "R",
-        "starter": true,
+        "starter": false,
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.78,
+        "mean": 2.79,
         "median": 2.0,
         "p10": 1.0,
         "p25": 1.0,
@@ -7460,15 +7547,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.7153
+            "over_prob": 0.7179
           },
           {
             "line": 2.5,
-            "over_prob": 0.4939
+            "over_prob": 0.4972
           },
           {
             "line": 3.5,
-            "over_prob": 0.3086
+            "over_prob": 0.3108
           }
         ]
       },
@@ -7476,11 +7563,11 @@
         "player": "Cole Caufield",
         "team": "MTL",
         "pos": "R",
-        "starter": true,
+        "starter": false,
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.83,
+        "mean": 0.82,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -7489,15 +7576,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5471
+            "over_prob": 0.5479
           },
           {
             "line": 1.5,
-            "over_prob": 0.2027
+            "over_prob": 0.2025
           },
           {
             "line": 2.5,
-            "over_prob": 0.0584
+            "over_prob": 0.0569
           }
         ]
       },
@@ -7505,7 +7592,7 @@
         "player": "Cole Caufield",
         "team": "MTL",
         "pos": "R",
-        "starter": true,
+        "starter": false,
         "status": "Healthy",
         "stat": "goals",
         "label": "Goals",
@@ -7518,15 +7605,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3657
+            "over_prob": 0.3678
           },
           {
             "line": 1.5,
-            "over_prob": 0.0889
+            "over_prob": 0.0879
           },
           {
             "line": 2.5,
-            "over_prob": 0.017
+            "over_prob": 0.0159
           }
         ]
       },
@@ -7534,7 +7621,7 @@
         "player": "Cole Caufield",
         "team": "MTL",
         "pos": "R",
-        "starter": true,
+        "starter": false,
         "status": "Healthy",
         "stat": "assists",
         "label": "Assists",
@@ -7547,15 +7634,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2872
+            "over_prob": 0.2875
           },
           {
             "line": 1.5,
-            "over_prob": 0.0546
+            "over_prob": 0.0529
           },
           {
             "line": 2.5,
-            "over_prob": 0.0078
+            "over_prob": 0.0079
           }
         ]
       },
@@ -7576,15 +7663,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.532
+            "over_prob": 0.5334
           },
           {
             "line": 2.5,
-            "over_prob": 0.2923
+            "over_prob": 0.2922
           },
           {
             "line": 3.5,
-            "over_prob": 0.1415
+            "over_prob": 0.1397
           }
         ]
       },
@@ -7605,15 +7692,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5911
+            "over_prob": 0.5872
           },
           {
             "line": 1.5,
-            "over_prob": 0.2452
+            "over_prob": 0.2431
           },
           {
             "line": 2.5,
-            "over_prob": 0.0801
+            "over_prob": 0.081
           }
         ]
       },
@@ -7634,15 +7721,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5046
+            "over_prob": 0.5031
           },
           {
             "line": 1.5,
-            "over_prob": 0.1801
+            "over_prob": 0.1766
           },
           {
             "line": 2.5,
-            "over_prob": 0.0492
+            "over_prob": 0.0498
           }
         ]
       },
@@ -7650,11 +7737,11 @@
         "player": "Dylan Larkin",
         "team": "MTL",
         "pos": "C",
-        "starter": true,
+        "starter": false,
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.72,
+        "mean": 2.71,
         "median": 2.0,
         "p10": 1.0,
         "p25": 1.0,
@@ -7663,15 +7750,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.7066
+            "over_prob": 0.7027
           },
           {
             "line": 2.5,
-            "over_prob": 0.4832
+            "over_prob": 0.4839
           },
           {
             "line": 3.5,
-            "over_prob": 0.2953
+            "over_prob": 0.295
           }
         ]
       },
@@ -7679,7 +7766,7 @@
         "player": "Dylan Larkin",
         "team": "MTL",
         "pos": "C",
-        "starter": true,
+        "starter": false,
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
@@ -7692,15 +7779,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4976
+            "over_prob": 0.4973
           },
           {
             "line": 1.5,
-            "over_prob": 0.1704
+            "over_prob": 0.1689
           },
           {
             "line": 2.5,
-            "over_prob": 0.0476
+            "over_prob": 0.0473
           }
         ]
       },
@@ -7708,7 +7795,7 @@
         "player": "Dylan Larkin",
         "team": "MTL",
         "pos": "C",
-        "starter": true,
+        "starter": false,
         "status": "Healthy",
         "stat": "assists",
         "label": "Assists",
@@ -7721,15 +7808,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4876
+            "over_prob": 0.4865
           },
           {
             "line": 1.5,
-            "over_prob": 0.1643
+            "over_prob": 0.1627
           },
           {
             "line": 2.5,
-            "over_prob": 0.0449
+            "over_prob": 0.0445
           }
         ]
       },
@@ -7741,7 +7828,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 1.94,
+        "mean": 1.93,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -7750,15 +7837,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.5466
+            "over_prob": 0.5428
           },
           {
             "line": 2.5,
-            "over_prob": 0.3061
+            "over_prob": 0.3028
           },
           {
             "line": 3.5,
-            "over_prob": 0.1497
+            "over_prob": 0.1506
           }
         ]
       },
@@ -7779,15 +7866,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4141
+            "over_prob": 0.4156
           },
           {
             "line": 1.5,
-            "over_prob": 0.1104
+            "over_prob": 0.111
           },
           {
             "line": 2.5,
-            "over_prob": 0.0243
+            "over_prob": 0.0229
           }
         ]
       },
@@ -7808,15 +7895,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3473
+            "over_prob": 0.3484
           },
           {
             "line": 1.5,
-            "over_prob": 0.079
+            "over_prob": 0.0783
           },
           {
             "line": 2.5,
-            "over_prob": 0.0156
+            "over_prob": 0.0139
           }
         ]
       },
@@ -7837,15 +7924,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.7728
+            "over_prob": 0.7721
           },
           {
             "line": 1.5,
-            "over_prob": 0.4665
+            "over_prob": 0.4701
           },
           {
             "line": 2.5,
-            "over_prob": 0.235
+            "over_prob": 0.2348
           }
         ]
       },
@@ -7857,7 +7944,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.36,
+        "mean": 0.35,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -7866,15 +7953,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2928
+            "over_prob": 0.2936
           },
           {
             "line": 1.5,
-            "over_prob": 0.0548
+            "over_prob": 0.0528
           },
           {
             "line": 2.5,
-            "over_prob": 0.0081
+            "over_prob": 0.0069
           }
         ]
       },
@@ -7886,7 +7973,7 @@
         "status": "Healthy",
         "stat": "assists",
         "label": "Assists",
-        "mean": 0.34,
+        "mean": 0.33,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -7895,15 +7982,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.278
+            "over_prob": 0.2794
           },
           {
             "line": 1.5,
-            "over_prob": 0.0501
+            "over_prob": 0.0481
           },
           {
             "line": 2.5,
-            "over_prob": 0.0071
+            "over_prob": 0.006
           }
         ]
       },
@@ -7911,7 +7998,7 @@
         "player": "Alex Newhook",
         "team": "MTL",
         "pos": "C",
-        "starter": false,
+        "starter": true,
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
@@ -7924,15 +8011,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.61
+            "over_prob": 0.6092
           },
           {
             "line": 1.5,
-            "over_prob": 0.2675
+            "over_prob": 0.2663
           },
           {
             "line": 2.5,
-            "over_prob": 0.0925
+            "over_prob": 0.0953
           }
         ]
       },
@@ -7940,7 +8027,7 @@
         "player": "Alex Newhook",
         "team": "MTL",
         "pos": "C",
-        "starter": false,
+        "starter": true,
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
@@ -7953,15 +8040,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3742
+            "over_prob": 0.3778
           },
           {
             "line": 1.5,
-            "over_prob": 0.0868
+            "over_prob": 0.0873
           },
           {
             "line": 2.5,
-            "over_prob": 0.0155
+            "over_prob": 0.0151
           }
         ]
       },
@@ -7969,7 +8056,7 @@
         "player": "Alex Newhook",
         "team": "MTL",
         "pos": "C",
-        "starter": false,
+        "starter": true,
         "status": "Healthy",
         "stat": "goals",
         "label": "Goals",
@@ -7982,15 +8069,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2245
+            "over_prob": 0.2227
           },
           {
             "line": 1.5,
-            "over_prob": 0.0309
+            "over_prob": 0.0317
           },
           {
             "line": 2.5,
-            "over_prob": 0.0037
+            "over_prob": 0.0035
           }
         ]
       },
@@ -8002,7 +8089,7 @@
         "status": "Healthy",
         "stat": "saves",
         "label": "Goalie Saves",
-        "mean": 26.85,
+        "mean": 26.86,
         "median": 26.0,
         "p10": 18.0,
         "p25": 22.0,
@@ -8011,15 +8098,15 @@
         "lines": [
           {
             "line": 24.5,
-            "over_prob": 0.5985
+            "over_prob": 0.6021
           },
           {
             "line": 26.5,
-            "over_prob": 0.4899
+            "over_prob": 0.4929
           },
           {
             "line": 28.5,
-            "over_prob": 0.3875
+            "over_prob": 0.3883
           }
         ]
       },
@@ -8031,7 +8118,7 @@
         "status": "Healthy",
         "stat": "goals_allowed",
         "label": "Goals Allowed",
-        "mean": 3.09,
+        "mean": 3.08,
         "median": 3.0,
         "p10": 1.0,
         "p25": 2.0,
@@ -8040,15 +8127,15 @@
         "lines": [
           {
             "line": 2.5,
-            "over_prob": 0.5826
+            "over_prob": 0.5795
           },
           {
             "line": 3.5,
-            "over_prob": 0.3717
+            "over_prob": 0.3697
           },
           {
             "line": 4.5,
-            "over_prob": 0.211
+            "over_prob": 0.2084
           }
         ]
       },
@@ -8060,7 +8147,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.67,
+        "mean": 2.66,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -8069,15 +8156,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.6963
+            "over_prob": 0.6948
           },
           {
             "line": 2.5,
-            "over_prob": 0.4738
+            "over_prob": 0.4705
           },
           {
             "line": 3.5,
-            "over_prob": 0.2885
+            "over_prob": 0.2884
           }
         ]
       },
@@ -8098,15 +8185,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.6732
+            "over_prob": 0.6756
           },
           {
             "line": 1.5,
-            "over_prob": 0.339
+            "over_prob": 0.3366
           },
           {
             "line": 2.5,
-            "over_prob": 0.138
+            "over_prob": 0.1377
           }
         ]
       },
@@ -8118,7 +8205,7 @@
         "status": "Healthy",
         "stat": "goals",
         "label": "Goals",
-        "mean": 0.24,
+        "mean": 0.23,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -8127,15 +8214,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2046
+            "over_prob": 0.2035
           },
           {
             "line": 1.5,
-            "over_prob": 0.0273
+            "over_prob": 0.026
           },
           {
             "line": 2.5,
-            "over_prob": 0.0031
+            "over_prob": 0.0027
           }
         ]
       },
@@ -8156,15 +8243,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5926
+            "over_prob": 0.596
           },
           {
             "line": 1.5,
-            "over_prob": 0.2579
+            "over_prob": 0.258
           },
           {
             "line": 2.5,
-            "over_prob": 0.093
+            "over_prob": 0.0916
           }
         ]
       },
@@ -8185,15 +8272,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.5303
+            "over_prob": 0.532
           },
           {
             "line": 2.5,
-            "over_prob": 0.2929
+            "over_prob": 0.2906
           },
           {
             "line": 3.5,
-            "over_prob": 0.1425
+            "over_prob": 0.1408
           }
         ]
       },
@@ -8205,7 +8292,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 1.31,
+        "mean": 1.33,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -8214,15 +8301,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.7121
+            "over_prob": 0.7129
           },
           {
             "line": 1.5,
-            "over_prob": 0.3717
+            "over_prob": 0.3793
           },
           {
             "line": 2.5,
-            "over_prob": 0.1522
+            "over_prob": 0.1595
           }
         ]
       },
@@ -8243,15 +8330,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4545
+            "over_prob": 0.4561
           },
           {
             "line": 1.5,
-            "over_prob": 0.1395
+            "over_prob": 0.1439
           },
           {
             "line": 2.5,
-            "over_prob": 0.0337
+            "over_prob": 0.0354
           }
         ]
       },
@@ -8272,15 +8359,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4735
+            "over_prob": 0.4769
           },
           {
             "line": 1.5,
-            "over_prob": 0.1522
+            "over_prob": 0.156
           },
           {
             "line": 2.5,
-            "over_prob": 0.0404
+            "over_prob": 0.0397
           }
         ]
       },
@@ -8301,15 +8388,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.6731
+            "over_prob": 0.6745
           },
           {
             "line": 2.5,
-            "over_prob": 0.4442
+            "over_prob": 0.4446
           },
           {
             "line": 3.5,
-            "over_prob": 0.2619
+            "over_prob": 0.2621
           }
         ]
       },
@@ -8321,7 +8408,7 @@
         "status": "Day-To-Day",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.92,
+        "mean": 0.93,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -8330,15 +8417,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5853
+            "over_prob": 0.584
           },
           {
             "line": 1.5,
-            "over_prob": 0.2378
+            "over_prob": 0.2405
           },
           {
             "line": 2.5,
-            "over_prob": 0.075
+            "over_prob": 0.0771
           }
         ]
       },
@@ -8359,15 +8446,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2157
+            "over_prob": 0.2166
           },
           {
             "line": 1.5,
-            "over_prob": 0.0293
+            "over_prob": 0.0296
           },
           {
             "line": 2.5,
-            "over_prob": 0.0026
+            "over_prob": 0.0031
           }
         ]
       },
@@ -8388,15 +8475,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4726
+            "over_prob": 0.4711
           },
           {
             "line": 1.5,
-            "over_prob": 0.1533
+            "over_prob": 0.1571
           },
           {
             "line": 2.5,
-            "over_prob": 0.0398
+            "over_prob": 0.0401
           }
         ]
       },
@@ -8408,7 +8495,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.73,
+        "mean": 2.75,
         "median": 2.0,
         "p10": 1.0,
         "p25": 1.0,
@@ -8417,15 +8504,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.7082
+            "over_prob": 0.7078
           },
           {
             "line": 2.5,
-            "over_prob": 0.4848
+            "over_prob": 0.488
           },
           {
             "line": 3.5,
-            "over_prob": 0.2985
+            "over_prob": 0.3036
           }
         ]
       },
@@ -8437,7 +8524,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.78,
+        "mean": 0.76,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -8446,15 +8533,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5295
+            "over_prob": 0.5204
           },
           {
             "line": 1.5,
-            "over_prob": 0.1859
+            "over_prob": 0.1777
           },
           {
             "line": 2.5,
-            "over_prob": 0.0477
+            "over_prob": 0.0491
           }
         ]
       },
@@ -8466,7 +8553,7 @@
         "status": "Healthy",
         "stat": "goals",
         "label": "Goals",
-        "mean": 0.34,
+        "mean": 0.33,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -8475,15 +8562,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2826
+            "over_prob": 0.2775
           },
           {
             "line": 1.5,
-            "over_prob": 0.0494
+            "over_prob": 0.0483
           },
           {
             "line": 2.5,
-            "over_prob": 0.0069
+            "over_prob": 0.0068
           }
         ]
       },
@@ -8495,7 +8582,7 @@
         "status": "Healthy",
         "stat": "assists",
         "label": "Assists",
-        "mean": 0.44,
+        "mean": 0.43,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -8504,15 +8591,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3433
+            "over_prob": 0.3369
           },
           {
             "line": 1.5,
-            "over_prob": 0.0774
+            "over_prob": 0.0745
           },
           {
             "line": 2.5,
-            "over_prob": 0.0133
+            "over_prob": 0.0132
           }
         ]
       },
@@ -8524,7 +8611,7 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 1.73,
+        "mean": 1.74,
         "median": 1.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -8533,15 +8620,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.7906
+            "over_prob": 0.7907
           },
           {
             "line": 1.5,
-            "over_prob": 0.4942
+            "over_prob": 0.4967
           },
           {
             "line": 2.5,
-            "over_prob": 0.2587
+            "over_prob": 0.2583
           }
         ]
       },
@@ -8562,15 +8649,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4828
+            "over_prob": 0.4815
           },
           {
             "line": 1.5,
-            "over_prob": 0.1541
+            "over_prob": 0.1514
           },
           {
             "line": 2.5,
-            "over_prob": 0.0381
+            "over_prob": 0.0388
           }
         ]
       },
@@ -8591,11 +8678,11 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3957
+            "over_prob": 0.3977
           },
           {
             "line": 1.5,
-            "over_prob": 0.1045
+            "over_prob": 0.103
           },
           {
             "line": 2.5,
@@ -8611,24 +8698,24 @@
         "status": "Healthy",
         "stat": "sog",
         "label": "Shots on Goal",
-        "mean": 2.23,
+        "mean": 2.22,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
         "p75": 3.0,
-        "p90": 5.0,
+        "p90": 4.0,
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.6134
+            "over_prob": 0.6116
           },
           {
             "line": 2.5,
-            "over_prob": 0.3763
+            "over_prob": 0.3739
           },
           {
             "line": 3.5,
-            "over_prob": 0.2055
+            "over_prob": 0.203
           }
         ]
       },
@@ -8640,7 +8727,7 @@
         "status": "Healthy",
         "stat": "points",
         "label": "Points (G+A)",
-        "mean": 0.65,
+        "mean": 0.64,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -8649,15 +8736,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4663
+            "over_prob": 0.4605
           },
           {
             "line": 1.5,
-            "over_prob": 0.1393
+            "over_prob": 0.1404
           },
           {
             "line": 2.5,
-            "over_prob": 0.0322
+            "over_prob": 0.0321
           }
         ]
       },
@@ -8669,7 +8756,7 @@
         "status": "Healthy",
         "stat": "assists",
         "label": "Assists",
-        "mean": 0.42,
+        "mean": 0.41,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -8678,15 +8765,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3319
+            "over_prob": 0.3285
           },
           {
             "line": 1.5,
-            "over_prob": 0.0705
+            "over_prob": 0.0722
           },
           {
             "line": 2.5,
-            "over_prob": 0.0126
+            "over_prob": 0.0117
           }
         ]
       },
@@ -8703,19 +8790,19 @@
         "p10": 0.0,
         "p25": 1.0,
         "p75": 3.0,
-        "p90": 5.0,
+        "p90": 4.0,
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.6154
+            "over_prob": 0.6167
           },
           {
             "line": 2.5,
-            "over_prob": 0.3763
+            "over_prob": 0.3785
           },
           {
             "line": 3.5,
-            "over_prob": 0.207
+            "over_prob": 0.2041
           }
         ]
       },
@@ -8736,15 +8823,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3869
+            "over_prob": 0.3884
           },
           {
             "line": 1.5,
-            "over_prob": 0.096
+            "over_prob": 0.094
           },
           {
             "line": 2.5,
-            "over_prob": 0.0177
+            "over_prob": 0.0165
           }
         ]
       },
@@ -8765,15 +8852,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2696
+            "over_prob": 0.2706
           },
           {
             "line": 1.5,
-            "over_prob": 0.0478
+            "over_prob": 0.0458
           },
           {
             "line": 2.5,
-            "over_prob": 0.0066
+            "over_prob": 0.0059
           }
         ]
       },
@@ -8785,7 +8872,7 @@
         "status": "Healthy",
         "stat": "saves",
         "label": "Goalie Saves",
-        "mean": 21.89,
+        "mean": 21.86,
         "median": 21.0,
         "p10": 14.0,
         "p25": 17.0,
@@ -8794,15 +8881,15 @@
         "lines": [
           {
             "line": 19.5,
-            "over_prob": 0.6228
+            "over_prob": 0.62
           },
           {
             "line": 21.5,
-            "over_prob": 0.4985
+            "over_prob": 0.4942
           },
           {
             "line": 23.5,
-            "over_prob": 0.3746
+            "over_prob": 0.3726
           }
         ]
       },
@@ -8814,7 +8901,7 @@
         "status": "Healthy",
         "stat": "goals_allowed",
         "label": "Goals Allowed",
-        "mean": 2.84,
+        "mean": 2.83,
         "median": 3.0,
         "p10": 1.0,
         "p25": 2.0,
@@ -8823,15 +8910,15 @@
         "lines": [
           {
             "line": 2.5,
-            "over_prob": 0.5307
+            "over_prob": 0.53
           },
           {
             "line": 3.5,
-            "over_prob": 0.3191
+            "over_prob": 0.313
           },
           {
             "line": 4.5,
-            "over_prob": 0.1672
+            "over_prob": 0.1646
           }
         ]
       }
