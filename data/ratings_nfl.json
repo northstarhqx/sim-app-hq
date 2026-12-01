@@ -2,7 +2,7 @@
   "meta": {
     "league": "NFL",
     "source": "ESPN public standings feed (unofficial)",
-    "fetched_at": "2026-11-30T21:45:32+00:00",
+    "fetched_at": "2026-12-01T06:01:50+00:00",
     "team_count": 32
   },
   "teams": {
@@ -490,6 +490,28 @@
         "lockedDivRank": 0.0
       }
     },
+    "CAR": {
+      "espn_id": "29",
+      "name": "Carolina Panthers",
+      "stats": {
+        "differential": 3.0,
+        "gamesBehind": 4.0,
+        "losses": 5.0,
+        "playoffSeed": 4.0,
+        "pointDifferential": 3.0,
+        "pointsAgainst": 289.0,
+        "pointsFor": 292.0,
+        "streak": 3.0,
+        "ties": 0.0,
+        "winPercent": 0.54545456,
+        "wins": 6.0,
+        "divisionLosses": 1.0,
+        "divisionRecord": 0.0,
+        "divisionTies": 0.0,
+        "divisionWins": 3.0,
+        "lockedDivRank": 0.0
+      }
+    },
     "GB": {
       "espn_id": "9",
       "name": "Green Bay Packers",
@@ -528,28 +550,6 @@
         "winPercent": 0.54545456,
         "wins": 6.0,
         "divisionLosses": 2.0,
-        "divisionRecord": 0.0,
-        "divisionTies": 0.0,
-        "divisionWins": 2.0,
-        "lockedDivRank": 0.0
-      }
-    },
-    "CAR": {
-      "espn_id": "29",
-      "name": "Carolina Panthers",
-      "stats": {
-        "differential": -15.0,
-        "gamesBehind": 4.5,
-        "losses": 5.0,
-        "playoffSeed": 4.0,
-        "pointDifferential": -15.0,
-        "pointsAgainst": 269.0,
-        "pointsFor": 254.0,
-        "streak": 2.0,
-        "ties": 0.0,
-        "winPercent": 0.5,
-        "wins": 5.0,
-        "divisionLosses": 1.0,
         "divisionRecord": 0.0,
         "divisionTies": 0.0,
         "divisionWins": 2.0,
@@ -626,18 +626,18 @@
       "espn_id": "27",
       "name": "Tampa Bay Buccaneers",
       "stats": {
-        "differential": 14.0,
-        "gamesBehind": 6.5,
-        "losses": 7.0,
+        "differential": -4.0,
+        "gamesBehind": 7.0,
+        "losses": 8.0,
         "playoffSeed": 13.0,
-        "pointDifferential": 14.0,
-        "pointsAgainst": 209.0,
-        "pointsFor": 223.0,
-        "streak": -2.0,
+        "pointDifferential": -4.0,
+        "pointsAgainst": 247.0,
+        "pointsFor": 243.0,
+        "streak": -3.0,
         "ties": 0.0,
-        "winPercent": 0.3,
+        "winPercent": 0.27272728,
         "wins": 3.0,
-        "divisionLosses": 0.0,
+        "divisionLosses": 1.0,
         "divisionRecord": 0.0,
         "divisionTies": 0.0,
         "divisionWins": 2.0,
