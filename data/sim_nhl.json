@@ -1,10 +1,10 @@
 {
   "meta": {
     "league": "NHL",
-    "run_id": "20261201T060530",
-    "generated_at": "2026-12-01T06:05:31+00:00",
+    "run_id": "20261202T055927",
+    "generated_at": "2026-12-02T05:59:27+00:00",
     "iterations": 50000,
-    "schedule_date_et": "20261201",
+    "schedule_date_et": "20261202",
     "model_basis": "shots_and_saves",
     "constants": {
       "home_shot_boost": 0.025,
@@ -15,358 +15,77 @@
       "goalie_k": 1200.0
     },
     "league_avgs": {
-      "goals_per_game": 3.12797125,
-      "shots_per_game": 27.3807853125,
-      "save_pct": 0.8917227086241171
+      "goals_per_game": 3.1258984375,
+      "shots_per_game": 27.362669375,
+      "save_pct": 0.8918930178303616
     },
     "is_sample": false
   },
   "games": [
     {
-      "id": "nhl-401892831",
+      "id": "nhl-401892840",
       "sport": "NHL",
-      "start_time": "2026-12-02T00:00Z",
+      "start_time": "2026-12-03T00:30Z",
       "status": "pre",
       "venue": {
-        "name": "Little Caesars Arena",
-        "city": "Detroit",
-        "state": "MI",
+        "name": "Bell Centre",
+        "city": "Montreal",
+        "state": "QC",
         "indoor": true
       },
       "teams": {
         "away": {
-          "espn_id": "3",
-          "name": "Calgary Flames",
-          "abbr": "CGY",
-          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png",
-          "record": "11-15-2"
+          "espn_id": "20",
+          "name": "Tampa Bay Lightning",
+          "abbr": "TB",
+          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png",
+          "record": "16-8-2"
         },
         "home": {
-          "espn_id": "5",
-          "name": "Detroit Red Wings",
-          "abbr": "DET",
-          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png",
-          "record": "10-13-3"
+          "espn_id": "10",
+          "name": "Montreal Canadiens",
+          "abbr": "MTL",
+          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png",
+          "record": "14-9-5"
         }
       },
       "simulation": {
         "iterations": 50000,
         "model_basis": "shots_and_saves",
         "win_prob": {
-          "away": 0.44355999999999995,
-          "home": 0.55644,
+          "away": 0.5487,
+          "home": 0.4513,
           "tie": 0.0
         },
         "regulation": {
-          "away_win": 0.34236,
-          "home_win": 0.45212,
-          "tie_going_to_ot": 0.20552
+          "away_win": 0.44242,
+          "home_win": 0.34676,
+          "tie_going_to_ot": 0.21082
         },
-        "overtime_prob": 0.20552,
-        "decided_in_ot_prob": 0.12348,
-        "shootout_prob": 0.08204,
+        "overtime_prob": 0.21082,
+        "decided_in_ot_prob": 0.12636,
+        "shootout_prob": 0.08446,
         "score_mean": {
-          "away": 3.01016,
-          "home": 3.37728
+          "away": 3.18556,
+          "home": 2.86982
         },
         "score_median": {
           "away": 3.0,
           "home": 3.0
         },
         "regulation_score_mean": {
-          "away": 2.90896,
-          "home": 3.27296
+          "away": 3.07928,
+          "home": 2.76528
         },
-        "total_mean": 6.38744,
-        "margin_mean": 0.36712,
+        "total_mean": 6.05538,
+        "margin_mean": -0.31574,
         "percentiles": {
           "away_goals": {
             "p10": 1.0,
             "p25": 2.0,
             "p50": 3.0,
             "p75": 4.0,
-            "p90": 5.0
-          },
-          "home_goals": {
-            "p10": 1.0,
-            "p25": 2.0,
-            "p50": 3.0,
-            "p75": 5.0,
             "p90": 6.0
-          },
-          "total_goals": {
-            "p10": 3.0,
-            "p25": 5.0,
-            "p50": 6.0,
-            "p75": 8.0,
-            "p90": 10.0
-          },
-          "margin": {
-            "p10": -3.0,
-            "p25": -1.0,
-            "p50": 1.0,
-            "p75": 2.0,
-            "p90": 4.0
-          }
-        },
-        "puck_line": {
-          "home_minus_1_5": 0.31888,
-          "away_minus_1_5": 0.22112
-        },
-        "game_script": {
-          "one_goal_game": 0.46,
-          "two_plus_goal_win": 0.54,
-          "three_plus_goal_win": 0.30932,
-          "overtime": 0.20552
-        },
-        "top_scorelines_final": [
-          {
-            "away": 2,
-            "home": 3,
-            "prob": 0.0726
-          },
-          {
-            "away": 3,
-            "home": 2,
-            "prob": 0.06694
-          },
-          {
-            "away": 3,
-            "home": 4,
-            "prob": 0.06442
-          },
-          {
-            "away": 4,
-            "home": 3,
-            "prob": 0.05976
-          },
-          {
-            "away": 2,
-            "home": 4,
-            "prob": 0.04262
-          }
-        ],
-        "top_scorelines_regulation": [
-          {
-            "away": 3,
-            "home": 3,
-            "prob": 0.06132
-          },
-          {
-            "away": 2,
-            "home": 2,
-            "prob": 0.0576
-          },
-          {
-            "away": 2,
-            "home": 3,
-            "prob": 0.04268
-          },
-          {
-            "away": 2,
-            "home": 4,
-            "prob": 0.04262
-          },
-          {
-            "away": 4,
-            "home": 4,
-            "prob": 0.04
-          }
-        ],
-        "total_goals_distribution": [
-          {
-            "goals": "0",
-            "prob": 0.0
-          },
-          {
-            "goals": "1",
-            "prob": 0.01506
-          },
-          {
-            "goals": "2",
-            "prob": 0.02188
-          },
-          {
-            "goals": "3",
-            "prob": 0.09888
-          },
-          {
-            "goals": "4",
-            "prob": 0.07786
-          },
-          {
-            "goals": "5",
-            "prob": 0.19742
-          },
-          {
-            "goals": "6",
-            "prob": 0.1114
-          },
-          {
-            "goals": "7",
-            "prob": 0.1887
-          },
-          {
-            "goals": "8",
-            "prob": 0.0768
-          },
-          {
-            "goals": "9",
-            "prob": 0.11016
-          },
-          {
-            "goals": "10",
-            "prob": 0.0351
-          },
-          {
-            "goals": "11",
-            "prob": 0.03934
-          },
-          {
-            "goals": "12+",
-            "prob": 0.0274
-          }
-        ],
-        "inputs": {
-          "expected_shots": {
-            "away": 25.7250871921875,
-            "home": 30.238722632812504
-          },
-          "goal_prob_per_shot": {
-            "away": 0.11168605250160796,
-            "home": 0.10668515499115831
-          },
-          "special_teams_edge_goals": {
-            "away": 0.052671453906249964,
-            "home": -0.03349552109375002
-          },
-          "goalies": {
-            "away": {
-              "name": "Dustin Wolf",
-              "save_pct_raw": 0.88356,
-              "save_pct_used": 0.8895400063180345
-            },
-            "home": {
-              "name": "John Gibson",
-              "save_pct_raw": 0.86871,
-              "save_pct_used": 0.8864348076694099
-            }
-          },
-          "injury_adjustment": {
-            "away": {
-              "goals_delta": -0.0,
-              "out_starters": [],
-              "q_starters": [],
-              "skipped_injured_goalies": []
-            },
-            "home": {
-              "goals_delta": -0.0,
-              "out_starters": [],
-              "q_starters": [],
-              "skipped_injured_goalies": []
-            }
-          }
-        }
-      },
-      "lineups": {
-        "away": [
-          {
-            "name": "Dustin Wolf",
-            "pos": "G",
-            "starter": true,
-            "status": "unconfirmed",
-            "note": "Projected: most games started (15). Save% 0.88356"
-          }
-        ],
-        "home": [
-          {
-            "name": "John Gibson",
-            "pos": "G",
-            "starter": true,
-            "status": "unconfirmed",
-            "note": "Projected: most games started (16). Save% 0.86871"
-          }
-        ]
-      },
-      "weather": {
-        "available": true,
-        "indoor": true,
-        "summary": "Indoor arena; weather has no model impact"
-      },
-      "props": [],
-      "news_ids": [],
-      "data_gaps": [
-        "Starting goalie is a projection (most games started among healthy goalies), not confirmed",
-        "Top-line skater injury penalties use per-starter goal heuristics rather than player GAR/WAR",
-        "Rest days / back-to-backs / travel not yet included",
-        "Penalties per game not available from this source; assumed 2.9 per team",
-        "Empty-net goals folded into a league-wide calibration factor"
-      ]
-    },
-    {
-      "id": "nhl-401892833",
-      "sport": "NHL",
-      "start_time": "2026-12-02T00:00Z",
-      "status": "pre",
-      "venue": {
-        "name": "UBS Arena",
-        "city": "Elmont",
-        "state": "NY",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "26",
-          "name": "Florida Panthers",
-          "abbr": "FLA",
-          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png",
-          "record": "15-9-3"
-        },
-        "home": {
-          "espn_id": "12",
-          "name": "New York Islanders",
-          "abbr": "NYI",
-          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
-          "record": "13-8-5"
-        }
-      },
-      "simulation": {
-        "iterations": 50000,
-        "model_basis": "shots_and_saves",
-        "win_prob": {
-          "away": 0.52906,
-          "home": 0.47094,
-          "tie": 0.0
-        },
-        "regulation": {
-          "away_win": 0.41808,
-          "home_win": 0.36464,
-          "tie_going_to_ot": 0.21728
-        },
-        "overtime_prob": 0.21728,
-        "decided_in_ot_prob": 0.12954,
-        "shootout_prob": 0.08774,
-        "score_mean": {
-          "away": 3.08204,
-          "home": 2.90458
-        },
-        "score_median": {
-          "away": 3.0,
-          "home": 3.0
-        },
-        "regulation_score_mean": {
-          "away": 2.97106,
-          "home": 2.79828
-        },
-        "total_mean": 5.98662,
-        "margin_mean": -0.17746,
-        "percentiles": {
-          "away_goals": {
-            "p10": 1.0,
-            "p25": 2.0,
-            "p50": 3.0,
-            "p75": 4.0,
-            "p90": 5.0
           },
           "home_goals": {
             "p10": 1.0,
@@ -391,67 +110,67 @@
           }
         },
         "puck_line": {
-          "home_minus_1_5": 0.23698,
-          "away_minus_1_5": 0.2821
+          "home_minus_1_5": 0.22038,
+          "away_minus_1_5": 0.3076
         },
         "game_script": {
-          "one_goal_game": 0.48092,
-          "two_plus_goal_win": 0.51908,
-          "three_plus_goal_win": 0.28896,
-          "overtime": 0.21728
+          "one_goal_game": 0.47202,
+          "two_plus_goal_win": 0.52798,
+          "three_plus_goal_win": 0.29594,
+          "overtime": 0.21082
         },
         "top_scorelines_final": [
           {
             "away": 3,
             "home": 2,
-            "prob": 0.07804
+            "prob": 0.07548
           },
           {
             "away": 2,
             "home": 3,
-            "prob": 0.07502
+            "prob": 0.07352
           },
           {
             "away": 4,
             "home": 3,
-            "prob": 0.0636
+            "prob": 0.0621
           },
           {
             "away": 3,
             "home": 4,
-            "prob": 0.05896
+            "prob": 0.06056
           },
           {
             "away": 2,
             "home": 1,
-            "prob": 0.05036
+            "prob": 0.04756
           }
         ],
         "top_scorelines_regulation": [
           {
-            "away": 2,
-            "home": 2,
-            "prob": 0.06542
-          },
-          {
             "away": 3,
             "home": 3,
-            "prob": 0.06386
-          },
-          {
-            "away": 3,
-            "home": 2,
-            "prob": 0.04462
+            "prob": 0.06224
           },
           {
             "away": 2,
-            "home": 3,
-            "prob": 0.04302
+            "home": 2,
+            "prob": 0.0617
           },
           {
             "away": 3,
-            "home": 1,
-            "prob": 0.03736
+            "home": 2,
+            "prob": 0.04532
+          },
+          {
+            "away": 4,
+            "home": 2,
+            "prob": 0.04216
+          },
+          {
+            "away": 2,
+            "home": 3,
+            "prob": 0.04198
           }
         ],
         "total_goals_distribution": [
@@ -461,585 +180,23 @@
           },
           {
             "goals": "1",
-            "prob": 0.02094
+            "prob": 0.0203
           },
           {
             "goals": "2",
-            "prob": 0.02796
+            "prob": 0.0284
           },
           {
             "goals": "3",
-            "prob": 0.12374
+            "prob": 0.11876
           },
           {
             "goals": "4",
-            "prob": 0.09162
+            "prob": 0.088
           },
           {
             "goals": "5",
-            "prob": 0.2157
-          },
-          {
-            "goals": "6",
-            "prob": 0.10518
-          },
-          {
-            "goals": "7",
-            "prob": 0.18086
-          },
-          {
-            "goals": "8",
-            "prob": 0.06854
-          },
-          {
-            "goals": "9",
-            "prob": 0.09
-          },
-          {
-            "goals": "10",
-            "prob": 0.02594
-          },
-          {
-            "goals": "11",
-            "prob": 0.0318
-          },
-          {
-            "goals": "12+",
-            "prob": 0.01772
-          }
-        ],
-        "inputs": {
-          "expected_shots": {
-            "away": 28.541121192187497,
-            "home": 25.2576490328125
-          },
-          "goal_prob_per_shot": {
-            "away": 0.10239856120251203,
-            "home": 0.10888710050926824
-          },
-          "special_teams_edge_goals": {
-            "away": -0.04638747109375004,
-            "home": -0.10036082109375008
-          },
-          "goalies": {
-            "away": {
-              "name": "Jacob Markstrom",
-              "save_pct_raw": 0.89606,
-              "save_pct_used": 0.8927150452114013
-            },
-            "home": {
-              "name": "Ilya Sorokin",
-              "save_pct_raw": 0.9186,
-              "save_pct_used": 0.8998046913455364
-            }
-          },
-          "injury_adjustment": {
-            "away": {
-              "goals_delta": -0.0,
-              "out_starters": [],
-              "q_starters": [],
-              "skipped_injured_goalies": []
-            },
-            "home": {
-              "goals_delta": -0.0,
-              "out_starters": [],
-              "q_starters": [],
-              "skipped_injured_goalies": []
-            }
-          }
-        }
-      },
-      "lineups": {
-        "away": [
-          {
-            "name": "Jacob Markstrom",
-            "pos": "G",
-            "starter": true,
-            "status": "unconfirmed",
-            "note": "Projected: most games started (15). Save% 0.89606"
-          }
-        ],
-        "home": [
-          {
-            "name": "Ilya Sorokin",
-            "pos": "G",
-            "starter": true,
-            "status": "unconfirmed",
-            "note": "Projected: most games started (18). Save% 0.9186"
-          }
-        ]
-      },
-      "weather": {
-        "available": true,
-        "indoor": true,
-        "summary": "Indoor arena; weather has no model impact"
-      },
-      "props": [],
-      "news_ids": [],
-      "data_gaps": [
-        "Starting goalie is a projection (most games started among healthy goalies), not confirmed",
-        "Top-line skater injury penalties use per-starter goal heuristics rather than player GAR/WAR",
-        "Rest days / back-to-backs / travel not yet included",
-        "Penalties per game not available from this source; assumed 2.9 per team",
-        "Empty-net goals folded into a league-wide calibration factor"
-      ]
-    },
-    {
-      "id": "nhl-401892834",
-      "sport": "NHL",
-      "start_time": "2026-12-02T00:00Z",
-      "status": "pre",
-      "venue": {
-        "name": "Capital One Arena",
-        "city": "Washington",
-        "state": "DC",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "22",
-          "name": "Vancouver Canucks",
-          "abbr": "VAN",
-          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png",
-          "record": "6-21-2"
-        },
-        "home": {
-          "espn_id": "23",
-          "name": "Washington Capitals",
-          "abbr": "WSH",
-          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
-          "record": "12-12-0"
-        }
-      },
-      "simulation": {
-        "iterations": 50000,
-        "model_basis": "shots_and_saves",
-        "win_prob": {
-          "away": 0.29801999999999995,
-          "home": 0.70198,
-          "tie": 0.0
-        },
-        "regulation": {
-          "away_win": 0.22188,
-          "home_win": 0.60306,
-          "tie_going_to_ot": 0.17506
-        },
-        "overtime_prob": 0.17506,
-        "decided_in_ot_prob": 0.10672,
-        "shootout_prob": 0.06834,
-        "score_mean": {
-          "away": 2.81974,
-          "home": 4.1985
-        },
-        "score_median": {
-          "away": 3.0,
-          "home": 4.0
-        },
-        "regulation_score_mean": {
-          "away": 2.7436,
-          "home": 4.09958
-        },
-        "total_mean": 7.01824,
-        "margin_mean": 1.37876,
-        "percentiles": {
-          "away_goals": {
-            "p10": 1.0,
-            "p25": 2.0,
-            "p50": 3.0,
-            "p75": 4.0,
-            "p90": 5.0
-          },
-          "home_goals": {
-            "p10": 2.0,
-            "p25": 3.0,
-            "p50": 4.0,
-            "p75": 5.0,
-            "p90": 7.0
-          },
-          "total_goals": {
-            "p10": 4.0,
-            "p25": 5.0,
-            "p50": 7.0,
-            "p75": 9.0,
-            "p90": 11.0
-          },
-          "margin": {
-            "p10": -2.0,
-            "p25": -1.0,
-            "p50": 1.0,
-            "p75": 3.0,
-            "p90": 5.0
-          }
-        },
-        "puck_line": {
-          "home_minus_1_5": 0.47324,
-          "away_minus_1_5": 0.13678
-        },
-        "game_script": {
-          "one_goal_game": 0.38998,
-          "two_plus_goal_win": 0.61002,
-          "three_plus_goal_win": 0.39504,
-          "overtime": 0.17506
-        },
-        "top_scorelines_final": [
-          {
-            "away": 3,
-            "home": 4,
-            "prob": 0.0648
-          },
-          {
-            "away": 2,
-            "home": 3,
-            "prob": 0.06156
-          },
-          {
-            "away": 4,
-            "home": 3,
-            "prob": 0.0461
-          },
-          {
-            "away": 2,
-            "home": 4,
-            "prob": 0.04596
-          },
-          {
-            "away": 3,
-            "home": 2,
-            "prob": 0.04392
-          }
-        ],
-        "top_scorelines_regulation": [
-          {
-            "away": 3,
-            "home": 3,
-            "prob": 0.05248
-          },
-          {
-            "away": 2,
-            "home": 4,
-            "prob": 0.04596
-          },
-          {
-            "away": 2,
-            "home": 2,
-            "prob": 0.04102
-          },
-          {
-            "away": 4,
-            "home": 4,
-            "prob": 0.04072
-          },
-          {
-            "away": 2,
-            "home": 3,
-            "prob": 0.03896
-          }
-        ],
-        "total_goals_distribution": [
-          {
-            "goals": "0",
-            "prob": 0.0
-          },
-          {
-            "goals": "1",
-            "prob": 0.00802
-          },
-          {
-            "goals": "2",
-            "prob": 0.01482
-          },
-          {
-            "goals": "3",
-            "prob": 0.0659
-          },
-          {
-            "goals": "4",
-            "prob": 0.06714
-          },
-          {
-            "goals": "5",
-            "prob": 0.16442
-          },
-          {
-            "goals": "6",
-            "prob": 0.1106
-          },
-          {
-            "goals": "7",
-            "prob": 0.18506
-          },
-          {
-            "goals": "8",
-            "prob": 0.09636
-          },
-          {
-            "goals": "9",
-            "prob": 0.12786
-          },
-          {
-            "goals": "10",
-            "prob": 0.05344
-          },
-          {
-            "goals": "11",
-            "prob": 0.05638
-          },
-          {
-            "goals": "12+",
-            "prob": 0.05
-          }
-        ],
-        "inputs": {
-          "expected_shots": {
-            "away": 22.507056792187498,
-            "home": 32.7637404328125
-          },
-          "goal_prob_per_shot": {
-            "away": 0.12016600378793785,
-            "home": 0.1243546828896332
-          },
-          "special_teams_edge_goals": {
-            "away": 0.0017307789062499883,
-            "home": 0.1535175039062499
-          },
-          "goalies": {
-            "away": {
-              "name": "Leevi Merilainen",
-              "save_pct_raw": 0.88436,
-              "save_pct_used": 0.88923059004903
-            },
-            "home": {
-              "name": "Logan Thompson",
-              "save_pct_raw": 0.87906,
-              "save_pct_used": 0.8883822394778775
-            }
-          },
-          "injury_adjustment": {
-            "away": {
-              "goals_delta": -0.0,
-              "out_starters": [],
-              "q_starters": [],
-              "skipped_injured_goalies": []
-            },
-            "home": {
-              "goals_delta": -0.0,
-              "out_starters": [],
-              "q_starters": [],
-              "skipped_injured_goalies": []
-            }
-          }
-        }
-      },
-      "lineups": {
-        "away": [
-          {
-            "name": "Leevi Merilainen",
-            "pos": "G",
-            "starter": true,
-            "status": "unconfirmed",
-            "note": "Projected: most games started (19). Save% 0.88436"
-          }
-        ],
-        "home": [
-          {
-            "name": "Logan Thompson",
-            "pos": "G",
-            "starter": true,
-            "status": "unconfirmed",
-            "note": "Projected: most games started (17). Save% 0.87906"
-          }
-        ]
-      },
-      "weather": {
-        "available": true,
-        "indoor": true,
-        "summary": "Indoor arena; weather has no model impact"
-      },
-      "props": [],
-      "news_ids": [],
-      "data_gaps": [
-        "Starting goalie is a projection (most games started among healthy goalies), not confirmed",
-        "Top-line skater injury penalties use per-starter goal heuristics rather than player GAR/WAR",
-        "Rest days / back-to-backs / travel not yet included",
-        "Penalties per game not available from this source; assumed 2.9 per team",
-        "Empty-net goals folded into a league-wide calibration factor"
-      ]
-    },
-    {
-      "id": "nhl-401892832",
-      "sport": "NHL",
-      "start_time": "2026-12-02T00:30Z",
-      "status": "pre",
-      "venue": {
-        "name": "Prudential Center",
-        "city": "Newark",
-        "state": "NJ",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "18",
-          "name": "San Jose Sharks",
-          "abbr": "SJ",
-          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png",
-          "record": "12-15-2"
-        },
-        "home": {
-          "espn_id": "11",
-          "name": "New Jersey Devils",
-          "abbr": "NJ",
-          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png",
-          "record": "19-8-0"
-        }
-      },
-      "simulation": {
-        "iterations": 50000,
-        "model_basis": "shots_and_saves",
-        "win_prob": {
-          "away": 0.31079999999999997,
-          "home": 0.6892,
-          "tie": 0.0
-        },
-        "regulation": {
-          "away_win": 0.23142,
-          "home_win": 0.5904,
-          "tie_going_to_ot": 0.17818
-        },
-        "overtime_prob": 0.17818,
-        "decided_in_ot_prob": 0.10578,
-        "shootout_prob": 0.0724,
-        "score_mean": {
-          "away": 2.81028,
-          "home": 4.0956
-        },
-        "score_median": {
-          "away": 3.0,
-          "home": 4.0
-        },
-        "regulation_score_mean": {
-          "away": 2.7309,
-          "home": 3.9968
-        },
-        "total_mean": 6.90588,
-        "margin_mean": 1.28532,
-        "percentiles": {
-          "away_goals": {
-            "p10": 1.0,
-            "p25": 2.0,
-            "p50": 3.0,
-            "p75": 4.0,
-            "p90": 5.0
-          },
-          "home_goals": {
-            "p10": 2.0,
-            "p25": 3.0,
-            "p50": 4.0,
-            "p75": 5.0,
-            "p90": 7.0
-          },
-          "total_goals": {
-            "p10": 3.0,
-            "p25": 5.0,
-            "p50": 7.0,
-            "p75": 9.0,
-            "p90": 10.0
-          },
-          "margin": {
-            "p10": -2.0,
-            "p25": -1.0,
-            "p50": 1.0,
-            "p75": 3.0,
-            "p90": 5.0
-          }
-        },
-        "puck_line": {
-          "home_minus_1_5": 0.45772,
-          "away_minus_1_5": 0.13978
-        },
-        "game_script": {
-          "one_goal_game": 0.4025,
-          "two_plus_goal_win": 0.5975,
-          "three_plus_goal_win": 0.38178,
-          "overtime": 0.17818
-        },
-        "top_scorelines_final": [
-          {
-            "away": 3,
-            "home": 4,
-            "prob": 0.06478
-          },
-          {
-            "away": 2,
-            "home": 3,
-            "prob": 0.06266
-          },
-          {
-            "away": 4,
-            "home": 3,
-            "prob": 0.04858
-          },
-          {
-            "away": 3,
-            "home": 2,
-            "prob": 0.04644
-          },
-          {
-            "away": 2,
-            "home": 4,
-            "prob": 0.04506
-          }
-        ],
-        "top_scorelines_regulation": [
-          {
-            "away": 3,
-            "home": 3,
-            "prob": 0.0528
-          },
-          {
-            "away": 2,
-            "home": 4,
-            "prob": 0.04506
-          },
-          {
-            "away": 2,
-            "home": 2,
-            "prob": 0.04272
-          },
-          {
-            "away": 4,
-            "home": 4,
-            "prob": 0.03926
-          },
-          {
-            "away": 2,
-            "home": 3,
-            "prob": 0.03912
-          }
-        ],
-        "total_goals_distribution": [
-          {
-            "goals": "0",
-            "prob": 0.0
-          },
-          {
-            "goals": "1",
-            "prob": 0.00948
-          },
-          {
-            "goals": "2",
-            "prob": 0.0162
-          },
-          {
-            "goals": "3",
-            "prob": 0.07446
-          },
-          {
-            "goals": "4",
-            "prob": 0.06752
-          },
-          {
-            "goals": "5",
-            "prob": 0.16808
+            "prob": 0.20994
           },
           {
             "goals": "6",
@@ -1047,52 +204,52 @@
           },
           {
             "goals": "7",
-            "prob": 0.18562
+            "prob": 0.18368
           },
           {
             "goals": "8",
-            "prob": 0.09278
+            "prob": 0.06888
           },
           {
             "goals": "9",
-            "prob": 0.1282
+            "prob": 0.09306
           },
           {
             "goals": "10",
-            "prob": 0.05078
+            "prob": 0.0297
           },
           {
             "goals": "11",
-            "prob": 0.0538
+            "prob": 0.03196
           },
           {
             "goals": "12+",
-            "prob": 0.04494
+            "prob": 0.01918
           }
         ],
         "inputs": {
           "expected_shots": {
-            "away": 25.7256877921875,
-            "home": 34.8543222328125
+            "away": 27.561407615625,
+            "home": 26.098048134375
           },
           "goal_prob_per_shot": {
-            "away": 0.1049949228317332,
-            "home": 0.11331996134554498
+            "away": 0.10988012041957969,
+            "home": 0.10505255542325381
           },
           "special_teams_edge_goals": {
-            "away": 0.04593765390624999,
-            "home": 0.004856978906249976
+            "away": -0.0026534773437500545,
+            "home": -0.05604465234374998
           },
           "goalies": {
             "away": {
-              "name": "Yaroslav Askarov",
-              "save_pct_raw": 0.89285,
-              "save_pct_used": 0.8920689667141689
+              "name": "Andrei Vasilevskiy",
+              "save_pct_raw": 0.8987,
+              "save_pct_used": 0.8937911186276646
             },
             "home": {
-              "name": "Connor Hellebuyck",
-              "save_pct_raw": 0.90666,
-              "save_pct_used": 0.8947101668992936
+              "name": "Jacob Fowler",
+              "save_pct_raw": 0.91322,
+              "save_pct_used": 0.8980226255323241
             }
           },
           "injury_adjustment": {
@@ -1114,20 +271,20 @@
       "lineups": {
         "away": [
           {
-            "name": "Yaroslav Askarov",
+            "name": "Andrei Vasilevskiy",
             "pos": "G",
             "starter": true,
             "status": "unconfirmed",
-            "note": "Projected: most games started (18). Save% 0.89285"
+            "note": "Projected: most games started (19). Save% 0.8987"
           }
         ],
         "home": [
           {
-            "name": "Connor Hellebuyck",
+            "name": "Jacob Fowler",
             "pos": "G",
             "starter": true,
             "status": "unconfirmed",
-            "note": "Projected: most games started (12). Save% 0.90666"
+            "note": "Projected: most games started (17). Save% 0.91322"
           }
         ]
       },
@@ -1147,154 +304,154 @@
       ]
     },
     {
-      "id": "nhl-401892835",
+      "id": "nhl-401892841",
       "sport": "NHL",
-      "start_time": "2026-12-02T01:00Z",
+      "start_time": "2026-12-03T01:00Z",
       "status": "pre",
       "venue": {
-        "name": "TD Garden",
-        "city": "Boston",
-        "state": "MA",
+        "name": "Enterprise Center",
+        "city": "St. Louis",
+        "state": "MO",
         "indoor": true
       },
       "teams": {
         "away": {
-          "espn_id": "17",
-          "name": "Colorado Avalanche",
-          "abbr": "COL",
-          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png",
-          "record": "16-7-3"
+          "espn_id": "16",
+          "name": "Pittsburgh Penguins",
+          "abbr": "PIT",
+          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png",
+          "record": "9-16-2"
         },
         "home": {
-          "espn_id": "1",
-          "name": "Boston Bruins",
-          "abbr": "BOS",
-          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png",
-          "record": "16-9-1"
+          "espn_id": "19",
+          "name": "St. Louis Blues",
+          "abbr": "STL",
+          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png",
+          "record": "14-10-3"
         }
       },
       "simulation": {
         "iterations": 50000,
         "model_basis": "shots_and_saves",
         "win_prob": {
-          "away": 0.53914,
-          "home": 0.46086,
+          "away": 0.43308,
+          "home": 0.56692,
           "tie": 0.0
         },
         "regulation": {
-          "away_win": 0.43806,
-          "home_win": 0.3646,
-          "tie_going_to_ot": 0.19734
+          "away_win": 0.3368,
+          "home_win": 0.46482,
+          "tie_going_to_ot": 0.19838
         },
-        "overtime_prob": 0.19734,
-        "decided_in_ot_prob": 0.1167,
-        "shootout_prob": 0.08064,
+        "overtime_prob": 0.19838,
+        "decided_in_ot_prob": 0.11922,
+        "shootout_prob": 0.07916,
         "score_mean": {
-          "away": 3.55826,
-          "home": 3.28438
+          "away": 3.06236,
+          "home": 3.49714
         },
         "score_median": {
           "away": 3.0,
           "home": 3.0
         },
         "regulation_score_mean": {
-          "away": 3.45718,
-          "home": 3.18812
+          "away": 2.96608,
+          "home": 3.39504
         },
-        "total_mean": 6.84264,
-        "margin_mean": -0.27388,
+        "total_mean": 6.5595,
+        "margin_mean": 0.43478,
         "percentiles": {
           "away_goals": {
+            "p10": 1.0,
+            "p25": 2.0,
+            "p50": 3.0,
+            "p75": 4.0,
+            "p90": 5.0
+          },
+          "home_goals": {
             "p10": 1.0,
             "p25": 2.0,
             "p50": 3.0,
             "p75": 5.0,
             "p90": 6.0
           },
-          "home_goals": {
-            "p10": 1.0,
-            "p25": 2.0,
-            "p50": 3.0,
-            "p75": 4.0,
-            "p90": 6.0
-          },
           "total_goals": {
             "p10": 3.0,
             "p25": 5.0,
             "p50": 7.0,
-            "p75": 9.0,
+            "p75": 8.0,
             "p90": 10.0
           },
           "margin": {
-            "p10": -4.0,
-            "p25": -2.0,
-            "p50": -1.0,
-            "p75": 1.0,
-            "p90": 3.0
+            "p10": -3.0,
+            "p25": -1.0,
+            "p50": 1.0,
+            "p75": 2.0,
+            "p90": 4.0
           }
         },
         "puck_line": {
-          "home_minus_1_5": 0.24272,
-          "away_minus_1_5": 0.31172
+          "home_minus_1_5": 0.33518,
+          "away_minus_1_5": 0.22016
         },
         "game_script": {
-          "one_goal_game": 0.44556,
-          "two_plus_goal_win": 0.55444,
-          "three_plus_goal_win": 0.33038,
-          "overtime": 0.19734
+          "one_goal_game": 0.44466,
+          "two_plus_goal_win": 0.55534,
+          "three_plus_goal_win": 0.3258,
+          "overtime": 0.19838
         },
         "top_scorelines_final": [
           {
-            "away": 4,
+            "away": 2,
             "home": 3,
-            "prob": 0.06534
+            "prob": 0.0689
           },
           {
             "away": 3,
             "home": 4,
-            "prob": 0.06312
+            "prob": 0.06354
           },
           {
             "away": 3,
             "home": 2,
-            "prob": 0.06016
+            "prob": 0.06114
+          },
+          {
+            "away": 4,
+            "home": 3,
+            "prob": 0.05992
           },
           {
             "away": 2,
-            "home": 3,
-            "prob": 0.05944
-          },
-          {
-            "away": 5,
             "home": 4,
-            "prob": 0.04234
+            "prob": 0.04154
           }
         ],
         "top_scorelines_regulation": [
           {
             "away": 3,
             "home": 3,
-            "prob": 0.06138
+            "prob": 0.06074
           },
           {
             "away": 2,
             "home": 2,
-            "prob": 0.04632
+            "prob": 0.05148
+          },
+          {
+            "away": 2,
+            "home": 3,
+            "prob": 0.0422
+          },
+          {
+            "away": 2,
+            "home": 4,
+            "prob": 0.04154
           },
           {
             "away": 4,
             "home": 4,
-            "prob": 0.04356
-          },
-          {
-            "away": 4,
-            "home": 2,
-            "prob": 0.03712
-          },
-          {
-            "away": 3,
-            "home": 2,
-            "prob": 0.03698
+            "prob": 0.03964
           }
         ],
         "total_goals_distribution": [
@@ -1304,76 +461,76 @@
           },
           {
             "goals": "1",
-            "prob": 0.00976
+            "prob": 0.01294
           },
           {
             "goals": "2",
-            "prob": 0.01532
+            "prob": 0.01922
           },
           {
             "goals": "3",
-            "prob": 0.0774
+            "prob": 0.0882
           },
           {
             "goals": "4",
-            "prob": 0.06944
+            "prob": 0.0761
           },
           {
             "goals": "5",
-            "prob": 0.1743
+            "prob": 0.18834
           },
           {
             "goals": "6",
-            "prob": 0.10344
+            "prob": 0.11132
           },
           {
             "goals": "7",
-            "prob": 0.19588
+            "prob": 0.19122
           },
           {
             "goals": "8",
-            "prob": 0.08742
+            "prob": 0.08396
           },
           {
             "goals": "9",
-            "prob": 0.12602
+            "prob": 0.11196
           },
           {
             "goals": "10",
-            "prob": 0.04408
+            "prob": 0.03848
           },
           {
             "goals": "11",
-            "prob": 0.05432
+            "prob": 0.04582
           },
           {
             "goals": "12+",
-            "prob": 0.04262
+            "prob": 0.03244
           }
         ],
         "inputs": {
           "expected_shots": {
-            "away": 28.8022339921875,
-            "home": 28.260808832812497
+            "away": 29.203939415624998,
+            "home": 27.360839934375004
           },
           "goal_prob_per_shot": {
-            "away": 0.11862503061124852,
-            "home": 0.11137389906370124
+            "away": 0.10046972795063881,
+            "home": 0.12277516974388884
           },
           "special_teams_edge_goals": {
-            "away": -0.020006171093750098,
-            "home": -0.04211214609375009
+            "away": -0.04525737734374996,
+            "home": -0.011056227343750046
           },
           "goalies": {
             "away": {
-              "name": "Mackenzie Blackwood",
-              "save_pct_raw": 0.90778,
-              "save_pct_used": 0.8963648639507942
+              "name": "Arturs Silovs",
+              "save_pct_raw": 0.87378,
+              "save_pct_used": 0.8872636361020061
             },
             "home": {
-              "name": "Jeremy Swayman",
-              "save_pct_raw": 0.89919,
-              "save_pct_used": 0.8939065391208375
+              "name": "Joel Hofer",
+              "save_pct_raw": 0.91862,
+              "save_pct_used": 0.9003242905855299
             }
           },
           "injury_adjustment": {
@@ -1395,20 +552,20 @@
       "lineups": {
         "away": [
           {
-            "name": "Mackenzie Blackwood",
+            "name": "Arturs Silovs",
             "pos": "G",
             "starter": true,
             "status": "unconfirmed",
-            "note": "Projected: most games started (18). Save% 0.90778"
+            "note": "Projected: most games started (16). Save% 0.87378"
           }
         ],
         "home": [
           {
-            "name": "Jeremy Swayman",
+            "name": "Joel Hofer",
             "pos": "G",
             "starter": true,
             "status": "unconfirmed",
-            "note": "Projected: most games started (19). Save% 0.89919"
+            "note": "Projected: most games started (19). Save% 0.91862"
           }
         ]
       },
@@ -1428,62 +585,62 @@
       ]
     },
     {
-      "id": "nhl-401892836",
+      "id": "nhl-401892842",
       "sport": "NHL",
-      "start_time": "2026-12-02T01:00Z",
+      "start_time": "2026-12-03T02:30Z",
       "status": "pre",
       "venue": {
-        "name": "Rogers Place",
-        "city": "Edmonton",
-        "state": "AB",
+        "name": "Delta Center",
+        "city": "Salt Lake City",
+        "state": "UT",
         "indoor": true
       },
       "teams": {
         "away": {
-          "espn_id": "2",
-          "name": "Buffalo Sabres",
-          "abbr": "BUF",
-          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png",
-          "record": "11-11-4"
+          "espn_id": "28",
+          "name": "Winnipeg Jets",
+          "abbr": "WPG",
+          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png",
+          "record": "14-11-4"
         },
         "home": {
-          "espn_id": "6",
-          "name": "Edmonton Oilers",
-          "abbr": "EDM",
-          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png",
-          "record": "18-7-4"
+          "espn_id": "129764",
+          "name": "Utah Mammoth",
+          "abbr": "UTA",
+          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png",
+          "record": "15-11-3"
         }
       },
       "simulation": {
         "iterations": 50000,
         "model_basis": "shots_and_saves",
         "win_prob": {
-          "away": 0.39315999999999995,
-          "home": 0.60684,
+          "away": 0.4083,
+          "home": 0.5917,
           "tie": 0.0
         },
         "regulation": {
-          "away_win": 0.30272,
-          "home_win": 0.50228,
-          "tie_going_to_ot": 0.195
+          "away_win": 0.31638,
+          "home_win": 0.48808,
+          "tie_going_to_ot": 0.19554
         },
-        "overtime_prob": 0.195,
-        "decided_in_ot_prob": 0.11744,
-        "shootout_prob": 0.07756,
+        "overtime_prob": 0.19554,
+        "decided_in_ot_prob": 0.11718,
+        "shootout_prob": 0.07836,
         "score_mean": {
-          "away": 3.05466,
-          "home": 3.74844
+          "away": 3.0873,
+          "home": 3.68102
         },
         "score_median": {
           "away": 3.0,
           "home": 4.0
         },
         "regulation_score_mean": {
-          "away": 2.96422,
-          "home": 3.64388
+          "away": 2.99538,
+          "home": 3.5774
         },
-        "total_mean": 6.8031,
-        "margin_mean": 0.69378,
+        "total_mean": 6.76832,
+        "margin_mean": 0.59372,
         "percentiles": {
           "away_goals": {
             "p10": 1.0,
@@ -1515,67 +672,67 @@
           }
         },
         "puck_line": {
-          "home_minus_1_5": 0.37152,
-          "away_minus_1_5": 0.1951
+          "home_minus_1_5": 0.35706,
+          "away_minus_1_5": 0.2061
         },
         "game_script": {
-          "one_goal_game": 0.43338,
-          "two_plus_goal_win": 0.56662,
-          "three_plus_goal_win": 0.34176,
-          "overtime": 0.195
+          "one_goal_game": 0.43684,
+          "two_plus_goal_win": 0.56316,
+          "three_plus_goal_win": 0.33766,
+          "overtime": 0.19554
         },
         "top_scorelines_final": [
           {
-            "away": 3,
-            "home": 4,
-            "prob": 0.06722
-          },
-          {
             "away": 2,
             "home": 3,
-            "prob": 0.06484
+            "prob": 0.06588
+          },
+          {
+            "away": 3,
+            "home": 4,
+            "prob": 0.06566
           },
           {
             "away": 3,
             "home": 2,
-            "prob": 0.056
+            "prob": 0.05754
           },
           {
             "away": 4,
             "home": 3,
-            "prob": 0.0555
+            "prob": 0.05556
           },
           {
             "away": 2,
             "home": 4,
-            "prob": 0.04174
+            "prob": 0.04338
           }
         ],
         "top_scorelines_regulation": [
           {
             "away": 3,
             "home": 3,
-            "prob": 0.05816
+            "prob": 0.05794
           },
           {
             "away": 2,
             "home": 2,
-            "prob": 0.0487
+            "prob": 0.04896
+          },
+          {
+            "away": 2,
+            "home": 4,
+            "prob": 0.04338
           },
           {
             "away": 4,
             "home": 4,
-            "prob": 0.04212
-          },
-          {
-            "away": 2,
-            "home": 4,
-            "prob": 0.04174
+            "prob": 0.04132
           },
           {
             "away": 2,
             "home": 3,
-            "prob": 0.03904
+            "prob": 0.0398
           }
         ],
         "total_goals_distribution": [
@@ -1585,76 +742,76 @@
           },
           {
             "goals": "1",
-            "prob": 0.0106
+            "prob": 0.01086
           },
           {
             "goals": "2",
-            "prob": 0.01704
+            "prob": 0.01682
           },
           {
             "goals": "3",
-            "prob": 0.07672
+            "prob": 0.07954
           },
           {
             "goals": "4",
-            "prob": 0.07036
+            "prob": 0.07004
           },
           {
             "goals": "5",
-            "prob": 0.17514
+            "prob": 0.18034
           },
           {
             "goals": "6",
-            "prob": 0.10812
+            "prob": 0.10884
           },
           {
             "goals": "7",
-            "prob": 0.19154
+            "prob": 0.1886
           },
           {
             "goals": "8",
-            "prob": 0.0909
+            "prob": 0.08716
           },
           {
             "goals": "9",
-            "prob": 0.1206
+            "prob": 0.12142
           },
           {
             "goals": "10",
-            "prob": 0.04552
+            "prob": 0.04358
           },
           {
             "goals": "11",
-            "prob": 0.0522
+            "prob": 0.05228
           },
           {
             "goals": "12+",
-            "prob": 0.04126
+            "prob": 0.04052
           }
         ],
         "inputs": {
           "expected_shots": {
-            "away": 25.8446455921875,
-            "home": 26.451159032812498
+            "away": 24.741107015624998,
+            "home": 29.911950134374997
           },
           "goal_prob_per_shot": {
-            "away": 0.11292316031078385,
-            "home": 0.1362222813263613
+            "away": 0.11972481583754305,
+            "home": 0.11801747860806178
           },
           "special_teams_edge_goals": {
-            "away": -0.04495124609375007,
-            "home": 0.08929482890624994
+            "away": 0.04843437265624997,
+            "home": 0.09380777265624994
           },
           "goalies": {
             "away": {
-              "name": "Ukko-Pekka Luukkonen",
-              "save_pct_raw": 0.87775,
-              "save_pct_used": 0.8881709138278064
+              "name": "Stuart Skinner",
+              "save_pct_raw": 0.8891,
+              "save_pct_used": 0.8910452242579419
             },
             "home": {
-              "name": "Devon Levi",
-              "save_pct_raw": 0.89312,
-              "save_pct_used": 0.8920674264588453
+              "name": "Karel Vejmelka",
+              "save_pct_raw": 0.87668,
+              "save_pct_used": 0.8877708999978334
             }
           },
           "injury_adjustment": {
@@ -1676,863 +833,20 @@
       "lineups": {
         "away": [
           {
-            "name": "Ukko-Pekka Luukkonen",
+            "name": "Stuart Skinner",
             "pos": "G",
             "starter": true,
             "status": "unconfirmed",
-            "note": "Projected: most games started (15). Save% 0.87775"
+            "note": "Projected: most games started (20). Save% 0.8891"
           }
         ],
         "home": [
           {
-            "name": "Devon Levi",
+            "name": "Karel Vejmelka",
             "pos": "G",
             "starter": true,
             "status": "unconfirmed",
-            "note": "Projected: most games started (15). Save% 0.89312"
-          }
-        ]
-      },
-      "weather": {
-        "available": true,
-        "indoor": true,
-        "summary": "Indoor arena; weather has no model impact"
-      },
-      "props": [],
-      "news_ids": [],
-      "data_gaps": [
-        "Starting goalie is a projection (most games started among healthy goalies), not confirmed",
-        "Top-line skater injury penalties use per-starter goal heuristics rather than player GAR/WAR",
-        "Rest days / back-to-backs / travel not yet included",
-        "Penalties per game not available from this source; assumed 2.9 per team",
-        "Empty-net goals folded into a league-wide calibration factor"
-      ]
-    },
-    {
-      "id": "nhl-401892837",
-      "sport": "NHL",
-      "start_time": "2026-12-02T02:40Z",
-      "status": "pre",
-      "venue": {
-        "name": "Climate Pledge Arena",
-        "city": "Seattle",
-        "state": "WA",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "9",
-          "name": "Dallas Stars",
-          "abbr": "DAL",
-          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png",
-          "record": "16-8-2"
-        },
-        "home": {
-          "espn_id": "124292",
-          "name": "Seattle Kraken",
-          "abbr": "SEA",
-          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png",
-          "record": "12-10-2"
-        }
-      },
-      "simulation": {
-        "iterations": 50000,
-        "model_basis": "shots_and_saves",
-        "win_prob": {
-          "away": 0.59446,
-          "home": 0.40554,
-          "tie": 0.0
-        },
-        "regulation": {
-          "away_win": 0.48446,
-          "home_win": 0.3074,
-          "tie_going_to_ot": 0.20814
-        },
-        "overtime_prob": 0.20814,
-        "decided_in_ot_prob": 0.12642,
-        "shootout_prob": 0.08172,
-        "score_mean": {
-          "away": 3.3597,
-          "home": 2.77864
-        },
-        "score_median": {
-          "away": 3.0,
-          "home": 3.0
-        },
-        "regulation_score_mean": {
-          "away": 3.2497,
-          "home": 2.6805
-        },
-        "total_mean": 6.13834,
-        "margin_mean": -0.58106,
-        "percentiles": {
-          "away_goals": {
-            "p10": 1.0,
-            "p25": 2.0,
-            "p50": 3.0,
-            "p75": 4.0,
-            "p90": 6.0
-          },
-          "home_goals": {
-            "p10": 1.0,
-            "p25": 2.0,
-            "p50": 3.0,
-            "p75": 4.0,
-            "p90": 5.0
-          },
-          "total_goals": {
-            "p10": 3.0,
-            "p25": 5.0,
-            "p50": 6.0,
-            "p75": 8.0,
-            "p90": 9.0
-          },
-          "margin": {
-            "p10": -4.0,
-            "p25": -2.0,
-            "p50": -1.0,
-            "p75": 1.0,
-            "p90": 3.0
-          }
-        },
-        "puck_line": {
-          "home_minus_1_5": 0.19256,
-          "away_minus_1_5": 0.34386
-        },
-        "game_script": {
-          "one_goal_game": 0.46358,
-          "two_plus_goal_win": 0.53642,
-          "three_plus_goal_win": 0.30754,
-          "overtime": 0.20814
-        },
-        "top_scorelines_final": [
-          {
-            "away": 3,
-            "home": 2,
-            "prob": 0.07842
-          },
-          {
-            "away": 4,
-            "home": 3,
-            "prob": 0.06602
-          },
-          {
-            "away": 2,
-            "home": 3,
-            "prob": 0.06418
-          },
-          {
-            "away": 3,
-            "home": 4,
-            "prob": 0.05704
-          },
-          {
-            "away": 2,
-            "home": 1,
-            "prob": 0.04844
-          }
-        ],
-        "top_scorelines_regulation": [
-          {
-            "away": 3,
-            "home": 3,
-            "prob": 0.06374
-          },
-          {
-            "away": 2,
-            "home": 2,
-            "prob": 0.05954
-          },
-          {
-            "away": 3,
-            "home": 2,
-            "prob": 0.04606
-          },
-          {
-            "away": 4,
-            "home": 2,
-            "prob": 0.0421
-          },
-          {
-            "away": 3,
-            "home": 1,
-            "prob": 0.04168
-          }
-        ],
-        "total_goals_distribution": [
-          {
-            "goals": "0",
-            "prob": 0.0
-          },
-          {
-            "goals": "1",
-            "prob": 0.01822
-          },
-          {
-            "goals": "2",
-            "prob": 0.02608
-          },
-          {
-            "goals": "3",
-            "prob": 0.11376
-          },
-          {
-            "goals": "4",
-            "prob": 0.0878
-          },
-          {
-            "goals": "5",
-            "prob": 0.2064
-          },
-          {
-            "goals": "6",
-            "prob": 0.10862
-          },
-          {
-            "goals": "7",
-            "prob": 0.18356
-          },
-          {
-            "goals": "8",
-            "prob": 0.07326
-          },
-          {
-            "goals": "9",
-            "prob": 0.09808
-          },
-          {
-            "goals": "10",
-            "prob": 0.0298
-          },
-          {
-            "goals": "11",
-            "prob": 0.03384
-          },
-          {
-            "goals": "12+",
-            "prob": 0.02058
-          }
-        ],
-        "inputs": {
-          "expected_shots": {
-            "away": 26.984732592187502,
-            "home": 24.484085632812494
-          },
-          "goal_prob_per_shot": {
-            "away": 0.11868025906153919,
-            "home": 0.10780025151789167
-          },
-          "special_teams_edge_goals": {
-            "away": 0.10995007890624992,
-            "home": -0.09153829609375005
-          },
-          "goalies": {
-            "away": {
-              "name": "Jake Oettinger",
-              "save_pct_raw": 0.91041,
-              "save_pct_used": 0.8970619347315122
-            },
-            "home": {
-              "name": "Joey Daccord",
-              "save_pct_raw": 0.88217,
-              "save_pct_used": 0.889657426746532
-            }
-          },
-          "injury_adjustment": {
-            "away": {
-              "goals_delta": -0.0,
-              "out_starters": [],
-              "q_starters": [],
-              "skipped_injured_goalies": []
-            },
-            "home": {
-              "goals_delta": -0.0,
-              "out_starters": [],
-              "q_starters": [],
-              "skipped_injured_goalies": []
-            }
-          }
-        }
-      },
-      "lineups": {
-        "away": [
-          {
-            "name": "Jake Oettinger",
-            "pos": "G",
-            "starter": true,
-            "status": "unconfirmed",
-            "note": "Projected: most games started (20). Save% 0.91041"
-          }
-        ],
-        "home": [
-          {
-            "name": "Joey Daccord",
-            "pos": "G",
-            "starter": true,
-            "status": "unconfirmed",
-            "note": "Projected: most games started (12). Save% 0.88217"
-          }
-        ]
-      },
-      "weather": {
-        "available": true,
-        "indoor": true,
-        "summary": "Indoor arena; weather has no model impact"
-      },
-      "props": [],
-      "news_ids": [],
-      "data_gaps": [
-        "Starting goalie is a projection (most games started among healthy goalies), not confirmed",
-        "Top-line skater injury penalties use per-starter goal heuristics rather than player GAR/WAR",
-        "Rest days / back-to-backs / travel not yet included",
-        "Penalties per game not available from this source; assumed 2.9 per team",
-        "Empty-net goals folded into a league-wide calibration factor"
-      ]
-    },
-    {
-      "id": "nhl-401892838",
-      "sport": "NHL",
-      "start_time": "2026-12-02T03:00Z",
-      "status": "pre",
-      "venue": {
-        "name": "Honda Center",
-        "city": "Anaheim",
-        "state": "CA",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "30",
-          "name": "Minnesota Wild",
-          "abbr": "MIN",
-          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png",
-          "record": "18-5-6"
-        },
-        "home": {
-          "espn_id": "25",
-          "name": "Anaheim Ducks",
-          "abbr": "ANA",
-          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png",
-          "record": "12-15-1"
-        }
-      },
-      "simulation": {
-        "iterations": 50000,
-        "model_basis": "shots_and_saves",
-        "win_prob": {
-          "away": 0.54932,
-          "home": 0.45068,
-          "tie": 0.0
-        },
-        "regulation": {
-          "away_win": 0.44482,
-          "home_win": 0.35604,
-          "tie_going_to_ot": 0.19914
-        },
-        "overtime_prob": 0.19914,
-        "decided_in_ot_prob": 0.1184,
-        "shootout_prob": 0.08074,
-        "score_mean": {
-          "away": 3.50352,
-          "home": 3.18106
-        },
-        "score_median": {
-          "away": 3.0,
-          "home": 3.0
-        },
-        "regulation_score_mean": {
-          "away": 3.39902,
-          "home": 3.08642
-        },
-        "total_mean": 6.68458,
-        "margin_mean": -0.32246,
-        "percentiles": {
-          "away_goals": {
-            "p10": 1.0,
-            "p25": 2.0,
-            "p50": 3.0,
-            "p75": 5.0,
-            "p90": 6.0
-          },
-          "home_goals": {
-            "p10": 1.0,
-            "p25": 2.0,
-            "p50": 3.0,
-            "p75": 4.0,
-            "p90": 6.0
-          },
-          "total_goals": {
-            "p10": 3.0,
-            "p25": 5.0,
-            "p50": 7.0,
-            "p75": 8.0,
-            "p90": 10.0
-          },
-          "margin": {
-            "p10": -4.0,
-            "p25": -2.0,
-            "p50": -1.0,
-            "p75": 1.0,
-            "p90": 3.0
-          }
-        },
-        "puck_line": {
-          "home_minus_1_5": 0.2353,
-          "away_minus_1_5": 0.31682
-        },
-        "game_script": {
-          "one_goal_game": 0.44788,
-          "two_plus_goal_win": 0.55212,
-          "three_plus_goal_win": 0.32556,
-          "overtime": 0.19914
-        },
-        "top_scorelines_final": [
-          {
-            "away": 4,
-            "home": 3,
-            "prob": 0.06596
-          },
-          {
-            "away": 3,
-            "home": 2,
-            "prob": 0.06496
-          },
-          {
-            "away": 3,
-            "home": 4,
-            "prob": 0.06094
-          },
-          {
-            "away": 2,
-            "home": 3,
-            "prob": 0.05984
-          },
-          {
-            "away": 5,
-            "home": 4,
-            "prob": 0.03904
-          }
-        ],
-        "top_scorelines_regulation": [
-          {
-            "away": 3,
-            "home": 3,
-            "prob": 0.06156
-          },
-          {
-            "away": 2,
-            "home": 2,
-            "prob": 0.04856
-          },
-          {
-            "away": 4,
-            "home": 4,
-            "prob": 0.04152
-          },
-          {
-            "away": 3,
-            "home": 2,
-            "prob": 0.039
-          },
-          {
-            "away": 4,
-            "home": 2,
-            "prob": 0.03834
-          }
-        ],
-        "total_goals_distribution": [
-          {
-            "goals": "0",
-            "prob": 0.0
-          },
-          {
-            "goals": "1",
-            "prob": 0.01234
-          },
-          {
-            "goals": "2",
-            "prob": 0.0174
-          },
-          {
-            "goals": "3",
-            "prob": 0.08612
-          },
-          {
-            "goals": "4",
-            "prob": 0.07114
-          },
-          {
-            "goals": "5",
-            "prob": 0.18108
-          },
-          {
-            "goals": "6",
-            "prob": 0.10822
-          },
-          {
-            "goals": "7",
-            "prob": 0.1914
-          },
-          {
-            "goals": "8",
-            "prob": 0.0851
-          },
-          {
-            "goals": "9",
-            "prob": 0.11812
-          },
-          {
-            "goals": "10",
-            "prob": 0.04168
-          },
-          {
-            "goals": "11",
-            "prob": 0.0487
-          },
-          {
-            "goals": "12+",
-            "prob": 0.0387
-          }
-        ],
-        "inputs": {
-          "expected_shots": {
-            "away": 26.257850592187502,
-            "home": 26.3006890328125
-          },
-          "goal_prob_per_shot": {
-            "away": 0.1285951128119206,
-            "home": 0.11592127237772522
-          },
-          "special_teams_edge_goals": {
-            "away": 0.026103103906249914,
-            "home": 0.07803920390624994
-          },
-          "goalies": {
-            "away": {
-              "name": "Jesper Wallstedt",
-              "save_pct_raw": 0.91904,
-              "save_pct_used": 0.9011270220486013
-            },
-            "home": {
-              "name": "Lukas Dostal",
-              "save_pct_raw": 0.85595,
-              "save_pct_used": 0.8834498400697889
-            }
-          },
-          "injury_adjustment": {
-            "away": {
-              "goals_delta": -0.0,
-              "out_starters": [],
-              "q_starters": [],
-              "skipped_injured_goalies": []
-            },
-            "home": {
-              "goals_delta": -0.0,
-              "out_starters": [],
-              "q_starters": [],
-              "skipped_injured_goalies": []
-            }
-          }
-        }
-      },
-      "lineups": {
-        "away": [
-          {
-            "name": "Jesper Wallstedt",
-            "pos": "G",
-            "starter": true,
-            "status": "unconfirmed",
-            "note": "Projected: most games started (24). Save% 0.91904"
-          }
-        ],
-        "home": [
-          {
-            "name": "Lukas Dostal",
-            "pos": "G",
-            "starter": true,
-            "status": "unconfirmed",
-            "note": "Projected: most games started (14). Save% 0.85595"
-          }
-        ]
-      },
-      "weather": {
-        "available": true,
-        "indoor": true,
-        "summary": "Indoor arena; weather has no model impact"
-      },
-      "props": [],
-      "news_ids": [],
-      "data_gaps": [
-        "Starting goalie is a projection (most games started among healthy goalies), not confirmed",
-        "Top-line skater injury penalties use per-starter goal heuristics rather than player GAR/WAR",
-        "Rest days / back-to-backs / travel not yet included",
-        "Penalties per game not available from this source; assumed 2.9 per team",
-        "Empty-net goals folded into a league-wide calibration factor"
-      ]
-    },
-    {
-      "id": "nhl-401892839",
-      "sport": "NHL",
-      "start_time": "2026-12-02T03:00Z",
-      "status": "pre",
-      "venue": {
-        "name": "crypto.com Arena",
-        "city": "Los Angeles",
-        "state": "CA",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "37",
-          "name": "Vegas Golden Knights",
-          "abbr": "VGK",
-          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png",
-          "record": "16-7-5"
-        },
-        "home": {
-          "espn_id": "8",
-          "name": "Los Angeles Kings",
-          "abbr": "LA",
-          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png",
-          "record": "10-12-2"
-        }
-      },
-      "simulation": {
-        "iterations": 50000,
-        "model_basis": "shots_and_saves",
-        "win_prob": {
-          "away": 0.56952,
-          "home": 0.43048,
-          "tie": 0.0
-        },
-        "regulation": {
-          "away_win": 0.46586,
-          "home_win": 0.3364,
-          "tie_going_to_ot": 0.19774
-        },
-        "overtime_prob": 0.19774,
-        "decided_in_ot_prob": 0.1184,
-        "shootout_prob": 0.07934,
-        "score_mean": {
-          "away": 3.54424,
-          "home": 3.10376
-        },
-        "score_median": {
-          "away": 3.0,
-          "home": 3.0
-        },
-        "regulation_score_mean": {
-          "away": 3.44058,
-          "home": 3.00968
-        },
-        "total_mean": 6.648,
-        "margin_mean": -0.44048,
-        "percentiles": {
-          "away_goals": {
-            "p10": 1.0,
-            "p25": 2.0,
-            "p50": 3.0,
-            "p75": 5.0,
-            "p90": 6.0
-          },
-          "home_goals": {
-            "p10": 1.0,
-            "p25": 2.0,
-            "p50": 3.0,
-            "p75": 4.0,
-            "p90": 5.0
-          },
-          "total_goals": {
-            "p10": 3.0,
-            "p25": 5.0,
-            "p50": 7.0,
-            "p75": 8.0,
-            "p90": 10.0
-          },
-          "margin": {
-            "p10": -4.0,
-            "p25": -2.0,
-            "p50": -1.0,
-            "p75": 1.0,
-            "p90": 3.0
-          }
-        },
-        "puck_line": {
-          "home_minus_1_5": 0.2212,
-          "away_minus_1_5": 0.33354
-        },
-        "game_script": {
-          "one_goal_game": 0.44526,
-          "two_plus_goal_win": 0.55474,
-          "three_plus_goal_win": 0.32714,
-          "overtime": 0.19774
-        },
-        "top_scorelines_final": [
-          {
-            "away": 3,
-            "home": 2,
-            "prob": 0.06858
-          },
-          {
-            "away": 4,
-            "home": 3,
-            "prob": 0.06518
-          },
-          {
-            "away": 2,
-            "home": 3,
-            "prob": 0.06054
-          },
-          {
-            "away": 3,
-            "home": 4,
-            "prob": 0.0581
-          },
-          {
-            "away": 4,
-            "home": 2,
-            "prob": 0.04086
-          }
-        ],
-        "top_scorelines_regulation": [
-          {
-            "away": 3,
-            "home": 3,
-            "prob": 0.06202
-          },
-          {
-            "away": 2,
-            "home": 2,
-            "prob": 0.05078
-          },
-          {
-            "away": 3,
-            "home": 2,
-            "prob": 0.04146
-          },
-          {
-            "away": 4,
-            "home": 2,
-            "prob": 0.04086
-          },
-          {
-            "away": 4,
-            "home": 4,
-            "prob": 0.03934
-          }
-        ],
-        "total_goals_distribution": [
-          {
-            "goals": "0",
-            "prob": 0.0
-          },
-          {
-            "goals": "1",
-            "prob": 0.01166
-          },
-          {
-            "goals": "2",
-            "prob": 0.0176
-          },
-          {
-            "goals": "3",
-            "prob": 0.08578
-          },
-          {
-            "goals": "4",
-            "prob": 0.07416
-          },
-          {
-            "goals": "5",
-            "prob": 0.18528
-          },
-          {
-            "goals": "6",
-            "prob": 0.10854
-          },
-          {
-            "goals": "7",
-            "prob": 0.18928
-          },
-          {
-            "goals": "8",
-            "prob": 0.08664
-          },
-          {
-            "goals": "9",
-            "prob": 0.11728
-          },
-          {
-            "goals": "10",
-            "prob": 0.03994
-          },
-          {
-            "goals": "11",
-            "prob": 0.04748
-          },
-          {
-            "goals": "12+",
-            "prob": 0.03636
-          }
-        ],
-        "inputs": {
-          "expected_shots": {
-            "away": 28.465445592187503,
-            "home": 26.611042632812495
-          },
-          "goal_prob_per_shot": {
-            "away": 0.11913791591155537,
-            "home": 0.11108096656695979
-          },
-          "special_teams_edge_goals": {
-            "away": 0.1084841289062499,
-            "home": -0.026521021093750013
-          },
-          "goalies": {
-            "away": {
-              "name": "Carter Hart",
-              "save_pct_raw": 0.88684,
-              "save_pct_used": 0.8905483862967978
-            },
-            "home": {
-              "name": "Darcy Kuemper",
-              "save_pct_raw": 0.89135,
-              "save_pct_used": 0.8916286606535455
-            }
-          },
-          "injury_adjustment": {
-            "away": {
-              "goals_delta": -0.0,
-              "out_starters": [],
-              "q_starters": [],
-              "skipped_injured_goalies": []
-            },
-            "home": {
-              "goals_delta": -0.0,
-              "out_starters": [],
-              "q_starters": [],
-              "skipped_injured_goalies": []
-            }
-          }
-        }
-      },
-      "lineups": {
-        "away": [
-          {
-            "name": "Carter Hart",
-            "pos": "G",
-            "starter": true,
-            "status": "unconfirmed",
-            "note": "Projected: most games started (15). Save% 0.88684"
-          }
-        ],
-        "home": [
-          {
-            "name": "Darcy Kuemper",
-            "pos": "G",
-            "starter": true,
-            "status": "unconfirmed",
-            "note": "Projected: most games started (15). Save% 0.89135"
+            "note": "Projected: most games started (18). Save% 0.87668"
           }
         ]
       },
