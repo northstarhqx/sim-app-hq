@@ -1,52 +1,52 @@
 {
   "meta": {
     "league": "NFL",
-    "run_id": "20261130T214632",
-    "generated_at": "2026-11-30T21:46:51+00:00",
+    "run_id": "20261203T061135",
+    "generated_at": "2026-12-03T06:11:48+00:00",
     "iterations": 50000,
     "games": 1,
-    "total_props": 59
+    "total_props": 57
   },
   "games": {
-    "nfl-401873094": [
+    "nfl-401873096": [
       {
-        "player": "Bryce Young",
-        "team": "CAR",
+        "player": "Patrick Mahomes",
+        "team": "KC",
         "pos": "QB",
         "starter": true,
         "status": "Healthy",
         "stat": "passing_yards",
         "label": "Passing Yards",
-        "mean": 232.3,
-        "median": 232.0,
-        "p10": 154.0,
-        "p25": 191.0,
-        "p75": 274.0,
-        "p90": 311.0,
+        "mean": 214.7,
+        "median": 214.0,
+        "p10": 142.0,
+        "p25": 177.0,
+        "p75": 252.0,
+        "p90": 287.0,
         "lines": [
           {
+            "line": 194.5,
+            "over_prob": 0.6387
+          },
+          {
             "line": 209.5,
-            "over_prob": 0.6472
+            "over_prob": 0.5352
           },
           {
             "line": 224.5,
-            "over_prob": 0.5509
-          },
-          {
-            "line": 239.5,
-            "over_prob": 0.4516
+            "over_prob": 0.4306
           }
         ]
       },
       {
-        "player": "Bryce Young",
-        "team": "CAR",
+        "player": "Patrick Mahomes",
+        "team": "KC",
         "pos": "QB",
         "starter": true,
         "status": "Healthy",
         "stat": "passing_tds",
         "label": "Passing TDs",
-        "mean": 1.58,
+        "mean": 1.64,
         "median": 1.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -55,462 +55,56 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.7912
+            "over_prob": 0.8026
           },
           {
             "line": 1.5,
-            "over_prob": 0.4639
+            "over_prob": 0.4876
           },
           {
             "line": 2.5,
-            "over_prob": 0.2133
+            "over_prob": 0.227
           }
         ]
       },
       {
-        "player": "Bryce Young",
-        "team": "CAR",
+        "player": "Patrick Mahomes",
+        "team": "KC",
         "pos": "QB",
         "starter": true,
         "status": "Healthy",
         "stat": "completions",
         "label": "Completions",
-        "mean": 19.73,
-        "median": 20.0,
-        "p10": 13.0,
-        "p25": 16.0,
-        "p75": 23.0,
-        "p90": 26.0,
+        "mean": 18.02,
+        "median": 18.0,
+        "p10": 12.0,
+        "p25": 15.0,
+        "p75": 21.0,
+        "p90": 24.0,
         "lines": [
           {
+            "line": 16.5,
+            "over_prob": 0.6085
+          },
+          {
             "line": 18.5,
-            "over_prob": 0.5809
+            "over_prob": 0.4434
           },
           {
             "line": 20.5,
-            "over_prob": 0.4239
-          },
-          {
-            "line": 22.5,
-            "over_prob": 0.2834
+            "over_prob": 0.2875
           }
         ]
       },
       {
-        "player": "Bryce Young",
-        "team": "CAR",
+        "player": "Patrick Mahomes",
+        "team": "KC",
         "pos": "QB",
         "starter": true,
         "status": "Healthy",
         "stat": "interceptions",
         "label": "Interceptions",
-        "mean": 0.7,
-        "median": 0.0,
-        "p10": 0.0,
-        "p25": 0.0,
-        "p75": 1.0,
-        "p90": 2.0,
-        "lines": [
-          {
-            "line": 0.5,
-            "over_prob": 0.4975
-          },
-          {
-            "line": 1.5,
-            "over_prob": 0.1554
-          },
-          {
-            "line": 2.5,
-            "over_prob": 0.0369
-          }
-        ]
-      },
-      {
-        "player": "Chuba Hubbard",
-        "team": "CAR",
-        "pos": "RB",
-        "starter": true,
-        "status": "Healthy",
-        "stat": "rushing_yards",
-        "label": "Rushing Yards",
-        "mean": 72.64,
-        "median": 65.0,
-        "p10": 27.0,
-        "p25": 42.0,
-        "p75": 95.0,
-        "p90": 128.1,
-        "lines": [
-          {
-            "line": 49.5,
-            "over_prob": 0.6662
-          },
-          {
-            "line": 59.5,
-            "over_prob": 0.5572
-          },
-          {
-            "line": 69.5,
-            "over_prob": 0.4534
-          }
-        ]
-      },
-      {
-        "player": "Chuba Hubbard",
-        "team": "CAR",
-        "pos": "RB",
-        "starter": true,
-        "status": "Healthy",
-        "stat": "rush_attempts",
-        "label": "Rush Attempts",
-        "mean": 18.8,
-        "median": 19.0,
-        "p10": 13.0,
-        "p25": 15.0,
-        "p75": 22.0,
-        "p90": 25.0,
-        "lines": [
-          {
-            "line": 17.5,
-            "over_prob": 0.5868
-          },
-          {
-            "line": 19.5,
-            "over_prob": 0.4243
-          },
-          {
-            "line": 21.5,
-            "over_prob": 0.2771
-          }
-        ]
-      },
-      {
-        "player": "Chuba Hubbard",
-        "team": "CAR",
-        "pos": "RB",
-        "starter": true,
-        "status": "Healthy",
-        "stat": "receptions",
-        "label": "Receptions",
-        "mean": 3.09,
-        "median": 3.0,
-        "p10": 1.0,
-        "p25": 2.0,
-        "p75": 4.0,
-        "p90": 6.0,
-        "lines": [
-          {
-            "line": 2.5,
-            "over_prob": 0.5889
-          },
-          {
-            "line": 3.5,
-            "over_prob": 0.3717
-          },
-          {
-            "line": 4.5,
-            "over_prob": 0.2084
-          }
-        ]
-      },
-      {
-        "player": "Chuba Hubbard",
-        "team": "CAR",
-        "pos": "RB",
-        "starter": true,
-        "status": "Healthy",
-        "stat": "receiving_yards",
-        "label": "Receiving Yards",
-        "mean": 24.65,
-        "median": 21.0,
-        "p10": 7.0,
-        "p25": 12.0,
-        "p75": 33.0,
-        "p90": 48.0,
-        "lines": [
-          {
-            "line": 14.5,
-            "over_prob": 0.6732
-          },
-          {
-            "line": 19.5,
-            "over_prob": 0.5302
-          },
-          {
-            "line": 24.5,
-            "over_prob": 0.4076
-          }
-        ]
-      },
-      {
-        "player": "Chuba Hubbard",
-        "team": "CAR",
-        "pos": "RB",
-        "starter": true,
-        "status": "Healthy",
-        "stat": "rush_rec_yards",
-        "label": "Rush + Rec Yards",
-        "mean": 97.29,
-        "median": 90.0,
-        "p10": 46.0,
-        "p25": 65.0,
-        "p75": 122.0,
-        "p90": 158.0,
-        "lines": [
-          {
-            "line": 79.5,
-            "over_prob": 0.603
-          },
-          {
-            "line": 89.5,
-            "over_prob": 0.5049
-          },
-          {
-            "line": 99.5,
-            "over_prob": 0.4148
-          }
-        ]
-      },
-      {
-        "player": "Chuba Hubbard",
-        "team": "CAR",
-        "pos": "RB",
-        "starter": true,
-        "status": "Healthy",
-        "stat": "anytime_td",
-        "label": "Anytime TD (Total TDs)",
-        "mean": 0.99,
-        "median": 1.0,
-        "p10": 0.0,
-        "p25": 0.0,
-        "p75": 2.0,
-        "p90": 2.0,
-        "lines": [
-          {
-            "line": 0.5,
-            "over_prob": 0.6268
-          },
-          {
-            "line": 1.5,
-            "over_prob": 0.2594
-          },
-          {
-            "line": 2.5,
-            "over_prob": 0.0782
-          }
-        ]
-      },
-      {
-        "player": "AJ Dillon",
-        "team": "CAR",
-        "pos": "RB",
-        "starter": false,
-        "status": "Healthy",
-        "stat": "rushing_yards",
-        "label": "Rushing Yards",
-        "mean": 9.61,
-        "median": 9.0,
-        "p10": 4.0,
-        "p25": 6.0,
-        "p75": 12.0,
-        "p90": 17.0,
-        "lines": [
-          {
-            "line": 0.5,
-            "over_prob": 0.9996
-          },
-          {
-            "line": 9.5,
-            "over_prob": 0.4302
-          },
-          {
-            "line": 19.5,
-            "over_prob": 0.0572
-          }
-        ]
-      },
-      {
-        "player": "AJ Dillon",
-        "team": "CAR",
-        "pos": "RB",
-        "starter": false,
-        "status": "Healthy",
-        "stat": "rush_attempts",
-        "label": "Rush Attempts",
-        "mean": 4.27,
-        "median": 4.0,
-        "p10": 2.0,
-        "p25": 3.0,
-        "p75": 6.0,
-        "p90": 7.0,
-        "lines": [
-          {
-            "line": 2.5,
-            "over_prob": 0.7902
-          },
-          {
-            "line": 4.5,
-            "over_prob": 0.4224
-          },
-          {
-            "line": 6.5,
-            "over_prob": 0.1452
-          }
-        ]
-      },
-      {
-        "player": "AJ Dillon",
-        "team": "CAR",
-        "pos": "RB",
-        "starter": false,
-        "status": "Healthy",
-        "stat": "rush_rec_yards",
-        "label": "Rush + Rec Yards",
-        "mean": 9.61,
-        "median": 9.0,
-        "p10": 4.0,
-        "p25": 6.0,
-        "p75": 12.0,
-        "p90": 17.0,
-        "lines": [
-          {
-            "line": 0.5,
-            "over_prob": 0.9996
-          },
-          {
-            "line": 9.5,
-            "over_prob": 0.4302
-          },
-          {
-            "line": 19.5,
-            "over_prob": 0.0572
-          }
-        ]
-      },
-      {
-        "player": "AJ Dillon",
-        "team": "CAR",
-        "pos": "RB",
-        "starter": false,
-        "status": "Healthy",
-        "stat": "anytime_td",
-        "label": "Anytime TD (Total TDs)",
-        "mean": 0.05,
-        "median": 0.0,
-        "p10": 0.0,
-        "p25": 0.0,
-        "p75": 0.0,
-        "p90": 0.0,
-        "lines": [
-          {
-            "line": 0.5,
-            "over_prob": 0.0497
-          },
-          {
-            "line": 1.5,
-            "over_prob": 0.0014
-          },
-          {
-            "line": 2.5,
-            "over_prob": 0.0
-          }
-        ]
-      },
-      {
-        "player": "Tetairoa McMillan",
-        "team": "CAR",
-        "pos": "WR",
-        "starter": true,
-        "status": "Healthy",
-        "stat": "receiving_yards",
-        "label": "Receiving Yards",
-        "mean": 63.98,
-        "median": 56.0,
-        "p10": 22.0,
-        "p25": 35.0,
-        "p75": 84.0,
-        "p90": 116.0,
-        "lines": [
-          {
-            "line": 49.5,
-            "over_prob": 0.5745
-          },
-          {
-            "line": 59.5,
-            "over_prob": 0.4638
-          },
-          {
-            "line": 69.5,
-            "over_prob": 0.3663
-          }
-        ]
-      },
-      {
-        "player": "Tetairoa McMillan",
-        "team": "CAR",
-        "pos": "WR",
-        "starter": true,
-        "status": "Healthy",
-        "stat": "receptions",
-        "label": "Receptions",
-        "mean": 4.82,
-        "median": 5.0,
-        "p10": 2.0,
-        "p25": 3.0,
-        "p75": 6.0,
-        "p90": 8.0,
-        "lines": [
-          {
-            "line": 4.5,
-            "over_prob": 0.5151
-          },
-          {
-            "line": 5.5,
-            "over_prob": 0.3554
-          },
-          {
-            "line": 6.5,
-            "over_prob": 0.2244
-          }
-        ]
-      },
-      {
-        "player": "Tetairoa McMillan",
-        "team": "CAR",
-        "pos": "WR",
-        "starter": true,
-        "status": "Healthy",
-        "stat": "targets",
-        "label": "Targets",
-        "mean": 8.79,
-        "median": 9.0,
-        "p10": 5.0,
-        "p25": 7.0,
-        "p75": 11.0,
-        "p90": 13.0,
-        "lines": [
-          {
-            "line": 8.5,
-            "over_prob": 0.5123
-          },
-          {
-            "line": 9.5,
-            "over_prob": 0.3865
-          },
-          {
-            "line": 10.5,
-            "over_prob": 0.2741
-          }
-        ]
-      },
-      {
-        "player": "Tetairoa McMillan",
-        "team": "CAR",
-        "pos": "WR",
-        "starter": true,
-        "status": "Healthy",
-        "stat": "anytime_td",
-        "label": "Receiving TDs",
-        "mean": 0.35,
+        "mean": 0.37,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -519,56 +113,404 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2977
+            "over_prob": 0.3056
           },
           {
             "line": 1.5,
-            "over_prob": 0.0496
+            "over_prob": 0.0536
           },
           {
             "line": 2.5,
-            "over_prob": 0.0059
+            "over_prob": 0.0066
           }
         ]
       },
       {
-        "player": "Jalen Coker",
-        "team": "CAR",
-        "pos": "WR",
+        "player": "Kenneth Walker III",
+        "team": "KC",
+        "pos": "RB",
         "starter": true,
         "status": "Healthy",
-        "stat": "receiving_yards",
-        "label": "Receiving Yards",
-        "mean": 42.84,
-        "median": 38.0,
-        "p10": 15.0,
-        "p25": 24.0,
-        "p75": 57.0,
-        "p90": 78.0,
+        "stat": "rushing_yards",
+        "label": "Rushing Yards",
+        "mean": 89.65,
+        "median": 80.0,
+        "p10": 34.0,
+        "p25": 52.0,
+        "p75": 117.0,
+        "p90": 158.0,
         "lines": [
           {
-            "line": 29.5,
-            "over_prob": 0.6432
+            "line": 69.5,
+            "over_prob": 0.5927
           },
           {
-            "line": 39.5,
-            "over_prob": 0.4674
+            "line": 79.5,
+            "over_prob": 0.5029
           },
           {
-            "line": 49.5,
-            "over_prob": 0.3268
+            "line": 89.5,
+            "over_prob": 0.4225
           }
         ]
       },
       {
-        "player": "Jalen Coker",
-        "team": "CAR",
-        "pos": "WR",
+        "player": "Kenneth Walker III",
+        "team": "KC",
+        "pos": "RB",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "rush_attempts",
+        "label": "Rush Attempts",
+        "mean": 19.89,
+        "median": 20.0,
+        "p10": 14.0,
+        "p25": 16.0,
+        "p75": 23.0,
+        "p90": 26.0,
+        "lines": [
+          {
+            "line": 18.5,
+            "over_prob": 0.5927
+          },
+          {
+            "line": 20.5,
+            "over_prob": 0.4335
+          },
+          {
+            "line": 22.5,
+            "over_prob": 0.2863
+          }
+        ]
+      },
+      {
+        "player": "Kenneth Walker III",
+        "team": "KC",
+        "pos": "RB",
         "starter": true,
         "status": "Healthy",
         "stat": "receptions",
         "label": "Receptions",
-        "mean": 3.41,
+        "mean": 3.24,
+        "median": 3.0,
+        "p10": 1.0,
+        "p25": 2.0,
+        "p75": 4.0,
+        "p90": 6.0,
+        "lines": [
+          {
+            "line": 2.5,
+            "over_prob": 0.6192
+          },
+          {
+            "line": 3.5,
+            "over_prob": 0.4053
+          },
+          {
+            "line": 4.5,
+            "over_prob": 0.2313
+          }
+        ]
+      },
+      {
+        "player": "Kenneth Walker III",
+        "team": "KC",
+        "pos": "RB",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "receiving_yards",
+        "label": "Receiving Yards",
+        "mean": 21.54,
+        "median": 18.0,
+        "p10": 6.0,
+        "p25": 10.0,
+        "p75": 29.0,
+        "p90": 42.0,
+        "lines": [
+          {
+            "line": 14.5,
+            "over_prob": 0.61
+          },
+          {
+            "line": 19.5,
+            "over_prob": 0.4615
+          },
+          {
+            "line": 24.5,
+            "over_prob": 0.3389
+          }
+        ]
+      },
+      {
+        "player": "Kenneth Walker III",
+        "team": "KC",
+        "pos": "RB",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "rush_rec_yards",
+        "label": "Rush + Rec Yards",
+        "mean": 111.19,
+        "median": 102.0,
+        "p10": 52.0,
+        "p25": 72.0,
+        "p75": 140.0,
+        "p90": 182.0,
+        "lines": [
+          {
+            "line": 89.5,
+            "over_prob": 0.6034
+          },
+          {
+            "line": 99.5,
+            "over_prob": 0.5202
+          },
+          {
+            "line": 109.5,
+            "over_prob": 0.4428
+          }
+        ]
+      },
+      {
+        "player": "Kenneth Walker III",
+        "team": "KC",
+        "pos": "RB",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "anytime_td",
+        "label": "Anytime TD (Total TDs)",
+        "mean": 1.22,
+        "median": 1.0,
+        "p10": 0.0,
+        "p25": 0.0,
+        "p75": 2.0,
+        "p90": 3.0,
+        "lines": [
+          {
+            "line": 0.5,
+            "over_prob": 0.7019
+          },
+          {
+            "line": 1.5,
+            "over_prob": 0.3444
+          },
+          {
+            "line": 2.5,
+            "over_prob": 0.124
+          }
+        ]
+      },
+      {
+        "player": "Emmett Johnson",
+        "team": "KC",
+        "pos": "RB",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "rushing_yards",
+        "label": "Rushing Yards",
+        "mean": 28.95,
+        "median": 26.0,
+        "p10": 11.0,
+        "p25": 17.0,
+        "p75": 38.0,
+        "p90": 51.0,
+        "lines": [
+          {
+            "line": 19.5,
+            "over_prob": 0.6744
+          },
+          {
+            "line": 29.5,
+            "over_prob": 0.4093
+          },
+          {
+            "line": 39.5,
+            "over_prob": 0.2214
+          }
+        ]
+      },
+      {
+        "player": "Emmett Johnson",
+        "team": "KC",
+        "pos": "RB",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "rush_attempts",
+        "label": "Rush Attempts",
+        "mean": 8.01,
+        "median": 8.0,
+        "p10": 4.0,
+        "p25": 6.0,
+        "p75": 10.0,
+        "p90": 12.0,
+        "lines": [
+          {
+            "line": 6.5,
+            "over_prob": 0.6767
+          },
+          {
+            "line": 8.5,
+            "over_prob": 0.4104
+          },
+          {
+            "line": 10.5,
+            "over_prob": 0.1939
+          }
+        ]
+      },
+      {
+        "player": "Emmett Johnson",
+        "team": "KC",
+        "pos": "RB",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "receptions",
+        "label": "Receptions",
+        "mean": 2.54,
+        "median": 2.0,
+        "p10": 1.0,
+        "p25": 1.0,
+        "p75": 4.0,
+        "p90": 5.0,
+        "lines": [
+          {
+            "line": 1.5,
+            "over_prob": 0.71
+          },
+          {
+            "line": 2.5,
+            "over_prob": 0.4642
+          },
+          {
+            "line": 3.5,
+            "over_prob": 0.2527
+          }
+        ]
+      },
+      {
+        "player": "Emmett Johnson",
+        "team": "KC",
+        "pos": "RB",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "receiving_yards",
+        "label": "Receiving Yards",
+        "mean": 33.52,
+        "median": 28.0,
+        "p10": 9.0,
+        "p25": 16.0,
+        "p75": 45.0,
+        "p90": 65.0,
+        "lines": [
+          {
+            "line": 24.5,
+            "over_prob": 0.5733
+          },
+          {
+            "line": 29.5,
+            "over_prob": 0.4761
+          },
+          {
+            "line": 34.5,
+            "over_prob": 0.39
+          }
+        ]
+      },
+      {
+        "player": "Emmett Johnson",
+        "team": "KC",
+        "pos": "RB",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "rush_rec_yards",
+        "label": "Rush + Rec Yards",
+        "mean": 62.47,
+        "median": 58.0,
+        "p10": 30.0,
+        "p25": 42.0,
+        "p75": 78.0,
+        "p90": 101.0,
+        "lines": [
+          {
+            "line": 49.5,
+            "over_prob": 0.6283
+          },
+          {
+            "line": 59.5,
+            "over_prob": 0.4787
+          },
+          {
+            "line": 69.5,
+            "over_prob": 0.3465
+          }
+        ]
+      },
+      {
+        "player": "Emmett Johnson",
+        "team": "KC",
+        "pos": "RB",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "anytime_td",
+        "label": "Anytime TD (Total TDs)",
+        "mean": 0.5,
+        "median": 0.0,
+        "p10": 0.0,
+        "p25": 0.0,
+        "p75": 1.0,
+        "p90": 1.0,
+        "lines": [
+          {
+            "line": 0.5,
+            "over_prob": 0.3908
+          },
+          {
+            "line": 1.5,
+            "over_prob": 0.0897
+          },
+          {
+            "line": 2.5,
+            "over_prob": 0.0142
+          }
+        ]
+      },
+      {
+        "player": "Travis Kelce",
+        "team": "KC",
+        "pos": "TE",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "receiving_yards",
+        "label": "Receiving Yards",
+        "mean": 49.2,
+        "median": 43.0,
+        "p10": 17.0,
+        "p25": 27.0,
+        "p75": 65.0,
+        "p90": 89.0,
+        "lines": [
+          {
+            "line": 29.5,
+            "over_prob": 0.713
+          },
+          {
+            "line": 39.5,
+            "over_prob": 0.555
+          },
+          {
+            "line": 49.5,
+            "over_prob": 0.4149
+          }
+        ]
+      },
+      {
+        "player": "Travis Kelce",
+        "team": "KC",
+        "pos": "TE",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "receptions",
+        "label": "Receptions",
+        "mean": 3.37,
         "median": 3.0,
         "p10": 1.0,
         "p25": 2.0,
@@ -577,51 +519,51 @@
         "lines": [
           {
             "line": 2.5,
-            "over_prob": 0.6487
+            "over_prob": 0.6434
           },
           {
             "line": 3.5,
-            "over_prob": 0.4388
+            "over_prob": 0.4303
           },
           {
             "line": 4.5,
-            "over_prob": 0.2618
+            "over_prob": 0.2553
           }
         ]
       },
       {
-        "player": "Jalen Coker",
-        "team": "CAR",
-        "pos": "WR",
+        "player": "Travis Kelce",
+        "team": "KC",
+        "pos": "TE",
         "starter": true,
         "status": "Healthy",
         "stat": "targets",
         "label": "Targets",
-        "mean": 6.67,
+        "mean": 5.83,
         "median": 6.0,
         "p10": 3.0,
-        "p25": 5.0,
-        "p75": 8.0,
-        "p90": 10.0,
+        "p25": 4.0,
+        "p75": 7.0,
+        "p90": 9.0,
         "lines": [
           {
             "line": 5.5,
-            "over_prob": 0.645
+            "over_prob": 0.5218
           },
           {
             "line": 6.5,
-            "over_prob": 0.4966
+            "over_prob": 0.366
           },
           {
             "line": 7.5,
-            "over_prob": 0.3551
+            "over_prob": 0.238
           }
         ]
       },
       {
-        "player": "Jalen Coker",
-        "team": "CAR",
-        "pos": "WR",
+        "player": "Travis Kelce",
+        "team": "KC",
+        "pos": "TE",
         "starter": true,
         "status": "Healthy",
         "stat": "anytime_td",
@@ -635,56 +577,172 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2565
+            "over_prob": 0.2588
           },
           {
             "line": 1.5,
-            "over_prob": 0.0354
+            "over_prob": 0.0371
           },
           {
             "line": 2.5,
-            "over_prob": 0.0035
+            "over_prob": 0.0034
           }
         ]
       },
       {
-        "player": "Darren Waller",
-        "team": "CAR",
-        "pos": "TE",
-        "starter": false,
+        "player": "Rashee Rice",
+        "team": "KC",
+        "pos": "WR",
+        "starter": true,
         "status": "Healthy",
         "stat": "receiving_yards",
         "label": "Receiving Yards",
-        "mean": 32.01,
-        "median": 28.0,
-        "p10": 11.0,
-        "p25": 18.0,
-        "p75": 42.0,
-        "p90": 58.0,
+        "mean": 40.78,
+        "median": 36.0,
+        "p10": 14.0,
+        "p25": 23.0,
+        "p75": 54.0,
+        "p90": 74.0,
         "lines": [
           {
-            "line": 19.5,
-            "over_prob": 0.7044
-          },
-          {
             "line": 29.5,
-            "over_prob": 0.4675
+            "over_prob": 0.6147
           },
           {
             "line": 39.5,
-            "over_prob": 0.2838
+            "over_prob": 0.4377
+          },
+          {
+            "line": 49.5,
+            "over_prob": 0.2965
           }
         ]
       },
       {
-        "player": "Darren Waller",
-        "team": "CAR",
-        "pos": "TE",
-        "starter": false,
+        "player": "Rashee Rice",
+        "team": "KC",
+        "pos": "WR",
+        "starter": true,
         "status": "Healthy",
         "stat": "receptions",
         "label": "Receptions",
-        "mean": 2.45,
+        "mean": 3.46,
+        "median": 3.0,
+        "p10": 1.0,
+        "p25": 2.0,
+        "p75": 5.0,
+        "p90": 6.0,
+        "lines": [
+          {
+            "line": 2.5,
+            "over_prob": 0.6576
+          },
+          {
+            "line": 3.5,
+            "over_prob": 0.4503
+          },
+          {
+            "line": 4.5,
+            "over_prob": 0.2735
+          }
+        ]
+      },
+      {
+        "player": "Rashee Rice",
+        "team": "KC",
+        "pos": "WR",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "targets",
+        "label": "Targets",
+        "mean": 5.44,
+        "median": 5.0,
+        "p10": 2.0,
+        "p25": 4.0,
+        "p75": 7.0,
+        "p90": 9.0,
+        "lines": [
+          {
+            "line": 4.5,
+            "over_prob": 0.6242
+          },
+          {
+            "line": 5.5,
+            "over_prob": 0.4609
+          },
+          {
+            "line": 6.5,
+            "over_prob": 0.3079
+          }
+        ]
+      },
+      {
+        "player": "Rashee Rice",
+        "team": "KC",
+        "pos": "WR",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "anytime_td",
+        "label": "Receiving TDs",
+        "mean": 0.18,
+        "median": 0.0,
+        "p10": 0.0,
+        "p25": 0.0,
+        "p75": 0.0,
+        "p90": 1.0,
+        "lines": [
+          {
+            "line": 0.5,
+            "over_prob": 0.1654
+          },
+          {
+            "line": 1.5,
+            "over_prob": 0.0145
+          },
+          {
+            "line": 2.5,
+            "over_prob": 0.0007
+          }
+        ]
+      },
+      {
+        "player": "Josh Downs",
+        "team": "KC",
+        "pos": "WR",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "receiving_yards",
+        "label": "Receiving Yards",
+        "mean": 34.29,
+        "median": 30.0,
+        "p10": 12.0,
+        "p25": 19.0,
+        "p75": 45.0,
+        "p90": 62.0,
+        "lines": [
+          {
+            "line": 19.5,
+            "over_prob": 0.7372
+          },
+          {
+            "line": 29.5,
+            "over_prob": 0.5102
+          },
+          {
+            "line": 39.5,
+            "over_prob": 0.3304
+          }
+        ]
+      },
+      {
+        "player": "Josh Downs",
+        "team": "KC",
+        "pos": "WR",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "receptions",
+        "label": "Receptions",
+        "mean": 2.47,
         "median": 2.0,
         "p10": 1.0,
         "p25": 1.0,
@@ -693,85 +751,172 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.6919
+            "over_prob": 0.6933
           },
           {
             "line": 2.5,
-            "over_prob": 0.4407
+            "over_prob": 0.4439
           },
           {
             "line": 3.5,
-            "over_prob": 0.2372
+            "over_prob": 0.2389
           }
         ]
       },
       {
-        "player": "Darren Waller",
-        "team": "CAR",
-        "pos": "TE",
-        "starter": false,
+        "player": "Josh Downs",
+        "team": "KC",
+        "pos": "WR",
+        "starter": true,
         "status": "Healthy",
         "stat": "targets",
         "label": "Targets",
-        "mean": 4.08,
+        "mean": 4.32,
         "median": 4.0,
         "p10": 2.0,
         "p25": 3.0,
-        "p75": 5.0,
+        "p75": 6.0,
         "p90": 7.0,
         "lines": [
           {
             "line": 3.5,
-            "over_prob": 0.5791
+            "over_prob": 0.6199
           },
           {
             "line": 4.5,
-            "over_prob": 0.3885
+            "over_prob": 0.4322
           },
           {
             "line": 5.5,
-            "over_prob": 0.2308
+            "over_prob": 0.2714
           }
         ]
       },
       {
-        "player": "Darren Waller",
-        "team": "CAR",
-        "pos": "TE",
-        "starter": false,
+        "player": "Josh Downs",
+        "team": "KC",
+        "pos": "WR",
+        "starter": true,
         "status": "Healthy",
         "stat": "anytime_td",
         "label": "Receiving TDs",
-        "mean": 0.35,
+        "mean": 0.27,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
-        "p75": 1.0,
+        "p75": 0.0,
         "p90": 1.0,
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2942
+            "over_prob": 0.2381
           },
           {
             "line": 1.5,
-            "over_prob": 0.047
+            "over_prob": 0.031
           },
           {
             "line": 2.5,
-            "over_prob": 0.0053
+            "over_prob": 0.0025
           }
         ]
       },
       {
-        "player": "Ryan Fitzgerald",
-        "team": "CAR",
+        "player": "Harrison Butker",
+        "team": "KC",
         "pos": "PK",
-        "starter": true,
+        "starter": false,
         "status": "Healthy",
         "stat": "fg_made",
         "label": "Field Goals Made",
-        "mean": 1.49,
+        "mean": 1.12,
+        "median": 1.0,
+        "p10": 0.0,
+        "p25": 0.0,
+        "p75": 2.0,
+        "p90": 3.0,
+        "lines": [
+          {
+            "line": 0.5,
+            "over_prob": 0.6731
+          },
+          {
+            "line": 1.5,
+            "over_prob": 0.3068
+          },
+          {
+            "line": 2.5,
+            "over_prob": 0.1039
+          }
+        ]
+      },
+      {
+        "player": "Harrison Butker",
+        "team": "KC",
+        "pos": "PK",
+        "starter": false,
+        "status": "Healthy",
+        "stat": "kicking_points",
+        "label": "Kicking Points",
+        "mean": 5.74,
+        "median": 5.0,
+        "p10": 1.0,
+        "p25": 3.0,
+        "p75": 8.0,
+        "p90": 11.0,
+        "lines": [
+          {
+            "line": 4.5,
+            "over_prob": 0.5872
+          },
+          {
+            "line": 5.5,
+            "over_prob": 0.4729
+          },
+          {
+            "line": 6.5,
+            "over_prob": 0.3742
+          }
+        ]
+      },
+      {
+        "player": "Matthew Stafford",
+        "team": "LAR",
+        "pos": "QB",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "passing_yards",
+        "label": "Passing Yards",
+        "mean": 209.68,
+        "median": 210.0,
+        "p10": 139.0,
+        "p25": 172.0,
+        "p75": 247.0,
+        "p90": 280.0,
+        "lines": [
+          {
+            "line": 194.5,
+            "over_prob": 0.6101
+          },
+          {
+            "line": 209.5,
+            "over_prob": 0.5012
+          },
+          {
+            "line": 224.5,
+            "over_prob": 0.3952
+          }
+        ]
+      },
+      {
+        "player": "Matthew Stafford",
+        "team": "LAR",
+        "pos": "QB",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "passing_tds",
+        "label": "Passing TDs",
+        "mean": 1.45,
         "median": 1.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -780,346 +925,56 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.7699
+            "over_prob": 0.7617
           },
           {
             "line": 1.5,
-            "over_prob": 0.4362
+            "over_prob": 0.4229
           },
           {
             "line": 2.5,
-            "over_prob": 0.187
+            "over_prob": 0.1787
           }
         ]
       },
       {
-        "player": "Ryan Fitzgerald",
-        "team": "CAR",
-        "pos": "PK",
-        "starter": true,
-        "status": "Healthy",
-        "stat": "kicking_points",
-        "label": "Kicking Points",
-        "mean": 6.29,
-        "median": 6.0,
-        "p10": 1.0,
-        "p25": 3.0,
-        "p75": 9.0,
-        "p90": 12.0,
-        "lines": [
-          {
-            "line": 5.5,
-            "over_prob": 0.5313
-          },
-          {
-            "line": 6.5,
-            "over_prob": 0.4343
-          },
-          {
-            "line": 7.5,
-            "over_prob": 0.3358
-          }
-        ]
-      },
-      {
-        "player": "Baker Mayfield",
-        "team": "TB",
-        "pos": "QB",
-        "starter": true,
-        "status": "Healthy",
-        "stat": "passing_yards",
-        "label": "Passing Yards",
-        "mean": 183.24,
-        "median": 183.0,
-        "p10": 120.0,
-        "p25": 150.0,
-        "p75": 216.0,
-        "p90": 246.0,
-        "lines": [
-          {
-            "line": 164.5,
-            "over_prob": 0.651
-          },
-          {
-            "line": 179.5,
-            "over_prob": 0.5313
-          },
-          {
-            "line": 194.5,
-            "over_prob": 0.4101
-          }
-        ]
-      },
-      {
-        "player": "Baker Mayfield",
-        "team": "TB",
-        "pos": "QB",
-        "starter": true,
-        "status": "Healthy",
-        "stat": "passing_tds",
-        "label": "Passing TDs",
-        "mean": 0.82,
-        "median": 1.0,
-        "p10": 0.0,
-        "p25": 0.0,
-        "p75": 1.0,
-        "p90": 2.0,
-        "lines": [
-          {
-            "line": 0.5,
-            "over_prob": 0.5572
-          },
-          {
-            "line": 1.5,
-            "over_prob": 0.2018
-          },
-          {
-            "line": 2.5,
-            "over_prob": 0.053
-          }
-        ]
-      },
-      {
-        "player": "Baker Mayfield",
-        "team": "TB",
+        "player": "Matthew Stafford",
+        "team": "LAR",
         "pos": "QB",
         "starter": true,
         "status": "Healthy",
         "stat": "completions",
         "label": "Completions",
-        "mean": 17.51,
-        "median": 17.0,
-        "p10": 12.0,
-        "p25": 14.0,
-        "p75": 21.0,
-        "p90": 24.0,
+        "mean": 20.02,
+        "median": 20.0,
+        "p10": 14.0,
+        "p25": 16.0,
+        "p75": 23.0,
+        "p90": 27.0,
         "lines": [
           {
-            "line": 15.5,
-            "over_prob": 0.6505
+            "line": 18.5,
+            "over_prob": 0.5988
           },
           {
-            "line": 17.5,
-            "over_prob": 0.4804
+            "line": 20.5,
+            "over_prob": 0.4444
           },
           {
-            "line": 19.5,
-            "over_prob": 0.3211
+            "line": 22.5,
+            "over_prob": 0.3008
           }
         ]
       },
       {
-        "player": "Baker Mayfield",
-        "team": "TB",
+        "player": "Matthew Stafford",
+        "team": "LAR",
         "pos": "QB",
         "starter": true,
         "status": "Healthy",
         "stat": "interceptions",
         "label": "Interceptions",
-        "mean": 0.57,
-        "median": 0.0,
-        "p10": 0.0,
-        "p25": 0.0,
-        "p75": 1.0,
-        "p90": 2.0,
-        "lines": [
-          {
-            "line": 0.5,
-            "over_prob": 0.433
-          },
-          {
-            "line": 1.5,
-            "over_prob": 0.1161
-          },
-          {
-            "line": 2.5,
-            "over_prob": 0.0218
-          }
-        ]
-      },
-      {
-        "player": "Baker Mayfield",
-        "team": "TB",
-        "pos": "QB",
-        "starter": true,
-        "status": "Healthy",
-        "stat": "rushing_yards",
-        "label": "Rushing Yards",
-        "mean": 16.55,
-        "median": 14.0,
-        "p10": 5.0,
-        "p25": 8.0,
-        "p75": 22.0,
-        "p90": 32.0,
-        "lines": [
-          {
-            "line": 9.5,
-            "over_prob": 0.6977
-          },
-          {
-            "line": 14.5,
-            "over_prob": 0.4855
-          },
-          {
-            "line": 19.5,
-            "over_prob": 0.3186
-          }
-        ]
-      },
-      {
-        "player": "Bucky Irving",
-        "team": "TB",
-        "pos": "RB",
-        "starter": true,
-        "status": "Healthy",
-        "stat": "rushing_yards",
-        "label": "Rushing Yards",
-        "mean": 103.27,
-        "median": 92.0,
-        "p10": 39.0,
-        "p25": 60.0,
-        "p75": 134.0,
-        "p90": 182.0,
-        "lines": [
-          {
-            "line": 79.5,
-            "over_prob": 0.5956
-          },
-          {
-            "line": 89.5,
-            "over_prob": 0.5186
-          },
-          {
-            "line": 99.5,
-            "over_prob": 0.4481
-          }
-        ]
-      },
-      {
-        "player": "Bucky Irving",
-        "team": "TB",
-        "pos": "RB",
-        "starter": true,
-        "status": "Healthy",
-        "stat": "rush_attempts",
-        "label": "Rush Attempts",
-        "mean": 18.5,
-        "median": 18.0,
-        "p10": 13.0,
-        "p25": 15.0,
-        "p75": 22.0,
-        "p90": 25.0,
-        "lines": [
-          {
-            "line": 16.5,
-            "over_prob": 0.6493
-          },
-          {
-            "line": 18.5,
-            "over_prob": 0.4811
-          },
-          {
-            "line": 20.5,
-            "over_prob": 0.324
-          }
-        ]
-      },
-      {
-        "player": "Bucky Irving",
-        "team": "TB",
-        "pos": "RB",
-        "starter": true,
-        "status": "Healthy",
-        "stat": "receptions",
-        "label": "Receptions",
-        "mean": 2.5,
-        "median": 2.0,
-        "p10": 1.0,
-        "p25": 1.0,
-        "p75": 3.0,
-        "p90": 5.0,
-        "lines": [
-          {
-            "line": 1.5,
-            "over_prob": 0.7066
-          },
-          {
-            "line": 2.5,
-            "over_prob": 0.4536
-          },
-          {
-            "line": 3.5,
-            "over_prob": 0.246
-          }
-        ]
-      },
-      {
-        "player": "Bucky Irving",
-        "team": "TB",
-        "pos": "RB",
-        "starter": true,
-        "status": "Healthy",
-        "stat": "receiving_yards",
-        "label": "Receiving Yards",
-        "mean": 13.77,
-        "median": 12.0,
-        "p10": 4.0,
-        "p25": 7.0,
-        "p75": 19.0,
-        "p90": 27.0,
-        "lines": [
-          {
-            "line": 4.5,
-            "over_prob": 0.86
-          },
-          {
-            "line": 9.5,
-            "over_prob": 0.5988
-          },
-          {
-            "line": 14.5,
-            "over_prob": 0.3789
-          }
-        ]
-      },
-      {
-        "player": "Bucky Irving",
-        "team": "TB",
-        "pos": "RB",
-        "starter": true,
-        "status": "Healthy",
-        "stat": "rush_rec_yards",
-        "label": "Rush + Rec Yards",
-        "mean": 117.04,
-        "median": 106.0,
-        "p10": 51.0,
-        "p25": 73.0,
-        "p75": 149.0,
-        "p90": 197.0,
-        "lines": [
-          {
-            "line": 99.5,
-            "over_prob": 0.5471
-          },
-          {
-            "line": 109.5,
-            "over_prob": 0.4761
-          },
-          {
-            "line": 119.5,
-            "over_prob": 0.4099
-          }
-        ]
-      },
-      {
-        "player": "Bucky Irving",
-        "team": "TB",
-        "pos": "RB",
-        "starter": true,
-        "status": "Healthy",
-        "stat": "anytime_td",
-        "label": "Anytime TD (Total TDs)",
-        "mean": 1.03,
+        "mean": 1.01,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -1128,404 +983,491 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.6382
+            "over_prob": 0.6275
           },
           {
             "line": 1.5,
-            "over_prob": 0.2759
+            "over_prob": 0.2668
           },
           {
             "line": 2.5,
-            "over_prob": 0.0878
+            "over_prob": 0.0853
           }
         ]
       },
       {
-        "player": "Kenny Gainwell",
-        "team": "TB",
+        "player": "Kyren Williams",
+        "team": "LAR",
         "pos": "RB",
         "starter": false,
         "status": "Healthy",
         "stat": "rushing_yards",
         "label": "Rushing Yards",
-        "mean": 37.35,
-        "median": 33.0,
-        "p10": 14.0,
-        "p25": 22.0,
-        "p75": 49.0,
-        "p90": 66.0,
+        "mean": 50.36,
+        "median": 45.0,
+        "p10": 19.0,
+        "p25": 29.0,
+        "p75": 65.0,
+        "p90": 89.0,
         "lines": [
           {
-            "line": 19.5,
-            "over_prob": 0.7965
-          },
-          {
             "line": 29.5,
-            "over_prob": 0.577
+            "over_prob": 0.7442
           },
           {
             "line": 39.5,
-            "over_prob": 0.3832
+            "over_prob": 0.5837
+          },
+          {
+            "line": 49.5,
+            "over_prob": 0.4323
           }
         ]
       },
       {
-        "player": "Kenny Gainwell",
-        "team": "TB",
+        "player": "Kyren Williams",
+        "team": "LAR",
         "pos": "RB",
         "starter": false,
         "status": "Healthy",
         "stat": "rush_attempts",
         "label": "Rush Attempts",
-        "mean": 6.69,
-        "median": 6.0,
-        "p10": 3.0,
-        "p25": 5.0,
-        "p75": 8.0,
-        "p90": 10.0,
-        "lines": [
-          {
-            "line": 4.5,
-            "over_prob": 0.7855
-          },
-          {
-            "line": 6.5,
-            "over_prob": 0.4993
-          },
-          {
-            "line": 8.5,
-            "over_prob": 0.2378
-          }
-        ]
-      },
-      {
-        "player": "Kenny Gainwell",
-        "team": "TB",
-        "pos": "RB",
-        "starter": false,
-        "status": "Healthy",
-        "stat": "receptions",
-        "label": "Receptions",
-        "mean": 1.89,
-        "median": 2.0,
-        "p10": 0.0,
-        "p25": 1.0,
-        "p75": 3.0,
-        "p90": 4.0,
-        "lines": [
-          {
-            "line": 1.5,
-            "over_prob": 0.5585
-          },
-          {
-            "line": 2.5,
-            "over_prob": 0.2959
-          },
-          {
-            "line": 3.5,
-            "over_prob": 0.1284
-          }
-        ]
-      },
-      {
-        "player": "Kenny Gainwell",
-        "team": "TB",
-        "pos": "RB",
-        "starter": false,
-        "status": "Healthy",
-        "stat": "receiving_yards",
-        "label": "Receiving Yards",
-        "mean": 16.49,
+        "mean": 13.73,
         "median": 14.0,
-        "p10": 4.0,
-        "p25": 8.0,
-        "p75": 22.0,
-        "p90": 32.0,
+        "p10": 9.0,
+        "p25": 11.0,
+        "p75": 16.0,
+        "p90": 19.0,
         "lines": [
           {
-            "line": 9.5,
-            "over_prob": 0.6772
+            "line": 12.5,
+            "over_prob": 0.6015
           },
           {
             "line": 14.5,
-            "over_prob": 0.4741
+            "over_prob": 0.401
           },
           {
-            "line": 19.5,
-            "over_prob": 0.3185
+            "line": 16.5,
+            "over_prob": 0.2358
           }
         ]
       },
       {
-        "player": "Kenny Gainwell",
-        "team": "TB",
+        "player": "Kyren Williams",
+        "team": "LAR",
         "pos": "RB",
         "starter": false,
         "status": "Healthy",
-        "stat": "rush_rec_yards",
-        "label": "Rush + Rec Yards",
-        "mean": 53.84,
-        "median": 50.0,
-        "p10": 26.0,
-        "p25": 36.0,
-        "p75": 68.0,
-        "p90": 86.0,
-        "lines": [
-          {
-            "line": 39.5,
-            "over_prob": 0.6898
-          },
-          {
-            "line": 49.5,
-            "over_prob": 0.5087
-          },
-          {
-            "line": 59.5,
-            "over_prob": 0.3516
-          }
-        ]
-      },
-      {
-        "player": "Kenny Gainwell",
-        "team": "TB",
-        "pos": "RB",
-        "starter": false,
-        "status": "Healthy",
-        "stat": "anytime_td",
-        "label": "Anytime TD (Total TDs)",
-        "mean": 0.1,
-        "median": 0.0,
-        "p10": 0.0,
-        "p25": 0.0,
-        "p75": 0.0,
-        "p90": 0.0,
-        "lines": [
-          {
-            "line": 0.5,
-            "over_prob": 0.097
-          },
-          {
-            "line": 1.5,
-            "over_prob": 0.0051
-          },
-          {
-            "line": 2.5,
-            "over_prob": 0.0002
-          }
-        ]
-      },
-      {
-        "player": "Emeka Egbuka",
-        "team": "TB",
-        "pos": "WR",
-        "starter": true,
-        "status": "Healthy",
-        "stat": "receiving_yards",
-        "label": "Receiving Yards",
-        "mean": 42.88,
-        "median": 38.0,
-        "p10": 15.0,
-        "p25": 24.0,
-        "p75": 56.0,
-        "p90": 78.0,
-        "lines": [
-          {
-            "line": 29.5,
-            "over_prob": 0.6434
-          },
-          {
-            "line": 39.5,
-            "over_prob": 0.4695
-          },
-          {
-            "line": 49.5,
-            "over_prob": 0.3263
-          }
-        ]
-      },
-      {
-        "player": "Emeka Egbuka",
-        "team": "TB",
-        "pos": "WR",
-        "starter": true,
-        "status": "Healthy",
         "stat": "receptions",
         "label": "Receptions",
-        "mean": 4.77,
-        "median": 5.0,
-        "p10": 2.0,
-        "p25": 3.0,
-        "p75": 6.0,
-        "p90": 8.0,
-        "lines": [
-          {
-            "line": 4.5,
-            "over_prob": 0.5086
-          },
-          {
-            "line": 5.5,
-            "over_prob": 0.3449
-          },
-          {
-            "line": 6.5,
-            "over_prob": 0.2155
-          }
-        ]
-      },
-      {
-        "player": "Emeka Egbuka",
-        "team": "TB",
-        "pos": "WR",
-        "starter": true,
-        "status": "Healthy",
-        "stat": "targets",
-        "label": "Targets",
-        "mean": 7.36,
-        "median": 7.0,
-        "p10": 4.0,
-        "p25": 5.0,
-        "p75": 9.0,
-        "p90": 11.0,
-        "lines": [
-          {
-            "line": 6.5,
-            "over_prob": 0.595
-          },
-          {
-            "line": 7.5,
-            "over_prob": 0.4541
-          },
-          {
-            "line": 8.5,
-            "over_prob": 0.3233
-          }
-        ]
-      },
-      {
-        "player": "Emeka Egbuka",
-        "team": "TB",
-        "pos": "WR",
-        "starter": true,
-        "status": "Healthy",
-        "stat": "anytime_td",
-        "label": "Receiving TDs",
-        "mean": 0.29,
-        "median": 0.0,
-        "p10": 0.0,
-        "p25": 0.0,
-        "p75": 1.0,
-        "p90": 1.0,
-        "lines": [
-          {
-            "line": 0.5,
-            "over_prob": 0.251
-          },
-          {
-            "line": 1.5,
-            "over_prob": 0.036
-          },
-          {
-            "line": 2.5,
-            "over_prob": 0.0036
-          }
-        ]
-      },
-      {
-        "player": "Chris Godwin Jr.",
-        "team": "TB",
-        "pos": "WR",
-        "starter": true,
-        "status": "Healthy",
-        "stat": "receiving_yards",
-        "label": "Receiving Yards",
-        "mean": 31.38,
-        "median": 27.0,
-        "p10": 11.0,
-        "p25": 17.0,
-        "p75": 41.0,
-        "p90": 57.0,
-        "lines": [
-          {
-            "line": 19.5,
-            "over_prob": 0.6939
-          },
-          {
-            "line": 29.5,
-            "over_prob": 0.4534
-          },
-          {
-            "line": 39.5,
-            "over_prob": 0.2745
-          }
-        ]
-      },
-      {
-        "player": "Chris Godwin Jr.",
-        "team": "TB",
-        "pos": "WR",
-        "starter": true,
-        "status": "Healthy",
-        "stat": "receptions",
-        "label": "Receptions",
-        "mean": 3.69,
-        "median": 3.0,
+        "mean": 3.8,
+        "median": 4.0,
         "p10": 1.0,
         "p25": 2.0,
         "p75": 5.0,
         "p90": 6.0,
         "lines": [
           {
-            "line": 2.5,
-            "over_prob": 0.6973
-          },
-          {
             "line": 3.5,
-            "over_prob": 0.4971
+            "over_prob": 0.5205
           },
           {
             "line": 4.5,
-            "over_prob": 0.3152
+            "over_prob": 0.3331
+          },
+          {
+            "line": 5.5,
+            "over_prob": 0.1939
           }
         ]
       },
       {
-        "player": "Chris Godwin Jr.",
-        "team": "TB",
-        "pos": "WR",
+        "player": "Kyren Williams",
+        "team": "LAR",
+        "pos": "RB",
+        "starter": false,
+        "status": "Healthy",
+        "stat": "receiving_yards",
+        "label": "Receiving Yards",
+        "mean": 26.01,
+        "median": 22.0,
+        "p10": 7.0,
+        "p25": 13.0,
+        "p75": 35.0,
+        "p90": 51.0,
+        "lines": [
+          {
+            "line": 14.5,
+            "over_prob": 0.6951
+          },
+          {
+            "line": 19.5,
+            "over_prob": 0.559
+          },
+          {
+            "line": 24.5,
+            "over_prob": 0.4383
+          }
+        ]
+      },
+      {
+        "player": "Kyren Williams",
+        "team": "LAR",
+        "pos": "RB",
+        "starter": false,
+        "status": "Healthy",
+        "stat": "rush_rec_yards",
+        "label": "Rush + Rec Yards",
+        "mean": 76.37,
+        "median": 71.0,
+        "p10": 37.0,
+        "p25": 51.0,
+        "p75": 96.0,
+        "p90": 123.0,
+        "lines": [
+          {
+            "line": 59.5,
+            "over_prob": 0.6474
+          },
+          {
+            "line": 69.5,
+            "over_prob": 0.5203
+          },
+          {
+            "line": 79.5,
+            "over_prob": 0.4015
+          }
+        ]
+      },
+      {
+        "player": "Kyren Williams",
+        "team": "LAR",
+        "pos": "RB",
+        "starter": false,
+        "status": "Healthy",
+        "stat": "anytime_td",
+        "label": "Anytime TD (Total TDs)",
+        "mean": 0.62,
+        "median": 0.0,
+        "p10": 0.0,
+        "p25": 0.0,
+        "p75": 1.0,
+        "p90": 2.0,
+        "lines": [
+          {
+            "line": 0.5,
+            "over_prob": 0.462
+          },
+          {
+            "line": 1.5,
+            "over_prob": 0.1315
+          },
+          {
+            "line": 2.5,
+            "over_prob": 0.0265
+          }
+        ]
+      },
+      {
+        "player": "Blake Corum",
+        "team": "LAR",
+        "pos": "RB",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "rushing_yards",
+        "label": "Rushing Yards",
+        "mean": 55.72,
+        "median": 50.0,
+        "p10": 21.0,
+        "p25": 32.0,
+        "p75": 72.0,
+        "p90": 98.0,
+        "lines": [
+          {
+            "line": 39.5,
+            "over_prob": 0.6474
+          },
+          {
+            "line": 49.5,
+            "over_prob": 0.5045
+          },
+          {
+            "line": 59.5,
+            "over_prob": 0.3765
+          }
+        ]
+      },
+      {
+        "player": "Blake Corum",
+        "team": "LAR",
+        "pos": "RB",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "rush_attempts",
+        "label": "Rush Attempts",
+        "mean": 12.26,
+        "median": 12.0,
+        "p10": 8.0,
+        "p25": 10.0,
+        "p75": 15.0,
+        "p90": 17.0,
+        "lines": [
+          {
+            "line": 10.5,
+            "over_prob": 0.6663
+          },
+          {
+            "line": 12.5,
+            "over_prob": 0.4512
+          },
+          {
+            "line": 14.5,
+            "over_prob": 0.2651
+          }
+        ]
+      },
+      {
+        "player": "Blake Corum",
+        "team": "LAR",
+        "pos": "RB",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "rush_rec_yards",
+        "label": "Rush + Rec Yards",
+        "mean": 68.34,
+        "median": 63.0,
+        "p10": 32.0,
+        "p25": 44.0,
+        "p75": 86.0,
+        "p90": 112.0,
+        "lines": [
+          {
+            "line": 49.5,
+            "over_prob": 0.6811
+          },
+          {
+            "line": 59.5,
+            "over_prob": 0.5414
+          },
+          {
+            "line": 69.5,
+            "over_prob": 0.4154
+          }
+        ]
+      },
+      {
+        "player": "Blake Corum",
+        "team": "LAR",
+        "pos": "RB",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "anytime_td",
+        "label": "Anytime TD (Total TDs)",
+        "mean": 0.54,
+        "median": 0.0,
+        "p10": 0.0,
+        "p25": 0.0,
+        "p75": 1.0,
+        "p90": 2.0,
+        "lines": [
+          {
+            "line": 0.5,
+            "over_prob": 0.4216
+          },
+          {
+            "line": 1.5,
+            "over_prob": 0.1022
+          },
+          {
+            "line": 2.5,
+            "over_prob": 0.018
+          }
+        ]
+      },
+      {
+        "player": "Tyler Higbee",
+        "team": "LAR",
+        "pos": "TE",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "receiving_yards",
+        "label": "Receiving Yards",
+        "mean": 24.26,
+        "median": 21.0,
+        "p10": 8.0,
+        "p25": 13.0,
+        "p75": 32.0,
+        "p90": 44.0,
+        "lines": [
+          {
+            "line": 9.5,
+            "over_prob": 0.8712
+          },
+          {
+            "line": 19.5,
+            "over_prob": 0.557
+          },
+          {
+            "line": 29.5,
+            "over_prob": 0.2928
+          }
+        ]
+      },
+      {
+        "player": "Tyler Higbee",
+        "team": "LAR",
+        "pos": "TE",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "receptions",
+        "label": "Receptions",
+        "mean": 2.44,
+        "median": 2.0,
+        "p10": 1.0,
+        "p25": 1.0,
+        "p75": 3.0,
+        "p90": 5.0,
+        "lines": [
+          {
+            "line": 1.5,
+            "over_prob": 0.6883
+          },
+          {
+            "line": 2.5,
+            "over_prob": 0.4369
+          },
+          {
+            "line": 3.5,
+            "over_prob": 0.2347
+          }
+        ]
+      },
+      {
+        "player": "Tyler Higbee",
+        "team": "LAR",
+        "pos": "TE",
         "starter": true,
         "status": "Healthy",
         "stat": "targets",
         "label": "Targets",
-        "mean": 4.21,
+        "mean": 4.2,
         "median": 4.0,
         "p10": 2.0,
         "p25": 3.0,
-        "p75": 6.0,
+        "p75": 5.0,
         "p90": 7.0,
         "lines": [
           {
             "line": 3.5,
-            "over_prob": 0.6009
+            "over_prob": 0.5991
           },
           {
             "line": 4.5,
-            "over_prob": 0.4122
+            "over_prob": 0.4078
           },
           {
             "line": 5.5,
-            "over_prob": 0.2541
+            "over_prob": 0.2485
           }
         ]
       },
       {
-        "player": "Chris Godwin Jr.",
-        "team": "TB",
+        "player": "Tyler Higbee",
+        "team": "LAR",
+        "pos": "TE",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "anytime_td",
+        "label": "Receiving TDs",
+        "mean": 0.15,
+        "median": 0.0,
+        "p10": 0.0,
+        "p25": 0.0,
+        "p75": 0.0,
+        "p90": 1.0,
+        "lines": [
+          {
+            "line": 0.5,
+            "over_prob": 0.1405
+          },
+          {
+            "line": 1.5,
+            "over_prob": 0.0113
+          },
+          {
+            "line": 2.5,
+            "over_prob": 0.0006
+          }
+        ]
+      },
+      {
+        "player": "Konata Mumpfield",
+        "team": "LAR",
+        "pos": "WR",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "receiving_yards",
+        "label": "Receiving Yards",
+        "mean": 23.78,
+        "median": 21.0,
+        "p10": 8.0,
+        "p25": 13.0,
+        "p75": 31.0,
+        "p90": 43.0,
+        "lines": [
+          {
+            "line": 9.5,
+            "over_prob": 0.8641
+          },
+          {
+            "line": 19.5,
+            "over_prob": 0.5413
+          },
+          {
+            "line": 29.5,
+            "over_prob": 0.2836
+          }
+        ]
+      },
+      {
+        "player": "Konata Mumpfield",
+        "team": "LAR",
+        "pos": "WR",
+        "starter": true,
+        "status": "Healthy",
+        "stat": "receptions",
+        "label": "Receptions",
+        "mean": 1.36,
+        "median": 1.0,
+        "p10": 0.0,
+        "p25": 0.0,
+        "p75": 2.0,
+        "p90": 3.0,
+        "lines": [
+          {
+            "line": 0.5,
+            "over_prob": 0.7377
+          },
+          {
+            "line": 1.5,
+            "over_prob": 0.3924
+          },
+          {
+            "line": 2.5,
+            "over_prob": 0.1604
+          }
+        ]
+      },
+      {
+        "player": "Konata Mumpfield",
+        "team": "LAR",
         "pos": "WR",
         "starter": true,
         "status": "Healthy",
         "stat": "anytime_td",
         "label": "Receiving TDs",
-        "mean": 0.05,
+        "mean": 0.08,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -1534,85 +1476,56 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.0502
+            "over_prob": 0.0727
           },
           {
             "line": 1.5,
-            "over_prob": 0.0012
+            "over_prob": 0.0025
           },
           {
             "line": 2.5,
-            "over_prob": 0.0
+            "over_prob": 0.0001
           }
         ]
       },
       {
-        "player": "Ted Hurst III",
-        "team": "TB",
-        "pos": "WR",
-        "starter": true,
+        "player": "Kyren Williams",
+        "team": "LAR",
+        "pos": "RB",
+        "starter": false,
         "status": "Healthy",
         "stat": "receiving_yards",
         "label": "Receiving Yards",
-        "mean": 25.92,
-        "median": 23.0,
-        "p10": 9.0,
-        "p25": 14.0,
-        "p75": 34.0,
-        "p90": 47.0,
+        "mean": 21.87,
+        "median": 19.0,
+        "p10": 8.0,
+        "p25": 12.0,
+        "p75": 29.0,
+        "p90": 40.0,
         "lines": [
           {
             "line": 9.5,
-            "over_prob": 0.8845
+            "over_prob": 0.8404
           },
           {
             "line": 19.5,
-            "over_prob": 0.5923
+            "over_prob": 0.4889
           },
           {
             "line": 29.5,
-            "over_prob": 0.3383
+            "over_prob": 0.2348
           }
         ]
       },
       {
-        "player": "Ted Hurst III",
-        "team": "TB",
-        "pos": "WR",
-        "starter": true,
+        "player": "Kyren Williams",
+        "team": "LAR",
+        "pos": "RB",
+        "starter": false,
         "status": "Healthy",
         "stat": "receptions",
         "label": "Receptions",
-        "mean": 1.85,
-        "median": 2.0,
-        "p10": 0.0,
-        "p25": 1.0,
-        "p75": 3.0,
-        "p90": 4.0,
-        "lines": [
-          {
-            "line": 1.5,
-            "over_prob": 0.5473
-          },
-          {
-            "line": 2.5,
-            "over_prob": 0.2871
-          },
-          {
-            "line": 3.5,
-            "over_prob": 0.1233
-          }
-        ]
-      },
-      {
-        "player": "Ted Hurst III",
-        "team": "TB",
-        "pos": "WR",
-        "starter": true,
-        "status": "Healthy",
-        "stat": "targets",
-        "label": "Targets",
-        "mean": 3.21,
+        "mean": 3.19,
         "median": 3.0,
         "p10": 1.0,
         "p25": 2.0,
@@ -1621,102 +1534,131 @@
         "lines": [
           {
             "line": 2.5,
-            "over_prob": 0.616
+            "over_prob": 0.6032
           },
           {
             "line": 3.5,
-            "over_prob": 0.3991
+            "over_prob": 0.392
           },
           {
             "line": 4.5,
-            "over_prob": 0.226
+            "over_prob": 0.2261
           }
         ]
       },
       {
-        "player": "Ted Hurst III",
-        "team": "TB",
-        "pos": "WR",
-        "starter": true,
+        "player": "Kyren Williams",
+        "team": "LAR",
+        "pos": "RB",
+        "starter": false,
+        "status": "Healthy",
+        "stat": "targets",
+        "label": "Targets",
+        "mean": 5.18,
+        "median": 5.0,
+        "p10": 2.0,
+        "p25": 4.0,
+        "p75": 7.0,
+        "p90": 8.0,
+        "lines": [
+          {
+            "line": 4.5,
+            "over_prob": 0.585
+          },
+          {
+            "line": 5.5,
+            "over_prob": 0.4171
+          },
+          {
+            "line": 6.5,
+            "over_prob": 0.2709
+          }
+        ]
+      },
+      {
+        "player": "Kyren Williams",
+        "team": "LAR",
+        "pos": "RB",
+        "starter": false,
         "status": "Healthy",
         "stat": "anytime_td",
         "label": "Receiving TDs",
-        "mean": 0.35,
+        "mean": 0.08,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
-        "p75": 1.0,
-        "p90": 1.0,
+        "p75": 0.0,
+        "p90": 0.0,
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2947
+            "over_prob": 0.0732
           },
           {
             "line": 1.5,
-            "over_prob": 0.0475
+            "over_prob": 0.0025
           },
           {
             "line": 2.5,
-            "over_prob": 0.0056
+            "over_prob": 0.0001
           }
         ]
       },
       {
-        "player": "Chase McLaughlin",
-        "team": "TB",
+        "player": "Brandon McManus",
+        "team": "LAR",
         "pos": "PK",
         "starter": true,
         "status": "Healthy",
         "stat": "fg_made",
         "label": "Field Goals Made",
-        "mean": 2.55,
-        "median": 2.0,
-        "p10": 1.0,
+        "mean": 1.51,
+        "median": 1.0,
+        "p10": 0.0,
         "p25": 1.0,
-        "p75": 4.0,
-        "p90": 5.0,
+        "p75": 2.0,
+        "p90": 3.0,
         "lines": [
           {
+            "line": 0.5,
+            "over_prob": 0.7761
+          },
+          {
             "line": 1.5,
-            "over_prob": 0.7202
+            "over_prob": 0.4437
           },
           {
             "line": 2.5,
-            "over_prob": 0.467
-          },
-          {
-            "line": 3.5,
-            "over_prob": 0.2539
+            "over_prob": 0.1928
           }
         ]
       },
       {
-        "player": "Chase McLaughlin",
-        "team": "TB",
+        "player": "Brandon McManus",
+        "team": "LAR",
         "pos": "PK",
         "starter": true,
         "status": "Healthy",
         "stat": "kicking_points",
         "label": "Kicking Points",
-        "mean": 10.09,
-        "median": 10.0,
-        "p10": 4.0,
-        "p25": 6.0,
-        "p75": 13.0,
-        "p90": 17.0,
+        "mean": 7.19,
+        "median": 7.0,
+        "p10": 2.0,
+        "p25": 4.0,
+        "p75": 10.0,
+        "p90": 13.0,
         "lines": [
           {
-            "line": 9.5,
-            "over_prob": 0.5101
+            "line": 6.5,
+            "over_prob": 0.5206
           },
           {
-            "line": 10.5,
-            "over_prob": 0.4292
+            "line": 7.5,
+            "over_prob": 0.4243
           },
           {
-            "line": 11.5,
-            "over_prob": 0.3579
+            "line": 8.5,
+            "over_prob": 0.3377
           }
         ]
       }
