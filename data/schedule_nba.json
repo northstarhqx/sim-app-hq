@@ -1,96 +1,67 @@
 {
   "meta": {
     "league": "NBA",
-    "date_et": "20261203",
+    "date_et": "20261204",
     "source": "ESPN public scoreboard feed (unofficial)",
-    "fetched_at": "2026-12-03T06:07:42+00:00",
-    "game_count": 3
+    "fetched_at": "2026-12-04T05:01:35+00:00",
+    "game_count": 2
   },
   "games": [
     {
-      "id": "nba-401910086",
+      "id": "nba-401909450",
       "sport": "NBA",
-      "start_time": "2026-12-04T00:30Z",
+      "start_time": "2026-12-05T00:00Z",
       "status": "pre",
       "status_detail": "Scheduled",
       "venue": {
-        "name": "Kaseya Center",
-        "city": "Miami",
-        "state": "FL",
+        "name": "State Farm Arena",
+        "city": "Atlanta",
+        "state": "GA",
         "indoor": true
       },
       "teams": {
         "away": {
-          "espn_id": "27",
-          "name": "Washington Wizards",
-          "abbr": "WSH",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
-          "record": "7-14"
+          "espn_id": "20",
+          "name": "Philadelphia 76ers",
+          "abbr": "PHI",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+          "record": "18-5"
         },
         "home": {
-          "espn_id": "14",
-          "name": "Miami Heat",
-          "abbr": "MIA",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-          "record": "13-7"
+          "espn_id": "1",
+          "name": "Atlanta Hawks",
+          "abbr": "ATL",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+          "record": "13-8"
         }
       }
     },
     {
-      "id": "nba-401910087",
+      "id": "nba-401909451",
       "sport": "NBA",
-      "start_time": "2026-12-04T01:00Z",
+      "start_time": "2026-12-05T02:30Z",
       "status": "pre",
       "status_detail": "Scheduled",
       "venue": {
-        "name": "United Center",
-        "city": "Chicago",
-        "state": "IL",
+        "name": "American Airlines Center",
+        "city": "Dallas",
+        "state": "TX",
         "indoor": true
       },
       "teams": {
         "away": {
-          "espn_id": "5",
-          "name": "Cleveland Cavaliers",
-          "abbr": "CLE",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
-          "record": "9-12"
+          "espn_id": "24",
+          "name": "San Antonio Spurs",
+          "abbr": "SA",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+          "record": "18-5"
         },
         "home": {
-          "espn_id": "4",
-          "name": "Chicago Bulls",
-          "abbr": "CHI",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
-          "record": "8-12"
-        }
-      }
-    },
-    {
-      "id": "nba-401910089",
-      "sport": "NBA",
-      "start_time": "2026-12-04T03:00Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
-      "venue": {
-        "name": "Moda Center",
-        "city": "Portland",
-        "state": "OR",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "26",
-          "name": "Utah Jazz",
-          "abbr": "UTAH",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
-          "record": "5-17"
-        },
-        "home": {
-          "espn_id": "22",
-          "name": "Portland Trail Blazers",
-          "abbr": "POR",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-          "record": "14-7"
+          "espn_id": "6",
+          "name": "Dallas Mavericks",
+          "abbr": "DAL",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+          "record": "12-9"
         }
       }
     }

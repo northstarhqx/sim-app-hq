@@ -2,32 +2,72 @@
   "meta": {
     "league": "NBA",
     "source": "Open-Meteo (free, no key)",
-    "fetched_at": "2026-12-03T06:08:55+00:00"
+    "fetched_at": "2026-12-04T05:01:45+00:00"
   },
   "games": {
-    "nba-401910086": {
-      "game_id": "nba-401910086",
-      "available": false,
-      "roof": "unknown",
+    "nba-401909450": {
+      "game_id": "nba-401909450",
+      "venue": "State Farm Arena",
+      "city": "Atlanta",
+      "state": "GA",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-05T00:00",
+      "location_match": {
+        "lat": 33.749,
+        "lon": -84.38798,
+        "state_match": true,
+        "matched": "Atlanta, Georgia, US"
+      },
+      "temp_f": 67.6,
+      "feels_like_f": 69.5,
+      "wind_mph": 9.7,
+      "gust_mph": 16.8,
+      "wind_dir_deg": 165,
+      "wind_dir": "SSE",
+      "precip_prob_pct": 49,
+      "precip_in": 0.016,
+      "snow_in": 0.0,
+      "condition": "Drizzle",
       "notes": [
-        "Weather fetch failed: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
-      ]
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-04T05:01:44+00:00"
     },
-    "nba-401910087": {
-      "game_id": "nba-401910087",
-      "available": false,
-      "roof": "unknown",
+    "nba-401909451": {
+      "game_id": "nba-401909451",
+      "venue": "American Airlines Center",
+      "city": "Dallas",
+      "state": "TX",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-05T02:00",
+      "location_match": {
+        "lat": 32.78306,
+        "lon": -96.80667,
+        "state_match": true,
+        "matched": "Dallas, Texas, US"
+      },
+      "temp_f": 61.2,
+      "feels_like_f": 60.0,
+      "wind_mph": 4.6,
+      "gust_mph": 7.6,
+      "wind_dir_deg": 104,
+      "wind_dir": "ESE",
+      "precip_prob_pct": 0,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
       "notes": [
-        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
-      ]
-    },
-    "nba-401910089": {
-      "game_id": "nba-401910089",
-      "available": false,
-      "roof": "unknown",
-      "notes": [
-        "Weather fetch failed: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
-      ]
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-04T05:01:45+00:00"
     }
   }
 }
