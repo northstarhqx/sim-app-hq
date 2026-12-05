@@ -1,67 +1,67 @@
 {
   "meta": {
     "league": "NBA",
-    "date_et": "20261204",
+    "date_et": "20261205",
     "source": "ESPN public scoreboard feed (unofficial)",
-    "fetched_at": "2026-12-04T05:01:35+00:00",
+    "fetched_at": "2026-12-05T04:52:56+00:00",
     "game_count": 2
   },
   "games": [
     {
-      "id": "nba-401909450",
+      "id": "nba-401909452",
       "sport": "NBA",
-      "start_time": "2026-12-05T00:00Z",
+      "start_time": "2026-12-06T00:30Z",
       "status": "pre",
       "status_detail": "Scheduled",
       "venue": {
-        "name": "State Farm Arena",
-        "city": "Atlanta",
-        "state": "GA",
+        "name": "Little Caesars Arena",
+        "city": "Detroit",
+        "state": "MI",
         "indoor": true
       },
       "teams": {
         "away": {
-          "espn_id": "20",
-          "name": "Philadelphia 76ers",
-          "abbr": "PHI",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-          "record": "18-5"
+          "espn_id": "2",
+          "name": "Boston Celtics",
+          "abbr": "BOS",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+          "record": "14-8"
         },
         "home": {
-          "espn_id": "1",
-          "name": "Atlanta Hawks",
-          "abbr": "ATL",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-          "record": "13-8"
+          "espn_id": "8",
+          "name": "Detroit Pistons",
+          "abbr": "DET",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
+          "record": "14-7"
         }
       }
     },
     {
-      "id": "nba-401909451",
+      "id": "nba-401909453",
       "sport": "NBA",
-      "start_time": "2026-12-05T02:30Z",
+      "start_time": "2026-12-06T03:00Z",
       "status": "pre",
       "status_detail": "Scheduled",
       "venue": {
-        "name": "American Airlines Center",
-        "city": "Dallas",
-        "state": "TX",
+        "name": "Moda Center",
+        "city": "Portland",
+        "state": "OR",
         "indoor": true
       },
       "teams": {
         "away": {
-          "espn_id": "24",
-          "name": "San Antonio Spurs",
-          "abbr": "SA",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-          "record": "18-5"
+          "espn_id": "29",
+          "name": "Memphis Grizzlies",
+          "abbr": "MEM",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+          "record": "15-8"
         },
         "home": {
-          "espn_id": "6",
-          "name": "Dallas Mavericks",
-          "abbr": "DAL",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-          "record": "12-9"
+          "espn_id": "22",
+          "name": "Portland Trail Blazers",
+          "abbr": "POR",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+          "record": "15-7"
         }
       }
     }
