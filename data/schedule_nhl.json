@@ -3,40 +3,10 @@
     "league": "NHL",
     "date_et": "20261206",
     "source": "ESPN public scoreboard feed (unofficial)",
-    "fetched_at": "2026-12-06T22:32:47+00:00",
-    "game_count": 6
+    "fetched_at": "2026-12-06T22:46:21+00:00",
+    "game_count": 5
   },
   "games": [
-    {
-      "id": "nhl-401892871",
-      "sport": "NHL",
-      "start_time": "2026-12-06T20:00Z",
-      "status": "in",
-      "status_detail": "In Progress",
-      "neutral": false,
-      "venue": {
-        "name": "PPG Paints Arena",
-        "city": "Pittsburgh",
-        "state": "PA",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "18",
-          "name": "San Jose Sharks",
-          "abbr": "SJ",
-          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png",
-          "record": "13-17-2"
-        },
-        "home": {
-          "espn_id": "16",
-          "name": "Pittsburgh Penguins",
-          "abbr": "PIT",
-          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png",
-          "record": "10-17-2"
-        }
-      }
-    },
     {
       "id": "nhl-401892872",
       "sport": "NHL",

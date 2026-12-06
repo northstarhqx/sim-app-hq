@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:36:06Z",
+  "generated_at": "2026-12-06T22:49:40Z",
   "window_days": 60,
   "method": "point-in-time replay of each league's expectation formula; ratings built only from earlier dates",
   "leagues": {
@@ -168,7 +168,7 @@
     },
     "NHL": {
       "league": "NHL",
-      "games_scored": 370,
+      "games_scored": 371,
       "constants": {
         "shrink": 0.2,
         "hfa": 0.12,
@@ -176,22 +176,22 @@
         "approximate": true
       },
       "status": "ok",
-      "home_win_rate": 0.5106,
+      "home_win_rate": 0.5118,
       "brier": {
         "coin_flip": 0.25,
         "home_rate_constant": 0.2498,
-        "model": 0.248,
-        "model_skill_vs_coinflip": 0.002
+        "model": 0.2478,
+        "model_skill_vs_coinflip": 0.0022
       },
-      "log_loss": 0.6918,
-      "accuracy": 0.5676,
+      "log_loss": 0.6915,
+      "accuracy": 0.5687,
       "totals": {
         "mae": 1.96,
         "bias": -0.03
       },
       "margin": {
         "mae": 2.11,
-        "bias": 0.05
+        "bias": 0.04
       },
       "reliability": [
         {
@@ -217,10 +217,10 @@
         },
         {
           "bucket": "0.50-0.60",
-          "n": 80,
-          "predicted": 0.5492,
-          "realised": 0.4875,
-          "gap": -0.0617
+          "n": 81,
+          "predicted": 0.5493,
+          "realised": 0.4938,
+          "gap": -0.0555
         },
         {
           "bucket": "0.60-0.70",
@@ -240,14 +240,14 @@
       "calibration_fit": {
         "temperature": 0.5,
         "offset": 0.1,
-        "brier_raw_out_of_sample": 0.2495,
-        "brier_calibrated_out_of_sample": 0.2471,
+        "brier_raw_out_of_sample": 0.2491,
+        "brier_calibrated_out_of_sample": 0.2468,
         "delta": 0.0024
       },
       "opponent_adjusted": {
         "note": "Massey ratings on the same information; isolates the cost of using raw points for/against",
-        "brier": 0.2441,
-        "delta_vs_model": 0.0039,
+        "brier": 0.244,
+        "delta_vs_model": 0.0038,
         "margin_mae": 2.09
       }
     }

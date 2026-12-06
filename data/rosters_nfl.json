@@ -2,7 +2,7 @@
   "meta": {
     "league": "NFL",
     "source": "ESPN public roster, depthchart & injuries feeds",
-    "fetched_at": "2026-12-06T22:35:31+00:00",
+    "fetched_at": "2026-12-06T22:49:03+00:00",
     "teams": 10
   },
   "teams": {
@@ -5785,7 +5785,7 @@
       "counts": {
         "total": 77,
         "starters": 28,
-        "injured_or_flagged": 17
+        "injured_or_flagged": 18
       },
       "players": [
         {
@@ -6321,6 +6321,20 @@
           "note": "The Dolphins placed Harrison (wrist) on injured reserve Tuesday."
         },
         {
+          "espn_id": "4714379",
+          "name": "Seydou Traore",
+          "short_name": "S. Traore",
+          "jersey": "83",
+          "pos": "TE",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4714379.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Questionable",
+          "note": null
+        },
+        {
           "espn_id": "4879212",
           "name": "Trey Moore",
           "short_name": "T. Moore",
@@ -6792,20 +6806,6 @@
           "starter": false,
           "depth_slot": "RDE",
           "depth_rank": 2,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "4714379",
-          "name": "Seydou Traore",
-          "short_name": "S. Traore",
-          "jersey": "83",
-          "pos": "TE",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4714379.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
           "pp_unit": null,
           "status": "Healthy",
           "note": null

@@ -2,48 +2,40 @@
   "meta": {
     "league": "NHL",
     "source": "Open-Meteo (free, no key)",
-    "fetched_at": "2026-12-06T22:34:49+00:00"
+    "fetched_at": "2026-12-06T22:48:01+00:00"
   },
   "games": {
-    "nhl-401892871": {
-      "game_id": "nhl-401892871",
-      "venue": "PPG Paints Arena",
-      "city": "Pittsburgh",
-      "state": "PA",
+    "nhl-401892872": {
+      "game_id": "nhl-401892872",
+      "venue": "Enterprise Center",
+      "city": "St. Louis",
+      "state": "MO",
       "roof": "indoor",
       "indoor": true,
       "source": "Open-Meteo",
       "available": true,
       "affects_model": false,
-      "forecast_hour_utc": "2026-12-06T20:00",
+      "forecast_hour_utc": "2026-12-06T22:00",
       "location_match": {
-        "lat": 40.44062,
-        "lon": -79.99589,
+        "lat": 38.62727,
+        "lon": -90.19789,
         "state_match": true,
-        "matched": "Pittsburgh, Pennsylvania, US"
+        "matched": "St Louis, Missouri, US"
       },
-      "temp_f": 58.2,
-      "feels_like_f": 53.7,
-      "wind_mph": 11.1,
-      "gust_mph": 35.6,
-      "wind_dir_deg": 144,
-      "wind_dir": "SE",
-      "precip_prob_pct": 11,
-      "precip_in": 0.0,
+      "temp_f": 52.1,
+      "feels_like_f": 46.0,
+      "wind_mph": 15.1,
+      "gust_mph": 29.1,
+      "wind_dir_deg": 346,
+      "wind_dir": "NNW",
+      "precip_prob_pct": 15,
+      "precip_in": 0.016,
       "snow_in": 0.0,
-      "condition": "Overcast",
+      "condition": "Drizzle",
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-06T22:33:07+00:00"
-    },
-    "nhl-401892872": {
-      "game_id": "nhl-401892872",
-      "available": false,
-      "roof": "unknown",
-      "notes": [
-        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
-      ]
+      "fetched_at": "2026-12-06T22:46:40+00:00"
     },
     "nhl-401892873": {
       "game_id": "nhl-401892873",

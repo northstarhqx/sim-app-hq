@@ -2,7 +2,7 @@
   "meta": {
     "league": "NHL",
     "source": "ESPN public standings feed (unofficial)",
-    "fetched_at": "2026-12-06T22:32:49+00:00",
+    "fetched_at": "2026-12-06T22:46:23+00:00",
     "team_count": 32
   },
   "teams": {
@@ -384,6 +384,33 @@
         "shootoutWins": 2.0
       }
     },
+    "PIT": {
+      "espn_id": "16",
+      "name": "Pittsburgh Penguins",
+      "stats": {
+        "otLosses": 2.0,
+        "differential": -0.5,
+        "gamesBehind": 23.0,
+        "gamesPlayed": 30.0,
+        "losses": 17.0,
+        "playoffSeed": 15.0,
+        "pointDifferential": -16.0,
+        "points": 24.0,
+        "pointsAgainst": 108.0,
+        "pointsFor": 92.0,
+        "streak": 1.0,
+        "wins": 11.0,
+        "overtimeLosses": 2.0,
+        "overtimeWins": 6.0,
+        "pointsDiff": -16.0,
+        "regLosses": 15.0,
+        "regWins": 5.0,
+        "rotLosses": 16.0,
+        "rotWins": 9.0,
+        "shootoutLosses": 1.0,
+        "shootoutWins": 2.0
+      }
+    },
     "DET": {
       "espn_id": "5",
       "name": "Detroit Red Wings",
@@ -393,7 +420,7 @@
         "gamesBehind": 24.0,
         "gamesPlayed": 29.0,
         "losses": 16.0,
-        "playoffSeed": 15.0,
+        "playoffSeed": 16.0,
         "pointDifferential": -15.0,
         "points": 23.0,
         "pointsAgainst": 88.0,
@@ -408,33 +435,6 @@
         "rotLosses": 14.0,
         "rotWins": 8.0,
         "shootoutLosses": 2.0,
-        "shootoutWins": 2.0
-      }
-    },
-    "PIT": {
-      "espn_id": "16",
-      "name": "Pittsburgh Penguins",
-      "stats": {
-        "otLosses": 2.0,
-        "differential": -0.6000000000000001,
-        "gamesBehind": 25.0,
-        "gamesPlayed": 29.0,
-        "losses": 17.0,
-        "playoffSeed": 16.0,
-        "pointDifferential": -17.0,
-        "points": 22.0,
-        "pointsAgainst": 106.0,
-        "pointsFor": 89.0,
-        "streak": -1.0,
-        "wins": 10.0,
-        "overtimeLosses": 2.0,
-        "overtimeWins": 5.0,
-        "pointsDiff": -17.0,
-        "regLosses": 15.0,
-        "regWins": 5.0,
-        "rotLosses": 16.0,
-        "rotWins": 8.0,
-        "shootoutLosses": 1.0,
         "shootoutWins": 2.0
       }
     },
@@ -681,6 +681,33 @@
         "shootoutWins": 1.0
       }
     },
+    "SJ": {
+      "espn_id": "18",
+      "name": "San Jose Sharks",
+      "stats": {
+        "otLosses": 3.0,
+        "differential": -1.1999999999999997,
+        "gamesBehind": 19.0,
+        "gamesPlayed": 33.0,
+        "losses": 17.0,
+        "playoffSeed": 10.0,
+        "pointDifferential": -40.0,
+        "points": 29.0,
+        "pointsAgainst": 128.0,
+        "pointsFor": 88.0,
+        "streak": -1.0,
+        "wins": 13.0,
+        "overtimeLosses": 3.0,
+        "overtimeWins": 7.0,
+        "pointsDiff": -40.0,
+        "regLosses": 14.0,
+        "regWins": 6.0,
+        "rotLosses": 15.0,
+        "rotWins": 10.0,
+        "shootoutLosses": 2.0,
+        "shootoutWins": 3.0
+      }
+    },
     "SEA": {
       "espn_id": "124292",
       "name": "Seattle Kraken",
@@ -690,7 +717,7 @@
         "gamesBehind": 20.0,
         "gamesPlayed": 27.0,
         "losses": 12.0,
-        "playoffSeed": 10.0,
+        "playoffSeed": 11.0,
         "pointDifferential": -8.0,
         "points": 28.0,
         "pointsAgainst": 95.0,
@@ -717,7 +744,7 @@
         "gamesBehind": 20.0,
         "gamesPlayed": 30.0,
         "losses": 15.0,
-        "playoffSeed": 11.0,
+        "playoffSeed": 12.0,
         "pointDifferential": 0.0,
         "points": 28.0,
         "pointsAgainst": 114.0,
@@ -733,33 +760,6 @@
         "rotWins": 13.0,
         "shootoutLosses": 0.0,
         "shootoutWins": 0.0
-      }
-    },
-    "SJ": {
-      "espn_id": "18",
-      "name": "San Jose Sharks",
-      "stats": {
-        "otLosses": 2.0,
-        "differential": -1.1999999999999997,
-        "gamesBehind": 20.0,
-        "gamesPlayed": 32.0,
-        "losses": 17.0,
-        "playoffSeed": 12.0,
-        "pointDifferential": -39.0,
-        "points": 28.0,
-        "pointsAgainst": 125.0,
-        "pointsFor": 86.0,
-        "streak": 1.0,
-        "wins": 13.0,
-        "overtimeLosses": 2.0,
-        "overtimeWins": 7.0,
-        "pointsDiff": -39.0,
-        "regLosses": 15.0,
-        "regWins": 6.0,
-        "rotLosses": 15.0,
-        "rotWins": 10.0,
-        "shootoutLosses": 2.0,
-        "shootoutWins": 3.0
       }
     },
     "LA": {

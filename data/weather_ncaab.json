@@ -2,7 +2,7 @@
   "meta": {
     "league": "NCAAB",
     "source": "Open-Meteo (free, no key)",
-    "fetched_at": "2026-12-06T22:35:13+00:00"
+    "fetched_at": "2026-12-06T22:48:46+00:00"
   },
   "games": {
     "ncaab-401909791": {
@@ -22,10 +22,10 @@
         "state_match": true,
         "matched": "Kansas City, Missouri, US"
       },
-      "temp_f": 42.8,
+      "temp_f": 42.6,
       "feels_like_f": 33.3,
-      "wind_mph": 16.6,
-      "gust_mph": 37.6,
+      "wind_mph": 16.2,
+      "gust_mph": 33.6,
       "wind_dir_deg": 340,
       "wind_dir": "NNW",
       "precip_prob_pct": 37,
@@ -35,7 +35,7 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-06T22:35:11+00:00"
+      "fetched_at": "2026-12-06T22:48:44+00:00"
     },
     "ncaab-401906855": {
       "game_id": "ncaab-401906855",
@@ -54,11 +54,11 @@
         "state_match": true,
         "matched": "Nashville, Tennessee, US"
       },
-      "temp_f": 62.4,
-      "feels_like_f": 65.0,
-      "wind_mph": 1.1,
-      "gust_mph": 10.5,
-      "wind_dir_deg": 198,
+      "temp_f": 64.6,
+      "feels_like_f": 63.7,
+      "wind_mph": 11.0,
+      "gust_mph": 25.1,
+      "wind_dir_deg": 203,
       "wind_dir": "SSW",
       "precip_prob_pct": 16,
       "precip_in": 0.0,
@@ -67,7 +67,7 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-06T22:35:12+00:00"
+      "fetched_at": "2026-12-06T22:48:45+00:00"
     },
     "ncaab-401918059": {
       "game_id": "ncaab-401918059",
@@ -86,11 +86,11 @@
         "state_match": true,
         "matched": "Berkeley, California, US"
       },
-      "temp_f": 47.4,
-      "feels_like_f": 39.6,
-      "wind_mph": 12.9,
-      "gust_mph": 18.8,
-      "wind_dir_deg": 61,
+      "temp_f": 46.9,
+      "feels_like_f": 39.2,
+      "wind_mph": 11.9,
+      "gust_mph": 17.9,
+      "wind_dir_deg": 63,
       "wind_dir": "ENE",
       "precip_prob_pct": 0,
       "precip_in": 0.0,
@@ -99,7 +99,7 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-06T22:35:13+00:00"
+      "fetched_at": "2026-12-06T22:48:46+00:00"
     }
   }
 }
