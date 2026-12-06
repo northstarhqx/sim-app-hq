@@ -3,7 +3,7 @@
 
   const state = {
     data: null,
-    view: "all",          // all | NBA | NHL | NFL | props | news
+    view: "all",          // all | NBA | NHL | NFL | picks | props | news
     search: "",
     activeGameId: null,
     drawerTab: "sim",     // sim | lineups | weather | props | news
@@ -15,6 +15,9 @@
     propsLimit: 36,
     newsSport: "ALL",
     newsMatchedOnly: false,
+    picksGrade: "ALL",    // ALL | PLAY | LEAN | WATCH
+    picksSport: "ALL",
+    picksCardOnly: true,
   };
 
   const els = {
@@ -135,6 +138,8 @@
     document.getElementById("count-nba").textContent = bySport.NBA ?? 0;
     document.getElementById("count-nhl").textContent = bySport.NHL ?? 0;
     document.getElementById("count-nfl").textContent = bySport.NFL ?? 0;
+    const picksCount = document.getElementById("count-picks");
+    if (picksCount) picksCount.textContent = counts.picks_on_card ?? 0;
     document.getElementById("count-props").textContent = (counts.props ?? 0).toLocaleString();
     document.getElementById("count-news").textContent = counts.news ?? (state.data.news || []).length;
 
@@ -184,6 +189,7 @@
       <article class="game-card" data-sport="${esc(g.sport)}" data-game-id="${esc(g.id)}" style="animation-delay:${Math.min(index, 12) * 28}ms" tabindex="0" aria-label="${esc(away.name)} at ${esc(home.name)}">
         <div class="gc-top">
           <span class="sport-badge" data-sport="${esc(g.sport)}">${esc(g.sport)}</span>
+          ${g.pick && g.pick.on_card ? `<span class="pick-ribbon ${esc(String(g.pick.best.grade || "").toLowerCase())}">${esc(g.pick.best.label)} · ${esc(g.pick.best.grade)}</span>` : ""}
           <span class="gc-time">${esc(fmtTime(g.start_time))}${esc(stateTag)}</span>
           <span class="gc-dot">·</span>
           <span class="gc-venue">${esc(g.venue?.name || "")}</span>
@@ -212,10 +218,11 @@
         </div>
 
         <div class="gc-foot">
-          <span class="chip chip-model" title="Model projection — APEX does not ingest sportsbook lines">MODEL ${total}</span>
+          <span class="chip chip-model" title="Model projection: mean total from the simulation">MODEL ${total}</span>
           <span class="chip" title="Model margin">${esc(favLabel)}</span>
           <span class="chip" title="Probability the game needs overtime">OT ${otPct}</span>
           ${propsCount ? `<span class="chip">${propsCount} props</span>` : ""}
+          ${g.market ? `<span class="chip chip-line" title="Line as posted in the ESPN feed">${esc(g.market.details || "line")}${g.market.total != null ? ` · ${Number(g.market.total).toFixed(1)}` : ""}</span>` : ""}
           <span class="card-cta">Open model →</span>
         </div>
       </article>
@@ -537,9 +544,173 @@
     `;
   }
 
+
+  // ── Market & picks ──────────────────────────────────────────────────────
+  const GRADE_ORDER = ["PLAY", "LEAN", "WATCH"];
+
+  function fmtOdds(price) {
+    if (typeof price !== "number" || Number.isNaN(price)) return "--";
+    return price > 0 ? `+${price.toFixed(0)}` : `${price.toFixed(0)}`;
+  }
+
+  function fmtSignedEdge(edge) {
+    if (typeof edge !== "number" || Number.isNaN(edge)) return "--";
+    const v = edge * 100;
+    return `${v >= 0 ? "+" : ""}${v.toFixed(1)}`;
+  }
+
+  function pickSportList() {
+    const set = new Set((state.data.picks || []).map(p => p.sport).filter(Boolean));
+    return ["ALL", ...["NBA", "NHL", "NFL", "NCAAB", "NCAAF"].filter(sp => set.has(sp))];
+  }
+
+  function pickCandidates() {
+    const q = state.search.trim().toLowerCase();
+    return (state.data.picks || []).filter(p => p.best && p.best.grade).filter(p => {
+      if (state.picksCardOnly && !p.on_card) return false;
+      if (state.picksGrade !== "ALL" && p.best.grade !== state.picksGrade) return false;
+      if (state.picksSport !== "ALL" && p.sport !== state.picksSport) return false;
+      if (q) {
+        const hay = `${p.away} ${p.home} ${p.away_name || ""} ${p.home_name || ""} ${p.sport} ${p.best.label}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+  }
+
+  function renderEdgeBar(modelProb, marketProb) {
+    const m = Math.max(0, Math.min(1, modelProb || 0));
+    const k = Math.max(0, Math.min(1, marketProb || 0));
+    return `
+      <div class="edge-rows">
+        <div class="edge-row">
+          <span class="edge-key">Model</span>
+          <div class="edge-track"><i class="edge-fill model" style="width:${(m * 100).toFixed(1)}%"></i></div>
+          <span class="edge-val">${fmtPct(m, 1)}</span>
+        </div>
+        <div class="edge-row">
+          <span class="edge-key">Market</span>
+          <div class="edge-track"><i class="edge-fill market" style="width:${(k * 100).toFixed(1)}%"></i></div>
+          <span class="edge-val">${fmtPct(k, 1)}</span>
+        </div>
+      </div>
+    `;
+  }
+
+  function renderPickCard(p) {
+    const b = p.best || {};
+    const grade = String(b.grade || "").toLowerCase();
+    const priceTag = b.price_source === "posted" ? fmtOdds(b.price) : `${fmtOdds(b.price)} <em>std</em>`;
+    return `
+      <article class="pick-card grade-${esc(grade)}" data-game-id="${esc(p.game_id)}" tabindex="0"
+               aria-label="${esc(p.away)} at ${esc(p.home)} — ${esc(b.label)}">
+        <div class="pk-head">
+          <span class="sport-badge" data-sport="${esc(p.sport)}">${esc(p.sport)}</span>
+          <span class="pk-match">${esc(p.away)} @ ${esc(p.home)}</span>
+          <span class="pk-grade ${esc(grade)}">${esc(b.grade)}</span>
+        </div>
+        <div class="pk-label">${esc(b.label)}</div>
+        <div class="pk-sub">${esc((b.market || "").toUpperCase())} · ${esc(p.provider || "line source")} · ${esc(fmtTime(p.start_time))}</div>
+        ${renderEdgeBar(b.model_prob, b.market_prob)}
+        <div class="pk-foot">
+          <span class="pk-stat"><em>Edge</em><b>${fmtSignedEdge(b.edge)}</b></span>
+          <span class="pk-stat"><em>EV</em><b>${typeof b.ev_pct === "number" ? `${b.ev_pct >= 0 ? "+" : ""}${b.ev_pct.toFixed(1)}%` : "--"}</b></span>
+          <span class="pk-stat"><em>Price</em><b>${priceTag}</b></span>
+        </div>
+        <div class="pk-why">Blended ${fmtPct(b.blended_prob, 1)} vs market ${fmtPct(b.market_prob, 1)} (model pulled 70% toward the line)</div>
+      </article>
+    `;
+  }
+
+  function renderPicksView() {
+    const meta = state.data.picks_meta || {};
+    const all = state.data.picks || [];
+    const candidates = pickCandidates();
+
+    els.subToolbar.classList.remove("hidden");
+    els.subToolbar.innerHTML = `
+      <div class="toolbar-group">
+        ${["ALL", ...GRADE_ORDER].map(g => `
+          <button class="filter-chip ${state.picksGrade === g ? "active" : ""}" data-pgrade="${g}">${g === "ALL" ? "All Grades" : g}</button>
+        `).join("")}
+      </div>
+      <div class="toolbar-group">
+        ${pickSportList().map(sp => `
+          <button class="filter-chip ${state.picksSport === sp ? "active" : ""}" data-pksport="${sp}">${sp === "ALL" ? "All Leagues" : sp}</button>
+        `).join("")}
+      </div>
+      <button class="filter-chip ${state.picksCardOnly ? "active" : ""}" id="picks-cardonly-btn">Card Only</button>
+    `;
+
+    const grades = meta.grades || {};
+    const header = `
+      <section class="section-block">
+        <div class="section-head picks-head">
+          <div>
+            <h2 class="section-title">Today's Card</h2>
+            <p class="picks-lede">
+              Model probabilities against the posted line, from
+              <b>${esc((state.data.odds_meta?.NBA?.provider) || "the ESPN feed")}</b>.
+              Every pick is pulled 70% of the way toward the market before it is graded — the market
+              forecasts better than this simulation, so a raw model edge is not the number shown.
+            </p>
+          </div>
+          <div class="picks-summary">
+            <span class="pk-pill play">${grades.PLAY ?? 0} PLAY</span>
+            <span class="pk-pill lean">${grades.LEAN ?? 0} LEAN</span>
+            <span class="pk-pill watch">${grades.WATCH ?? 0} WATCH</span>
+            <span class="pk-pill">${meta.games_scanned ?? 0} lined games</span>
+          </div>
+        </div>
+        ${candidates.length
+          ? `<div class="picks-grid">${candidates.map(renderPickCard).join("")}</div>`
+          : `<div class="status-card"><p>No pick meets the bar with this filter. On a thin slate that is the correct answer — the model does not force a play every day.</p></div>`}
+        <p class="picks-foot">
+          Grading thresholds: edge ≥ ${((meta.thresholds?.PLAY ?? 0.05) * 100).toFixed(1)} pts = PLAY,
+          ≥ ${((meta.thresholds?.LEAN ?? 0.025) * 100).toFixed(1)} = LEAN,
+          ≥ ${((meta.thresholds?.WATCH ?? 0.01) * 100).toFixed(1)} = WATCH.
+          Spreads and totals are priced at the standard −110 where the feed posts no price (${esc(String(all.length))} games evaluated).
+          Nothing here is a guarantee, and nothing here is advice.
+        </p>
+      </section>
+    `;
+    els.content.innerHTML = header;
+  }
+
+  function renderMarketPanel(g) {
+    const mkt = g.market;
+    const pick = g.pick;
+    if (!mkt) return "";
+    const best = pick && pick.best;
+    const lineBits = [];
+    if (mkt.home_spread != null) lineBits.push(`${esc(g.teams.home.abbr)} ${mkt.home_spread > 0 ? "+" : ""}${Number(mkt.home_spread).toFixed(1)}`);
+    if (mkt.total != null) lineBits.push(`O/U ${Number(mkt.total).toFixed(1)}`);
+    if (mkt.ml_home != null && mkt.ml_away != null) lineBits.push(`ML ${fmtOdds(mkt.ml_home)} / ${fmtOdds(mkt.ml_away)}`);
+    return `
+      <div class="panel-card market-panel">
+        <h3 class="panel-title">Market &amp; Model Edge</h3>
+        <div class="market-line">${lineBits.join("  ·  ")}</div>
+        <div class="market-src">Posted by ${esc(mkt.provider || "the feed")} · ${esc(mkt.details || "")}</div>
+        ${best ? `
+          <div class="market-pick grade-${esc(String(best.grade || "").toLowerCase())}">
+            <span class="mp-label">${esc(best.label)}</span>
+            <span class="mp-grade">${esc(best.grade || "NO PLAY")}</span>
+          </div>
+          ${renderEdgeBar(best.model_prob, best.market_prob)}
+          <div class="pk-foot">
+            <span class="pk-stat"><em>Edge</em><b>${fmtSignedEdge(best.edge)}</b></span>
+            <span class="pk-stat"><em>EV</em><b>${best.ev_pct >= 0 ? "+" : ""}${Number(best.ev_pct).toFixed(1)}%</b></span>
+            <span class="pk-stat"><em>Price</em><b>${fmtOdds(best.price)}</b></span>
+          </div>
+        ` : `<p class="market-none">Model and market agree, or the market has no posted line. No pick on this game.</p>`}
+      </div>
+    `;
+  }
+
   function renderMain() {
     if (!state.data) return;
-    if (state.view === "props") renderPropsView();
+    if (state.view === "picks") renderPicksView();
+    else if (state.view === "props") renderPropsView();
     else if (state.view === "news") renderNewsView();
     else renderGamesView();
   }
@@ -698,7 +869,7 @@
         <ul class="gaps-list">
           <li><b>${(sim.iterations || 50000).toLocaleString()}</b> independent Monte Carlo trials for this matchup, re-seeded deterministically each build.</li>
           <li>Scoring basis: <b>${esc(String(sim.model_basis || "drive-based points baseline").replace(/_/g, " "))}</b> — built from team ratings, confirmed starters, goalie assignments, injury status and kickoff weather.</li>
-          <li>Every figure here is the model's own output. <b>APEX does not ingest sportsbook lines</b>, so no number on this site is a market price, an edge or a pick.</li>
+          <li>The simulation itself never sees a line. Lines appear only in the <b>Market &amp; Model Edge</b> panel and on the <b>Picks</b> tab, where the model's probability is compared with the posted price.</li>
           <li>Spread and total show the model's mean margin and mean total; percentiles come from the same ${(sim.iterations || 50000).toLocaleString()}-trial sample.</li>
         </ul>
       </details>
@@ -859,7 +1030,7 @@
     const cards = Array.from(document.querySelectorAll(".game-card"));
     if (!cards.length) return;
     const active = document.activeElement && document.activeElement.closest
-      ? document.activeElement.closest(".game-card") : null;
+      ? document.activeElement.closest(".game-card, .pick-card") : null;
     const i = active ? cards.indexOf(active) : -1;
     const next = cards[(i + dir + cards.length) % cards.length];
     next.focus({ preventScroll: true });
@@ -907,7 +1078,7 @@
       btn.classList.toggle("active", btn.dataset.dtab === state.drawerTab);
     });
 
-    if (state.drawerTab === "sim") els.drawerBody.innerHTML = renderDrawerSim(g);
+    if (state.drawerTab === "sim") els.drawerBody.innerHTML = renderMarketPanel(g) + renderDrawerSim(g);
     else if (state.drawerTab === "lineups") els.drawerBody.innerHTML = renderDrawerLineups(g);
     else if (state.drawerTab === "weather") els.drawerBody.innerHTML = renderDrawerWeather(g);
     else if (state.drawerTab === "props") els.drawerBody.innerHTML = renderDrawerProps(g);
@@ -952,7 +1123,7 @@
     });
 
     els.content.addEventListener("click", e => {
-      const card = e.target.closest(".game-card");
+      const card = e.target.closest(".game-card, .pick-card");
       if (card) {
         openDrawer(card.dataset.gameId);
         return;
@@ -972,7 +1143,7 @@
 
     els.content.addEventListener("keydown", e => {
       if (e.key === "Enter" || e.key === " ") {
-        const card = e.target.closest(".game-card");
+        const card = e.target.closest(".game-card, .pick-card");
         if (card) {
           e.preventDefault();
           openDrawer(card.dataset.gameId);
@@ -991,6 +1162,23 @@
       }
       if (e.target.id === "props-starters-btn") {
         state.propsStartersOnly = !state.propsStartersOnly;
+        renderMain();
+        return;
+      }
+      const pg = e.target.closest("[data-pgrade]");
+      if (pg) {
+        state.picksGrade = pg.dataset.pgrade;
+        renderMain();
+        return;
+      }
+      const pk = e.target.closest("[data-pksport]");
+      if (pk) {
+        state.picksSport = pk.dataset.pksport;
+        renderMain();
+        return;
+      }
+      if (e.target.id === "picks-cardonly-btn") {
+        state.picksCardOnly = !state.picksCardOnly;
         renderMain();
         return;
       }

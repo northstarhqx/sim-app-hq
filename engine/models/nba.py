@@ -14,6 +14,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import config  # noqa: E402
+import dist_util  # noqa: E402
 import numpy as np  # noqa: E402
 
 # ---- Tunable model constants (visible on purpose) ----
@@ -167,6 +168,11 @@ def summarize(game, away, home, went_ot, home_win, exp_a, exp_h, n, a_gp, h_gp, 
                 "home_points": pct(home),
                 "total_points": pct(total),
                 "margin": pct(margin),
+            },
+            # compact CDFs so any spread/total line can be priced (see engine/picks.py)
+            "dist": {
+                "margin": dist_util.cdf_block(margin),
+                "total": dist_util.cdf_block(total),
             },
             "game_script": {
                 "close_within_5": float((np.abs(margin) <= 5).mean()),

@@ -15,6 +15,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import config  # noqa: E402
+import dist_util  # noqa: E402
 import numpy as np  # noqa: E402
 
 # ---- Tunable model constants (visible on purpose) ----
@@ -252,6 +253,7 @@ def summarize(game, s, n, shots_a, shots_h, p_a, p_h, st_a, st_h, g_a, g_h, leag
                 "away_goals": pct(fa), "home_goals": pct(fh),
                 "total_goals": pct(total), "margin": pct(margin),
             },
+            "dist": {"margin": dist_util.cdf_block(margin), "total": dist_util.cdf_block(total)},
             "puck_line": {
                 "home_minus_1_5": float((margin >= 2).mean()),
                 "away_minus_1_5": float((margin <= -2).mean()),

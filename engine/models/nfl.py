@@ -14,6 +14,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import config  # noqa: E402
+import dist_util  # noqa: E402
 import numpy as np  # noqa: E402
 
 # ---- Tunable model constants (visible on purpose) ----
@@ -334,6 +335,7 @@ def summarize(game, reg_a, reg_h, fin_a, fin_h, tie, exp_a, exp_h, n, a, h, L, g
             "margin_mean": float(margin.mean()),
             "percentiles": {"away_points": pct(fin_a), "home_points": pct(fin_h),
                             "total_points": pct(total), "margin": pct(margin)},
+            "dist": {"margin": dist_util.cdf_block(margin), "total": dist_util.cdf_block(total)},
             "game_script": {
                 "one_score_within_8": float((np.abs(margin) <= 8).mean()),
                 "multi_score_9_plus": float((np.abs(margin) >= 9).mean()),

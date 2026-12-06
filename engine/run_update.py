@@ -19,6 +19,10 @@ ROOT = Path(__file__).resolve().parent.parent
 PY = sys.executable
 
 
+# Steps whose failure must not stop the night's build.
+SOFT_STEPS = ("Market lines", "Market picks")
+
+
 def run_step(label: str, cmd: list[str]) -> bool:
     print(f"\n>>> {label}")
     print("   ", " ".join(cmd[1:]))
@@ -70,10 +74,19 @@ def main() -> None:
         steps.append(("Rosters, Starters & Injuries", [PY, "engine/ingest/rosters_injuries.py", *leagues]))
         steps.append(("League News Feeds", [PY, "engine/ingest/espn_news.py", *leagues]))
 
+        # Posted lines. Optional on purpose: if ESPN has no prices for a slate the
+        # simulations still run, the picks tab simply has nothing to grade.
+        for lg in leagues:
+            cmd = [PY, "engine/ingest/odds.py", lg]
+            if args.date:
+                cmd.append(args.date)
+            steps.append((f"Market lines ({lg.upper()})", cmd))
+
     for lg in leagues:
         steps.append((f"{lg.upper()} Game Simulation", [PY, f"engine/models/{lg}.py", *sim_flags]))
 
     steps.append(("Player Props Simulation", [PY, "engine/props/simulate_props.py", *leagues, *sim_flags]))
+    steps.append(("Market picks (model vs posted line)", [PY, "engine/picks.py", "--leagues", *leagues]))
     steps.append(("Assemble data/data.json", [PY, "engine/assemble.py"]))
 
     t_start = time.time()
@@ -81,7 +94,10 @@ def main() -> None:
     for label, cmd in steps:
         ok = run_step(label, cmd)
         if not ok:
-            failures.append(label)
+            if label.startswith(SOFT_STEPS):
+                print("    (optional step - continuing without it)")
+            else:
+                failures.append(label)
 
     print("\n" + "=" * 60)
     print(f"Pipeline finished in {time.time() - t_start:.1f}s")

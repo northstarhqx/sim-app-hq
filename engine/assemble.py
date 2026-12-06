@@ -94,17 +94,27 @@ def validate_game(g: dict) -> list[str]:
     return issues
 
 
+def load_picks_block():
+    """engine/picks.py output, keyed by game so it can ride on each game."""
+    data = load_optional(config.DATA_DIR / "picks.json") or {}
+    picks = data.get("picks") or []
+    by_game = {p.get("game_id"): p for p in picks if p.get("game_id")}
+    return data.get("meta") or {}, picks, by_game
+
+
 def main() -> None:
     all_games = []
     all_news = []
     seen_news_ids = set()
     news_by_game: dict[str, list[str]] = {}
     league_metas = {}
+    odds_meta = {}
     included, missing = [], []
     by_sport = {}
     wx_attached = 0
     lineups_attached = 0
     bad_games = []
+    picks_meta, all_picks, picks_by_game = load_picks_block()
 
     for lg in LEAGUES:
         news_data = load_optional(config.DATA_DIR / f"news_{lg}.json") or {}
@@ -128,9 +138,11 @@ def main() -> None:
         wx_map = (load_optional(config.DATA_DIR / f"weather_{lg}.json") or {}).get("games") or {}
         rosters_teams = (load_optional(config.DATA_DIR / f"rosters_{lg}.json") or {}).get("teams") or {}
         props_map = (load_optional(config.DATA_DIR / f"props_{lg}.json") or {}).get("games") or {}
+        odds_map = (load_optional(config.DATA_DIR / f"odds_{lg}.json") or {}).get("games") or {}
 
         included.append(upper)
         league_metas[upper] = sim_data.get("meta") or {}
+        odds_meta[upper] = (load_optional(config.DATA_DIR / f"odds_{lg}.json") or {}).get("meta") or {}
         games = sim_data.get("games") or []
         by_sport[upper] = len(games)
 
@@ -147,6 +159,8 @@ def main() -> None:
                     lineups_attached += 1
 
             game["props"] = props_map.get(game["id"], game.get("props") or [])
+            game["market"] = odds_map.get(game["id"])
+            game["pick"] = picks_by_game.get(game["id"])
             game["news_ids"] = news_by_game.get(game["id"], [])
 
             issues = validate_game(game)
@@ -183,11 +197,17 @@ def main() -> None:
                 "props": props_count,
                 "news": len(all_news),
                 "games_with_news": games_with_news,
+                "odds_attached": sum(1 for g in all_games if g.get("market")),
+                "picks": sum(1 for g in all_games if g.get("pick")),
+                "picks_on_card": sum(1 for g in all_games if (g.get("pick") or {}).get("on_card")),
             },
             "leagues": league_metas,
         },
         "games": all_games,
         "news": all_news,
+        "picks": all_picks,
+        "picks_meta": picks_meta,
+        "odds_meta": odds_meta,
     }
 
     out_path = config.DATA_DIR / "data.json"
@@ -204,6 +224,10 @@ def main() -> None:
         print("  Missing simulation files for:", ", ".join(missing))
     print(f"  Weather: {wx_attached}/{len(all_games)} | Lineups: {lineups_attached}/{len(all_games)} ({players_count:,} player rows)")
     print(f"  Props: {props_count:,} | News: {len(all_news)} articles ({games_with_news}/{len(all_games)} games linked)")
+    with_lines = sum(1 for g in all_games if g.get("market"))
+    with_pick = sum(1 for g in all_games if (g.get("pick") or {}).get("best", {}).get("grade"))
+    on_card = sum(1 for g in all_games if (g.get("pick") or {}).get("on_card"))
+    print(f"  Market lines: {with_lines}/{len(all_games)} games | Picks: {with_pick} graded, {on_card} on the card")
     if bad_games:
         print("  Validation warnings:")
         for gid, iss in bad_games:

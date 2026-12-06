@@ -42,6 +42,13 @@ jobs:
         continue-on-error: true
         run: python engine/backtest.py --days 60
 
+      # Prints today's card into the Actions log. Non-blocking.
+      - name: Show the picks card
+        continue-on-error: true
+        run: python engine/picks.py
+        env:
+          PYTHONIOENCODING: utf-8
+
       - name: Commit updated data
         run: |
           git config user.name "github-actions[bot]"
