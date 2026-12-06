@@ -45,6 +45,17 @@ MAX_PICKS = 8            # a daily card people can actually read
 PRICE_FLOOR = -450.0     # ignore lottery-ticket dogs and unwieldy favourites
 PRICE_CEIL = 450.0
 
+# When the model's own number is this far from the posted line, the honest read
+# is "the model is missing something", not "the market is wrong". Those markets
+# are listed but never graded.
+GAP_LIMIT = {
+    "NBA":   {"margin": 16.0, "total": 14.0},
+    "NCAAB": {"margin": 16.0, "total": 14.0},
+    "NFL":   {"margin": 10.0, "total": 9.0},
+    "NCAAF": {"margin": 12.0, "total": 10.0},
+}
+GAP_LIMIT_DEFAULT = {"margin": 12.0, "total": 10.0}
+
 
 def load(name: str):
     path = config.DATA_DIR / name
@@ -191,6 +202,11 @@ def evaluate_game(sim_game: dict, line: dict) -> dict | None:
         # lines are not (-250 / +200 territory) and this feed posts no spread
         # price, so we do not pretend to know it.
         priced = league != "NHL"
+        gap = abs(float(sim.get("margin_mean") or 0.0) - (-float(hs)))
+        gap_limit = GAP_LIMIT.get(league, GAP_LIMIT_DEFAULT)["margin"]
+        if priced and gap > gap_limit:
+            priced = False
+            spread_note = f"Model margin is {gap:.1f} pts off the line, beyond the {gap_limit:.0f}-pt guard - not graded."
         if priced:
             blk_h = side_block(p_home_cover, 0.5, price, push, "standard -110", weight=weight)
             blk_a = side_block(p_away_cover, 0.5, price, push, "standard -110", weight=weight)
@@ -204,14 +220,27 @@ def evaluate_game(sim_game: dict, line: dict) -> dict | None:
             if p:
                 graded.append(p)
         else:
+            note = ("Puck line: this feed posts no price, so it is not graded."
+                    if league == "NHL" else locals().get("spread_note", "Not graded."))
             markets["spread"] = {
                 "home": None, "away": None, "line": float(hs), "priced": False,
                 "label": f"{home} {float(hs):+.1f} / {away} {-float(hs):+.1f}",
-                "note": "Puck line: this feed posts no price, so it is not graded.",
+                "note": note,
             }
 
     # ---- total ----
     tot = line.get("total")
+    if total_block and tot is not None:
+        total_gap = abs(float(sim.get("total_mean") or 0.0) - float(tot))
+        total_gap_limit = GAP_LIMIT.get(league, GAP_LIMIT_DEFAULT)["total"]
+        if total_gap > total_gap_limit:
+            markets["total"] = {
+                "over": None, "under": None, "line": float(tot), "priced": False,
+                "label": f"OVER {float(tot):.1f} / UNDER {float(tot):.1f}",
+                "note": (f"Model total is {total_gap:.1f} pts off the line, beyond the "
+                         f"{total_gap_limit:.0f}-pt guard - not graded."),
+            }
+            tot = None
     if total_block and tot is not None:
         p_over = dist_util.prob_over(total_block, float(tot))
         push = push_prob(total_block, float(tot))

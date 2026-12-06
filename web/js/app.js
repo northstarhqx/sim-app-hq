@@ -140,6 +140,8 @@
     document.getElementById("count-nfl").textContent = bySport.NFL ?? 0;
     const ncaabCount = document.getElementById("count-ncaab");
     if (ncaabCount) ncaabCount.textContent = bySport.NCAAB ?? 0;
+    const ncaafCount = document.getElementById("count-ncaaf");
+    if (ncaafCount) ncaafCount.textContent = bySport.NCAAF ?? 0;
     const picksCount = document.getElementById("count-picks");
     if (picksCount) picksCount.textContent = counts.picks_on_card ?? 0;
     document.getElementById("count-props").textContent = (counts.props ?? 0).toLocaleString();

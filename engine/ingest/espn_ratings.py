@@ -5,6 +5,7 @@ Usage:
     python engine/ingest/espn_ratings.py nba
 """
 import json
+import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -22,6 +23,9 @@ LEAGUES = {
 }
 # Note: the standings feed lives under /apis/v2/ (not /apis/site/v2/)
 URL = "https://site.api.espn.com/apis/v2/sports/{sport}/{league}/standings"
+
+
+RECORD_RE = re.compile(r"^(\d+)-(\d+)(?:-(\d+))?$")
 
 
 def find_entries(node, found=None):
@@ -67,11 +71,18 @@ def main() -> None:
         if not abbr:
             continue
         stats = {}
+        record = None
         for s in entry.get("stats", []):
             name = s.get("name") or s.get("type")
             typ = str(s.get("type") or "").lower()
             val = s.get("value")
             if not name or not isinstance(val, (int, float)):
+                # Some feeds (college football) publish no `losses` number at
+                # all; the overall record lives in a section label such as
+                # "11-2" instead. Take the first one, which is the overall row.
+                dv = str(s.get("displayValue") or "").strip()
+                if record is None:
+                    record = RECORD_RE.match(dv)
                 continue
             # Feeds that split the table into sections emit the same stat name
             # several times (overall, home, road, vs. conference). The split
@@ -80,6 +91,16 @@ def main() -> None:
             if "_" in typ or typ == "total":
                 continue
             stats[name] = val
+
+        if record and "losses" not in stats:
+            wins, losses = int(record.group(1)), int(record.group(2))
+            ties = int(record.group(3)) if record.group(3) else 0
+            stats.setdefault("wins", float(wins))
+            stats["losses"] = float(losses)
+            if ties:
+                stats.setdefault("ties", float(ties))
+            stats["gamesPlayed"] = float(wins + losses + ties)
+
         teams[abbr] = {
             "espn_id": team.get("id"),
             "name": team.get("displayName"),

@@ -44,7 +44,7 @@ def main() -> None:
     parser.add_argument("--iters", type=int, help="Trial count between 50,000 and 100,000")
     parser.add_argument("--skip-ingest", action="store_true", help="Reuse saved data/ files without fetching")
     parser.add_argument("--date", help="Optional US Eastern date YYYYMMDD for schedules")
-    parser.add_argument("--leagues", nargs="+", default=["nba", "nhl", "nfl", "ncaab"],
+    parser.add_argument("--leagues", nargs="+", default=["nba", "nhl", "nfl", "ncaab", "ncaaf"],
                         choices=["nba", "nhl", "nfl", "ncaab", "ncaaf"],
                         help="Which leagues to run")
     args = parser.parse_args()
