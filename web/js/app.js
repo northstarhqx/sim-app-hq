@@ -273,6 +273,24 @@
     }
 
     if (!htmlParts.length) {
+      const league = state.view !== "all" ? state.view : null;
+      const onSlate = (state.data.meta?.counts?.by_sport?.[league] ?? 0);
+      if (league && !onSlate) {
+        const why = {
+          NCAAF: "College football plays on Saturdays (plus bowls). This board fills on the morning of a game day.",
+          NCAAB: "College basketball has no games on this slate — the board fills on game days.",
+          NFL: "No NFL games on this slate. Most weeks they are Sunday, Monday and Thursday.",
+          NBA: "No NBA games scheduled for this slate.",
+          NHL: "No NHL games scheduled for this slate.",
+        }[league] || "No games scheduled for this slate.";
+        els.content.innerHTML = `
+          <div class="status-card empty-league">
+            <p><b>No ${esc(league)} games right now.</b></p>
+            <p>${esc(why)}</p>
+            <p class="dim">The next scheduled slate is picked up automatically by the daily build — nothing to do on your side.</p>
+          </div>`;
+        return;
+      }
       els.content.innerHTML = `<div class="status-card"><p>No matchups match that search. Try a team, a player or a venue.</p></div>`;
       return;
     }

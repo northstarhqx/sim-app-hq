@@ -721,3 +721,7 @@ details[open] summary::before { content: "▾ "; }
 .chip-pick.play  { background: var(--ok); color: #06070b; border-color: transparent; font-weight: 700; }
 .chip-pick.lean  { background: var(--warn); color: #06070b; border-color: transparent; font-weight: 700; }
 .chip-pick.watch { color: var(--ink-2); border-color: rgba(154, 164, 180, .4); }
+
+.status-card.empty-league p { margin: 0 0 6px; }
+.status-card.empty-league p:last-child { margin-bottom: 0; }
+.status-card.empty-league .dim { color: var(--ink-3); font-size: 12.5px; }
