@@ -2,11 +2,68 @@
   "meta": {
     "league": "NHL",
     "source": "ESPN public news feed",
-    "fetched_at": "2026-12-06T23:00:24+00:00",
+    "fetched_at": "2026-12-06T23:44:56+00:00",
     "count": 35,
     "matched_to_schedule": 8
   },
   "articles": [
+    {
+      "id": "nhl-50708498",
+      "sport": "NHL",
+      "headline": "San Jose Sharks vs. Pittsburgh Penguins: Game Highlights",
+      "summary": "San Jose Sharks vs. Pittsburgh Penguins: Game Highlights",
+      "published": "2026-12-06T23:29:26Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50708498/game-highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/22e03359-3c8c-431f-b6bd-35a647a8f9ef/22e03359-3c8c-431f-b6bd-35a647a8f9ef.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "16",
+          "abbr": "PIT",
+          "name": "Pittsburgh Penguins"
+        },
+        {
+          "espn_id": "18",
+          "abbr": "SJ",
+          "name": "San Jose Sharks"
+        }
+      ],
+      "players": [
+        "Sidney Crosby",
+        "Rutger McGroarty",
+        "Will Smith",
+        "Ivar Stenberg"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nhl-50708107",
+      "sport": "NHL",
+      "headline": "Crosby scores twice, including OT winner as Penguins beat Sharks, 3-2",
+      "summary": "\u2014 Sidney Crosby scored twice, including the deciding goal at 3:05 of overtime and the Pittsburgh Penguins beat the San Jose Sharks 3-2 on Sunday.",
+      "published": "2026-12-06T23:03:32Z",
+      "byline": null,
+      "url": "http://www.espn.com/nhl/recap?gameId=401892871",
+      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892871.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "16",
+          "abbr": "PIT",
+          "name": "Pittsburgh Penguins"
+        },
+        {
+          "espn_id": "18",
+          "abbr": "SJ",
+          "name": "San Jose Sharks"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
     {
       "id": "nhl-50697819",
       "sport": "NHL",
@@ -1054,63 +1111,6 @@
           "espn_id": "11",
           "abbr": "NJ",
           "name": "New Jersey Devils"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nhl-50696484",
-      "sport": "NHL",
-      "headline": "New Jersey Devils vs. Pittsburgh Penguins: Game Highlights",
-      "summary": "New Jersey Devils vs. Pittsburgh Penguins: Game Highlights",
-      "published": "2026-12-05T22:59:48Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50696484/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1205/35ac7be8-e221-4ff5-9432-a4945f654b54/35ac7be8-e221-4ff5-9432-a4945f654b54.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "16",
-          "abbr": "PIT",
-          "name": "Pittsburgh Penguins"
-        },
-        {
-          "espn_id": "11",
-          "abbr": "NJ",
-          "name": "New Jersey Devils"
-        }
-      ],
-      "players": [
-        "Arseny Gritsyuk",
-        "Jack Hughes",
-        "Luke Evangelista",
-        "Rickard Rakell"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nhl-50695609",
-      "sport": "NHL",
-      "headline": "Morgan Geekie scores 2 as the Bruins beat the Red Wings 6-3",
-      "summary": "\u2014 Morgan Geekie scored twice and added an assist as the Boston Bruins beat the Detroit Red Wings 6-3 on Saturday.",
-      "published": "2026-12-05T21:45:35Z",
-      "byline": null,
-      "url": "http://www.espn.com/nhl/recap?gameId=401892859",
-      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892859.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "1",
-          "abbr": "BOS",
-          "name": "Boston Bruins"
-        },
-        {
-          "espn_id": "5",
-          "abbr": "DET",
-          "name": "Detroit Red Wings"
         }
       ],
       "players": [],

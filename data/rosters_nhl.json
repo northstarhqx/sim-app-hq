@@ -2,7 +2,7 @@
   "meta": {
     "league": "NHL",
     "source": "ESPN public roster, depthchart & injuries feeds",
-    "fetched_at": "2026-12-06T23:00:15+00:00",
+    "fetched_at": "2026-12-06T23:44:51+00:00",
     "teams": 10
   },
   "teams": {
@@ -1657,7 +1657,7 @@
       "counts": {
         "total": 25,
         "starters": 6,
-        "injured_or_flagged": 4
+        "injured_or_flagged": 5
       },
       "players": [
         {
@@ -1712,7 +1712,7 @@
           "starter": true,
           "depth_slot": "RW",
           "depth_rank": 1,
-          "pp_unit": "PP2",
+          "pp_unit": "PP1",
           "status": "Healthy",
           "note": null
         },
@@ -1757,6 +1757,20 @@
           "pp_unit": null,
           "status": "Injured Reserve",
           "note": "ir"
+        },
+        {
+          "espn_id": "5216860",
+          "name": "Ivan Demidov",
+          "short_name": "I. Demidov",
+          "jersey": "93",
+          "pos": "RW",
+          "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5216860.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "out"
         },
         {
           "espn_id": "4697399",
@@ -1824,7 +1838,7 @@
           "starter": false,
           "depth_slot": "LW",
           "depth_rank": 2,
-          "pp_unit": null,
+          "pp_unit": "PP2",
           "status": "Healthy",
           "note": null
         },
@@ -1899,20 +1913,6 @@
           "note": null
         },
         {
-          "espn_id": "5216860",
-          "name": "Ivan Demidov",
-          "short_name": "I. Demidov",
-          "jersey": "93",
-          "pos": "RW",
-          "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5216860.png",
-          "starter": false,
-          "depth_slot": "RW",
-          "depth_rank": 2,
-          "pp_unit": "PP1",
-          "status": "Healthy",
-          "note": null
-        },
-        {
           "espn_id": "4393049",
           "name": "Jake Evans",
           "short_name": "J. Evans",
@@ -1948,8 +1948,8 @@
           "pos": "RW",
           "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3069687.png",
           "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
+          "depth_slot": "RW",
+          "depth_rank": 2,
           "pp_unit": null,
           "status": "Healthy",
           "note": null

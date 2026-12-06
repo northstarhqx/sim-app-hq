@@ -2,7 +2,7 @@
   "meta": {
     "league": "NFL",
     "source": "ESPN public roster, depthchart & injuries feeds",
-    "fetched_at": "2026-12-06T23:00:20+00:00",
+    "fetched_at": "2026-12-06T23:44:53+00:00",
     "teams": 10
   },
   "teams": {
@@ -5785,7 +5785,7 @@
       "counts": {
         "total": 77,
         "starters": 28,
-        "injured_or_flagged": 18
+        "injured_or_flagged": 19
       },
       "players": [
         {
@@ -6307,6 +6307,20 @@
           "note": null
         },
         {
+          "espn_id": "4433974",
+          "name": "Rodney McGraw",
+          "short_name": "R. McGraw",
+          "jersey": "59",
+          "pos": "DE",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4433974.png",
+          "starter": false,
+          "depth_slot": "RDE",
+          "depth_rank": 2,
+          "pp_unit": null,
+          "status": "Questionable",
+          "note": "McGraw (ankle) is questionable to return to Sunday's game against the Broncos."
+        },
+        {
           "espn_id": "3859006",
           "name": "Ronnie Harrison Jr.",
           "short_name": "R. Harrison Jr.",
@@ -6332,7 +6346,7 @@
           "depth_rank": null,
           "pp_unit": null,
           "status": "Questionable",
-          "note": "questionable"
+          "note": "Traore (calf) has been ruled out for the remainder of Sunday's contest against the Broncos."
         },
         {
           "espn_id": "4879212",
@@ -6696,7 +6710,7 @@
           "depth_rank": null,
           "pp_unit": null,
           "status": "Healthy",
-          "note": "Allen didn't play any offensive snaps in Sunday's 23-12 loss to the Jets."
+          "note": null
         },
         {
           "espn_id": "4880273",
@@ -6797,20 +6811,6 @@
           "note": null
         },
         {
-          "espn_id": "4433974",
-          "name": "Rodney McGraw",
-          "short_name": "R. McGraw",
-          "jersey": "59",
-          "pos": "DE",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4433974.png",
-          "starter": false,
-          "depth_slot": "RDE",
-          "depth_rank": 2,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
           "espn_id": "4685784",
           "name": "Tre Watson",
           "short_name": "T. Watson",
@@ -6875,9 +6875,23 @@
       "counts": {
         "total": 80,
         "starters": 28,
-        "injured_or_flagged": 14
+        "injured_or_flagged": 15
       },
       "players": [
+        {
+          "espn_id": "3133487",
+          "name": "Andrew Van Ginkel",
+          "short_name": "A. Van Ginkel",
+          "jersey": "43",
+          "pos": "LB",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3133487.png",
+          "starter": true,
+          "depth_slot": "WLB",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Questionable",
+          "note": "Van Ginkel (shoulder) is questionable to return to Sunday's contest against the Panthers."
+        },
         {
           "espn_id": "3728281",
           "name": "Blake Cashman",
@@ -6929,20 +6943,6 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/15726.png",
           "starter": true,
           "depth_slot": "LS",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "3133487",
-          "name": "Andrew Van Ginkel",
-          "short_name": "A. Van Ginkel",
-          "jersey": "43",
-          "pos": "LB",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3133487.png",
-          "starter": true,
-          "depth_slot": "WLB",
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Healthy",
@@ -7170,7 +7170,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Healthy",
-          "note": "Jefferson brought in eight of 10 targets for 74 yards in the Vikings' 28-14 win over the Falcons on Sunday."
+          "note": null
         },
         {
           "espn_id": "14880",
