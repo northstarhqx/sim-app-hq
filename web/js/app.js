@@ -138,6 +138,8 @@
     document.getElementById("count-nba").textContent = bySport.NBA ?? 0;
     document.getElementById("count-nhl").textContent = bySport.NHL ?? 0;
     document.getElementById("count-nfl").textContent = bySport.NFL ?? 0;
+    const ncaabCount = document.getElementById("count-ncaab");
+    if (ncaabCount) ncaabCount.textContent = bySport.NCAAB ?? 0;
     const picksCount = document.getElementById("count-picks");
     if (picksCount) picksCount.textContent = counts.picks_on_card ?? 0;
     document.getElementById("count-props").textContent = (counts.props ?? 0).toLocaleString();
@@ -189,7 +191,6 @@
       <article class="game-card" data-sport="${esc(g.sport)}" data-game-id="${esc(g.id)}" style="animation-delay:${Math.min(index, 12) * 28}ms" tabindex="0" aria-label="${esc(away.name)} at ${esc(home.name)}">
         <div class="gc-top">
           <span class="sport-badge" data-sport="${esc(g.sport)}">${esc(g.sport)}</span>
-          ${g.pick && g.pick.on_card ? `<span class="pick-ribbon ${esc(String(g.pick.best.grade || "").toLowerCase())}">${esc(g.pick.best.label)} · ${esc(g.pick.best.grade)}</span>` : ""}
           <span class="gc-time">${esc(fmtTime(g.start_time))}${esc(stateTag)}</span>
           <span class="gc-dot">·</span>
           <span class="gc-venue">${esc(g.venue?.name || "")}</span>
@@ -222,6 +223,7 @@
           <span class="chip" title="Model margin">${esc(favLabel)}</span>
           <span class="chip" title="Probability the game needs overtime">OT ${otPct}</span>
           ${propsCount ? `<span class="chip">${propsCount} props</span>` : ""}
+          ${g.pick && g.pick.on_card ? `<span class="chip chip-pick ${esc(String(g.pick.best.grade || "").toLowerCase())}" title="Model vs posted line">${esc(g.pick.best.label)} · ${esc(g.pick.best.grade)}</span>` : ""}
           ${g.market ? `<span class="chip chip-line" title="Line as posted in the ESPN feed">${esc(g.market.details || "line")}${g.market.total != null ? ` · ${Number(g.market.total).toFixed(1)}` : ""}</span>` : ""}
           <span class="card-cta">Open model →</span>
         </div>
@@ -247,7 +249,7 @@
   function renderGamesView() {
     els.subToolbar.classList.add("hidden");
     const q = state.search.trim().toLowerCase();
-    const sportsOrder = state.view === "all" ? ["NBA", "NHL", "NFL"] : [state.view];
+    const sportsOrder = state.view === "all" ? LEAGUE_ORDER : [state.view];
     const htmlParts = [];
 
     for (const sp of sportsOrder) {
@@ -547,6 +549,7 @@
 
   // ── Market & picks ──────────────────────────────────────────────────────
   const GRADE_ORDER = ["PLAY", "LEAN", "WATCH"];
+  const LEAGUE_ORDER = ["NBA", "NHL", "NFL", "NCAAB", "NCAAF"];
 
   function fmtOdds(price) {
     if (typeof price !== "number" || Number.isNaN(price)) return "--";
@@ -765,10 +768,16 @@
     const hPct = pcts.home_points || pcts.home_goals;
     const tPct = pcts.total_points || pcts.total_goals;
 
-    const teamMin = g.sport === "NHL" ? 0 : g.sport === "NFL" ? 3 : 80;
-    const teamMax = g.sport === "NHL" ? 8 : g.sport === "NFL" ? 48 : 145;
-    const totMin = g.sport === "NHL" ? 1 : g.sport === "NFL" ? 20 : 175;
-    const totMax = g.sport === "NHL" ? 12 : g.sport === "NFL" ? 75 : 275;
+    const SCALES = {
+      NHL:   { team: [0, 8],   total: [1, 12] },
+      NFL:   { team: [3, 48],  total: [20, 75] },
+      NCAAB: { team: [35, 110], total: [85, 200] },
+      NCAAF: { team: [3, 52],  total: [20, 80] },
+      NBA:   { team: [80, 145], total: [175, 275] },
+    };
+    const scale = SCALES[g.sport] || SCALES.NBA;
+    const teamMin = scale.team[0], teamMax = scale.team[1];
+    const totMin = scale.total[0], totMax = scale.total[1];
 
     const scorelines = sim.top_scorelines || sim.top_scorelines_final || [];
     const dist = sim.total_distribution || sim.total_goals_distribution || [];
@@ -1008,7 +1017,7 @@
   /* ── Stepping through the slate without closing the drawer ─────────────── */
   function navOrderIds() {
     const q = state.search.trim().toLowerCase();
-    const order = ["NBA", "NHL", "NFL"].includes(state.view) ? [state.view] : ["NBA", "NHL", "NFL"];
+    const order = LEAGUE_ORDER.includes(state.view) ? [state.view] : LEAGUE_ORDER;
     const ids = [];
     for (const sp of order) {
       for (const g of state.data.games || []) {

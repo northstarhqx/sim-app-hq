@@ -19,7 +19,7 @@ import requests  # noqa: E402
 GEO_URL = "https://geocoding-api.open-meteo.com/v1/search"
 FC_URL = "https://api.open-meteo.com/v1/forecast"
 CACHE_PATH = config.DATA_DIR / "geocode_cache.json"
-INDOOR_DEFAULT = {"NBA": True, "NHL": True}     # arenas are indoors
+INDOOR_DEFAULT = {"NBA": True, "NHL": True, "NCAAB": True}   # arenas are indoors
 MAX_HOURS_FROM_KICKOFF = 3
 
 US_STATES = {
@@ -174,9 +174,9 @@ def f(v, nd=0):
 
 def main():
     leagues = [a.upper() for a in sys.argv[1:]] or ["NFL"]
-    bad = [x for x in leagues if x not in ("NFL", "NHL", "NBA")]
+    bad = [x for x in leagues if x not in ("NFL", "NHL", "NBA", "NCAAB", "NCAAF")]
     if bad:
-        print("Usage: python engine/ingest/weather.py <nfl|nhl|nba> [more leagues]")
+        print("Usage: python engine/ingest/weather.py <nfl|nhl|nba|ncaab|ncaaf> [more leagues]")
         sys.exit(1)
 
     cache = json.loads(CACHE_PATH.read_text()) if CACHE_PATH.exists() else {}

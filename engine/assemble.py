@@ -12,7 +12,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import config  # noqa: E402
 
-LEAGUES = ["nba", "nhl", "nfl"]
+LEAGUES = ["nba", "nhl", "nfl", "ncaab"]
 
 
 def load_optional(path: Path) -> dict | None:

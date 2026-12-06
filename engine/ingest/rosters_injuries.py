@@ -21,6 +21,10 @@ LEAGUES = {
     "nba": ("basketball", "nba"),
     "nhl": ("hockey", "nhl"),
     "nfl": ("football", "nfl"),
+    # College feeds expose rosters but no reliable injury statuses; the model
+    # treats an empty status as "no adjustment" rather than guessing.
+    "ncaab": ("basketball", "mens-college-basketball"),
+    "ncaaf": ("football", "college-football"),
 }
 BASE = "https://site.api.espn.com/apis/site/v2/sports/{sport}/{league}"
 HEADERS = {"User-Agent": "sim-app/0.1"}

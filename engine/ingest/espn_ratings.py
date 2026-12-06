@@ -17,6 +17,8 @@ LEAGUES = {
     "nba": ("basketball", "nba"),
     "nhl": ("hockey", "nhl"),
     "nfl": ("football", "nfl"),
+    "ncaab": ("basketball", "mens-college-basketball"),
+    "ncaaf": ("football", "college-football"),
 }
 # Note: the standings feed lives under /apis/v2/ (not /apis/site/v2/)
 URL = "https://site.api.espn.com/apis/v2/sports/{sport}/{league}/standings"
@@ -40,7 +42,7 @@ def find_entries(node, found=None):
 
 def main() -> None:
     if len(sys.argv) < 2 or sys.argv[1].lower() not in LEAGUES:
-        print("Usage: python engine/ingest/espn_ratings.py <nba|nhl|nfl>")
+        print("Usage: python engine/ingest/espn_ratings.py <nba|nhl|nfl|ncaab|ncaaf>")
         sys.exit(1)
     league = sys.argv[1].lower()
     sport, lg = LEAGUES[league]
@@ -67,9 +69,17 @@ def main() -> None:
         stats = {}
         for s in entry.get("stats", []):
             name = s.get("name") or s.get("type")
+            typ = str(s.get("type") or "").lower()
             val = s.get("value")
-            if name and isinstance(val, (int, float)):
-                stats[name] = val
+            if not name or not isinstance(val, (int, float)):
+                continue
+            # Feeds that split the table into sections emit the same stat name
+            # several times (overall, home, road, vs. conference). The split
+            # types are prefixed, e.g. "road_avgpointsfor", and they arrive
+            # last - which used to overwrite the overall line with zeroes.
+            if "_" in typ or typ == "total":
+                continue
+            stats[name] = val
         teams[abbr] = {
             "espn_id": team.get("id"),
             "name": team.get("displayName"),

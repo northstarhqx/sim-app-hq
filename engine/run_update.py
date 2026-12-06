@@ -19,6 +19,8 @@ ROOT = Path(__file__).resolve().parent.parent
 PY = sys.executable
 
 
+PRO_LEAGUES = ("nba", "nhl", "nfl")
+
 # Steps whose failure must not stop the night's build.
 SOFT_STEPS = ("Market lines", "Market picks")
 
@@ -42,8 +44,9 @@ def main() -> None:
     parser.add_argument("--iters", type=int, help="Trial count between 50,000 and 100,000")
     parser.add_argument("--skip-ingest", action="store_true", help="Reuse saved data/ files without fetching")
     parser.add_argument("--date", help="Optional US Eastern date YYYYMMDD for schedules")
-    parser.add_argument("--leagues", nargs="+", default=["nba", "nhl", "nfl"],
-                        choices=["nba", "nhl", "nfl"], help="Which leagues to run")
+    parser.add_argument("--leagues", nargs="+", default=["nba", "nhl", "nfl", "ncaab"],
+                        choices=["nba", "nhl", "nfl", "ncaab", "ncaaf"],
+                        help="Which leagues to run")
     args = parser.parse_args()
 
     if args.iters is not None and not (50_000 <= args.iters <= 100_000):
@@ -51,6 +54,9 @@ def main() -> None:
         sys.exit(1)
 
     leagues = list(dict.fromkeys(args.leagues))
+    # Props and news feeds only exist for the pro leagues; college slates still
+    # get schedules, ratings, weather, rosters, simulations and picks.
+    pro_leagues = [lg for lg in leagues if lg in PRO_LEAGUES]
     sim_flags = ["--quick"] if args.quick else (["--iters", str(args.iters)] if args.iters else [])
 
     steps: list[tuple[str, list[str]]] = []
@@ -72,7 +78,8 @@ def main() -> None:
 
         steps.append(("Kickoff Weather (Open-Meteo)", [PY, "engine/ingest/weather.py", *leagues]))
         steps.append(("Rosters, Starters & Injuries", [PY, "engine/ingest/rosters_injuries.py", *leagues]))
-        steps.append(("League News Feeds", [PY, "engine/ingest/espn_news.py", *leagues]))
+        if pro_leagues:
+            steps.append(("League News Feeds", [PY, "engine/ingest/espn_news.py", *pro_leagues]))
 
         # Posted lines. Optional on purpose: if ESPN has no prices for a slate the
         # simulations still run, the picks tab simply has nothing to grade.
@@ -85,7 +92,8 @@ def main() -> None:
     for lg in leagues:
         steps.append((f"{lg.upper()} Game Simulation", [PY, f"engine/models/{lg}.py", *sim_flags]))
 
-    steps.append(("Player Props Simulation", [PY, "engine/props/simulate_props.py", *leagues, *sim_flags]))
+    if pro_leagues:
+        steps.append(("Player Props Simulation", [PY, "engine/props/simulate_props.py", *pro_leagues, *sim_flags]))
     steps.append(("Market picks (model vs posted line)", [PY, "engine/picks.py", "--leagues", *leagues]))
     steps.append(("Assemble data/data.json", [PY, "engine/assemble.py"]))
 

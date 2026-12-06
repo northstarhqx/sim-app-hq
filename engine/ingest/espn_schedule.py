@@ -18,6 +18,8 @@ LEAGUES = {
     "nba": ("basketball", "nba"),
     "nhl": ("hockey", "nhl"),
     "nfl": ("football", "nfl"),
+    "ncaab": ("basketball", "mens-college-basketball"),
+    "ncaaf": ("football", "college-football"),
 }
 URL = "https://site.api.espn.com/apis/site/v2/sports/{sport}/{league}/scoreboard"
 
@@ -80,6 +82,7 @@ def normalize(league: str, event: dict) -> dict | None:
         "start_time": event.get("date"),
         "status": status.get("state"),            # pre / in / post
         "status_detail": status.get("description"),
+        "neutral": bool(comp.get("neutralSite")),
         "venue": {
             "name": venue.get("fullName"),
             "city": address.get("city"),
@@ -92,7 +95,7 @@ def normalize(league: str, event: dict) -> dict | None:
 
 def main() -> None:
     if len(sys.argv) < 2 or sys.argv[1].lower() not in LEAGUES:
-        print("Usage: python engine/ingest/espn_schedule.py <nba|nhl|nfl> [YYYYMMDD]")
+        print("Usage: python engine/ingest/espn_schedule.py <nba|nhl|nfl|ncaab|ncaaf> [YYYYMMDD]")
         sys.exit(1)
 
     league = sys.argv[1].lower()

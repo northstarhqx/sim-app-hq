@@ -716,3 +716,8 @@ details[open] summary::before { content: "▾ "; }
 /* College badges, so the extra leagues slot into the same system */
 .sport-badge[data-sport="NCAAB"] { color: #ffd479; border-color: rgba(255, 212, 121, .35); }
 .sport-badge[data-sport="NCAAF"] { color: #ffa07a; border-color: rgba(255, 160, 122, .35); }
+
+.chip-pick { border-color: var(--line-2); }
+.chip-pick.play  { background: var(--ok); color: #06070b; border-color: transparent; font-weight: 700; }
+.chip-pick.lean  { background: var(--warn); color: #06070b; border-color: transparent; font-weight: 700; }
+.chip-pick.watch { color: var(--ink-2); border-color: rgba(154, 164, 180, .4); }

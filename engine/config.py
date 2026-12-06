@@ -18,7 +18,7 @@ def iterations() -> int:
     return ITERATIONS_QUICK if QUICK_TEST else ITERATIONS_FULL
 
 # ---- Sports ----
-SPORTS = ["NFL", "NHL", "NBA"]
+SPORTS = ["NFL", "NHL", "NBA", "NCAAB", "NCAAF"]
 
 # ---- Random numbers: unique stream for every game ----
 def rng_for_game(game_id: str, run_id: str) -> np.random.Generator:

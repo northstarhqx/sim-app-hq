@@ -38,6 +38,9 @@ DEFAULT_PRICE = -110.0
 
 # How far to trust the model over the market: 0.0 = model only, 1.0 = market only.
 MARKET_WEIGHT = 0.70
+# Leagues where the model is weaker than the pros model (no strength of schedule,
+# no injury feed) get a heavier pull toward the market before anything is graded.
+MARKET_WEIGHT_BY_LEAGUE = {"NCAAB": 0.85, "NCAAF": 0.85}
 MAX_PICKS = 8            # a daily card people can actually read
 PRICE_FLOOR = -450.0     # ignore lottery-ticket dogs and unwieldy favourites
 PRICE_CEIL = 450.0
@@ -101,14 +104,19 @@ def push_prob(block, line):
     return max(0.0, p_le - p_lt)
 
 
-def side_block(model_prob, market_prob, price, push=0.0, price_source="posted"):
+def league_weight(league: str) -> float:
+    return MARKET_WEIGHT_BY_LEAGUE.get(str(league).upper(), MARKET_WEIGHT)
+
+
+def side_block(model_prob, market_prob, price, push=0.0, price_source="posted", weight=None):
     """Blend the model toward the market and report edge, EV and what it saw."""
     if model_prob is None or market_prob is None or price is None:
         return None
     live = max(1e-9, 1.0 - push)
     model_decided = min(1.0, max(0.0, model_prob / live))
     market_decided = min(1.0, max(0.0, market_prob / live))
-    blended = (1.0 - MARKET_WEIGHT) * model_decided + MARKET_WEIGHT * market_decided
+    w = MARKET_WEIGHT if weight is None else weight
+    blended = (1.0 - w) * model_decided + w * market_decided
     edge = blended - market_decided
     ev = ev_per_unit(blended, price)
     return {
@@ -142,6 +150,7 @@ def evaluate_game(sim_game: dict, line: dict) -> dict | None:
     total_block = dist.get("total")
     teams = sim_game.get("teams") or {}
     league = str(sim_game.get("sport") or "").upper()
+    weight = league_weight(league)
     away = (teams.get("away") or {}).get("abbr") or line.get("away_abbr")
     home = (teams.get("home") or {}).get("abbr") or line.get("home_abbr")
 
@@ -156,8 +165,8 @@ def evaluate_game(sim_game: dict, line: dict) -> dict | None:
         live = (p_home_raw + p_away_raw) or 1.0
         p_home, p_away = p_home_raw / live, p_away_raw / live
         mk_home, mk_away = devig(american_to_prob(ml_home), american_to_prob(ml_away))
-        blk_h = side_block(p_home, mk_home, ml_home)
-        blk_a = side_block(p_away, mk_away, ml_away)
+        blk_h = side_block(p_home, mk_home, ml_home, weight=weight)
+        blk_a = side_block(p_away, mk_away, ml_away, weight=weight)
         priced = PRICE_FLOOR <= float(ml_home) <= PRICE_CEIL and PRICE_FLOOR <= float(ml_away) <= PRICE_CEIL
         markets["moneyline"] = {
             "home": blk_h, "away": blk_a, "line": None,
@@ -183,8 +192,8 @@ def evaluate_game(sim_game: dict, line: dict) -> dict | None:
         # price, so we do not pretend to know it.
         priced = league != "NHL"
         if priced:
-            blk_h = side_block(p_home_cover, 0.5, price, push, "standard -110")
-            blk_a = side_block(p_away_cover, 0.5, price, push, "standard -110")
+            blk_h = side_block(p_home_cover, 0.5, price, push, "standard -110", weight=weight)
+            blk_a = side_block(p_away_cover, 0.5, price, push, "standard -110", weight=weight)
             markets["spread"] = {
                 "home": blk_h, "away": blk_a, "line": float(hs), "priced": True,
                 "label": f"{home} {float(hs):+.1f} / {away} {-float(hs):+.1f}",
@@ -208,8 +217,8 @@ def evaluate_game(sim_game: dict, line: dict) -> dict | None:
         push = push_prob(total_block, float(tot))
         p_under = max(0.0, 1.0 - (p_over or 0.0) - push)
         price = DEFAULT_PRICE
-        blk_o = side_block(p_over, 0.5, price, push, "standard -110")
-        blk_u = side_block(p_under, 0.5, price, push, "standard -110")
+        blk_o = side_block(p_over, 0.5, price, push, "standard -110", weight=weight)
+        blk_u = side_block(p_under, 0.5, price, push, "standard -110", weight=weight)
         markets["total"] = {
             "over": blk_o, "under": blk_u, "line": float(tot),
             "label": f"OVER {float(tot):.1f} / UNDER {float(tot):.1f}",
@@ -291,6 +300,7 @@ def main() -> None:
             "grades": counts,
             "thresholds": {name: floor for name, floor in GRADES},
             "market_weight": MARKET_WEIGHT,
+            "market_weight_by_league": MARKET_WEIGHT_BY_LEAGUE,
             "max_picks": MAX_PICKS,
             "note": ("Edge = blended probability minus the de-vigged market probability. "
                      "The model is pulled 70% of the way toward the market before grading, "
