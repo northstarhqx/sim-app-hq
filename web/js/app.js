@@ -445,11 +445,20 @@
     const rec = state.data.prop_record || {};
     const graded = rec.graded || 0;
     if (!graded) {
+      const live = rec.pending_live || 0;
+      const pre = rec.pending_not_started || 0;
+      const liveGames = rec.pending_games_live || 0;
+      const preGames = rec.pending_games_not_started || 0;
+      const waiting = live
+        ? `<b>${live.toLocaleString()}</b> line(s) on <b>${liveGames}</b> game(s) in progress`
+          + (pre ? ` and <b>${pre.toLocaleString()}</b> on <b>${preGames}</b> not started.` : ".")
+        : (pre ? `<b>${pre.toLocaleString()}</b> line(s) on <b>${preGames}</b> game(s) not started yet.` : "");
       return `
         <div class="record-strip empty">
           <span class="rec-title">Prop record</span>
-          <span class="rec-body">Nothing graded yet. Every prop line is written to the repo before
-          kickoff; once the box scores land, each one is scored against what the player actually did.</span>
+          <span class="rec-body">${waiting || "Nothing graded yet."}
+          Every prop line is written to the repo before kickoff; once the games finish, each one is
+          scored against what the player actually did.</span>
         </div>`;
     }
     const o = rec.overall || {};

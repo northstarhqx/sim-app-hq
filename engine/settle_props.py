@@ -30,9 +30,63 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 HISTORY = "prop_history.jsonl"
+STATUS_CACHE = "game_status.json"
 RECORD = "prop_record.json"
 PRICE = -110.0                       # paid on both sides; props are not de-vigged here
 MIN_SAMPLE = 150
+
+
+SPORTS = {"nba": ("basketball", "nba"), "nfl": ("football", "nfl"),
+          "nhl": ("hockey", "nhl"), "ncaab": ("basketball", "mens-college-basketball"),
+          "ncaaf": ("football", "college-football")}
+
+
+def game_states(game_ids, cache_path) -> dict:
+    """{game_id: "pre" | "in" | "post"} straight from ESPN, cached on disk.
+
+    Settlement itself is offline; this is only used to explain what a pending prop is
+    waiting for, so a failure here degrades the wording rather than the record.
+    """
+    import json
+    states = {}
+    if cache_path.exists():
+        try:
+            states = {k: v for k, v in json.loads(cache_path.read_text()).items()}
+        except Exception:
+            states = {}
+    todo = [g for g in game_ids if g not in states or states[g] != "post"]
+    if todo:
+        import requests
+        from concurrent.futures import ThreadPoolExecutor
+
+        def one(gid):
+            league = str(gid).split("-")[0]
+            if league not in SPORTS:
+                return gid, None
+            sport, slug = SPORTS[league]
+            event = str(gid).split("-")[-1]
+            try:
+                j = requests.get(
+                    f"https://site.api.espn.com/apis/site/v2/sports/{sport}/{slug}/summary",
+                    params={"event": event}, headers={"User-Agent": "sim-app/0.1"},
+                    timeout=15).json()
+                comp = ((j.get("header") or {}).get("competitions") or [{}])[0]
+                st = (comp.get("status") or {}).get("type") or {}
+                if st.get("completed"):
+                    return gid, "post"
+                return gid, st.get("state")
+            except Exception:
+                return gid, None
+
+        with ThreadPoolExecutor(max_workers=8) as pool:
+            for gid, state in pool.map(one, todo):
+                if state:
+                    states[gid] = state
+        try:
+            cache_path.write_text(json.dumps(states, indent=1))
+        except Exception:
+            pass
+    return states
 
 
 def payout(price: float) -> float:
@@ -239,16 +293,37 @@ def main() -> None:
             row = json.loads(line)
             boxes.setdefault((row["game_id"], _norm(row["player"])), []).append(row)
 
-    graded, missing_player, missing_stat, still_pending = [], 0, 0, 0
+    graded = []
+    # Rows that cannot be graded yet are classified, never silently dropped:
+    #   waiting_pre   - the game has not started
+    #   waiting_live  - the game is being played right now
+    #   no_box_row    - the game is over but the player has no box score (did not play)
+    #   no_stat       - the player played but that stat is not readable from the feed
+    waiting = {"pre": [], "in": []}
+    no_box_row, no_stat, unknown = [], [], []
+    rows_by_game: dict[str, list[dict]] = {}
+    for row in history:
+        rows_by_game.setdefault(row.get("game_id"), []).append(row)
+
+    game_ids = [g for g, rows in rows_by_game.items()
+                if any((g, _norm(r.get("player"))) not in boxes for r in rows)]
+    states = game_states(game_ids, dd / STATUS_CACHE) if game_ids else {}
+
     for row in history:
         key = (row.get("game_id"), _norm(row.get("player")))
         rows = boxes.get(key)
         if not rows:
-            missing_player += 1        # no box row: did not play, or not fetched yet
+            state = states.get(row.get("game_id"))
+            if state in ("pre", "in"):
+                waiting[state].append(row)
+            elif state == "post":
+                no_box_row.append(row)      # game over, player genuinely has no box row
+            else:
+                unknown.append(row)         # status unavailable: say so, do not assume
             continue
         value = stat_value(row.get("stat"), rows)
         if value is None:
-            missing_stat += 1
+            no_stat.append(row)
             continue
         line = float(row["line"])
         graded.append({
@@ -258,17 +333,19 @@ def main() -> None:
             "result": grade(row, value),
         })
 
-    # games whose box score exists but whose props never got a row are simply pending
-    boxed_games = {k[0] for k in boxes}
-    still_pending = sum(1 for r in history if r.get("game_id") not in boxed_games
-                        and (r.get("game_id"), _norm(r.get("player"))) not in boxes)
+    still_pending = len(waiting["pre"]) + len(waiting["in"])
 
     record = {
         "updated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "graded": len(graded),
         "pending": still_pending,
-        "unmatched_player": missing_player,
-        "unmatched_stat": missing_stat,
+        "pending_live": len(waiting["in"]),
+        "pending_not_started": len(waiting["pre"]),
+        "pending_games_live": len({r.get("game_id") for r in waiting["in"]}),
+        "pending_games_not_started": len({r.get("game_id") for r in waiting["pre"]}),
+        "unmatched_player": len(no_box_row),
+        "unmatched_stat": len(no_stat),
+        "status_unknown": len(unknown),
         "overall": bucket(graded),
         "by_league": {},
         "by_stat": {},
@@ -289,8 +366,22 @@ def main() -> None:
         (dd / RECORD).write_text(json.dumps(record, indent=2))
 
     o = record["overall"]
-    print(f"Graded props: {record['graded']}  (pending {record['pending']}, "
-          f"no box row {record['unmatched_player']}, stat not readable {record['unmatched_stat']})")
+    if record["graded"]:
+        print(f"Graded props: {record['graded']}  ({record['pending']} still waiting, "
+              f"{record['unmatched_player']} players not in a box score, "
+              f"{record['unmatched_stat']} stats unreadable)")
+    else:
+        print("Graded props: 0 - nothing is finished yet.")
+    live, pre = record["pending_live"], record["pending_not_started"]
+    if live or pre:
+        bits = []
+        if live:
+            bits.append(f"{live:,} line(s) on {record['pending_games_live']} game(s) in progress")
+        if pre:
+            bits.append(f"{pre:,} line(s) on {record['pending_games_not_started']} game(s) not started")
+        print("  waiting: " + "; ".join(bits))
+    if record["status_unknown"]:
+        print(f"  status unavailable for {record['status_unknown']:,} line(s) - ESPN did not answer")
     if o["n"]:
         print(f"  record {o['wins']}-{o['losses']}-{o['pushes']} | ROI {o['roi']:+.1%} "
               f"| Brier {o['brier']:.4f} (coin flip 0.25)")
