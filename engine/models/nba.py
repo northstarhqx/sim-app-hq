@@ -53,7 +53,8 @@ def load_rosters():
 
 
 def nba_injury_adj(rosters, abbr):
-    roster = (rosters.get(abbr) or {}).get("roster", [])
+    entry = rosters.get(abbr) or {}
+    roster = entry.get("players") or entry.get("roster") or []
     out_names, q_names = [], []
     for p in roster:
         if not p.get("starter"):

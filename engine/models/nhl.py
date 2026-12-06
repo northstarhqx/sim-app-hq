@@ -52,7 +52,8 @@ def _norm_name(s: str) -> str:
 
 
 def nhl_skater_injury_adj(rosters, abbr):
-    roster = (rosters.get(abbr) or {}).get("roster", [])
+    entry = rosters.get(abbr) or {}
+    roster = entry.get("players") or entry.get("roster") or []
     out_names, q_names = [], []
     for p in roster:
         if not p.get("starter") or (p.get("pos") or "").upper() == "G":
@@ -109,7 +110,8 @@ def pick_goalie(goalie_by_team, abbr, league, rosters=None):
     rows = goalie_by_team.get(NHL_ABBR.get(abbr, abbr)) or []
     if not rows:
         return {"name": None, "sv_raw": None, "sv": league.sv, "sa": 0, "gs": 0, "skipped_injured": []}
-    roster = ((rosters or {}).get(abbr) or {}).get("roster", [])
+    entry = (rosters or {}).get(abbr) or {}
+    roster = entry.get("players") or entry.get("roster") or []
     injured_g = {
         _norm_name(p.get("name"))
         for p in roster

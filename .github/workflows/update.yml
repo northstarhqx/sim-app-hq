@@ -30,6 +30,18 @@ jobs:
           echo "Target US Eastern slate date: $TARGET_DATE"
           python engine/run_update.py --date "$TARGET_DATE"
 
+      # ── feedback loop ───────────────────────────────────────────────────────
+      # Fails the run if the injury model silently received no player data
+      # (the `roster` vs `players` key mismatch). Deterministic, so hard-fail.
+      - name: Verify the injury model received player data
+        run: python engine/verify_injury_inputs.py data/data.json
+
+      # Scores the model against real results and writes data/backtest_report.json.
+      # Non-blocking: a flaky ESPN response must never stop the daily data commit.
+      - name: Backtest against recent results
+        continue-on-error: true
+        run: python engine/backtest.py --days 60
+
       - name: Commit updated data
         run: |
           git config user.name "github-actions[bot]"
@@ -37,3 +49,23 @@ jobs:
           git add data/
           git diff --staged --quiet || git commit -m "chore: update simulations and props"
           git push
+
+      # Prints the scoreboard into the Actions log so you can watch it drift
+      - name: Show backtest scoreboard
+        if: always()
+        continue-on-error: true
+        run: |
+          python - <<'PY'
+          import json, pathlib
+          p = pathlib.Path("data/backtest_report.json")
+          if not p.exists():
+              raise SystemExit("no backtest report")
+          r = json.loads(p.read_text())
+          for lg, v in r["leagues"].items():
+              if v.get("status") != "ok":
+                  print(f"{lg}: {v.get('status')}")
+                  continue
+              b = v["brier"]
+              print(f"{lg}: Brier {b['model']:.4f} (skill {b['model_skill_vs_coinflip']:+.4f}) "
+                    f"acc {v['accuracy']*100:.1f}% totals MAE {v['totals']['mae']:.2f} n={v['games_scored']}")
+          PY

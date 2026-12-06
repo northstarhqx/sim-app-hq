@@ -69,7 +69,8 @@ def load_rosters():
 
 
 def nfl_injury_adj(rosters, abbr):
-    roster = (rosters.get(abbr) or {}).get("roster", [])
+    entry = rosters.get(abbr) or {}
+    roster = entry.get("players") or entry.get("roster") or []
     qb_out, qb_q, out_other, q_other = [], [], [], []
     for p in roster:
         if not p.get("starter"):
