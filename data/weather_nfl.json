@@ -2,7 +2,7 @@
   "meta": {
     "league": "NFL",
     "source": "Open-Meteo (free, no key)",
-    "fetched_at": "2026-12-06T22:48:43+00:00"
+    "fetched_at": "2026-12-06T22:59:41+00:00"
   },
   "games": {
     "nfl-401873103": {
@@ -35,7 +35,7 @@
       "notes": [
         "Mild conditions: no meaningful weather penalty expected."
       ],
-      "fetched_at": "2026-12-06T22:48:02+00:00"
+      "fetched_at": "2026-12-06T22:58:39+00:00"
     },
     "nfl-401873104": {
       "game_id": "nfl-401873104",
@@ -75,7 +75,7 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-06T22:48:22+00:00"
+      "fetched_at": "2026-12-06T22:59:00+00:00"
     },
     "nfl-401873105": {
       "game_id": "nfl-401873105",
@@ -87,36 +87,11 @@
     },
     "nfl-401873107": {
       "game_id": "nfl-401873107",
-      "venue": "Acrisure Stadium",
-      "city": "Pittsburgh",
-      "state": "PA",
-      "roof": "outdoor",
-      "indoor": false,
-      "source": "Open-Meteo",
-      "available": true,
-      "affects_model": true,
-      "forecast_hour_utc": "2026-12-07T01:00",
-      "location_match": {
-        "lat": 40.44062,
-        "lon": -79.99589,
-        "state_match": true,
-        "matched": "Pittsburgh, Pennsylvania, US"
-      },
-      "temp_f": 55.7,
-      "feels_like_f": 51.8,
-      "wind_mph": 11.3,
-      "gust_mph": 29.8,
-      "wind_dir_deg": 169,
-      "wind_dir": "S",
-      "precip_prob_pct": 94,
-      "precip_in": 0.055,
-      "snow_in": 0.0,
-      "condition": "Rain",
+      "available": false,
+      "roof": "unknown",
       "notes": [
-        "Breezy or gusty (11 mph, gusts 30): can hurt deep passing and kicking.",
-        "Rain or snow around kickoff: typically favors the run and raises turnover risk."
-      ],
-      "fetched_at": "2026-12-06T22:48:43+00:00"
+        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
+      ]
     }
   }
 }

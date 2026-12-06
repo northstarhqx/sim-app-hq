@@ -2,41 +2,9 @@
   "meta": {
     "league": "NBA",
     "source": "Open-Meteo (free, no key)",
-    "fetched_at": "2026-12-06T22:46:39+00:00"
+    "fetched_at": "2026-12-06T22:57:56+00:00"
   },
   "games": {
-    "nba-401937096": {
-      "game_id": "nba-401937096",
-      "venue": "Toyota Center (Houston)",
-      "city": "Houston",
-      "state": "TX",
-      "roof": "indoor",
-      "indoor": true,
-      "source": "Open-Meteo",
-      "available": true,
-      "affects_model": false,
-      "forecast_hour_utc": "2026-12-06T20:00",
-      "location_match": {
-        "lat": 29.76328,
-        "lon": -95.36327,
-        "state_match": true,
-        "matched": "Houston, Texas, US"
-      },
-      "temp_f": 68.1,
-      "feels_like_f": 67.5,
-      "wind_mph": 6.0,
-      "gust_mph": 22.4,
-      "wind_dir_deg": 316,
-      "wind_dir": "NW",
-      "precip_prob_pct": 1,
-      "precip_in": 0.0,
-      "snow_in": 0.0,
-      "condition": "Overcast",
-      "notes": [
-        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
-      ],
-      "fetched_at": "2026-12-06T22:46:34+00:00"
-    },
     "nba-401937097": {
       "game_id": "nba-401937097",
       "venue": "Delta Center",
@@ -67,7 +35,7 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-06T22:46:35+00:00"
+      "fetched_at": "2026-12-06T22:57:52+00:00"
     },
     "nba-401937098": {
       "game_id": "nba-401937098",
@@ -99,7 +67,7 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-06T22:46:36+00:00"
+      "fetched_at": "2026-12-06T22:57:53+00:00"
     },
     "nba-401937099": {
       "game_id": "nba-401937099",
@@ -131,7 +99,7 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-06T22:46:37+00:00"
+      "fetched_at": "2026-12-06T22:57:53+00:00"
     },
     "nba-401937100": {
       "game_id": "nba-401937100",
@@ -163,7 +131,7 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-06T22:46:38+00:00"
+      "fetched_at": "2026-12-06T22:57:54+00:00"
     },
     "nba-401937101": {
       "game_id": "nba-401937101",
@@ -195,7 +163,7 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-06T22:46:38+00:00"
+      "fetched_at": "2026-12-06T22:57:55+00:00"
     },
     "nba-401937102": {
       "game_id": "nba-401937102",
@@ -227,7 +195,7 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-06T22:46:39+00:00"
+      "fetched_at": "2026-12-06T22:57:56+00:00"
     }
   }
 }

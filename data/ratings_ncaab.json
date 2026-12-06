@@ -2,7 +2,7 @@
   "meta": {
     "league": "NCAAB",
     "source": "ESPN public standings feed (unofficial)",
-    "fetched_at": "2026-12-06T22:46:23+00:00",
+    "fetched_at": "2026-12-06T22:57:41+00:00",
     "team_count": 365
   },
   "teams": {
@@ -3031,17 +3031,17 @@
       "espn_id": "55",
       "name": "Jacksonville State Gamecocks",
       "stats": {
-        "avgPointsAgainst": 72.8,
-        "avgPointsFor": 75.3,
-        "gamesBehind": 2.0,
+        "avgPointsAgainst": 72.90909,
+        "avgPointsFor": 73.454544,
+        "gamesBehind": 2.5,
         "leagueWinPercent": 0.0,
-        "losses": 5.0,
+        "losses": 6.0,
         "playoffSeed": 8.0,
-        "pointDifferential": 25.0,
-        "pointsAgainst": 728.0,
-        "pointsFor": 753.0,
-        "streak": 1.0,
-        "winPercent": 0.5,
+        "pointDifferential": 6.0,
+        "pointsAgainst": 802.0,
+        "pointsFor": 808.0,
+        "streak": -1.0,
+        "winPercent": 0.45454547,
         "wins": 5.0,
         "gamesAhead": 0.0
       }
@@ -6409,6 +6409,25 @@
         "gamesAhead": 0.0
       }
     },
+    "LT": {
+      "espn_id": "2348",
+      "name": "Louisiana Tech Bulldogs",
+      "stats": {
+        "avgPointsAgainst": 63.9,
+        "avgPointsFor": 70.2,
+        "gamesBehind": 2.5,
+        "leagueWinPercent": 0.0,
+        "losses": 4.0,
+        "playoffSeed": 6.0,
+        "pointDifferential": 63.0,
+        "pointsAgainst": 639.0,
+        "pointsFor": 702.0,
+        "streak": 1.0,
+        "winPercent": 0.6,
+        "wins": 6.0,
+        "gamesAhead": 0.0
+      }
+    },
     "USA": {
       "espn_id": "6",
       "name": "South Alabama Jaguars",
@@ -6418,32 +6437,13 @@
         "gamesBehind": 2.5,
         "leagueWinPercent": 0.0,
         "losses": 5.0,
-        "playoffSeed": 6.0,
+        "playoffSeed": 7.0,
         "pointDifferential": 38.0,
         "pointsAgainst": 883.0,
         "pointsFor": 921.0,
         "streak": 2.0,
         "winPercent": 0.5833333,
         "wins": 7.0,
-        "gamesAhead": 0.0
-      }
-    },
-    "LT": {
-      "espn_id": "2348",
-      "name": "Louisiana Tech Bulldogs",
-      "stats": {
-        "avgPointsAgainst": 64.888885,
-        "avgPointsFor": 69.77778,
-        "gamesBehind": 3.0,
-        "leagueWinPercent": 0.0,
-        "losses": 4.0,
-        "playoffSeed": 7.0,
-        "pointDifferential": 44.0,
-        "pointsAgainst": 584.0,
-        "pointsFor": 628.0,
-        "streak": -2.0,
-        "winPercent": 0.5555556,
-        "wins": 5.0,
         "gamesAhead": 0.0
       }
     },

@@ -2,7 +2,7 @@
   "meta": {
     "league": "NHL",
     "source": "Open-Meteo (free, no key)",
-    "fetched_at": "2026-12-06T22:48:01+00:00"
+    "fetched_at": "2026-12-06T22:58:39+00:00"
   },
   "games": {
     "nhl-401892872": {
@@ -35,23 +35,71 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-06T22:46:40+00:00"
+      "fetched_at": "2026-12-06T22:57:57+00:00"
     },
     "nhl-401892873": {
       "game_id": "nhl-401892873",
-      "available": false,
-      "roof": "unknown",
+      "venue": "Bell Centre",
+      "city": "Montreal",
+      "state": "QC",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-07T00:00",
+      "location_match": {
+        "lat": 45.50884,
+        "lon": -73.58781,
+        "state_match": true,
+        "matched": "Montreal, Quebec, CA"
+      },
+      "temp_f": 32.3,
+      "feels_like_f": 23.6,
+      "wind_mph": 9.6,
+      "gust_mph": 14.1,
+      "wind_dir_deg": 142,
+      "wind_dir": "SE",
+      "precip_prob_pct": 1,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
       "notes": [
-        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
-      ]
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-06T22:57:57+00:00"
     },
     "nhl-401892874": {
       "game_id": "nhl-401892874",
-      "available": false,
-      "roof": "unknown",
+      "venue": "United Center",
+      "city": "Chicago",
+      "state": "IL",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-07T00:00",
+      "location_match": {
+        "lat": 41.85003,
+        "lon": -87.65005,
+        "state_match": true,
+        "matched": "Chicago, Illinois, US"
+      },
+      "temp_f": 44.2,
+      "feels_like_f": 37.3,
+      "wind_mph": 11.7,
+      "gust_mph": 27.3,
+      "wind_dir_deg": 313,
+      "wind_dir": "NW",
+      "precip_prob_pct": 49,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
       "notes": [
-        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
-      ]
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-06T22:57:58+00:00"
     },
     "nhl-401892875": {
       "game_id": "nhl-401892875",

@@ -2,7 +2,7 @@
   "meta": {
     "league": "NBA",
     "source": "ESPN public standings feed (unofficial)",
-    "fetched_at": "2026-12-06T22:46:22+00:00",
+    "fetched_at": "2026-12-06T22:57:40+00:00",
     "team_count": 30
   },
   "teams": {
@@ -428,22 +428,22 @@
       "espn_id": "21",
       "name": "Phoenix Suns",
       "stats": {
-        "avgPointsAgainst": 113.61905,
-        "avgPointsFor": 112.333336,
-        "differential": -1.2999999999999972,
+        "avgPointsAgainst": 113.954544,
+        "avgPointsFor": 112.22727,
+        "differential": -1.7999999999999972,
         "divisionWinPercent": 0.5714286,
-        "gamesBehind": 7.5,
-        "leagueWinPercent": 0.42105263,
-        "losses": 11.0,
+        "gamesBehind": 8.0,
+        "leagueWinPercent": 0.4,
+        "losses": 12.0,
         "playoffSeed": 11.0,
-        "pointDifferential": -27.0,
-        "points": -0.5,
-        "pointsAgainst": 2386.0,
-        "pointsFor": 2359.0,
-        "streak": 1.0,
-        "winPercent": 0.47619048,
+        "pointDifferential": -38.0,
+        "points": -1.0,
+        "pointsAgainst": 2507.0,
+        "pointsFor": 2469.0,
+        "streak": -1.0,
+        "winPercent": 0.45454547,
         "wins": 10.0,
-        "gamesAhead": 8.0
+        "gamesAhead": 7.5
       }
     },
     "OKC": {
@@ -600,28 +600,6 @@
         "gamesAhead": 14.0
       }
     },
-    "HOU": {
-      "espn_id": "10",
-      "name": "Houston Rockets",
-      "stats": {
-        "avgPointsAgainst": 109.09091,
-        "avgPointsFor": 118.27273,
-        "differential": 9.200000000000003,
-        "divisionWinPercent": 0.6666667,
-        "gamesBehind": 1.0,
-        "leagueWinPercent": 0.6923077,
-        "losses": 5.0,
-        "playoffSeed": 2.0,
-        "pointDifferential": 202.0,
-        "points": 6.0,
-        "pointsAgainst": 2400.0,
-        "pointsFor": 2602.0,
-        "streak": 5.0,
-        "winPercent": 0.77272725,
-        "wins": 17.0,
-        "gamesAhead": 14.5
-      }
-    },
     "LAL": {
       "espn_id": "13",
       "name": "Los Angeles Lakers",
@@ -642,6 +620,28 @@
         "winPercent": 0.77272725,
         "wins": 17.0,
         "gamesAhead": 14.5
+      }
+    },
+    "HOU": {
+      "espn_id": "10",
+      "name": "Houston Rockets",
+      "stats": {
+        "avgPointsAgainst": 109.13043,
+        "avgPointsFor": 118.391304,
+        "differential": 9.300000000000011,
+        "divisionWinPercent": 0.6666667,
+        "gamesBehind": 0.5,
+        "leagueWinPercent": 0.71428573,
+        "losses": 5.0,
+        "playoffSeed": 2.0,
+        "pointDifferential": 213.0,
+        "points": 6.5,
+        "pointsAgainst": 2510.0,
+        "pointsFor": 2723.0,
+        "streak": 6.0,
+        "winPercent": 0.7826087,
+        "wins": 18.0,
+        "gamesAhead": 15.0
       }
     },
     "SA": {

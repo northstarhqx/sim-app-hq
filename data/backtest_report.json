@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-06T22:49:40Z",
+  "generated_at": "2026-12-06T23:00:50Z",
   "window_days": 60,
   "method": "point-in-time replay of each league's expectation formula; ratings built only from earlier dates",
   "leagues": {
     "NBA": {
       "league": "NBA",
-      "games_scored": 333,
+      "games_scored": 334,
       "constants": {
         "shrink": 0.3,
         "hfa": 2.2,
@@ -13,21 +13,21 @@
         "approximate": false
       },
       "status": "ok",
-      "home_win_rate": 0.526,
+      "home_win_rate": 0.5273,
       "brier": {
         "coin_flip": 0.25,
-        "home_rate_constant": 0.25,
-        "model": 0.2333,
-        "model_skill_vs_coinflip": 0.0167
+        "home_rate_constant": 0.2499,
+        "model": 0.2327,
+        "model_skill_vs_coinflip": 0.0173
       },
-      "log_loss": 0.6586,
-      "accuracy": 0.5916,
+      "log_loss": 0.6573,
+      "accuracy": 0.5928,
       "totals": {
-        "mae": 15.66,
-        "bias": 3.0
+        "mae": 15.62,
+        "bias": 2.98
       },
       "margin": {
-        "mae": 11.56,
+        "mae": 11.53,
         "bias": 0.48
       },
       "reliability": [
@@ -68,24 +68,24 @@
         },
         {
           "bucket": "0.70-1.00",
-          "n": 85,
-          "predicted": 0.7879,
-          "realised": 0.7059,
-          "gap": -0.082
+          "n": 86,
+          "predicted": 0.7878,
+          "realised": 0.7093,
+          "gap": -0.0785
         }
       ],
       "calibration_fit": {
         "temperature": 0.65,
         "offset": 0.0,
-        "brier_raw_out_of_sample": 0.2368,
-        "brier_calibrated_out_of_sample": 0.233,
+        "brier_raw_out_of_sample": 0.2367,
+        "brier_calibrated_out_of_sample": 0.2329,
         "delta": 0.0038
       },
       "opponent_adjusted": {
         "note": "Massey ratings on the same information; isolates the cost of using raw points for/against",
-        "brier": 0.2334,
+        "brier": 0.2328,
         "delta_vs_model": -0.0001,
-        "margin_mae": 11.74
+        "margin_mae": 11.71
       }
     },
     "NFL": {

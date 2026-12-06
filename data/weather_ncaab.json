@@ -2,40 +2,16 @@
   "meta": {
     "league": "NCAAB",
     "source": "Open-Meteo (free, no key)",
-    "fetched_at": "2026-12-06T22:48:46+00:00"
+    "fetched_at": "2026-12-06T23:00:03+00:00"
   },
   "games": {
     "ncaab-401909791": {
       "game_id": "ncaab-401909791",
-      "venue": "T-Mobile Center",
-      "city": "Kansas City",
-      "state": "MO",
-      "roof": "indoor",
-      "indoor": true,
-      "source": "Open-Meteo",
-      "available": true,
-      "affects_model": false,
-      "forecast_hour_utc": "2026-12-06T22:00",
-      "location_match": {
-        "lat": 39.09973,
-        "lon": -94.57857,
-        "state_match": true,
-        "matched": "Kansas City, Missouri, US"
-      },
-      "temp_f": 42.6,
-      "feels_like_f": 33.3,
-      "wind_mph": 16.2,
-      "gust_mph": 33.6,
-      "wind_dir_deg": 340,
-      "wind_dir": "NNW",
-      "precip_prob_pct": 37,
-      "precip_in": 0.0,
-      "snow_in": 0.0,
-      "condition": "Overcast",
+      "available": false,
+      "roof": "unknown",
       "notes": [
-        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
-      ],
-      "fetched_at": "2026-12-06T22:48:44+00:00"
+        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
+      ]
     },
     "ncaab-401906855": {
       "game_id": "ncaab-401906855",
@@ -67,7 +43,7 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-06T22:48:45+00:00"
+      "fetched_at": "2026-12-06T23:00:02+00:00"
     },
     "ncaab-401918059": {
       "game_id": "ncaab-401918059",
@@ -99,7 +75,7 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-06T22:48:46+00:00"
+      "fetched_at": "2026-12-06T23:00:03+00:00"
     }
   }
 }
