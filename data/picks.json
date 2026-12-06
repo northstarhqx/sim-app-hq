@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-06T22:25:28+00:00",
+    "generated_at": "2026-12-06T22:36:06+00:00",
     "games_scanned": 12,
     "games_with_pick": 11,
     "grades": {
@@ -24,6 +24,167 @@
   },
   "picks": [
     {
+      "game_id": "nfl-401873107",
+      "sport": "NFL",
+      "start_time": "2026-12-07T01:20Z",
+      "home": "PIT",
+      "away": "HOU",
+      "home_name": "Pittsburgh Steelers",
+      "away_name": "Houston Texans",
+      "provider": "DraftKings",
+      "model": {
+        "home_win_prob": 0.5793,
+        "away_win_prob": 0.4156,
+        "total_mean": 41.06,
+        "margin_mean": 2.7
+      },
+      "markets": {
+        "moneyline": {
+          "home": {
+            "model_prob": 0.5823,
+            "blended_prob": 0.4934,
+            "market_prob": 0.4553,
+            "push_prob": 0.0,
+            "price": 111.0,
+            "price_source": "posted",
+            "raw_edge": 0.127,
+            "edge": 0.0381,
+            "ev_pct": 4.1
+          },
+          "away": {
+            "model_prob": 0.4177,
+            "blended_prob": 0.5066,
+            "market_prob": 0.5447,
+            "push_prob": 0.0,
+            "price": -131.0,
+            "price_source": "posted",
+            "raw_edge": -0.127,
+            "edge": -0.0381,
+            "ev_pct": -10.66
+          },
+          "line": null,
+          "label": "PIT +111 / HOU -131"
+        },
+        "spread": {
+          "home": {
+            "model_prob": 0.6285,
+            "blended_prob": 0.5385,
+            "market_prob": 0.5,
+            "push_prob": 0.0,
+            "price": -110.0,
+            "price_source": "standard -110",
+            "raw_edge": 0.1285,
+            "edge": 0.0385,
+            "ev_pct": 2.81
+          },
+          "away": {
+            "model_prob": 0.3715,
+            "blended_prob": 0.4615,
+            "market_prob": 0.5,
+            "push_prob": 0.0,
+            "price": -110.0,
+            "price_source": "standard -110",
+            "raw_edge": -0.1285,
+            "edge": -0.0385,
+            "ev_pct": -11.9
+          },
+          "line": 2.5,
+          "priced": true,
+          "label": "PIT +2.5 / HOU -2.5"
+        },
+        "total": {
+          "over": {
+            "model_prob": 0.6137,
+            "blended_prob": 0.5341,
+            "market_prob": 0.5,
+            "push_prob": 0.0,
+            "price": -110.0,
+            "price_source": "standard -110",
+            "raw_edge": 0.1137,
+            "edge": 0.0341,
+            "ev_pct": 1.97
+          },
+          "under": {
+            "model_prob": 0.3863,
+            "blended_prob": 0.4659,
+            "market_prob": 0.5,
+            "push_prob": 0.0,
+            "price": -110.0,
+            "price_source": "standard -110",
+            "raw_edge": -0.1137,
+            "edge": -0.0341,
+            "ev_pct": -11.06
+          },
+          "line": 36.5,
+          "label": "OVER 36.5 / UNDER 36.5"
+        }
+      },
+      "best": {
+        "market": "spread",
+        "side": "home",
+        "line": 2.5,
+        "label": "PIT +2.5",
+        "model_prob": 0.6285,
+        "blended_prob": 0.5385,
+        "market_prob": 0.5,
+        "push_prob": 0.0,
+        "price": -110.0,
+        "price_source": "standard -110",
+        "raw_edge": 0.1285,
+        "edge": 0.0385,
+        "ev_pct": 2.81,
+        "grade": "LEAN"
+      },
+      "edges": [
+        {
+          "market": "spread",
+          "side": "home",
+          "line": 2.5,
+          "label": "PIT +2.5",
+          "model_prob": 0.6285,
+          "blended_prob": 0.5385,
+          "market_prob": 0.5,
+          "push_prob": 0.0,
+          "price": -110.0,
+          "price_source": "standard -110",
+          "raw_edge": 0.1285,
+          "edge": 0.0385,
+          "ev_pct": 2.81
+        },
+        {
+          "market": "moneyline",
+          "side": "home",
+          "line": null,
+          "label": "PIT moneyline +111",
+          "model_prob": 0.5823,
+          "blended_prob": 0.4934,
+          "market_prob": 0.4553,
+          "push_prob": 0.0,
+          "price": 111.0,
+          "price_source": "posted",
+          "raw_edge": 0.127,
+          "edge": 0.0381,
+          "ev_pct": 4.1
+        },
+        {
+          "market": "total",
+          "side": "over",
+          "line": 36.5,
+          "label": "OVER 36.5",
+          "model_prob": 0.6137,
+          "blended_prob": 0.5341,
+          "market_prob": 0.5,
+          "push_prob": 0.0,
+          "price": -110.0,
+          "price_source": "standard -110",
+          "raw_edge": 0.1137,
+          "edge": 0.0341,
+          "ev_pct": 1.97
+        }
+      ],
+      "on_card": true
+    },
+    {
       "game_id": "nba-401937100",
       "sport": "NBA",
       "start_time": "2026-12-07T00:00Z",
@@ -33,60 +194,60 @@
       "away_name": "LA Clippers",
       "provider": "DraftKings",
       "model": {
-        "home_win_prob": 0.8091,
-        "away_win_prob": 0.1909,
-        "total_mean": 222.54,
-        "margin_mean": 11.33
+        "home_win_prob": 0.7874,
+        "away_win_prob": 0.2126,
+        "total_mean": 221.84,
+        "margin_mean": 10.47
       },
       "markets": {
         "moneyline": {
           "home": {
-            "model_prob": 0.8091,
-            "blended_prob": 0.7307,
+            "model_prob": 0.7874,
+            "blended_prob": 0.7242,
             "market_prob": 0.6971,
             "push_prob": 0.0,
             "price": -265.0,
             "price_source": "posted",
-            "raw_edge": 0.112,
-            "edge": 0.0336,
-            "ev_pct": 0.65
+            "raw_edge": 0.0903,
+            "edge": 0.0271,
+            "ev_pct": -0.25
           },
           "away": {
-            "model_prob": 0.1909,
-            "blended_prob": 0.2693,
+            "model_prob": 0.2126,
+            "blended_prob": 0.2758,
             "market_prob": 0.3029,
             "push_prob": 0.0,
             "price": 217.0,
             "price_source": "posted",
-            "raw_edge": -0.112,
-            "edge": -0.0336,
-            "ev_pct": -14.64
+            "raw_edge": -0.0903,
+            "edge": -0.0271,
+            "ev_pct": -12.57
           },
           "line": null,
           "label": "MIN -265 / LAC +217"
         },
         "spread": {
           "home": {
-            "model_prob": 0.648,
-            "blended_prob": 0.5444,
+            "model_prob": 0.6211,
+            "blended_prob": 0.5363,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": 0.148,
-            "edge": 0.0444,
-            "ev_pct": 3.93
+            "raw_edge": 0.1211,
+            "edge": 0.0363,
+            "ev_pct": 2.39
           },
           "away": {
-            "model_prob": 0.352,
-            "blended_prob": 0.4556,
+            "model_prob": 0.3789,
+            "blended_prob": 0.4637,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": -0.148,
-            "edge": -0.0444,
-            "ev_pct": -13.02
+            "raw_edge": -0.1211,
+            "edge": -0.0363,
+            "ev_pct": -11.48
           },
           "line": -6.5,
           "priced": true,
@@ -94,26 +255,26 @@
         },
         "total": {
           "over": {
-            "model_prob": 0.6129,
-            "blended_prob": 0.5339,
+            "model_prob": 0.5978,
+            "blended_prob": 0.5294,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": 0.1129,
-            "edge": 0.0339,
-            "ev_pct": 1.92
+            "raw_edge": 0.0978,
+            "edge": 0.0294,
+            "ev_pct": 1.06
           },
           "under": {
-            "model_prob": 0.3871,
-            "blended_prob": 0.4661,
+            "model_prob": 0.4022,
+            "blended_prob": 0.4706,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": -0.1129,
-            "edge": -0.0339,
-            "ev_pct": -11.01
+            "raw_edge": -0.0978,
+            "edge": -0.0294,
+            "ev_pct": -10.15
           },
           "line": 217.5,
           "label": "OVER 217.5 / UNDER 217.5"
@@ -124,15 +285,15 @@
         "side": "home",
         "line": -6.5,
         "label": "MIN -6.5",
-        "model_prob": 0.648,
-        "blended_prob": 0.5444,
+        "model_prob": 0.6211,
+        "blended_prob": 0.5363,
         "market_prob": 0.5,
         "push_prob": 0.0,
         "price": -110.0,
         "price_source": "standard -110",
-        "raw_edge": 0.148,
-        "edge": 0.0444,
-        "ev_pct": 3.93,
+        "raw_edge": 0.1211,
+        "edge": 0.0363,
+        "ev_pct": 2.39,
         "grade": "LEAN"
       },
       "edges": [
@@ -141,206 +302,45 @@
           "side": "home",
           "line": -6.5,
           "label": "MIN -6.5",
-          "model_prob": 0.648,
-          "blended_prob": 0.5444,
+          "model_prob": 0.6211,
+          "blended_prob": 0.5363,
           "market_prob": 0.5,
           "push_prob": 0.0,
           "price": -110.0,
           "price_source": "standard -110",
-          "raw_edge": 0.148,
-          "edge": 0.0444,
-          "ev_pct": 3.93
+          "raw_edge": 0.1211,
+          "edge": 0.0363,
+          "ev_pct": 2.39
         },
         {
           "market": "total",
           "side": "over",
           "line": 217.5,
           "label": "OVER 217.5",
-          "model_prob": 0.6129,
-          "blended_prob": 0.5339,
+          "model_prob": 0.5978,
+          "blended_prob": 0.5294,
           "market_prob": 0.5,
           "push_prob": 0.0,
           "price": -110.0,
           "price_source": "standard -110",
-          "raw_edge": 0.1129,
-          "edge": 0.0339,
-          "ev_pct": 1.92
+          "raw_edge": 0.0978,
+          "edge": 0.0294,
+          "ev_pct": 1.06
         },
         {
           "market": "moneyline",
           "side": "home",
           "line": null,
           "label": "MIN moneyline -265",
-          "model_prob": 0.8091,
-          "blended_prob": 0.7307,
+          "model_prob": 0.7874,
+          "blended_prob": 0.7242,
           "market_prob": 0.6971,
           "push_prob": 0.0,
           "price": -265.0,
           "price_source": "posted",
-          "raw_edge": 0.112,
-          "edge": 0.0336,
-          "ev_pct": 0.65
-        }
-      ],
-      "on_card": true
-    },
-    {
-      "game_id": "nfl-401873107",
-      "sport": "NFL",
-      "start_time": "2026-12-07T01:20Z",
-      "home": "PIT",
-      "away": "HOU",
-      "home_name": "Pittsburgh Steelers",
-      "away_name": "Houston Texans",
-      "provider": "DraftKings",
-      "model": {
-        "home_win_prob": 0.5822,
-        "away_win_prob": 0.4133,
-        "total_mean": 40.99,
-        "margin_mean": 2.69
-      },
-      "markets": {
-        "moneyline": {
-          "home": {
-            "model_prob": 0.5849,
-            "blended_prob": 0.4941,
-            "market_prob": 0.4553,
-            "push_prob": 0.0,
-            "price": 111.0,
-            "price_source": "posted",
-            "raw_edge": 0.1296,
-            "edge": 0.0389,
-            "ev_pct": 4.26
-          },
-          "away": {
-            "model_prob": 0.4151,
-            "blended_prob": 0.5059,
-            "market_prob": 0.5447,
-            "push_prob": 0.0,
-            "price": -131.0,
-            "price_source": "posted",
-            "raw_edge": -0.1296,
-            "edge": -0.0389,
-            "ev_pct": -10.8
-          },
-          "line": null,
-          "label": "PIT +111 / HOU -131"
-        },
-        "spread": {
-          "home": {
-            "model_prob": 0.6294,
-            "blended_prob": 0.5388,
-            "market_prob": 0.5,
-            "push_prob": 0.0,
-            "price": -110.0,
-            "price_source": "standard -110",
-            "raw_edge": 0.1294,
-            "edge": 0.0388,
-            "ev_pct": 2.87
-          },
-          "away": {
-            "model_prob": 0.3706,
-            "blended_prob": 0.4612,
-            "market_prob": 0.5,
-            "push_prob": 0.0,
-            "price": -110.0,
-            "price_source": "standard -110",
-            "raw_edge": -0.1294,
-            "edge": -0.0388,
-            "ev_pct": -11.96
-          },
-          "line": 2.5,
-          "priced": true,
-          "label": "PIT +2.5 / HOU -2.5"
-        },
-        "total": {
-          "over": {
-            "model_prob": 0.6127,
-            "blended_prob": 0.5338,
-            "market_prob": 0.5,
-            "push_prob": 0.0,
-            "price": -110.0,
-            "price_source": "standard -110",
-            "raw_edge": 0.1127,
-            "edge": 0.0338,
-            "ev_pct": 1.91
-          },
-          "under": {
-            "model_prob": 0.3873,
-            "blended_prob": 0.4662,
-            "market_prob": 0.5,
-            "push_prob": 0.0,
-            "price": -110.0,
-            "price_source": "standard -110",
-            "raw_edge": -0.1127,
-            "edge": -0.0338,
-            "ev_pct": -11.0
-          },
-          "line": 36.5,
-          "label": "OVER 36.5 / UNDER 36.5"
-        }
-      },
-      "best": {
-        "market": "moneyline",
-        "side": "home",
-        "line": null,
-        "label": "PIT moneyline +111",
-        "model_prob": 0.5849,
-        "blended_prob": 0.4941,
-        "market_prob": 0.4553,
-        "push_prob": 0.0,
-        "price": 111.0,
-        "price_source": "posted",
-        "raw_edge": 0.1296,
-        "edge": 0.0389,
-        "ev_pct": 4.26,
-        "grade": "LEAN"
-      },
-      "edges": [
-        {
-          "market": "moneyline",
-          "side": "home",
-          "line": null,
-          "label": "PIT moneyline +111",
-          "model_prob": 0.5849,
-          "blended_prob": 0.4941,
-          "market_prob": 0.4553,
-          "push_prob": 0.0,
-          "price": 111.0,
-          "price_source": "posted",
-          "raw_edge": 0.1296,
-          "edge": 0.0389,
-          "ev_pct": 4.26
-        },
-        {
-          "market": "spread",
-          "side": "home",
-          "line": 2.5,
-          "label": "PIT +2.5",
-          "model_prob": 0.6294,
-          "blended_prob": 0.5388,
-          "market_prob": 0.5,
-          "push_prob": 0.0,
-          "price": -110.0,
-          "price_source": "standard -110",
-          "raw_edge": 0.1294,
-          "edge": 0.0388,
-          "ev_pct": 2.87
-        },
-        {
-          "market": "total",
-          "side": "over",
-          "line": 36.5,
-          "label": "OVER 36.5",
-          "model_prob": 0.6127,
-          "blended_prob": 0.5338,
-          "market_prob": 0.5,
-          "push_prob": 0.0,
-          "price": -110.0,
-          "price_source": "standard -110",
-          "raw_edge": 0.1127,
-          "edge": 0.0338,
-          "ev_pct": 1.91
+          "raw_edge": 0.0903,
+          "edge": 0.0271,
+          "ev_pct": -0.25
         }
       ],
       "on_card": true
@@ -355,60 +355,60 @@
       "away_name": "Orlando Magic",
       "provider": "DraftKings",
       "model": {
-        "home_win_prob": 0.5717,
-        "away_win_prob": 0.4283,
-        "total_mean": 226.41,
-        "margin_mean": 2.4
+        "home_win_prob": 0.5684,
+        "away_win_prob": 0.4316,
+        "total_mean": 226.3,
+        "margin_mean": 2.27
       },
       "markets": {
         "moneyline": {
           "home": {
-            "model_prob": 0.5717,
-            "blended_prob": 0.5285,
-            "market_prob": 0.51,
+            "model_prob": 0.5684,
+            "blended_prob": 0.5329,
+            "market_prob": 0.5176,
             "push_prob": 0.0,
-            "price": -113.0,
+            "price": -117.0,
             "price_source": "posted",
-            "raw_edge": 0.0617,
-            "edge": 0.0185,
-            "ev_pct": -0.39
+            "raw_edge": 0.0508,
+            "edge": 0.0152,
+            "ev_pct": -1.17
           },
           "away": {
-            "model_prob": 0.4283,
-            "blended_prob": 0.4715,
-            "market_prob": 0.49,
+            "model_prob": 0.4316,
+            "blended_prob": 0.4671,
+            "market_prob": 0.4824,
             "push_prob": 0.0,
-            "price": -104.0,
+            "price": -101.0,
             "price_source": "posted",
-            "raw_edge": -0.0617,
-            "edge": -0.0185,
-            "ev_pct": -7.51
+            "raw_edge": -0.0508,
+            "edge": -0.0152,
+            "ev_pct": -7.03
           },
           "line": null,
-          "label": "CLE -113 / ORL -104"
+          "label": "CLE -117 / ORL -101"
         },
         "spread": {
           "home": {
-            "model_prob": 0.5418,
-            "blended_prob": 0.5125,
+            "model_prob": 0.5399,
+            "blended_prob": 0.512,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": 0.0418,
-            "edge": 0.0125,
-            "ev_pct": -2.15
+            "raw_edge": 0.0399,
+            "edge": 0.012,
+            "ev_pct": -2.26
           },
           "away": {
-            "model_prob": 0.4582,
-            "blended_prob": 0.4875,
+            "model_prob": 0.4601,
+            "blended_prob": 0.488,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": -0.0418,
-            "edge": -0.0125,
-            "ev_pct": -6.94
+            "raw_edge": -0.0399,
+            "edge": -0.012,
+            "ev_pct": -6.83
           },
           "line": -1.5,
           "priced": true,
@@ -416,26 +416,26 @@
         },
         "total": {
           "over": {
-            "model_prob": 0.6054,
-            "blended_prob": 0.5316,
+            "model_prob": 0.6028,
+            "blended_prob": 0.5308,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": 0.1054,
-            "edge": 0.0316,
-            "ev_pct": 1.49
+            "raw_edge": 0.1028,
+            "edge": 0.0308,
+            "ev_pct": 1.34
           },
           "under": {
-            "model_prob": 0.3946,
-            "blended_prob": 0.4684,
+            "model_prob": 0.3972,
+            "blended_prob": 0.4692,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": -0.1054,
-            "edge": -0.0316,
-            "ev_pct": -10.58
+            "raw_edge": -0.1028,
+            "edge": -0.0308,
+            "ev_pct": -10.43
           },
           "line": 221.5,
           "label": "OVER 221.5 / UNDER 221.5"
@@ -446,15 +446,15 @@
         "side": "over",
         "line": 221.5,
         "label": "OVER 221.5",
-        "model_prob": 0.6054,
-        "blended_prob": 0.5316,
+        "model_prob": 0.6028,
+        "blended_prob": 0.5308,
         "market_prob": 0.5,
         "push_prob": 0.0,
         "price": -110.0,
         "price_source": "standard -110",
-        "raw_edge": 0.1054,
-        "edge": 0.0316,
-        "ev_pct": 1.49,
+        "raw_edge": 0.1028,
+        "edge": 0.0308,
+        "ev_pct": 1.34,
         "grade": "LEAN"
       },
       "edges": [
@@ -463,45 +463,45 @@
           "side": "over",
           "line": 221.5,
           "label": "OVER 221.5",
-          "model_prob": 0.6054,
-          "blended_prob": 0.5316,
+          "model_prob": 0.6028,
+          "blended_prob": 0.5308,
           "market_prob": 0.5,
           "push_prob": 0.0,
           "price": -110.0,
           "price_source": "standard -110",
-          "raw_edge": 0.1054,
-          "edge": 0.0316,
-          "ev_pct": 1.49
+          "raw_edge": 0.1028,
+          "edge": 0.0308,
+          "ev_pct": 1.34
         },
         {
           "market": "moneyline",
           "side": "home",
           "line": null,
-          "label": "CLE moneyline -113",
-          "model_prob": 0.5717,
-          "blended_prob": 0.5285,
-          "market_prob": 0.51,
+          "label": "CLE moneyline -117",
+          "model_prob": 0.5684,
+          "blended_prob": 0.5329,
+          "market_prob": 0.5176,
           "push_prob": 0.0,
-          "price": -113.0,
+          "price": -117.0,
           "price_source": "posted",
-          "raw_edge": 0.0617,
-          "edge": 0.0185,
-          "ev_pct": -0.39
+          "raw_edge": 0.0508,
+          "edge": 0.0152,
+          "ev_pct": -1.17
         },
         {
           "market": "spread",
           "side": "home",
           "line": -1.5,
           "label": "CLE -1.5",
-          "model_prob": 0.5418,
-          "blended_prob": 0.5125,
+          "model_prob": 0.5399,
+          "blended_prob": 0.512,
           "market_prob": 0.5,
           "push_prob": 0.0,
           "price": -110.0,
           "price_source": "standard -110",
-          "raw_edge": 0.0418,
-          "edge": 0.0125,
-          "ev_pct": -2.15
+          "raw_edge": 0.0399,
+          "edge": 0.012,
+          "ev_pct": -2.26
         }
       ],
       "on_card": true
@@ -516,87 +516,87 @@
       "away_name": "NC State Wolfpack",
       "provider": "DraftKings",
       "model": {
-        "home_win_prob": 0.4468,
-        "away_win_prob": 0.5532,
-        "total_mean": 143.47,
-        "margin_mean": -2.06
+        "home_win_prob": 0.4454,
+        "away_win_prob": 0.5546,
+        "total_mean": 143.46,
+        "margin_mean": -2.12
       },
       "markets": {
         "moneyline": {
           "home": {
-            "model_prob": 0.4468,
-            "blended_prob": 0.6259,
-            "market_prob": 0.6575,
+            "model_prob": 0.4454,
+            "blended_prob": 0.6148,
+            "market_prob": 0.6447,
             "push_prob": 0.0,
-            "price": -218.0,
+            "price": -205.0,
             "price_source": "posted",
-            "raw_edge": -0.2106,
-            "edge": -0.0316,
-            "ev_pct": -8.7
+            "raw_edge": -0.1993,
+            "edge": -0.0299,
+            "ev_pct": -8.53
           },
           "away": {
-            "model_prob": 0.5532,
-            "blended_prob": 0.3741,
-            "market_prob": 0.3425,
+            "model_prob": 0.5546,
+            "blended_prob": 0.3852,
+            "market_prob": 0.3553,
             "push_prob": 0.0,
-            "price": 180.0,
+            "price": 170.0,
             "price_source": "posted",
-            "raw_edge": 0.2106,
-            "edge": 0.0316,
-            "ev_pct": 4.75
+            "raw_edge": 0.1993,
+            "edge": 0.0299,
+            "ev_pct": 4.0
           },
           "line": null,
-          "label": "TENN -218 / NCSU +180"
+          "label": "TENN -205 / NCSU +170"
         },
         "spread": {
           "home": {
-            "model_prob": 0.3209,
-            "blended_prob": 0.4731,
+            "model_prob": 0.3459,
+            "blended_prob": 0.4769,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": -0.1791,
-            "edge": -0.0269,
-            "ev_pct": -9.67
+            "raw_edge": -0.1541,
+            "edge": -0.0231,
+            "ev_pct": -8.96
           },
           "away": {
-            "model_prob": 0.6791,
-            "blended_prob": 0.5269,
+            "model_prob": 0.6541,
+            "blended_prob": 0.5231,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": 0.1791,
-            "edge": 0.0269,
-            "ev_pct": 0.58
+            "raw_edge": 0.1541,
+            "edge": 0.0231,
+            "ev_pct": -0.13
           },
-          "line": -5.5,
+          "line": -4.5,
           "priced": true,
-          "label": "TENN -5.5 / NCSU +5.5"
+          "label": "TENN -4.5 / NCSU +4.5"
         },
         "total": {
           "over": {
-            "model_prob": 0.4268,
-            "blended_prob": 0.489,
+            "model_prob": 0.4251,
+            "blended_prob": 0.4888,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": -0.0732,
-            "edge": -0.011,
-            "ev_pct": -6.64
+            "raw_edge": -0.0749,
+            "edge": -0.0112,
+            "ev_pct": -6.69
           },
           "under": {
-            "model_prob": 0.5732,
-            "blended_prob": 0.511,
+            "model_prob": 0.5749,
+            "blended_prob": 0.5112,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": 0.0732,
-            "edge": 0.011,
-            "ev_pct": -2.45
+            "raw_edge": 0.0749,
+            "edge": 0.0112,
+            "ev_pct": -2.4
           },
           "line": 146.5,
           "label": "OVER 146.5 / UNDER 146.5"
@@ -606,16 +606,16 @@
         "market": "moneyline",
         "side": "away",
         "line": null,
-        "label": "NCSU moneyline +180",
-        "model_prob": 0.5532,
-        "blended_prob": 0.3741,
-        "market_prob": 0.3425,
+        "label": "NCSU moneyline +170",
+        "model_prob": 0.5546,
+        "blended_prob": 0.3852,
+        "market_prob": 0.3553,
         "push_prob": 0.0,
-        "price": 180.0,
+        "price": 170.0,
         "price_source": "posted",
-        "raw_edge": 0.2106,
-        "edge": 0.0316,
-        "ev_pct": 4.75,
+        "raw_edge": 0.1993,
+        "edge": 0.0299,
+        "ev_pct": 4.0,
         "grade": "LEAN"
       },
       "edges": [
@@ -623,46 +623,46 @@
           "market": "moneyline",
           "side": "away",
           "line": null,
-          "label": "NCSU moneyline +180",
-          "model_prob": 0.5532,
-          "blended_prob": 0.3741,
-          "market_prob": 0.3425,
+          "label": "NCSU moneyline +170",
+          "model_prob": 0.5546,
+          "blended_prob": 0.3852,
+          "market_prob": 0.3553,
           "push_prob": 0.0,
-          "price": 180.0,
+          "price": 170.0,
           "price_source": "posted",
-          "raw_edge": 0.2106,
-          "edge": 0.0316,
-          "ev_pct": 4.75
+          "raw_edge": 0.1993,
+          "edge": 0.0299,
+          "ev_pct": 4.0
         },
         {
           "market": "spread",
           "side": "away",
-          "line": -5.5,
-          "label": "NCSU +5.5",
-          "model_prob": 0.6791,
-          "blended_prob": 0.5269,
+          "line": -4.5,
+          "label": "NCSU +4.5",
+          "model_prob": 0.6541,
+          "blended_prob": 0.5231,
           "market_prob": 0.5,
           "push_prob": 0.0,
           "price": -110.0,
           "price_source": "standard -110",
-          "raw_edge": 0.1791,
-          "edge": 0.0269,
-          "ev_pct": 0.58
+          "raw_edge": 0.1541,
+          "edge": 0.0231,
+          "ev_pct": -0.13
         },
         {
           "market": "total",
           "side": "under",
           "line": 146.5,
           "label": "UNDER 146.5",
-          "model_prob": 0.5732,
-          "blended_prob": 0.511,
+          "model_prob": 0.5749,
+          "blended_prob": 0.5112,
           "market_prob": 0.5,
           "push_prob": 0.0,
           "price": -110.0,
           "price_source": "standard -110",
-          "raw_edge": 0.0732,
-          "edge": 0.011,
-          "ev_pct": -2.45
+          "raw_edge": 0.0749,
+          "edge": 0.0112,
+          "ev_pct": -2.4
         }
       ],
       "on_card": true
@@ -677,34 +677,34 @@
       "away_name": "Edmonton Oilers",
       "provider": "DraftKings",
       "model": {
-        "home_win_prob": 0.3621,
-        "away_win_prob": 0.6379,
-        "total_mean": 6.45,
-        "margin_mean": -0.88
+        "home_win_prob": 0.3632,
+        "away_win_prob": 0.6368,
+        "total_mean": 6.44,
+        "margin_mean": -0.87
       },
       "markets": {
         "moneyline": {
           "home": {
-            "model_prob": 0.3621,
-            "blended_prob": 0.3484,
+            "model_prob": 0.3632,
+            "blended_prob": 0.3487,
             "market_prob": 0.3425,
             "push_prob": 0.0,
             "price": 180.0,
             "price_source": "posted",
-            "raw_edge": 0.0196,
-            "edge": 0.0059,
-            "ev_pct": -2.45
+            "raw_edge": 0.0207,
+            "edge": 0.0062,
+            "ev_pct": -2.35
           },
           "away": {
-            "model_prob": 0.6379,
-            "blended_prob": 0.6516,
+            "model_prob": 0.6368,
+            "blended_prob": 0.6513,
             "market_prob": 0.6575,
             "push_prob": 0.0,
             "price": -218.0,
             "price_source": "posted",
-            "raw_edge": -0.0196,
-            "edge": -0.0059,
-            "ev_pct": -4.95
+            "raw_edge": -0.0207,
+            "edge": -0.0062,
+            "ev_pct": -5.0
           },
           "line": null,
           "label": "CHI +180 / EDM -218"
@@ -719,26 +719,26 @@
         },
         "total": {
           "over": {
-            "model_prob": 0.5971,
-            "blended_prob": 0.5291,
+            "model_prob": 0.5967,
+            "blended_prob": 0.529,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": 0.0971,
-            "edge": 0.0291,
-            "ev_pct": 1.02
+            "raw_edge": 0.0967,
+            "edge": 0.029,
+            "ev_pct": 0.99
           },
           "under": {
-            "model_prob": 0.4029,
-            "blended_prob": 0.4709,
+            "model_prob": 0.4033,
+            "blended_prob": 0.471,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": -0.0971,
-            "edge": -0.0291,
-            "ev_pct": -10.11
+            "raw_edge": -0.0967,
+            "edge": -0.029,
+            "ev_pct": -10.08
           },
           "line": 5.5,
           "label": "OVER 5.5 / UNDER 5.5"
@@ -749,15 +749,15 @@
         "side": "over",
         "line": 5.5,
         "label": "OVER 5.5",
-        "model_prob": 0.5971,
-        "blended_prob": 0.5291,
+        "model_prob": 0.5967,
+        "blended_prob": 0.529,
         "market_prob": 0.5,
         "push_prob": 0.0,
         "price": -110.0,
         "price_source": "standard -110",
-        "raw_edge": 0.0971,
-        "edge": 0.0291,
-        "ev_pct": 1.02,
+        "raw_edge": 0.0967,
+        "edge": 0.029,
+        "ev_pct": 0.99,
         "grade": "LEAN"
       },
       "edges": [
@@ -766,30 +766,30 @@
           "side": "over",
           "line": 5.5,
           "label": "OVER 5.5",
-          "model_prob": 0.5971,
-          "blended_prob": 0.5291,
+          "model_prob": 0.5967,
+          "blended_prob": 0.529,
           "market_prob": 0.5,
           "push_prob": 0.0,
           "price": -110.0,
           "price_source": "standard -110",
-          "raw_edge": 0.0971,
-          "edge": 0.0291,
-          "ev_pct": 1.02
+          "raw_edge": 0.0967,
+          "edge": 0.029,
+          "ev_pct": 0.99
         },
         {
           "market": "moneyline",
           "side": "home",
           "line": null,
           "label": "CHI moneyline +180",
-          "model_prob": 0.3621,
-          "blended_prob": 0.3484,
+          "model_prob": 0.3632,
+          "blended_prob": 0.3487,
           "market_prob": 0.3425,
           "push_prob": 0.0,
           "price": 180.0,
           "price_source": "posted",
-          "raw_edge": 0.0196,
-          "edge": 0.0059,
-          "ev_pct": -2.45
+          "raw_edge": 0.0207,
+          "edge": 0.0062,
+          "ev_pct": -2.35
         }
       ],
       "on_card": true
@@ -804,34 +804,34 @@
       "away_name": "Winnipeg Jets",
       "provider": "DraftKings",
       "model": {
-        "home_win_prob": 0.5918,
-        "away_win_prob": 0.4082,
+        "home_win_prob": 0.5888,
+        "away_win_prob": 0.4112,
         "total_mean": 7.1,
-        "margin_mean": 0.63
+        "margin_mean": 0.6
       },
       "markets": {
         "moneyline": {
           "home": {
-            "model_prob": 0.5918,
-            "blended_prob": 0.578,
+            "model_prob": 0.5888,
+            "blended_prob": 0.5771,
             "market_prob": 0.5721,
             "push_prob": 0.0,
             "price": -148.0,
             "price_source": "posted",
-            "raw_edge": 0.0197,
-            "edge": 0.0059,
-            "ev_pct": -3.15
+            "raw_edge": 0.0168,
+            "edge": 0.005,
+            "ev_pct": -3.3
           },
           "away": {
-            "model_prob": 0.4082,
-            "blended_prob": 0.422,
+            "model_prob": 0.4112,
+            "blended_prob": 0.4229,
             "market_prob": 0.4279,
             "push_prob": 0.0,
             "price": 124.0,
             "price_source": "posted",
-            "raw_edge": -0.0197,
-            "edge": -0.0059,
-            "ev_pct": -5.47
+            "raw_edge": -0.0168,
+            "edge": -0.005,
+            "ev_pct": -5.27
           },
           "line": null,
           "label": "ANA -148 / WPG +124"
@@ -846,26 +846,26 @@
         },
         "total": {
           "over": {
-            "model_prob": 0.5848,
-            "blended_prob": 0.5254,
+            "model_prob": 0.5854,
+            "blended_prob": 0.5256,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": 0.0848,
-            "edge": 0.0254,
-            "ev_pct": 0.31
+            "raw_edge": 0.0854,
+            "edge": 0.0256,
+            "ev_pct": 0.34
           },
           "under": {
-            "model_prob": 0.4152,
-            "blended_prob": 0.4746,
+            "model_prob": 0.4146,
+            "blended_prob": 0.4744,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": -0.0848,
-            "edge": -0.0254,
-            "ev_pct": -9.4
+            "raw_edge": -0.0854,
+            "edge": -0.0256,
+            "ev_pct": -9.44
           },
           "line": 6.5,
           "label": "OVER 6.5 / UNDER 6.5"
@@ -876,15 +876,15 @@
         "side": "over",
         "line": 6.5,
         "label": "OVER 6.5",
-        "model_prob": 0.5848,
-        "blended_prob": 0.5254,
+        "model_prob": 0.5854,
+        "blended_prob": 0.5256,
         "market_prob": 0.5,
         "push_prob": 0.0,
         "price": -110.0,
         "price_source": "standard -110",
-        "raw_edge": 0.0848,
-        "edge": 0.0254,
-        "ev_pct": 0.31,
+        "raw_edge": 0.0854,
+        "edge": 0.0256,
+        "ev_pct": 0.34,
         "grade": "LEAN"
       },
       "edges": [
@@ -893,30 +893,30 @@
           "side": "over",
           "line": 6.5,
           "label": "OVER 6.5",
-          "model_prob": 0.5848,
-          "blended_prob": 0.5254,
+          "model_prob": 0.5854,
+          "blended_prob": 0.5256,
           "market_prob": 0.5,
           "push_prob": 0.0,
           "price": -110.0,
           "price_source": "standard -110",
-          "raw_edge": 0.0848,
-          "edge": 0.0254,
-          "ev_pct": 0.31
+          "raw_edge": 0.0854,
+          "edge": 0.0256,
+          "ev_pct": 0.34
         },
         {
           "market": "moneyline",
           "side": "home",
           "line": null,
           "label": "ANA moneyline -148",
-          "model_prob": 0.5918,
-          "blended_prob": 0.578,
+          "model_prob": 0.5888,
+          "blended_prob": 0.5771,
           "market_prob": 0.5721,
           "push_prob": 0.0,
           "price": -148.0,
           "price_source": "posted",
-          "raw_edge": 0.0197,
-          "edge": 0.0059,
-          "ev_pct": -3.15
+          "raw_edge": 0.0168,
+          "edge": 0.005,
+          "ev_pct": -3.3
         }
       ],
       "on_card": true
@@ -931,60 +931,60 @@
       "away_name": "Los Angeles Lakers",
       "provider": "DraftKings",
       "model": {
-        "home_win_prob": 0.4822,
-        "away_win_prob": 0.5178,
-        "total_mean": 228.35,
-        "margin_mean": -0.54
+        "home_win_prob": 0.4861,
+        "away_win_prob": 0.5139,
+        "total_mean": 228.2,
+        "margin_mean": -0.4
       },
       "markets": {
         "moneyline": {
           "home": {
-            "model_prob": 0.4822,
-            "blended_prob": 0.5131,
+            "model_prob": 0.4861,
+            "blended_prob": 0.5143,
             "market_prob": 0.5264,
             "push_prob": 0.0,
             "price": -121.0,
             "price_source": "posted",
-            "raw_edge": -0.0442,
-            "edge": -0.0133,
-            "ev_pct": -6.28
+            "raw_edge": -0.0403,
+            "edge": -0.0121,
+            "ev_pct": -6.07
           },
           "away": {
-            "model_prob": 0.5178,
-            "blended_prob": 0.4869,
+            "model_prob": 0.5139,
+            "blended_prob": 0.4857,
             "market_prob": 0.4736,
             "push_prob": 0.0,
             "price": 103.0,
             "price_source": "posted",
-            "raw_edge": 0.0442,
-            "edge": 0.0133,
-            "ev_pct": -1.16
+            "raw_edge": 0.0403,
+            "edge": 0.0121,
+            "ev_pct": -1.4
           },
           "line": null,
           "label": "OKC -121 / LAL +103"
         },
         "spread": {
           "home": {
-            "model_prob": 0.4526,
-            "blended_prob": 0.4858,
+            "model_prob": 0.4572,
+            "blended_prob": 0.4872,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": -0.0474,
-            "edge": -0.0142,
-            "ev_pct": -7.26
+            "raw_edge": -0.0428,
+            "edge": -0.0128,
+            "ev_pct": -7.0
           },
           "away": {
-            "model_prob": 0.5474,
-            "blended_prob": 0.5142,
+            "model_prob": 0.5428,
+            "blended_prob": 0.5128,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": 0.0474,
-            "edge": 0.0142,
-            "ev_pct": -1.83
+            "raw_edge": 0.0428,
+            "edge": 0.0128,
+            "ev_pct": -2.09
           },
           "line": -1.5,
           "priced": true,
@@ -992,26 +992,26 @@
         },
         "total": {
           "over": {
-            "model_prob": 0.5792,
-            "blended_prob": 0.5238,
+            "model_prob": 0.5773,
+            "blended_prob": 0.5232,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": 0.0792,
-            "edge": 0.0238,
-            "ev_pct": -0.01
+            "raw_edge": 0.0773,
+            "edge": 0.0232,
+            "ev_pct": -0.12
           },
           "under": {
-            "model_prob": 0.4208,
-            "blended_prob": 0.4762,
+            "model_prob": 0.4227,
+            "blended_prob": 0.4768,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": -0.0792,
-            "edge": -0.0238,
-            "ev_pct": -9.08
+            "raw_edge": -0.0773,
+            "edge": -0.0232,
+            "ev_pct": -8.97
           },
           "line": 224.5,
           "label": "OVER 224.5 / UNDER 224.5"
@@ -1022,15 +1022,15 @@
         "side": "over",
         "line": 224.5,
         "label": "OVER 224.5",
-        "model_prob": 0.5792,
-        "blended_prob": 0.5238,
+        "model_prob": 0.5773,
+        "blended_prob": 0.5232,
         "market_prob": 0.5,
         "push_prob": 0.0,
         "price": -110.0,
         "price_source": "standard -110",
-        "raw_edge": 0.0792,
-        "edge": 0.0238,
-        "ev_pct": -0.01,
+        "raw_edge": 0.0773,
+        "edge": 0.0232,
+        "ev_pct": -0.12,
         "grade": "WATCH"
       },
       "edges": [
@@ -1039,45 +1039,45 @@
           "side": "over",
           "line": 224.5,
           "label": "OVER 224.5",
-          "model_prob": 0.5792,
-          "blended_prob": 0.5238,
+          "model_prob": 0.5773,
+          "blended_prob": 0.5232,
           "market_prob": 0.5,
           "push_prob": 0.0,
           "price": -110.0,
           "price_source": "standard -110",
-          "raw_edge": 0.0792,
-          "edge": 0.0238,
-          "ev_pct": -0.01
+          "raw_edge": 0.0773,
+          "edge": 0.0232,
+          "ev_pct": -0.12
         },
         {
           "market": "spread",
           "side": "away",
           "line": -1.5,
           "label": "LAL +1.5",
-          "model_prob": 0.5474,
-          "blended_prob": 0.5142,
+          "model_prob": 0.5428,
+          "blended_prob": 0.5128,
           "market_prob": 0.5,
           "push_prob": 0.0,
           "price": -110.0,
           "price_source": "standard -110",
-          "raw_edge": 0.0474,
-          "edge": 0.0142,
-          "ev_pct": -1.83
+          "raw_edge": 0.0428,
+          "edge": 0.0128,
+          "ev_pct": -2.09
         },
         {
           "market": "moneyline",
           "side": "away",
           "line": null,
           "label": "LAL moneyline +103",
-          "model_prob": 0.5178,
-          "blended_prob": 0.4869,
+          "model_prob": 0.5139,
+          "blended_prob": 0.4857,
           "market_prob": 0.4736,
           "push_prob": 0.0,
           "price": 103.0,
           "price_source": "posted",
-          "raw_edge": 0.0442,
-          "edge": 0.0133,
-          "ev_pct": -1.16
+          "raw_edge": 0.0403,
+          "edge": 0.0121,
+          "ev_pct": -1.4
         }
       ],
       "on_card": true
@@ -1092,60 +1092,60 @@
       "away_name": "Sacramento Kings",
       "provider": "DraftKings",
       "model": {
-        "home_win_prob": 0.8218,
-        "away_win_prob": 0.1782,
-        "total_mean": 228.05,
-        "margin_mean": 12.0
+        "home_win_prob": 0.8219,
+        "away_win_prob": 0.1781,
+        "total_mean": 228.02,
+        "margin_mean": 12.02
       },
       "markets": {
         "moneyline": {
           "home": {
-            "model_prob": 0.8218,
-            "blended_prob": 0.8532,
+            "model_prob": 0.8219,
+            "blended_prob": 0.8533,
             "market_prob": 0.8667,
             "push_prob": 0.0,
             "price": -930.0,
             "price_source": "posted",
-            "raw_edge": -0.0448,
-            "edge": -0.0135,
+            "raw_edge": -0.0447,
+            "edge": -0.0134,
             "ev_pct": -5.5
           },
           "away": {
-            "model_prob": 0.1782,
-            "blended_prob": 0.1468,
+            "model_prob": 0.1781,
+            "blended_prob": 0.1467,
             "market_prob": 0.1333,
             "push_prob": 0.0,
             "price": 620.0,
             "price_source": "posted",
-            "raw_edge": 0.0448,
-            "edge": 0.0135,
-            "ev_pct": 5.67
+            "raw_edge": 0.0447,
+            "edge": 0.0134,
+            "ev_pct": 5.65
           },
           "line": null,
           "label": "DEN -930 / SAC +620"
         },
         "spread": {
           "home": {
-            "model_prob": 0.4243,
-            "blended_prob": 0.4773,
+            "model_prob": 0.4241,
+            "blended_prob": 0.4772,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": -0.0757,
-            "edge": -0.0227,
-            "ev_pct": -8.88
+            "raw_edge": -0.0759,
+            "edge": -0.0228,
+            "ev_pct": -8.89
           },
           "away": {
-            "model_prob": 0.5757,
-            "blended_prob": 0.5227,
+            "model_prob": 0.5759,
+            "blended_prob": 0.5228,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": 0.0757,
-            "edge": 0.0227,
-            "ev_pct": -0.21
+            "raw_edge": 0.0759,
+            "edge": 0.0228,
+            "ev_pct": -0.2
           },
           "line": -14.5,
           "priced": true,
@@ -1153,26 +1153,26 @@
         },
         "total": {
           "over": {
-            "model_prob": 0.4327,
-            "blended_prob": 0.4798,
+            "model_prob": 0.4305,
+            "blended_prob": 0.4791,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": -0.0673,
-            "edge": -0.0202,
-            "ev_pct": -8.4
+            "raw_edge": -0.0695,
+            "edge": -0.0209,
+            "ev_pct": -8.53
           },
           "under": {
-            "model_prob": 0.5673,
-            "blended_prob": 0.5202,
+            "model_prob": 0.5695,
+            "blended_prob": 0.5209,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": 0.0673,
-            "edge": 0.0202,
-            "ev_pct": -0.69
+            "raw_edge": 0.0695,
+            "edge": 0.0209,
+            "ev_pct": -0.56
           },
           "line": 230.5,
           "label": "OVER 230.5 / UNDER 230.5"
@@ -1183,15 +1183,15 @@
         "side": "away",
         "line": -14.5,
         "label": "SAC +14.5",
-        "model_prob": 0.5757,
-        "blended_prob": 0.5227,
+        "model_prob": 0.5759,
+        "blended_prob": 0.5228,
         "market_prob": 0.5,
         "push_prob": 0.0,
         "price": -110.0,
         "price_source": "standard -110",
-        "raw_edge": 0.0757,
-        "edge": 0.0227,
-        "ev_pct": -0.21,
+        "raw_edge": 0.0759,
+        "edge": 0.0228,
+        "ev_pct": -0.2,
         "grade": "WATCH"
       },
       "edges": [
@@ -1200,30 +1200,30 @@
           "side": "away",
           "line": -14.5,
           "label": "SAC +14.5",
-          "model_prob": 0.5757,
-          "blended_prob": 0.5227,
+          "model_prob": 0.5759,
+          "blended_prob": 0.5228,
           "market_prob": 0.5,
           "push_prob": 0.0,
           "price": -110.0,
           "price_source": "standard -110",
-          "raw_edge": 0.0757,
-          "edge": 0.0227,
-          "ev_pct": -0.21
+          "raw_edge": 0.0759,
+          "edge": 0.0228,
+          "ev_pct": -0.2
         },
         {
           "market": "total",
           "side": "under",
           "line": 230.5,
           "label": "UNDER 230.5",
-          "model_prob": 0.5673,
-          "blended_prob": 0.5202,
+          "model_prob": 0.5695,
+          "blended_prob": 0.5209,
           "market_prob": 0.5,
           "push_prob": 0.0,
           "price": -110.0,
           "price_source": "standard -110",
-          "raw_edge": 0.0673,
-          "edge": 0.0202,
-          "ev_pct": -0.69
+          "raw_edge": 0.0695,
+          "edge": 0.0209,
+          "ev_pct": -0.56
         }
       ],
       "on_card": true
@@ -1238,34 +1238,34 @@
       "away_name": "Buffalo Sabres",
       "provider": "DraftKings",
       "model": {
-        "home_win_prob": 0.4701,
-        "away_win_prob": 0.5299,
+        "home_win_prob": 0.469,
+        "away_win_prob": 0.531,
         "total_mean": 6.85,
-        "margin_mean": -0.2
+        "margin_mean": -0.21
       },
       "markets": {
         "moneyline": {
           "home": {
-            "model_prob": 0.4701,
-            "blended_prob": 0.4213,
+            "model_prob": 0.469,
+            "blended_prob": 0.4209,
             "market_prob": 0.4004,
             "push_prob": 0.0,
             "price": 140.0,
             "price_source": "posted",
-            "raw_edge": 0.0697,
-            "edge": 0.0209,
-            "ev_pct": 1.11
+            "raw_edge": 0.0686,
+            "edge": 0.0206,
+            "ev_pct": 1.03
           },
           "away": {
-            "model_prob": 0.5299,
-            "blended_prob": 0.5787,
+            "model_prob": 0.531,
+            "blended_prob": 0.5791,
             "market_prob": 0.5996,
             "push_prob": 0.0,
             "price": -166.0,
             "price_source": "posted",
-            "raw_edge": -0.0697,
-            "edge": -0.0209,
-            "ev_pct": -7.27
+            "raw_edge": -0.0686,
+            "edge": -0.0206,
+            "ev_pct": -7.21
           },
           "line": null,
           "label": "SEA +140 / BUF -166"
@@ -1280,26 +1280,26 @@
         },
         "total": {
           "over": {
-            "model_prob": 0.5471,
-            "blended_prob": 0.5141,
+            "model_prob": 0.5521,
+            "blended_prob": 0.5156,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": 0.0471,
-            "edge": 0.0141,
-            "ev_pct": -1.85
+            "raw_edge": 0.0521,
+            "edge": 0.0156,
+            "ev_pct": -1.56
           },
           "under": {
-            "model_prob": 0.4529,
-            "blended_prob": 0.4859,
+            "model_prob": 0.4479,
+            "blended_prob": 0.4844,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": -0.0471,
-            "edge": -0.0141,
-            "ev_pct": -7.25
+            "raw_edge": -0.0521,
+            "edge": -0.0156,
+            "ev_pct": -7.53
           },
           "line": 6.5,
           "label": "OVER 6.5 / UNDER 6.5"
@@ -1310,15 +1310,15 @@
         "side": "home",
         "line": null,
         "label": "SEA moneyline +140",
-        "model_prob": 0.4701,
-        "blended_prob": 0.4213,
+        "model_prob": 0.469,
+        "blended_prob": 0.4209,
         "market_prob": 0.4004,
         "push_prob": 0.0,
         "price": 140.0,
         "price_source": "posted",
-        "raw_edge": 0.0697,
-        "edge": 0.0209,
-        "ev_pct": 1.11,
+        "raw_edge": 0.0686,
+        "edge": 0.0206,
+        "ev_pct": 1.03,
         "grade": "WATCH"
       },
       "edges": [
@@ -1327,30 +1327,30 @@
           "side": "home",
           "line": null,
           "label": "SEA moneyline +140",
-          "model_prob": 0.4701,
-          "blended_prob": 0.4213,
+          "model_prob": 0.469,
+          "blended_prob": 0.4209,
           "market_prob": 0.4004,
           "push_prob": 0.0,
           "price": 140.0,
           "price_source": "posted",
-          "raw_edge": 0.0697,
-          "edge": 0.0209,
-          "ev_pct": 1.11
+          "raw_edge": 0.0686,
+          "edge": 0.0206,
+          "ev_pct": 1.03
         },
         {
           "market": "total",
           "side": "over",
           "line": 6.5,
           "label": "OVER 6.5",
-          "model_prob": 0.5471,
-          "blended_prob": 0.5141,
+          "model_prob": 0.5521,
+          "blended_prob": 0.5156,
           "market_prob": 0.5,
           "push_prob": 0.0,
           "price": -110.0,
           "price_source": "standard -110",
-          "raw_edge": 0.0471,
-          "edge": 0.0141,
-          "ev_pct": -1.85
+          "raw_edge": 0.0521,
+          "edge": 0.0156,
+          "ev_pct": -1.56
         }
       ],
       "on_card": false
@@ -1365,60 +1365,60 @@
       "away_name": "Washington Wizards",
       "provider": "DraftKings",
       "model": {
-        "home_win_prob": 0.7254,
-        "away_win_prob": 0.2746,
-        "total_mean": 219.3,
-        "margin_mean": 7.81
+        "home_win_prob": 0.7248,
+        "away_win_prob": 0.2752,
+        "total_mean": 219.31,
+        "margin_mean": 7.82
       },
       "markets": {
         "moneyline": {
           "home": {
-            "model_prob": 0.7254,
-            "blended_prob": 0.7507,
+            "model_prob": 0.7248,
+            "blended_prob": 0.7505,
             "market_prob": 0.7616,
             "push_prob": 0.0,
             "price": -382.0,
             "price_source": "posted",
-            "raw_edge": -0.0362,
-            "edge": -0.0109,
-            "ev_pct": -5.28
+            "raw_edge": -0.0368,
+            "edge": -0.011,
+            "ev_pct": -5.3
           },
           "away": {
-            "model_prob": 0.2746,
-            "blended_prob": 0.2493,
+            "model_prob": 0.2752,
+            "blended_prob": 0.2495,
             "market_prob": 0.2384,
             "push_prob": 0.0,
             "price": 303.0,
             "price_source": "posted",
-            "raw_edge": 0.0362,
-            "edge": 0.0109,
-            "ev_pct": 0.47
+            "raw_edge": 0.0368,
+            "edge": 0.011,
+            "ev_pct": 0.54
           },
           "line": null,
           "label": "NY -382 / WSH +303"
         },
         "spread": {
           "home": {
-            "model_prob": 0.4483,
-            "blended_prob": 0.4845,
+            "model_prob": 0.4505,
+            "blended_prob": 0.4851,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": -0.0517,
-            "edge": -0.0155,
-            "ev_pct": -7.51
+            "raw_edge": -0.0495,
+            "edge": -0.0149,
+            "ev_pct": -7.38
           },
           "away": {
-            "model_prob": 0.5517,
-            "blended_prob": 0.5155,
+            "model_prob": 0.5495,
+            "blended_prob": 0.5149,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": 0.0517,
-            "edge": 0.0155,
-            "ev_pct": -1.58
+            "raw_edge": 0.0495,
+            "edge": 0.0149,
+            "ev_pct": -1.71
           },
           "line": -9.5,
           "priced": true,
@@ -1426,26 +1426,26 @@
         },
         "total": {
           "over": {
-            "model_prob": 0.5572,
-            "blended_prob": 0.5171,
+            "model_prob": 0.56,
+            "blended_prob": 0.518,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": 0.0572,
-            "edge": 0.0171,
-            "ev_pct": -1.27
+            "raw_edge": 0.06,
+            "edge": 0.018,
+            "ev_pct": -1.11
           },
           "under": {
-            "model_prob": 0.4428,
-            "blended_prob": 0.4829,
+            "model_prob": 0.44,
+            "blended_prob": 0.482,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": -0.0572,
-            "edge": -0.0171,
-            "ev_pct": -7.82
+            "raw_edge": -0.06,
+            "edge": -0.018,
+            "ev_pct": -7.98
           },
           "line": 216.5,
           "label": "OVER 216.5 / UNDER 216.5"
@@ -1456,15 +1456,15 @@
         "side": "over",
         "line": 216.5,
         "label": "OVER 216.5",
-        "model_prob": 0.5572,
-        "blended_prob": 0.5171,
+        "model_prob": 0.56,
+        "blended_prob": 0.518,
         "market_prob": 0.5,
         "push_prob": 0.0,
         "price": -110.0,
         "price_source": "standard -110",
-        "raw_edge": 0.0572,
-        "edge": 0.0171,
-        "ev_pct": -1.27,
+        "raw_edge": 0.06,
+        "edge": 0.018,
+        "ev_pct": -1.11,
         "grade": "WATCH"
       },
       "edges": [
@@ -1473,45 +1473,45 @@
           "side": "over",
           "line": 216.5,
           "label": "OVER 216.5",
-          "model_prob": 0.5572,
-          "blended_prob": 0.5171,
+          "model_prob": 0.56,
+          "blended_prob": 0.518,
           "market_prob": 0.5,
           "push_prob": 0.0,
           "price": -110.0,
           "price_source": "standard -110",
-          "raw_edge": 0.0572,
-          "edge": 0.0171,
-          "ev_pct": -1.27
+          "raw_edge": 0.06,
+          "edge": 0.018,
+          "ev_pct": -1.11
         },
         {
           "market": "spread",
           "side": "away",
           "line": -9.5,
           "label": "WSH +9.5",
-          "model_prob": 0.5517,
-          "blended_prob": 0.5155,
+          "model_prob": 0.5495,
+          "blended_prob": 0.5149,
           "market_prob": 0.5,
           "push_prob": 0.0,
           "price": -110.0,
           "price_source": "standard -110",
-          "raw_edge": 0.0517,
-          "edge": 0.0155,
-          "ev_pct": -1.58
+          "raw_edge": 0.0495,
+          "edge": 0.0149,
+          "ev_pct": -1.71
         },
         {
           "market": "moneyline",
           "side": "away",
           "line": null,
           "label": "WSH moneyline +303",
-          "model_prob": 0.2746,
-          "blended_prob": 0.2493,
+          "model_prob": 0.2752,
+          "blended_prob": 0.2495,
           "market_prob": 0.2384,
           "push_prob": 0.0,
           "price": 303.0,
           "price_source": "posted",
-          "raw_edge": 0.0362,
-          "edge": 0.0109,
-          "ev_pct": 0.47
+          "raw_edge": 0.0368,
+          "edge": 0.011,
+          "ev_pct": 0.54
         }
       ],
       "on_card": false
@@ -1526,34 +1526,34 @@
       "away_name": "Ottawa Senators",
       "provider": "DraftKings",
       "model": {
-        "home_win_prob": 0.4829,
-        "away_win_prob": 0.5171,
-        "total_mean": 5.64,
-        "margin_mean": -0.1
+        "home_win_prob": 0.485,
+        "away_win_prob": 0.515,
+        "total_mean": 5.65,
+        "margin_mean": -0.09
       },
       "markets": {
         "moneyline": {
           "home": {
-            "model_prob": 0.4829,
-            "blended_prob": 0.507,
+            "model_prob": 0.485,
+            "blended_prob": 0.5076,
             "market_prob": 0.5174,
             "push_prob": 0.0,
             "price": -118.0,
             "price_source": "posted",
-            "raw_edge": -0.0344,
-            "edge": -0.0103,
-            "ev_pct": -6.33
+            "raw_edge": -0.0324,
+            "edge": -0.0097,
+            "ev_pct": -6.21
           },
           "away": {
-            "model_prob": 0.5171,
-            "blended_prob": 0.493,
+            "model_prob": 0.515,
+            "blended_prob": 0.4924,
             "market_prob": 0.4826,
             "push_prob": 0.0,
             "price": -102.0,
             "price_source": "posted",
-            "raw_edge": 0.0344,
-            "edge": 0.0103,
-            "ev_pct": -2.37
+            "raw_edge": 0.0324,
+            "edge": 0.0097,
+            "ev_pct": -2.5
           },
           "line": null,
           "label": "MTL -118 / OTT -102"
@@ -1568,77 +1568,77 @@
         },
         "total": {
           "over": {
-            "model_prob": 0.4659,
-            "blended_prob": 0.4898,
+            "model_prob": 0.4643,
+            "blended_prob": 0.4893,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": -0.0341,
-            "edge": -0.0102,
-            "ev_pct": -6.5
+            "raw_edge": -0.0357,
+            "edge": -0.0107,
+            "ev_pct": -6.59
           },
           "under": {
-            "model_prob": 0.5341,
-            "blended_prob": 0.5102,
+            "model_prob": 0.5357,
+            "blended_prob": 0.5107,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": 0.0341,
-            "edge": 0.0102,
-            "ev_pct": -2.59
+            "raw_edge": 0.0357,
+            "edge": 0.0107,
+            "ev_pct": -2.5
           },
           "line": 5.5,
           "label": "OVER 5.5 / UNDER 5.5"
         }
       },
       "best": {
-        "market": "moneyline",
-        "side": "away",
-        "line": null,
-        "label": "OTT moneyline -102",
-        "model_prob": 0.5171,
-        "blended_prob": 0.493,
-        "market_prob": 0.4826,
+        "market": "total",
+        "side": "under",
+        "line": 5.5,
+        "label": "UNDER 5.5",
+        "model_prob": 0.5357,
+        "blended_prob": 0.5107,
+        "market_prob": 0.5,
         "push_prob": 0.0,
-        "price": -102.0,
-        "price_source": "posted",
-        "raw_edge": 0.0344,
-        "edge": 0.0103,
-        "ev_pct": -2.37,
+        "price": -110.0,
+        "price_source": "standard -110",
+        "raw_edge": 0.0357,
+        "edge": 0.0107,
+        "ev_pct": -2.5,
         "grade": "WATCH"
       },
       "edges": [
-        {
-          "market": "moneyline",
-          "side": "away",
-          "line": null,
-          "label": "OTT moneyline -102",
-          "model_prob": 0.5171,
-          "blended_prob": 0.493,
-          "market_prob": 0.4826,
-          "push_prob": 0.0,
-          "price": -102.0,
-          "price_source": "posted",
-          "raw_edge": 0.0344,
-          "edge": 0.0103,
-          "ev_pct": -2.37
-        },
         {
           "market": "total",
           "side": "under",
           "line": 5.5,
           "label": "UNDER 5.5",
-          "model_prob": 0.5341,
-          "blended_prob": 0.5102,
+          "model_prob": 0.5357,
+          "blended_prob": 0.5107,
           "market_prob": 0.5,
           "push_prob": 0.0,
           "price": -110.0,
           "price_source": "standard -110",
-          "raw_edge": 0.0341,
-          "edge": 0.0102,
-          "ev_pct": -2.59
+          "raw_edge": 0.0357,
+          "edge": 0.0107,
+          "ev_pct": -2.5
+        },
+        {
+          "market": "moneyline",
+          "side": "away",
+          "line": null,
+          "label": "OTT moneyline -102",
+          "model_prob": 0.515,
+          "blended_prob": 0.4924,
+          "market_prob": 0.4826,
+          "push_prob": 0.0,
+          "price": -102.0,
+          "price_source": "posted",
+          "raw_edge": 0.0324,
+          "edge": 0.0097,
+          "ev_pct": -2.5
         }
       ],
       "on_card": false
@@ -1653,34 +1653,34 @@
       "away_name": "Buffalo Sabres",
       "provider": "DraftKings",
       "model": {
-        "home_win_prob": 0.4701,
-        "away_win_prob": 0.5299,
+        "home_win_prob": 0.469,
+        "away_win_prob": 0.531,
         "total_mean": 6.85,
-        "margin_mean": -0.2
+        "margin_mean": -0.21
       },
       "markets": {
         "moneyline": {
           "home": {
-            "model_prob": 0.4701,
-            "blended_prob": 0.4213,
+            "model_prob": 0.469,
+            "blended_prob": 0.4209,
             "market_prob": 0.4004,
             "push_prob": 0.0,
             "price": 140.0,
             "price_source": "posted",
-            "raw_edge": 0.0697,
-            "edge": 0.0209,
-            "ev_pct": 1.11
+            "raw_edge": 0.0686,
+            "edge": 0.0206,
+            "ev_pct": 1.03
           },
           "away": {
-            "model_prob": 0.5299,
-            "blended_prob": 0.5787,
+            "model_prob": 0.531,
+            "blended_prob": 0.5791,
             "market_prob": 0.5996,
             "push_prob": 0.0,
             "price": -166.0,
             "price_source": "posted",
-            "raw_edge": -0.0697,
-            "edge": -0.0209,
-            "ev_pct": -7.27
+            "raw_edge": -0.0686,
+            "edge": -0.0206,
+            "ev_pct": -7.21
           },
           "line": null,
           "label": "SEA +140 / BUF -166"
@@ -1695,26 +1695,26 @@
         },
         "total": {
           "over": {
-            "model_prob": 0.5471,
-            "blended_prob": 0.5141,
+            "model_prob": 0.5521,
+            "blended_prob": 0.5156,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": 0.0471,
-            "edge": 0.0141,
-            "ev_pct": -1.85
+            "raw_edge": 0.0521,
+            "edge": 0.0156,
+            "ev_pct": -1.56
           },
           "under": {
-            "model_prob": 0.4529,
-            "blended_prob": 0.4859,
+            "model_prob": 0.4479,
+            "blended_prob": 0.4844,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": -0.0471,
-            "edge": -0.0141,
-            "ev_pct": -7.25
+            "raw_edge": -0.0521,
+            "edge": -0.0156,
+            "ev_pct": -7.53
           },
           "line": 6.5,
           "label": "OVER 6.5 / UNDER 6.5"
@@ -1725,15 +1725,15 @@
         "side": "home",
         "line": null,
         "label": "SEA moneyline +140",
-        "model_prob": 0.4701,
-        "blended_prob": 0.4213,
+        "model_prob": 0.469,
+        "blended_prob": 0.4209,
         "market_prob": 0.4004,
         "push_prob": 0.0,
         "price": 140.0,
         "price_source": "posted",
-        "raw_edge": 0.0697,
-        "edge": 0.0209,
-        "ev_pct": 1.11,
+        "raw_edge": 0.0686,
+        "edge": 0.0206,
+        "ev_pct": 1.03,
         "grade": "WATCH"
       },
       "edges": [
@@ -1742,30 +1742,30 @@
           "side": "home",
           "line": null,
           "label": "SEA moneyline +140",
-          "model_prob": 0.4701,
-          "blended_prob": 0.4213,
+          "model_prob": 0.469,
+          "blended_prob": 0.4209,
           "market_prob": 0.4004,
           "push_prob": 0.0,
           "price": 140.0,
           "price_source": "posted",
-          "raw_edge": 0.0697,
-          "edge": 0.0209,
-          "ev_pct": 1.11
+          "raw_edge": 0.0686,
+          "edge": 0.0206,
+          "ev_pct": 1.03
         },
         {
           "market": "total",
           "side": "over",
           "line": 6.5,
           "label": "OVER 6.5",
-          "model_prob": 0.5471,
-          "blended_prob": 0.5141,
+          "model_prob": 0.5521,
+          "blended_prob": 0.5156,
           "market_prob": 0.5,
           "push_prob": 0.0,
           "price": -110.0,
           "price_source": "standard -110",
-          "raw_edge": 0.0471,
-          "edge": 0.0141,
-          "ev_pct": -1.85
+          "raw_edge": 0.0521,
+          "edge": 0.0156,
+          "ev_pct": -1.56
         }
       ],
       "on_card": false
@@ -1780,60 +1780,60 @@
       "away_name": "Washington Wizards",
       "provider": "DraftKings",
       "model": {
-        "home_win_prob": 0.7254,
-        "away_win_prob": 0.2746,
-        "total_mean": 219.3,
-        "margin_mean": 7.81
+        "home_win_prob": 0.7248,
+        "away_win_prob": 0.2752,
+        "total_mean": 219.31,
+        "margin_mean": 7.82
       },
       "markets": {
         "moneyline": {
           "home": {
-            "model_prob": 0.7254,
-            "blended_prob": 0.7507,
+            "model_prob": 0.7248,
+            "blended_prob": 0.7505,
             "market_prob": 0.7616,
             "push_prob": 0.0,
             "price": -382.0,
             "price_source": "posted",
-            "raw_edge": -0.0362,
-            "edge": -0.0109,
-            "ev_pct": -5.28
+            "raw_edge": -0.0368,
+            "edge": -0.011,
+            "ev_pct": -5.3
           },
           "away": {
-            "model_prob": 0.2746,
-            "blended_prob": 0.2493,
+            "model_prob": 0.2752,
+            "blended_prob": 0.2495,
             "market_prob": 0.2384,
             "push_prob": 0.0,
             "price": 303.0,
             "price_source": "posted",
-            "raw_edge": 0.0362,
-            "edge": 0.0109,
-            "ev_pct": 0.47
+            "raw_edge": 0.0368,
+            "edge": 0.011,
+            "ev_pct": 0.54
           },
           "line": null,
           "label": "NY -382 / WSH +303"
         },
         "spread": {
           "home": {
-            "model_prob": 0.4483,
-            "blended_prob": 0.4845,
+            "model_prob": 0.4505,
+            "blended_prob": 0.4851,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": -0.0517,
-            "edge": -0.0155,
-            "ev_pct": -7.51
+            "raw_edge": -0.0495,
+            "edge": -0.0149,
+            "ev_pct": -7.38
           },
           "away": {
-            "model_prob": 0.5517,
-            "blended_prob": 0.5155,
+            "model_prob": 0.5495,
+            "blended_prob": 0.5149,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": 0.0517,
-            "edge": 0.0155,
-            "ev_pct": -1.58
+            "raw_edge": 0.0495,
+            "edge": 0.0149,
+            "ev_pct": -1.71
           },
           "line": -9.5,
           "priced": true,
@@ -1841,26 +1841,26 @@
         },
         "total": {
           "over": {
-            "model_prob": 0.5572,
-            "blended_prob": 0.5171,
+            "model_prob": 0.56,
+            "blended_prob": 0.518,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": 0.0572,
-            "edge": 0.0171,
-            "ev_pct": -1.27
+            "raw_edge": 0.06,
+            "edge": 0.018,
+            "ev_pct": -1.11
           },
           "under": {
-            "model_prob": 0.4428,
-            "blended_prob": 0.4829,
+            "model_prob": 0.44,
+            "blended_prob": 0.482,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": -0.0572,
-            "edge": -0.0171,
-            "ev_pct": -7.82
+            "raw_edge": -0.06,
+            "edge": -0.018,
+            "ev_pct": -7.98
           },
           "line": 216.5,
           "label": "OVER 216.5 / UNDER 216.5"
@@ -1871,15 +1871,15 @@
         "side": "over",
         "line": 216.5,
         "label": "OVER 216.5",
-        "model_prob": 0.5572,
-        "blended_prob": 0.5171,
+        "model_prob": 0.56,
+        "blended_prob": 0.518,
         "market_prob": 0.5,
         "push_prob": 0.0,
         "price": -110.0,
         "price_source": "standard -110",
-        "raw_edge": 0.0572,
-        "edge": 0.0171,
-        "ev_pct": -1.27,
+        "raw_edge": 0.06,
+        "edge": 0.018,
+        "ev_pct": -1.11,
         "grade": "WATCH"
       },
       "edges": [
@@ -1888,45 +1888,45 @@
           "side": "over",
           "line": 216.5,
           "label": "OVER 216.5",
-          "model_prob": 0.5572,
-          "blended_prob": 0.5171,
+          "model_prob": 0.56,
+          "blended_prob": 0.518,
           "market_prob": 0.5,
           "push_prob": 0.0,
           "price": -110.0,
           "price_source": "standard -110",
-          "raw_edge": 0.0572,
-          "edge": 0.0171,
-          "ev_pct": -1.27
+          "raw_edge": 0.06,
+          "edge": 0.018,
+          "ev_pct": -1.11
         },
         {
           "market": "spread",
           "side": "away",
           "line": -9.5,
           "label": "WSH +9.5",
-          "model_prob": 0.5517,
-          "blended_prob": 0.5155,
+          "model_prob": 0.5495,
+          "blended_prob": 0.5149,
           "market_prob": 0.5,
           "push_prob": 0.0,
           "price": -110.0,
           "price_source": "standard -110",
-          "raw_edge": 0.0517,
-          "edge": 0.0155,
-          "ev_pct": -1.58
+          "raw_edge": 0.0495,
+          "edge": 0.0149,
+          "ev_pct": -1.71
         },
         {
           "market": "moneyline",
           "side": "away",
           "line": null,
           "label": "WSH moneyline +303",
-          "model_prob": 0.2746,
-          "blended_prob": 0.2493,
+          "model_prob": 0.2752,
+          "blended_prob": 0.2495,
           "market_prob": 0.2384,
           "push_prob": 0.0,
           "price": 303.0,
           "price_source": "posted",
-          "raw_edge": 0.0362,
-          "edge": 0.0109,
-          "ev_pct": 0.47
+          "raw_edge": 0.0368,
+          "edge": 0.011,
+          "ev_pct": 0.54
         }
       ],
       "on_card": false
@@ -1941,34 +1941,34 @@
       "away_name": "Ottawa Senators",
       "provider": "DraftKings",
       "model": {
-        "home_win_prob": 0.4829,
-        "away_win_prob": 0.5171,
-        "total_mean": 5.64,
-        "margin_mean": -0.1
+        "home_win_prob": 0.485,
+        "away_win_prob": 0.515,
+        "total_mean": 5.65,
+        "margin_mean": -0.09
       },
       "markets": {
         "moneyline": {
           "home": {
-            "model_prob": 0.4829,
-            "blended_prob": 0.507,
+            "model_prob": 0.485,
+            "blended_prob": 0.5076,
             "market_prob": 0.5174,
             "push_prob": 0.0,
             "price": -118.0,
             "price_source": "posted",
-            "raw_edge": -0.0344,
-            "edge": -0.0103,
-            "ev_pct": -6.33
+            "raw_edge": -0.0324,
+            "edge": -0.0097,
+            "ev_pct": -6.21
           },
           "away": {
-            "model_prob": 0.5171,
-            "blended_prob": 0.493,
+            "model_prob": 0.515,
+            "blended_prob": 0.4924,
             "market_prob": 0.4826,
             "push_prob": 0.0,
             "price": -102.0,
             "price_source": "posted",
-            "raw_edge": 0.0344,
-            "edge": 0.0103,
-            "ev_pct": -2.37
+            "raw_edge": 0.0324,
+            "edge": 0.0097,
+            "ev_pct": -2.5
           },
           "line": null,
           "label": "MTL -118 / OTT -102"
@@ -1983,77 +1983,77 @@
         },
         "total": {
           "over": {
-            "model_prob": 0.4659,
-            "blended_prob": 0.4898,
+            "model_prob": 0.4643,
+            "blended_prob": 0.4893,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": -0.0341,
-            "edge": -0.0102,
-            "ev_pct": -6.5
+            "raw_edge": -0.0357,
+            "edge": -0.0107,
+            "ev_pct": -6.59
           },
           "under": {
-            "model_prob": 0.5341,
-            "blended_prob": 0.5102,
+            "model_prob": 0.5357,
+            "blended_prob": 0.5107,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": 0.0341,
-            "edge": 0.0102,
-            "ev_pct": -2.59
+            "raw_edge": 0.0357,
+            "edge": 0.0107,
+            "ev_pct": -2.5
           },
           "line": 5.5,
           "label": "OVER 5.5 / UNDER 5.5"
         }
       },
       "best": {
-        "market": "moneyline",
-        "side": "away",
-        "line": null,
-        "label": "OTT moneyline -102",
-        "model_prob": 0.5171,
-        "blended_prob": 0.493,
-        "market_prob": 0.4826,
+        "market": "total",
+        "side": "under",
+        "line": 5.5,
+        "label": "UNDER 5.5",
+        "model_prob": 0.5357,
+        "blended_prob": 0.5107,
+        "market_prob": 0.5,
         "push_prob": 0.0,
-        "price": -102.0,
-        "price_source": "posted",
-        "raw_edge": 0.0344,
-        "edge": 0.0103,
-        "ev_pct": -2.37,
+        "price": -110.0,
+        "price_source": "standard -110",
+        "raw_edge": 0.0357,
+        "edge": 0.0107,
+        "ev_pct": -2.5,
         "grade": "WATCH"
       },
       "edges": [
-        {
-          "market": "moneyline",
-          "side": "away",
-          "line": null,
-          "label": "OTT moneyline -102",
-          "model_prob": 0.5171,
-          "blended_prob": 0.493,
-          "market_prob": 0.4826,
-          "push_prob": 0.0,
-          "price": -102.0,
-          "price_source": "posted",
-          "raw_edge": 0.0344,
-          "edge": 0.0103,
-          "ev_pct": -2.37
-        },
         {
           "market": "total",
           "side": "under",
           "line": 5.5,
           "label": "UNDER 5.5",
-          "model_prob": 0.5341,
-          "blended_prob": 0.5102,
+          "model_prob": 0.5357,
+          "blended_prob": 0.5107,
           "market_prob": 0.5,
           "push_prob": 0.0,
           "price": -110.0,
           "price_source": "standard -110",
-          "raw_edge": 0.0341,
-          "edge": 0.0102,
-          "ev_pct": -2.59
+          "raw_edge": 0.0357,
+          "edge": 0.0107,
+          "ev_pct": -2.5
+        },
+        {
+          "market": "moneyline",
+          "side": "away",
+          "line": null,
+          "label": "OTT moneyline -102",
+          "model_prob": 0.515,
+          "blended_prob": 0.4924,
+          "market_prob": 0.4826,
+          "push_prob": 0.0,
+          "price": -102.0,
+          "price_source": "posted",
+          "raw_edge": 0.0324,
+          "edge": 0.0097,
+          "ev_pct": -2.5
         }
       ],
       "on_card": false
@@ -2068,60 +2068,60 @@
       "away_name": "Vanderbilt Commodores",
       "provider": "DraftKings",
       "model": {
-        "home_win_prob": 0.3198,
-        "away_win_prob": 0.6802,
-        "total_mean": 151.26,
-        "margin_mean": -7.08
+        "home_win_prob": 0.3219,
+        "away_win_prob": 0.6781,
+        "total_mean": 151.41,
+        "margin_mean": -6.98
       },
       "markets": {
         "moneyline": {
           "home": {
-            "model_prob": 0.3198,
-            "blended_prob": 0.2253,
+            "model_prob": 0.3219,
+            "blended_prob": 0.2256,
             "market_prob": 0.2086,
             "push_prob": 0.0,
             "price": 360.0,
             "price_source": "posted",
-            "raw_edge": 0.1111,
-            "edge": 0.0167,
-            "ev_pct": 3.64
+            "raw_edge": 0.1133,
+            "edge": 0.017,
+            "ev_pct": 3.79
           },
           "away": {
-            "model_prob": 0.6802,
-            "blended_prob": 0.7747,
+            "model_prob": 0.6781,
+            "blended_prob": 0.7744,
             "market_prob": 0.7914,
             "push_prob": 0.0,
             "price": -470.0,
             "price_source": "posted",
-            "raw_edge": -0.1111,
-            "edge": -0.0167,
-            "ev_pct": -6.05
+            "raw_edge": -0.1133,
+            "edge": -0.017,
+            "ev_pct": -6.09
           },
           "line": null,
           "label": "CAL +360 / VAN -470"
         },
         "spread": {
           "home": {
-            "model_prob": 0.5615,
-            "blended_prob": 0.5092,
+            "model_prob": 0.562,
+            "blended_prob": 0.5093,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": 0.0615,
-            "edge": 0.0092,
-            "ev_pct": -2.79
+            "raw_edge": 0.062,
+            "edge": 0.0093,
+            "ev_pct": -2.77
           },
           "away": {
-            "model_prob": 0.4385,
-            "blended_prob": 0.4908,
+            "model_prob": 0.438,
+            "blended_prob": 0.4907,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": -0.0615,
-            "edge": -0.0092,
-            "ev_pct": -6.31
+            "raw_edge": -0.062,
+            "edge": -0.0093,
+            "ev_pct": -6.32
           },
           "line": 9.5,
           "priced": true,
@@ -2129,26 +2129,26 @@
         },
         "total": {
           "over": {
-            "model_prob": 0.4897,
-            "blended_prob": 0.4985,
+            "model_prob": 0.491,
+            "blended_prob": 0.4986,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": -0.0103,
-            "edge": -0.0015,
-            "ev_pct": -4.84
+            "raw_edge": -0.009,
+            "edge": -0.0014,
+            "ev_pct": -4.8
           },
           "under": {
-            "model_prob": 0.5103,
-            "blended_prob": 0.5015,
+            "model_prob": 0.509,
+            "blended_prob": 0.5014,
             "market_prob": 0.5,
             "push_prob": 0.0,
             "price": -110.0,
             "price_source": "standard -110",
-            "raw_edge": 0.0103,
-            "edge": 0.0015,
-            "ev_pct": -4.25
+            "raw_edge": 0.009,
+            "edge": 0.0014,
+            "ev_pct": -4.29
           },
           "line": 151.5,
           "label": "OVER 151.5 / UNDER 151.5"
@@ -2159,15 +2159,15 @@
         "side": "home",
         "line": 9.5,
         "label": "CAL +9.5",
-        "model_prob": 0.5615,
-        "blended_prob": 0.5092,
+        "model_prob": 0.562,
+        "blended_prob": 0.5093,
         "market_prob": 0.5,
         "push_prob": 0.0,
         "price": -110.0,
         "price_source": "standard -110",
-        "raw_edge": 0.0615,
-        "edge": 0.0092,
-        "ev_pct": -2.79,
+        "raw_edge": 0.062,
+        "edge": 0.0093,
+        "ev_pct": -2.77,
         "grade": null
       },
       "edges": [
@@ -2176,30 +2176,30 @@
           "side": "home",
           "line": 9.5,
           "label": "CAL +9.5",
-          "model_prob": 0.5615,
-          "blended_prob": 0.5092,
+          "model_prob": 0.562,
+          "blended_prob": 0.5093,
           "market_prob": 0.5,
           "push_prob": 0.0,
           "price": -110.0,
           "price_source": "standard -110",
-          "raw_edge": 0.0615,
-          "edge": 0.0092,
-          "ev_pct": -2.79
+          "raw_edge": 0.062,
+          "edge": 0.0093,
+          "ev_pct": -2.77
         },
         {
           "market": "total",
           "side": "under",
           "line": 151.5,
           "label": "UNDER 151.5",
-          "model_prob": 0.5103,
-          "blended_prob": 0.5015,
+          "model_prob": 0.509,
+          "blended_prob": 0.5014,
           "market_prob": 0.5,
           "push_prob": 0.0,
           "price": -110.0,
           "price_source": "standard -110",
-          "raw_edge": 0.0103,
-          "edge": 0.0015,
-          "ev_pct": -4.25
+          "raw_edge": 0.009,
+          "edge": 0.0014,
+          "ev_pct": -4.29
         }
       ],
       "on_card": false

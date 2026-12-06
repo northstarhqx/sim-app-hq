@@ -2,50 +2,55 @@
   "meta": {
     "league": "NFL",
     "source": "ESPN public news feed",
-    "fetched_at": "2026-12-06T22:25:05+00:00",
+    "fetched_at": "2026-12-06T22:35:35+00:00",
     "count": 35,
     "matched_to_schedule": 3
   },
   "articles": [
     {
-      "id": "nfl-50707490",
+      "id": "nfl-50707547",
       "sport": "NFL",
-      "headline": "Why Eric Moody is excited about Cam Ward, Carnell Tate moving forward",
-      "summary": "Why Eric Moody is excited about Cam Ward, Carnell Tate moving forward",
-      "published": "2026-12-06T22:17:54Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50707490/why-eric-moody-excited-cam-ward-carnell-tate-moving-forward",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_fantasy_ward_and_tate/dm_261206_fantasy_ward_and_tate.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [
-        "Cam Ward",
-        "Carnell Tate"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50706420",
-      "sport": "NFL",
-      "headline": "Browns LB Carson Schwesinger fractures tibia, fibula, will undergo surgery",
-      "summary": "Carson Schwesinger suffered tibia and fibula fractures and will have surgery Sunday night.",
-      "published": "2026-12-06T22:17:07Z",
-      "byline": "Daniel Oyefusi",
-      "url": "https://www.espn.com/nfl/story/_/id/50706420/browns-carson-schwesinger-ankle-carted-vs-bengals",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756508_600x600_1-1.jpg",
+      "headline": "49ers poke fun at Giants multiple times to headline NFL Week 13 trolls",
+      "summary": "NFL teams remained petty in Week 13, led by multiple posts from the San Francisco 49ers aimed at the New York Giants.",
+      "published": "2026-12-06T22:28:51Z",
+      "byline": "Anthony Gharib",
+      "url": "https://www.espn.com/nfl/story/_/id/50707547/nfl-week-13-trolls",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756552_608x342_16-9.jpg",
       "premium": false,
       "source": "ESPN",
       "teams": [
         {
+          "espn_id": "25",
+          "abbr": "SF",
+          "name": "San Francisco 49ers"
+        },
+        {
+          "espn_id": "19",
+          "abbr": "NYG",
+          "name": "New York Giants"
+        },
+        {
           "espn_id": "5",
           "abbr": "CLE",
           "name": "Cleveland Browns"
+        },
+        {
+          "espn_id": "4",
+          "abbr": "CIN",
+          "name": "Cincinnati Bengals"
+        },
+        {
+          "espn_id": "8",
+          "abbr": "DET",
+          "name": "Detroit Lions"
+        },
+        {
+          "espn_id": "1",
+          "abbr": "ATL",
+          "name": "Atlanta Falcons"
         }
       ],
-      "players": [
-        "Carson Schwesinger"
-      ],
+      "players": [],
       "game_ids": []
     },
     {
@@ -53,7 +58,7 @@
       "sport": "NFL",
       "headline": "NFL Week 13: Big takeaways, questions and fantasy spin from Sunday's games",
       "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 13.",
-      "published": "2026-12-06T22:16:48Z",
+      "published": "2026-12-06T22:24:15Z",
       "byline": "NFL Nation",
       "url": "https://www.espn.com/nfl/story/_/id/50703785/week-13-sunday-games-takeaways-questions-2026",
       "image": "https://a.espncdn.com/photo/2026/1206/r1756474_608x342_16-9.jpg",
@@ -112,6 +117,47 @@
         }
       ],
       "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50707490",
+      "sport": "NFL",
+      "headline": "Why Eric Moody is excited about Cam Ward, Carnell Tate moving forward",
+      "summary": "Why Eric Moody is excited about Cam Ward, Carnell Tate moving forward",
+      "published": "2026-12-06T22:17:54Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50707490/why-eric-moody-excited-cam-ward-carnell-tate-moving-forward",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_fantasy_ward_and_tate/dm_261206_fantasy_ward_and_tate.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [
+        "Cam Ward",
+        "Carnell Tate"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50706420",
+      "sport": "NFL",
+      "headline": "Browns LB Carson Schwesinger fractures tibia, fibula, will undergo surgery",
+      "summary": "Carson Schwesinger suffered tibia and fibula fractures and will have surgery Sunday night.",
+      "published": "2026-12-06T22:17:07Z",
+      "byline": "Daniel Oyefusi",
+      "url": "https://www.espn.com/nfl/story/_/id/50706420/browns-carson-schwesinger-ankle-carted-vs-bengals",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756508_600x600_1-1.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "5",
+          "abbr": "CLE",
+          "name": "Cleveland Browns"
+        }
+      ],
+      "players": [
+        "Carson Schwesinger"
+      ],
       "game_ids": []
     },
     {
@@ -1155,21 +1201,6 @@
       "byline": "ESPN Fantasy",
       "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50647884/nfl-fantasy-football-rankings-2026-qb-quarterback",
       "image": "https://a.espncdn.com/photo/2026/1108/r1743046_1296x729_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50648493",
-      "sport": "NFL",
-      "headline": "Fantasy football rankings for Week 13: Kicker",
-      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-      "published": "2026-12-06T13:29:21Z",
-      "byline": "ESPN Fantasy",
-      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648493/nfl-fantasy-football-rankings-2026-k-kicker",
-      "image": "https://a.espncdn.com/photo/2026/0903/r1711066_1296x729_16-9.jpg",
       "premium": false,
       "source": "ESPN",
       "teams": [],
