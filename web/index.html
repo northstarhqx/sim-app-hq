@@ -3,137 +3,111 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Apex Sim — NFL, NHL &amp; NBA Monte Carlo Intelligence</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2716%27 fill=%27%230A84FF%27/%3E%3Cpath d=%27M32 14L48 48H39L32 32L25 48H16L32 14Z%27 fill=%27white%27/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="css/styles.css" />
+  <title>APEX SIM — Monte Carlo Sports Desk</title>
+  <meta name="description" content="Fifty thousand Monte Carlo trials per matchup across the NBA, NHL and NFL, settled every morning at 06:00 Athens." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%2305060a%27/%3E%3Cpath d=%27M18 46V26l14-10 14 10v20%27 fill=%27none%27 stroke=%27%23f2a93b%27 stroke-width=%273%27/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/arena.css" />
   <script defer src="js/app.js"></script>
+  <script defer src="js/ui.js"></script>
 </head>
 <body>
-  <div class="ambient-glow" aria-hidden="true"></div>
 
-  <header class="topbar">
+  <!-- ── Top bar ─────────────────────────────────────────────────────────── -->
+  <header class="topbar" id="topbar">
     <div class="topbar-inner">
-      <div class="brand" role="button" tabindex="0" data-view="all">
-        <div class="brand-mark" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M3 17l5-5 4 4 9-10" />
-            <path d="M17 6h4v4" />
-          </svg>
-        </div>
-        <div class="brand-text">
-          <span class="brand-title">Apex Sim</span>
-          <span class="brand-sub">Monte Carlo Sports Engine</span>
-        </div>
+      <div class="brand" data-view="all" role="button" tabindex="0" aria-label="APEX SIM — all slate">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none"><path d="M8 34V17l12-9 12 9v17" stroke="currentColor" stroke-width="2.2" /><path d="M15 34V19l5-4 5 4v15" stroke="currentColor" stroke-width="1.1" opacity=".55" /></svg>
+        </span>
+        <span class="brand-word">APEX<em>/</em>SIM</span>
       </div>
 
-      <nav class="nav-pills" aria-label="Primary sections">
-        <button class="nav-pill active" data-view="all">
-          <span>All Games</span>
-          <span class="pill-count" id="count-all">--</span>
-        </button>
-        <button class="nav-pill" data-view="NBA">
-          <span class="sport-dot sport-nba"></span>
-          <span>NBA</span>
-          <span class="pill-count" id="count-nba">--</span>
-        </button>
-        <button class="nav-pill" data-view="NHL">
-          <span class="sport-dot sport-nhl"></span>
-          <span>NHL</span>
-          <span class="pill-count" id="count-nhl">--</span>
-        </button>
-        <button class="nav-pill" data-view="NFL">
-          <span class="sport-dot sport-nfl"></span>
-          <span>NFL</span>
-          <span class="pill-count" id="count-nfl">--</span>
-        </button>
-        <button class="nav-pill" data-view="props">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <circle cx="12" cy="8" r="4" />
-            <path d="M5 20a7 7 0 0 1 14 0" />
-          </svg>
-          <span>Player Props</span>
-          <span class="pill-count" id="count-props">--</span>
-        </button>
-        <button class="nav-pill" data-view="news">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <path d="M4 5h16v14H4z" />
-            <path d="M8 9h8M8 13h8M8 17h5" />
-          </svg>
-          <span>News</span>
-          <span class="pill-count" id="count-news">--</span>
-        </button>
+      <nav class="seg" id="league-seg" aria-label="Leagues and surfaces">
+        <button class="nav-pill active" data-view="all" type="button">ALL <b id="count-all">--</b></button>
+        <button class="nav-pill" data-view="NBA" type="button">NBA <b id="count-nba">--</b></button>
+        <button class="nav-pill" data-view="NHL" type="button">NHL <b id="count-nhl">--</b></button>
+        <button class="nav-pill" data-view="NFL" type="button">NFL <b id="count-nfl">--</b></button>
+        <button class="nav-pill" data-view="props" type="button">PROPS <b id="count-props">--</b></button>
+        <button class="nav-pill" data-view="news" type="button">WIRE <b id="count-news">--</b></button>
       </nav>
 
-      <div class="search-wrap">
-        <svg class="search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-          <circle cx="11" cy="11" r="7" />
-          <path d="M21 21l-4.35-4.35" />
-        </svg>
-        <input
-          id="search-input"
-          type="search"
-          placeholder="Search teams, players, props, news..."
-          autocomplete="off"
-          aria-label="Search teams, players, props, or news"
-        />
-        <kbd class="search-kbd" aria-hidden="true">/</kbd>
+      <div class="topbar-right">
+        <span class="live"><i></i>LIVE MODEL</span>
+        <span class="topbar-clock" id="athens-clock">ATHENS --:--</span>
       </div>
     </div>
   </header>
 
   <main class="shell">
-    <section class="telemetry-bar" aria-label="Simulation status">
-      <div class="telemetry-left">
-        <span class="live-badge">
-          <span class="live-dot"></span>
-          <span id="status-trials">Loading engine...</span>
-        </span>
-        <span class="telemetry-sep" aria-hidden="true"></span>
-        <span class="telemetry-item" id="status-updated">Updated --</span>
+
+    <!-- ── Masthead ──────────────────────────────────────────────────────── -->
+    <section class="hero">
+      <div class="hero-left">
+        <div class="hero-kicker">MONTE CARLO DESK · NBA / NHL / NFL</div>
+        <h1 class="hero-title">Tonight's <em>board</em></h1>
+        <p class="hero-sub">Every matchup simulated fifty thousand times against live rosters, confirmed starters, goalie assignments and kickoff weather. Settled each morning at 06:00 Athens.</p>
       </div>
-      <div class="telemetry-right" id="telemetry-stats"></div>
+      <div class="hero-right">
+        <div class="hero-stat"><span class="hero-stat-k">Slate</span><b id="status-trials">—</b></div>
+        <div class="hero-stat"><span class="hero-stat-k">Last build</span><b id="status-updated">—</b></div>
+        <div class="hero-pills" id="telemetry-stats"></div>
+      </div>
     </section>
 
-    <section class="sub-toolbar hidden" id="sub-toolbar" aria-label="Filters"></section>
-
-    <section class="status-card" id="status-card">
-      <div class="spinner" aria-hidden="true"></div>
-      <p id="status-message">Loading Monte Carlo simulation bundle...</p>
+    <!-- ── Toolbar ───────────────────────────────────────────────────────── -->
+    <section class="toolbar" aria-label="Search and filters">
+      <div class="search">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8" /><path d="m16.5 16.5 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></svg>
+        <input id="search-input" type="search" placeholder="Search teams, players, props, venues…" autocomplete="off" spellcheck="false" aria-label="Search slate" />
+        <kbd>/</kbd>
+      </div>
+      <div class="toolbar-hint">Press <b>/</b> to search · <b>↵</b> opens the model · <b>esc</b> closes</div>
     </section>
 
-    <section id="content-root" class="content-root" aria-live="polite"></section>
+    <div id="sub-toolbar" class="sub-toolbar hidden"></div>
+
+    <!-- ── Loading / error state ─────────────────────────────────────────── -->
+    <div id="status-card" class="status-card">
+      <span class="spinner" aria-hidden="true"></span>
+      <p id="status-message">Loading simulation bundle…</p>
+    </div>
+
+    <!-- ── Content ───────────────────────────────────────────────────────── -->
+    <div id="content-root" class="content-root" aria-live="polite"></div>
+
+    <footer class="site-foot">
+      <span>Open-Meteo forecast · ESPN wire · deterministic seed</span>
+      <span class="foot-sep">·</span>
+      <span>Model v094 · 50,000 trials / matchup</span>
+      <span class="foot-right">Next build 06:00 Athens</span>
+    </footer>
   </main>
 
+  <!-- ── Matchup drawer ──────────────────────────────────────────────────── -->
   <div class="drawer-backdrop" id="drawer-backdrop" aria-hidden="true"></div>
-  <aside
-    class="detail-drawer"
-    id="detail-drawer"
-    role="dialog"
-    aria-modal="true"
-    aria-labelledby="drawer-title"
-    aria-hidden="true"
-  >
-    <div class="drawer-header" id="drawer-header">
+  <aside class="detail-drawer" id="detail-drawer" role="dialog" aria-modal="true" aria-label="Matchup detail" aria-hidden="true">
+    <header class="drawer-head">
       <div class="drawer-title-row">
-        <span id="drawer-sport-badge" class="sport-badge">NFL</span>
-        <span id="drawer-meta-time" class="drawer-meta-time"></span>
-        <button class="icon-btn" id="drawer-close" aria-label="Close matchup details">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-            <path d="M18 6L6 18M6 6l12 12" />
-          </svg>
+        <span class="sport-badge" id="drawer-sport-badge" data-sport="NBA">NBA</span>
+        <span class="drawer-meta-time" id="drawer-meta-time">—</span>
+        <button class="drawer-close" id="drawer-close" type="button" aria-label="Close matchup detail">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" /></svg>
         </button>
       </div>
-      <h2 id="drawer-title" class="sr-only">Matchup Details</h2>
       <div class="drawer-scoreboard" id="drawer-scoreboard"></div>
-      <div class="drawer-tabs" id="drawer-tabs" role="tablist">
-        <button class="drawer-tab active" data-dtab="sim" role="tab">Simulation</button>
-        <button class="drawer-tab" data-dtab="lineups" role="tab">Lineups &amp; Injuries</button>
-        <button class="drawer-tab" data-dtab="weather" role="tab">Weather</button>
-        <button class="drawer-tab" data-dtab="props" role="tab">Player Props</button>
-        <button class="drawer-tab" data-dtab="news" role="tab">News</button>
-      </div>
-    </div>
+      <nav class="drawer-tabs" aria-label="Detail sections">
+        <button class="drawer-tab active" data-dtab="sim" type="button">Simulation</button>
+        <button class="drawer-tab" data-dtab="lineups" type="button">Lineups</button>
+        <button class="drawer-tab" data-dtab="weather" type="button">Weather</button>
+        <button class="drawer-tab" data-dtab="props" type="button">Props</button>
+        <button class="drawer-tab" data-dtab="news" type="button">Wire</button>
+      </nav>
+    </header>
     <div class="drawer-body" id="drawer-body"></div>
   </aside>
+
 </body>
 </html>

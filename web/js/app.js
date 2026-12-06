@@ -70,9 +70,15 @@
     if (!iso) return "";
     const d = new Date(iso);
     if (Number.isNaN(d.getTime())) return iso;
-    return d.toLocaleString(undefined, {
-      month: "short", day: "numeric", hour: "numeric", minute: "2-digit",
-    });
+    try {
+      return d.toLocaleString("en-GB", {
+        timeZone: "Europe/Athens",
+        month: "short", day: "numeric",
+        hour: "2-digit", minute: "2-digit", hour12: false,
+      }).replace(",", " ·") + " ATH";
+    } catch {
+      return d.toLocaleString(undefined, { month: "short", day: "numeric", hour: "2-digit", minute: "2-digit" });
+    }
   }
 
   function labelize(key) {
@@ -175,59 +181,42 @@
     const stateTag = g.status === "in" ? " · LIVE" : g.status === "post" ? " · FINAL" : "";
 
     return `
-      <article class="game-card" data-sport="${esc(g.sport)}" data-game-id="${esc(g.id)}" style="animation-delay:${Math.min(index, 12) * 28}ms" tabindex="0">
-        <div class="game-card-top">
-          <div style="display:flex;align-items:center;gap:8px;">
-            <span class="sport-badge" data-sport="${esc(g.sport)}">${esc(g.sport)}</span>
-            <span class="game-time">${esc(fmtTime(g.start_time))}${esc(stateTag)}</span>
-          </div>
+      <article class="game-card" data-sport="${esc(g.sport)}" data-game-id="${esc(g.id)}" style="animation-delay:${Math.min(index, 12) * 28}ms" tabindex="0" aria-label="${esc(away.name)} at ${esc(home.name)}">
+        <div class="gc-top">
+          <span class="sport-badge" data-sport="${esc(g.sport)}">${esc(g.sport)}</span>
+          <span class="gc-time">${esc(fmtTime(g.start_time))}${esc(stateTag)}</span>
+          <span class="gc-dot">·</span>
+          <span class="gc-venue">${esc(g.venue?.name || "")}</span>
+          <span class="gc-spacer"></span>
           ${wxSummaryPill(g)}
         </div>
 
-        <div class="teams-stack">
-          <div class="team-row">
-            <div class="team-info">
-              ${teamLogoHtml(away)}
-              <div class="team-name-wrap">
-                <div class="team-name">${esc(away.name)}</div>
-                <div class="team-meta">${esc(away.record || "Record --")} · Away</div>
-              </div>
-            </div>
-            <div class="team-nums">
-              <span class="proj-score">${scA}</span>
-              <span class="win-pct ${wpA >= wpH ? "fav" : ""}">${fmtPct(wpA)}</span>
-            </div>
+        <div class="gc-teams">
+          <div class="gc-team">
+            ${teamLogoHtml(away, "team-logo")}
+            <div class="gc-id"><b>${esc(away.name)}</b><span>${esc(away.record || "—")} · AWAY</span></div>
+            <div class="gc-score">${scA}</div>
           </div>
-
-          <div class="team-row">
-            <div class="team-info">
-              ${teamLogoHtml(home)}
-              <div class="team-name-wrap">
-                <div class="team-name">${esc(home.name)}</div>
-                <div class="team-meta">${esc(home.record || "Record --")} · Home</div>
-              </div>
-            </div>
-            <div class="team-nums">
-              <span class="proj-score">${scH}</span>
-              <span class="win-pct ${wpH > wpA ? "fav" : ""}">${fmtPct(wpH)}</span>
-            </div>
+          <div class="gc-team">
+            ${teamLogoHtml(home, "team-logo")}
+            <div class="gc-id"><b>${esc(home.name)}</b><span>${esc(home.record || "—")} · HOME</span></div>
+            <div class="gc-score">${scH}</div>
           </div>
         </div>
 
-        <div class="prob-bar" aria-label="Win probability split">
-          <div class="prob-away" style="width:${(wpA * 100).toFixed(1)}%"></div>
-          <div class="prob-home" style="width:${(wpH * 100).toFixed(1)}%"></div>
+        <div class="gc-split" aria-label="Win probability split"><i style="width:${(wpA * 100).toFixed(1)}%"></i></div>
+        <div class="gc-pcts">
+          <span>${fmtPct(wpA, 0)}</span>
+          <span class="dim">win probability</span>
+          <span>${fmtPct(wpH, 0)}</span>
         </div>
 
-        <div class="card-footer">
-          <div class="card-chips">
-            <span class="chip">O/U ${total}</span>
-            <span class="chip">${esc(favLabel)}</span>
-            <span class="chip">OT ${otPct}</span>
-            ${propsCount ? `<span class="chip">${propsCount} props</span>` : ""}
-            ${newsCount ? `<span class="chip">${newsCount} news</span>` : ""}
-          </div>
-          <span class="card-cta">Inspect →</span>
+        <div class="gc-foot">
+          <span class="chip">O/U ${total}</span>
+          <span class="chip">${esc(favLabel)}</span>
+          <span class="chip">OT ${otPct}</span>
+          ${propsCount ? `<span class="chip">${propsCount} props</span>` : ""}
+          <span class="card-cta">Open model →</span>
         </div>
       </article>
     `;
@@ -251,20 +240,19 @@
   function renderGamesView() {
     els.subToolbar.classList.add("hidden");
     const q = state.search.trim().toLowerCase();
-    const sportsOrder = state.view === "all" ? ["NFL", "NBA", "NHL"] : [state.view];
+    const sportsOrder = state.view === "all" ? ["NBA", "NHL", "NFL"] : [state.view];
     const htmlParts = [];
 
     for (const sp of sportsOrder) {
       const list = (state.data.games || []).filter(g => g.sport === sp && matchesSearch(g, q));
       if (!list.length) continue;
       htmlParts.push(`
-        <section class="section-block">
-          <div class="section-head">
-            <h2 class="section-title">
-              <span class="sport-dot sport-${sp.toLowerCase()}"></span>
-              <span>${sp} Matchups</span>
-            </h2>
-            <span class="section-count">${list.length} game${list.length === 1 ? "" : "s"}</span>
+        <section class="section-block" data-league="${sp}">
+          <div class="league-head">
+            <span class="league-bar"></span>
+            <h2 class="league-title">${sp} <em>matchups</em></h2>
+            <span class="league-count">${list.length} game${list.length === 1 ? "" : "s"}</span>
+            <span style="flex:1;height:1px;background:linear-gradient(90deg,var(--line-2),transparent);"></span>
           </div>
           <div class="games-grid">
             ${list.map((g, idx) => renderGameCard(g, idx)).join("")}
@@ -274,7 +262,7 @@
     }
 
     if (!htmlParts.length) {
-      els.content.innerHTML = `<div class="status-card"><p>No matchups match your current filter.</p></div>`;
+      els.content.innerHTML = `<div class="status-card"><p>No matchups match that search. Try a team, a player or a venue.</p></div>`;
       return;
     }
     els.content.innerHTML = htmlParts.join("");
