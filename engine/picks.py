@@ -41,6 +41,36 @@ MARKET_WEIGHT = 0.70
 # Leagues where the model is weaker than the pros model (no strength of schedule,
 # no injury feed) get a heavier pull toward the market before anything is graded.
 MARKET_WEIGHT_BY_LEAGUE = {"NCAAB": 0.85, "NCAAF": 0.85}
+
+
+def learned_weights() -> dict:
+    """Weights fitted from settled picks, if enough have accumulated.
+
+    engine/calibrate.py writes data/calibration.json once a league has enough
+    results to say anything. Defaults above apply until then.
+    """
+    path = config.DATA_DIR / "calibration.json"
+    if not path.exists():
+        return {}
+    try:
+        data = json.loads(path.read_text())
+    except Exception:
+        return {}
+    out = {}
+    for league, block in (data.get("leagues") or {}).items():
+        if block.get("source") == "fitted" and isinstance(block.get("market_weight"), (int, float)):
+            out[str(league).upper()] = float(block["market_weight"])
+    return out
+
+
+def league_weight(league: str) -> float:
+    lg = str(league).upper()
+    learned = learned_weights()
+    if lg in learned:
+        return learned[lg]
+    return MARKET_WEIGHT_BY_LEAGUE.get(lg, MARKET_WEIGHT)
+
+
 MAX_PICKS = 8            # a daily card people can actually read
 PRICE_FLOOR = -450.0     # ignore lottery-ticket dogs and unwieldy favourites
 PRICE_CEIL = 450.0
@@ -115,10 +145,6 @@ def push_prob(block, line):
     return max(0.0, p_le - p_lt)
 
 
-def league_weight(league: str) -> float:
-    return MARKET_WEIGHT_BY_LEAGUE.get(str(league).upper(), MARKET_WEIGHT)
-
-
 def side_block(model_prob, market_prob, price, push=0.0, price_source="posted", weight=None):
     """Blend the model toward the market and report edge, EV and what it saw."""
     if model_prob is None or market_prob is None or price is None:
@@ -143,15 +169,22 @@ def side_block(model_prob, market_prob, price, push=0.0, price_source="posted", 
     }
 
 
-def pick_side(blk_a, blk_b, side_a, side_b, label_a, label_b, market, line=None, market_a=None):
-    """Choose the better of the two sides of a two-way market."""
+def pick_side(blk_a, blk_b, side_a, side_b, label_a, label_b, market, line=None,
+              side_line_a=None, side_line_b=None):
+    """Choose the better of the two sides of a two-way market.
+
+    side_line_* is the handicap from that side's own point of view: the away
+    side of a home -9.5 spread is +9.5. Settlement needs the side's line, not
+    the home line, or every away pick settles backwards.
+    """
     if not blk_a or not blk_b:
         return None
     if blk_b["edge"] > blk_a["edge"]:
-        side, blk, label = side_b, blk_b, label_b
+        side, blk, label, side_line = side_b, blk_b, label_b, side_line_b
     else:
-        side, blk, label = side_a, blk_a, label_a
-    return {"market": market, "side": side, "line": line, "label": label, **blk}
+        side, blk, label, side_line = side_a, blk_a, label_a, side_line_a
+    return {"market": market, "side": side, "line": line, "side_line": side_line,
+            "label": label, **blk}
 
 
 def evaluate_game(sim_game: dict, line: dict) -> dict | None:
@@ -216,7 +249,8 @@ def evaluate_game(sim_game: dict, line: dict) -> dict | None:
             }
             p = pick_side(blk_h, blk_a, "home", "away",
                           f"{home} {float(hs):+.1f}", f"{away} {-float(hs):+.1f}",
-                          "spread", float(hs))
+                          "spread", float(hs),
+                          side_line_a=float(hs), side_line_b=-float(hs))
             if p:
                 graded.append(p)
         else:
@@ -254,7 +288,8 @@ def evaluate_game(sim_game: dict, line: dict) -> dict | None:
         }
         p = pick_side(blk_o, blk_u, "over", "under",
                       f"OVER {float(tot):.1f}", f"UNDER {float(tot):.1f}",
-                      "total", float(tot))
+                      "total", float(tot),
+                      side_line_a=float(tot), side_line_b=float(tot))
         if p:
             graded.append(p)
 
@@ -284,6 +319,64 @@ def evaluate_game(sim_game: dict, line: dict) -> dict | None:
         "best": top,
         "edges": graded,
     }
+
+
+def log_history(picks: list[dict], meta: dict) -> int:
+    """Append this run's graded picks to the immutable history file.
+
+    Written before any game is played, and committed by the daily job, so a
+    pick's price and edge cannot be revised after the result is known. A pick
+    already on file is never overwritten - re-running the pipeline on the same
+    slate leaves the original entry alone.
+    """
+    path = config.DATA_DIR / "pick_history.jsonl"
+    seen = set()
+    if path.exists():
+        for line in path.read_text().splitlines():
+            try:
+                prev = json.loads(line)
+                seen.add((prev.get("game_id"), prev.get("market")))
+            except json.JSONDecodeError:
+                continue
+
+    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    rows = []
+    for pick in picks:
+        best = pick.get("best") or {}
+        if not best.get("grade"):
+            continue
+        key = (pick.get("game_id"), best.get("market"))
+        if key in seen:
+            continue
+        seen.add(key)
+        rows.append({
+            "logged_at": now,
+            "game_id": pick.get("game_id"),
+            "sport": pick.get("sport"),
+            "date_et": None,
+            "start_time": pick.get("start_time"),
+            "market": best.get("market"),
+            "side": best.get("side"),
+            "line": best.get("line"),
+            "side_line": best.get("side_line"),
+            "price": best.get("price"),
+            "model_prob": best.get("model_prob"),
+            "market_prob": best.get("market_prob"),
+            "blended_prob": best.get("blended_prob"),
+            "edge": best.get("edge"),
+            "raw_edge": best.get("raw_edge"),
+            "grade": best.get("grade"),
+            "on_card": bool(pick.get("on_card")),
+            "label": best.get("label"),
+            "provider": pick.get("provider"),
+        })
+
+    if not rows:
+        return 0
+    with path.open("a") as fh:
+        for row in rows:
+            fh.write(json.dumps(row) + "\n")
+    return len(rows)
 
 
 def main() -> None:
@@ -357,6 +450,9 @@ def main() -> None:
                   f"{b['edge'] * 100:>6.1f}{b['raw_edge'] * 100:>7.1f}{b['ev_pct']:>7.1f}  {b['market']}")
     else:
         print("No play clears the thresholds today. That is a normal outcome.")
+    logged = log_history(picks, out["meta"])
+    if logged:
+        print(f"Logged {logged} graded pick(s) to data/pick_history.jsonl (locked before kickoff)")
     print(f"\nSaved to: {path}")
 
 

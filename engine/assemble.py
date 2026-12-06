@@ -207,6 +207,8 @@ def main() -> None:
         "news": all_news,
         "picks": all_picks,
         "picks_meta": picks_meta,
+        "pick_record": load_optional(config.DATA_DIR / "pick_record.json") or {},
+        "calibration": load_optional(config.DATA_DIR / "calibration.json") or {},
         "odds_meta": odds_meta,
     }
 

@@ -22,7 +22,7 @@ PY = sys.executable
 PRO_LEAGUES = ("nba", "nhl", "nfl")
 
 # Steps whose failure must not stop the night's build.
-SOFT_STEPS = ("Market lines", "Market picks")
+SOFT_STEPS = ("Market lines", "Market picks", "Settle logged picks")
 
 
 def run_step(label: str, cmd: list[str]) -> bool:
@@ -94,6 +94,9 @@ def main() -> None:
 
     if pro_leagues:
         steps.append(("Player Props Simulation", [PY, "engine/props/simulate_props.py", *pro_leagues, *sim_flags]))
+    # Settle yesterday's card first: the record feeds engine/calibrate.py, and the
+    # fitted weights are what today's picks are graded with.
+    steps.append(("Settle logged picks", [PY, "engine/settle_picks.py"]))
     steps.append(("Market picks (model vs posted line)", [PY, "engine/picks.py", "--leagues", *leagues]))
     steps.append(("Assemble data/data.json", [PY, "engine/assemble.py"]))
 

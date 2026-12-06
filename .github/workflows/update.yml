@@ -42,6 +42,11 @@ jobs:
         continue-on-error: true
         run: python engine/backtest.py --days 60
 
+      # Prints the running record into the Actions log. Non-blocking.
+      - name: Show the pick record
+        continue-on-error: true
+        run: python engine/settle_picks.py --report
+
       # Prints today's card into the Actions log. Non-blocking.
       - name: Show the picks card
         continue-on-error: true

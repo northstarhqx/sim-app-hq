@@ -645,6 +645,44 @@
     `;
   }
 
+
+  // ── Record & learning ──────────────────────────────────────────────────
+  function renderRecordStrip() {
+    const rec = state.data.pick_record || {};
+    const overall = rec.overall || {};
+    const settled = rec.settled || 0;
+    const calibration = state.data.calibration || {};
+    const fitted = Object.entries(calibration.leagues || {})
+      .filter(([, b]) => b && b.source === "fitted");
+
+    if (!settled) {
+      return `
+        <div class="record-strip empty">
+          <span class="rec-title">Record</span>
+          <span class="rec-body">No settled picks yet. Every pick is written to the repo before kickoff,
+          so when results land they are scored against a card that could not have been edited afterwards.</span>
+        </div>`;
+    }
+
+    const pct = v => (typeof v === "number" ? `${v >= 0 ? "+" : ""}${(v * 100).toFixed(1)}%` : "—");
+    const last = (rec.recent || []).slice(0, 12).map(r =>
+      `<i class="rec-dot ${r.result === "won" ? "won" : r.result === "lost" ? "lost" : "push"}"
+          title="${esc(r.label || "")} — ${esc(r.result || "")}"></i>`).join("");
+
+    return `
+      <div class="record-strip">
+        <span class="rec-title">Record</span>
+        <span class="rec-num">${overall.wins ?? 0}–${overall.losses ?? 0}${overall.pushes ? `–${overall.pushes}` : ""}</span>
+        <span class="rec-item"><em>ROI</em><b class="${(overall.roi ?? 0) >= 0 ? "pos" : "neg"}">${pct(overall.roi)}</b></span>
+        <span class="rec-item"><em>Hit rate</em><b>${overall.hit_rate != null ? `${(overall.hit_rate * 100).toFixed(1)}%` : "—"}</b></span>
+        <span class="rec-item"><em>Settled</em><b>${settled}</b></span>
+        ${rec.pending ? `<span class="rec-item"><em>Pending</em><b>${rec.pending}</b></span>` : ""}
+        <span class="rec-dots">${last}</span>
+        ${fitted.length ? `<span class="rec-learn">trust tuned from results:
+          ${fitted.map(([lg, b]) => `${esc(lg)} ${Number(b.market_weight).toFixed(2)}`).join(" · ")}</span>` : ""}
+      </div>`;
+  }
+
   function renderPicksView() {
     const meta = state.data.picks_meta || {};
     const all = state.data.picks || [];
@@ -685,6 +723,7 @@
             <span class="pk-pill">${meta.games_scanned ?? 0} lined games</span>
           </div>
         </div>
+        ${renderRecordStrip()}
         ${candidates.length
           ? `<div class="picks-grid">${candidates.map(renderPickCard).join("")}</div>`
           : `<div class="status-card"><p>No pick meets the bar with this filter. On a thin slate that is the correct answer — the model does not force a play every day.</p></div>`}
