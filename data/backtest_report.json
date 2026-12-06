@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:55:02Z",
+  "generated_at": "2026-12-06T22:25:28Z",
   "window_days": 60,
   "method": "point-in-time replay of each league's expectation formula; ratings built only from earlier dates",
   "leagues": {
@@ -90,7 +90,7 @@
     },
     "NFL": {
       "league": "NFL",
-      "games_scored": 64,
+      "games_scored": 71,
       "constants": {
         "shrink": 0.4,
         "hfa": 1.8,
@@ -98,37 +98,37 @@
         "approximate": false
       },
       "status": "ok",
-      "home_win_rate": 0.4741,
+      "home_win_rate": 0.4797,
       "brier": {
         "coin_flip": 0.25,
-        "home_rate_constant": 0.2499,
-        "model": 0.215,
-        "model_skill_vs_coinflip": 0.035
+        "home_rate_constant": 0.2501,
+        "model": 0.2192,
+        "model_skill_vs_coinflip": 0.0308
       },
-      "log_loss": 0.617,
-      "accuracy": 0.6406,
+      "log_loss": 0.6256,
+      "accuracy": 0.6338,
       "totals": {
-        "mae": 11.53,
-        "bias": -0.07
+        "mae": 11.38,
+        "bias": 0.45
       },
       "margin": {
-        "mae": 9.98,
-        "bias": 1.4
+        "mae": 10.17,
+        "bias": 0.68
       },
       "reliability": [
         {
           "bucket": "0.00-0.30",
-          "n": 9,
-          "predicted": 0.2547,
-          "realised": 0.1111,
-          "gap": -0.1436
+          "n": 10,
+          "predicted": 0.2506,
+          "realised": 0.1,
+          "gap": -0.1506
         },
         {
           "bucket": "0.30-0.40",
-          "n": 10,
-          "predicted": 0.3298,
-          "realised": 0.4,
-          "gap": 0.0702
+          "n": 13,
+          "predicted": 0.331,
+          "realised": 0.5385,
+          "gap": 0.2075
         },
         {
           "bucket": "0.50-0.60",
@@ -146,24 +146,24 @@
         },
         {
           "bucket": "0.70-1.00",
-          "n": 15,
-          "predicted": 0.7806,
-          "realised": 0.6,
-          "gap": -0.1806
+          "n": 16,
+          "predicted": 0.7804,
+          "realised": 0.625,
+          "gap": -0.1554
         }
       ],
       "calibration_fit": {
-        "temperature": 1.0,
-        "offset": -0.5,
-        "brier_raw_out_of_sample": 0.221,
-        "brier_calibrated_out_of_sample": 0.2321,
-        "delta": -0.0112
+        "temperature": 1.2,
+        "offset": -0.3,
+        "brier_raw_out_of_sample": 0.2461,
+        "brier_calibrated_out_of_sample": 0.255,
+        "delta": -0.0089
       },
       "opponent_adjusted": {
         "note": "Massey ratings on the same information; isolates the cost of using raw points for/against",
-        "brier": 0.218,
-        "delta_vs_model": -0.0031,
-        "margin_mae": 10.53
+        "brier": 0.2217,
+        "delta_vs_model": -0.0025,
+        "margin_mae": 10.59
       }
     },
     "NHL": {

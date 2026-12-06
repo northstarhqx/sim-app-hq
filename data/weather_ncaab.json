@@ -2,17 +2,9 @@
   "meta": {
     "league": "NCAAB",
     "source": "Open-Meteo (free, no key)",
-    "fetched_at": "2026-12-06T17:53:08+00:00"
+    "fetched_at": "2026-12-06T22:24:51+00:00"
   },
   "games": {
-    "ncaab-401906776": {
-      "game_id": "ncaab-401906776",
-      "available": false,
-      "roof": "unknown",
-      "notes": [
-        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
-      ]
-    },
     "ncaab-401909791": {
       "game_id": "ncaab-401909791",
       "available": false,
@@ -38,28 +30,52 @@
         "state_match": true,
         "matched": "Nashville, Tennessee, US"
       },
-      "temp_f": 63.1,
-      "feels_like_f": 62.9,
-      "wind_mph": 7.8,
-      "gust_mph": 21.9,
-      "wind_dir_deg": 188,
-      "wind_dir": "S",
-      "precip_prob_pct": 10,
+      "temp_f": 62.4,
+      "feels_like_f": 65.0,
+      "wind_mph": 1.1,
+      "gust_mph": 10.5,
+      "wind_dir_deg": 198,
+      "wind_dir": "SSW",
+      "precip_prob_pct": 16,
       "precip_in": 0.0,
       "snow_in": 0.0,
       "condition": "Overcast",
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-06T17:52:47+00:00"
+      "fetched_at": "2026-12-06T22:24:50+00:00"
     },
     "ncaab-401918059": {
       "game_id": "ncaab-401918059",
-      "available": false,
-      "roof": "unknown",
+      "venue": "Haas Pavilion",
+      "city": "Berkeley",
+      "state": "CA",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-07T01:00",
+      "location_match": {
+        "lat": 37.87159,
+        "lon": -122.27275,
+        "state_match": true,
+        "matched": "Berkeley, California, US"
+      },
+      "temp_f": 47.4,
+      "feels_like_f": 39.6,
+      "wind_mph": 12.9,
+      "gust_mph": 18.8,
+      "wind_dir_deg": 61,
+      "wind_dir": "ENE",
+      "precip_prob_pct": 0,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
       "notes": [
-        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
-      ]
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-06T22:24:51+00:00"
     }
   }
 }

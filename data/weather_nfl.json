@@ -2,209 +2,9 @@
   "meta": {
     "league": "NFL",
     "source": "Open-Meteo (free, no key)",
-    "fetched_at": "2026-12-06T17:52:07+00:00"
+    "fetched_at": "2026-12-06T22:24:29+00:00"
   },
   "games": {
-    "nfl-401873098": {
-      "game_id": "nfl-401873098",
-      "available": false,
-      "roof": "unknown",
-      "notes": [
-        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
-      ]
-    },
-    "nfl-401873100": {
-      "game_id": "nfl-401873100",
-      "venue": "Soldier Field",
-      "city": "Chicago",
-      "state": "IL",
-      "roof": "outdoor",
-      "indoor": false,
-      "source": "Open-Meteo",
-      "available": true,
-      "affects_model": true,
-      "forecast_hour_utc": "2026-12-06T18:00",
-      "location_match": {
-        "lat": 41.85003,
-        "lon": -87.65005,
-        "state_match": true,
-        "matched": "Chicago, Illinois, US"
-      },
-      "temp_f": 49.6,
-      "feels_like_f": 46.0,
-      "wind_mph": 8.0,
-      "gust_mph": 16.6,
-      "wind_dir_deg": 36,
-      "wind_dir": "NE",
-      "precip_prob_pct": 94,
-      "precip_in": 0.157,
-      "snow_in": 0.0,
-      "condition": "Rain",
-      "notes": [
-        "Rain or snow around kickoff: typically favors the run and raises turnover risk."
-      ],
-      "fetched_at": "2026-12-06T17:52:00+00:00"
-    },
-    "nfl-401873097": {
-      "game_id": "nfl-401873097",
-      "venue": "Huntington Bank Field",
-      "city": "Cleveland",
-      "state": "OH",
-      "roof": "outdoor",
-      "indoor": false,
-      "source": "Open-Meteo",
-      "available": true,
-      "affects_model": true,
-      "forecast_hour_utc": "2026-12-06T18:00",
-      "location_match": {
-        "lat": 41.4995,
-        "lon": -81.69541,
-        "state_match": true,
-        "matched": "Cleveland, Ohio, US"
-      },
-      "temp_f": 59.9,
-      "feels_like_f": 54.9,
-      "wind_mph": 14.8,
-      "gust_mph": 31.8,
-      "wind_dir_deg": 156,
-      "wind_dir": "SSE",
-      "precip_prob_pct": 49,
-      "precip_in": 0.0,
-      "snow_in": 0.0,
-      "condition": "Overcast",
-      "notes": [
-        "Breezy or gusty (15 mph, gusts 32): can hurt deep passing and kicking."
-      ],
-      "fetched_at": "2026-12-06T17:52:01+00:00"
-    },
-    "nfl-401873102": {
-      "game_id": "nfl-401873102",
-      "venue": "Nissan Stadium",
-      "city": "Nashville",
-      "state": "TN",
-      "roof": "outdoor",
-      "indoor": false,
-      "source": "Open-Meteo",
-      "available": true,
-      "affects_model": true,
-      "forecast_hour_utc": "2026-12-06T18:00",
-      "location_match": {
-        "lat": 36.16589,
-        "lon": -86.78444,
-        "state_match": true,
-        "matched": "Nashville, Tennessee, US"
-      },
-      "temp_f": 69.9,
-      "feels_like_f": 73.0,
-      "wind_mph": 7.3,
-      "gust_mph": 26.2,
-      "wind_dir_deg": 229,
-      "wind_dir": "SW",
-      "precip_prob_pct": 66,
-      "precip_in": 0.0,
-      "snow_in": 0.0,
-      "condition": "Overcast",
-      "notes": [
-        "Mild conditions: no meaningful weather penalty expected."
-      ],
-      "fetched_at": "2026-12-06T17:52:02+00:00"
-    },
-    "nfl-401873099": {
-      "game_id": "nfl-401873099",
-      "venue": "Caesars Superdome",
-      "city": "New Orleans",
-      "state": "LA",
-      "roof": "indoor",
-      "indoor": true,
-      "source": "Open-Meteo",
-      "available": true,
-      "affects_model": false,
-      "forecast_hour_utc": "2026-12-06T18:00",
-      "location_match": {
-        "lat": 29.95465,
-        "lon": -90.07507,
-        "state_match": true,
-        "matched": "New Orleans, Louisiana, US"
-      },
-      "temp_f": 79.3,
-      "feels_like_f": 81.8,
-      "wind_mph": 15.9,
-      "gust_mph": 33.6,
-      "wind_dir_deg": 214,
-      "wind_dir": "SW",
-      "precip_prob_pct": 8,
-      "precip_in": 0.0,
-      "snow_in": 0.0,
-      "condition": "Clear",
-      "notes": [
-        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
-      ],
-      "fetched_at": "2026-12-06T17:52:02+00:00"
-    },
-    "nfl-401873095": {
-      "game_id": "nfl-401873095",
-      "venue": "MetLife Stadium",
-      "city": "East Rutherford",
-      "state": "NJ",
-      "roof": "outdoor",
-      "indoor": false,
-      "source": "Open-Meteo",
-      "available": true,
-      "affects_model": true,
-      "forecast_hour_utc": "2026-12-06T18:00",
-      "location_match": {
-        "lat": 40.83399,
-        "lon": -74.09709,
-        "state_match": true,
-        "matched": "East Rutherford, New Jersey, US"
-      },
-      "temp_f": 45.7,
-      "feels_like_f": 40.3,
-      "wind_mph": 6.3,
-      "gust_mph": 16.3,
-      "wind_dir_deg": 109,
-      "wind_dir": "ESE",
-      "precip_prob_pct": 2,
-      "precip_in": 0.0,
-      "snow_in": 0.0,
-      "condition": "Overcast",
-      "notes": [
-        "Mild conditions: no meaningful weather penalty expected."
-      ],
-      "fetched_at": "2026-12-06T17:52:03+00:00"
-    },
-    "nfl-401873101": {
-      "game_id": "nfl-401873101",
-      "venue": "Raymond James Stadium",
-      "city": "Tampa",
-      "state": "FL",
-      "roof": "outdoor",
-      "indoor": false,
-      "source": "Open-Meteo",
-      "available": true,
-      "affects_model": true,
-      "forecast_hour_utc": "2026-12-06T18:00",
-      "location_match": {
-        "lat": 27.94752,
-        "lon": -82.45843,
-        "state_match": true,
-        "matched": "Tampa, Florida, US"
-      },
-      "temp_f": 78.9,
-      "feels_like_f": 84.6,
-      "wind_mph": 7.7,
-      "gust_mph": 12.8,
-      "wind_dir_deg": 174,
-      "wind_dir": "S",
-      "precip_prob_pct": 0,
-      "precip_in": 0.0,
-      "snow_in": 0.0,
-      "condition": "Partly cloudy",
-      "notes": [
-        "Mild conditions: no meaningful weather penalty expected."
-      ],
-      "fetched_at": "2026-12-06T17:52:04+00:00"
-    },
     "nfl-401873103": {
       "game_id": "nfl-401873103",
       "venue": "Empower Field at Mile High",
@@ -222,12 +22,12 @@
         "state_match": true,
         "matched": "Denver, Colorado, US"
       },
-      "temp_f": 34.9,
-      "feels_like_f": 29.2,
-      "wind_mph": 2.7,
-      "gust_mph": 7.4,
-      "wind_dir_deg": 300,
-      "wind_dir": "WNW",
+      "temp_f": 33.6,
+      "feels_like_f": 28.3,
+      "wind_mph": 1.9,
+      "gust_mph": 6.7,
+      "wind_dir_deg": 211,
+      "wind_dir": "SSW",
       "precip_prob_pct": 0,
       "precip_in": 0.0,
       "snow_in": 0.0,
@@ -235,39 +35,15 @@
       "notes": [
         "Mild conditions: no meaningful weather penalty expected."
       ],
-      "fetched_at": "2026-12-06T17:52:04+00:00"
+      "fetched_at": "2026-12-06T22:23:48+00:00"
     },
     "nfl-401873104": {
       "game_id": "nfl-401873104",
-      "venue": "State Farm Stadium",
-      "city": "Glendale",
-      "state": "AZ",
-      "roof": "indoor",
-      "indoor": true,
-      "source": "Open-Meteo",
-      "available": true,
-      "affects_model": false,
-      "forecast_hour_utc": "2026-12-06T21:00",
-      "location_match": {
-        "lat": 33.53865,
-        "lon": -112.18599,
-        "state_match": true,
-        "matched": "Glendale, Arizona, US"
-      },
-      "temp_f": 62.8,
-      "feels_like_f": 57.8,
-      "wind_mph": 4.1,
-      "gust_mph": 10.7,
-      "wind_dir_deg": 58,
-      "wind_dir": "ENE",
-      "precip_prob_pct": 0,
-      "precip_in": 0.0,
-      "snow_in": 0.0,
-      "condition": "Clear",
+      "available": false,
+      "roof": "unknown",
       "notes": [
-        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
-      ],
-      "fetched_at": "2026-12-06T17:52:05+00:00"
+        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
+      ]
     },
     "nfl-401873106": {
       "game_id": "nfl-401873106",
@@ -286,52 +62,28 @@
         "state_match": true,
         "matched": "Minneapolis, Minnesota, US"
       },
-      "temp_f": 36.3,
-      "feels_like_f": 26.0,
-      "wind_mph": 14.8,
-      "gust_mph": 30.4,
-      "wind_dir_deg": 331,
+      "temp_f": 37.4,
+      "feels_like_f": 27.4,
+      "wind_mph": 13.8,
+      "gust_mph": 29.3,
+      "wind_dir_deg": 328,
       "wind_dir": "NNW",
       "precip_prob_pct": 0,
       "precip_in": 0.0,
       "snow_in": 0.0,
-      "condition": "Partly cloudy",
+      "condition": "Clear",
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-06T17:52:05+00:00"
+      "fetched_at": "2026-12-06T22:24:09+00:00"
     },
     "nfl-401873105": {
       "game_id": "nfl-401873105",
-      "venue": "Gillette Stadium",
-      "city": "Foxborough",
-      "state": "MA",
-      "roof": "outdoor",
-      "indoor": false,
-      "source": "Open-Meteo",
-      "available": true,
-      "affects_model": true,
-      "forecast_hour_utc": "2026-12-06T21:00",
-      "location_match": {
-        "lat": 42.06538,
-        "lon": -71.24783,
-        "state_match": true,
-        "matched": "Foxborough, Massachusetts, US"
-      },
-      "temp_f": 39.3,
-      "feels_like_f": 33.7,
-      "wind_mph": 5.6,
-      "gust_mph": 11.0,
-      "wind_dir_deg": 111,
-      "wind_dir": "ESE",
-      "precip_prob_pct": 0,
-      "precip_in": 0.0,
-      "snow_in": 0.0,
-      "condition": "Overcast",
+      "available": false,
+      "roof": "unknown",
       "notes": [
-        "Mild conditions: no meaningful weather penalty expected."
-      ],
-      "fetched_at": "2026-12-06T17:52:06+00:00"
+        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
+      ]
     },
     "nfl-401873107": {
       "game_id": "nfl-401873107",
@@ -350,21 +102,20 @@
         "state_match": true,
         "matched": "Pittsburgh, Pennsylvania, US"
       },
-      "temp_f": 55.9,
-      "feels_like_f": 51.8,
-      "wind_mph": 11.9,
-      "gust_mph": 29.3,
-      "wind_dir_deg": 168,
-      "wind_dir": "SSE",
-      "precip_prob_pct": 87,
-      "precip_in": 0.299,
+      "temp_f": 56.1,
+      "feels_like_f": 51.7,
+      "wind_mph": 12.7,
+      "gust_mph": 29.8,
+      "wind_dir_deg": 172,
+      "wind_dir": "S",
+      "precip_prob_pct": 94,
+      "precip_in": 0.028,
       "snow_in": 0.0,
-      "condition": "Rain",
+      "condition": "Drizzle",
       "notes": [
-        "Breezy or gusty (12 mph, gusts 29): can hurt deep passing and kicking.",
-        "Rain or snow around kickoff: typically favors the run and raises turnover risk."
+        "Breezy or gusty (13 mph, gusts 30): can hurt deep passing and kicking."
       ],
-      "fetched_at": "2026-12-06T17:52:06+00:00"
+      "fetched_at": "2026-12-06T22:24:29+00:00"
     }
   }
 }

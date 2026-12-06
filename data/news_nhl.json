@@ -2,17 +2,40 @@
   "meta": {
     "league": "NHL",
     "source": "ESPN public news feed",
-    "fetched_at": "2026-12-06T17:53:53+00:00",
+    "fetched_at": "2026-12-06T22:25:04+00:00",
     "count": 35,
     "matched_to_schedule": 11
   },
   "articles": [
     {
+      "id": "nhl-50697819",
+      "sport": "NHL",
+      "headline": "Alex Ovechkin ends career-worst 21-game goal drought in Capitals' 10-3 victory",
+      "summary": "Alex Ovechkin's longest stretch without a goal is finally over, as the NHL's career leader in goals ended a 21-game drought late in the second period of the Capitals' 10-3 victory over the Flames.",
+      "published": "2026-12-06T18:54:32Z",
+      "byline": null,
+      "url": "https://www.espn.com/nhl/story/_/id/50697819/ovechkin-ends-career-longest-goal-drought-21-caps-win",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756122_600x600_1-1.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "23",
+          "abbr": "WSH",
+          "name": "Washington Capitals"
+        }
+      ],
+      "players": [
+        "Alex Ovechkin"
+      ],
+      "game_ids": []
+    },
+    {
       "id": "nhl-50699525",
       "sport": "NHL",
       "headline": "Maple Leafs rookie Gavin McKenna misses first game with upper-body injury",
-      "summary": "Toronto Maple Leafs rookie forward Gavin McKenna, 18, this year's No. 1 pick, missed a game for the first time this season Saturday night, as his club dropped a 4-3 decision to the Carolina Hurricanes at Lenovo Center.",
-      "published": "2026-12-06T17:08:26Z",
+      "summary": "Maple Leafs rookie forward Gavin McKenna, this year's No. 1 pick, missed a game for the first time this season as his club dropped a 4-3 decision to the Hurricanes.",
+      "published": "2026-12-06T18:23:24Z",
       "byline": null,
       "url": "https://www.espn.com/nhl/story/_/id/50699525/gavin-mckenna-misses-first-nhl-game-maple-leafs-fall",
       "image": "https://a.espncdn.com/photo/2026/1206/r1756187_600x600_1-1.jpg",
@@ -673,34 +696,6 @@
         }
       ],
       "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nhl-50697819",
-      "sport": "NHL",
-      "headline": "Alex Ovechkin ends career-worst 21-game goal drought in Capitals' 10-3 victory",
-      "summary": "Alex Ovechkin's longest stretch without a goal is finally over, as the NHL's career leader in goals ended a 21-game drought late in the second period of the Washington Capitals' 10-3 victory over the Calgary Flames on Saturday at Scotiabank Saddledome.",
-      "published": "2026-12-06T03:28:41Z",
-      "byline": null,
-      "url": "https://www.espn.com/nhl/story/_/id/50697819/ovechkin-ends-career-longest-goal-drought-21-caps-win",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756122_600x600_1-1.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "23",
-          "abbr": "WSH",
-          "name": "Washington Capitals"
-        },
-        {
-          "espn_id": "3",
-          "abbr": "CGY",
-          "name": "Calgary Flames"
-        }
-      ],
-      "players": [
-        "Alex Ovechkin"
-      ],
       "game_ids": []
     },
     {

@@ -3,226 +3,16 @@
     "league": "NFL",
     "date_et": "20261206",
     "source": "ESPN public scoreboard feed (unofficial)",
-    "fetched_at": "2026-12-06T17:49:39+00:00",
-    "game_count": 12
+    "fetched_at": "2026-12-06T22:22:29+00:00",
+    "game_count": 5
   },
   "games": [
-    {
-      "id": "nfl-401873098",
-      "sport": "NFL",
-      "start_time": "2026-12-06T18:00Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
-      "neutral": false,
-      "venue": {
-        "name": "Mercedes-Benz Stadium",
-        "city": "Atlanta",
-        "state": "GA",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "8",
-          "name": "Detroit Lions",
-          "abbr": "DET",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
-          "record": "8-3"
-        },
-        "home": {
-          "espn_id": "1",
-          "name": "Atlanta Falcons",
-          "abbr": "ATL",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
-          "record": "3-8"
-        }
-      }
-    },
-    {
-      "id": "nfl-401873100",
-      "sport": "NFL",
-      "start_time": "2026-12-06T18:00Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
-      "neutral": false,
-      "venue": {
-        "name": "Soldier Field",
-        "city": "Chicago",
-        "state": "IL",
-        "indoor": false
-      },
-      "teams": {
-        "away": {
-          "espn_id": "30",
-          "name": "Jacksonville Jaguars",
-          "abbr": "JAX",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
-          "record": "8-3"
-        },
-        "home": {
-          "espn_id": "3",
-          "name": "Chicago Bears",
-          "abbr": "CHI",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
-          "record": "9-2"
-        }
-      }
-    },
-    {
-      "id": "nfl-401873097",
-      "sport": "NFL",
-      "start_time": "2026-12-06T18:00Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
-      "neutral": false,
-      "venue": {
-        "name": "Huntington Bank Field",
-        "city": "Cleveland",
-        "state": "OH",
-        "indoor": false
-      },
-      "teams": {
-        "away": {
-          "espn_id": "4",
-          "name": "Cincinnati Bengals",
-          "abbr": "CIN",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
-          "record": "8-3"
-        },
-        "home": {
-          "espn_id": "5",
-          "name": "Cleveland Browns",
-          "abbr": "CLE",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
-          "record": "6-5"
-        }
-      }
-    },
-    {
-      "id": "nfl-401873102",
-      "sport": "NFL",
-      "start_time": "2026-12-06T18:00Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
-      "neutral": false,
-      "venue": {
-        "name": "Nissan Stadium",
-        "city": "Nashville",
-        "state": "TN",
-        "indoor": false
-      },
-      "teams": {
-        "away": {
-          "espn_id": "28",
-          "name": "Washington Commanders",
-          "abbr": "WSH",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
-          "record": "5-5-1"
-        },
-        "home": {
-          "espn_id": "10",
-          "name": "Tennessee Titans",
-          "abbr": "TEN",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
-          "record": "1-10"
-        }
-      }
-    },
-    {
-      "id": "nfl-401873099",
-      "sport": "NFL",
-      "start_time": "2026-12-06T18:00Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
-      "neutral": false,
-      "venue": {
-        "name": "Caesars Superdome",
-        "city": "New Orleans",
-        "state": "LA",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "9",
-          "name": "Green Bay Packers",
-          "abbr": "GB",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
-          "record": "6-5"
-        },
-        "home": {
-          "espn_id": "18",
-          "name": "New Orleans Saints",
-          "abbr": "NO",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
-          "record": "3-8"
-        }
-      }
-    },
-    {
-      "id": "nfl-401873095",
-      "sport": "NFL",
-      "start_time": "2026-12-06T18:00Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
-      "neutral": false,
-      "venue": {
-        "name": "MetLife Stadium",
-        "city": "East Rutherford",
-        "state": "NJ",
-        "indoor": false
-      },
-      "teams": {
-        "away": {
-          "espn_id": "25",
-          "name": "San Francisco 49ers",
-          "abbr": "SF",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
-          "record": "10-1"
-        },
-        "home": {
-          "espn_id": "19",
-          "name": "New York Giants",
-          "abbr": "NYG",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
-          "record": "7-3-1"
-        }
-      }
-    },
-    {
-      "id": "nfl-401873101",
-      "sport": "NFL",
-      "start_time": "2026-12-06T18:00Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
-      "neutral": false,
-      "venue": {
-        "name": "Raymond James Stadium",
-        "city": "Tampa",
-        "state": "FL",
-        "indoor": false
-      },
-      "teams": {
-        "away": {
-          "espn_id": "24",
-          "name": "Los Angeles Chargers",
-          "abbr": "LAC",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
-          "record": "1-10"
-        },
-        "home": {
-          "espn_id": "27",
-          "name": "Tampa Bay Buccaneers",
-          "abbr": "TB",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
-          "record": "3-8"
-        }
-      }
-    },
     {
       "id": "nfl-401873103",
       "sport": "NFL",
       "start_time": "2026-12-06T21:05Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
+      "status": "in",
+      "status_detail": "In Progress",
       "neutral": false,
       "venue": {
         "name": "Empower Field at Mile High",
@@ -251,8 +41,8 @@
       "id": "nfl-401873104",
       "sport": "NFL",
       "start_time": "2026-12-06T21:05Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
+      "status": "in",
+      "status_detail": "In Progress",
       "neutral": false,
       "venue": {
         "name": "State Farm Stadium",
@@ -281,8 +71,8 @@
       "id": "nfl-401873106",
       "sport": "NFL",
       "start_time": "2026-12-06T21:25Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
+      "status": "in",
+      "status_detail": "In Progress",
       "neutral": false,
       "venue": {
         "name": "U.S. Bank Stadium",
@@ -311,8 +101,8 @@
       "id": "nfl-401873105",
       "sport": "NFL",
       "start_time": "2026-12-06T21:25Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
+      "status": "in",
+      "status_detail": "In Progress",
       "neutral": false,
       "venue": {
         "name": "Gillette Stadium",

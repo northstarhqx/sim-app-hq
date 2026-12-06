@@ -2,7 +2,7 @@
   "meta": {
     "league": "NHL",
     "source": "ESPN public roster, depthchart & injuries feeds",
-    "fetched_at": "2026-12-06T17:53:37+00:00",
+    "fetched_at": "2026-12-06T22:24:59+00:00",
     "teams": 12
   },
   "teams": {
@@ -13,7 +13,7 @@
       "counts": {
         "total": 30,
         "starters": 6,
-        "injured_or_flagged": 1
+        "injured_or_flagged": 0
       },
       "players": [
         {
@@ -111,8 +111,8 @@
           "depth_slot": null,
           "depth_rank": null,
           "pp_unit": null,
-          "status": "Injured Reserve",
-          "note": "Greer (upper body) was spotted in a non-contact jersey during Tuesday's morning skate, per Derek Lee of The Hockey News."
+          "status": "Healthy",
+          "note": null
         },
         {
           "espn_id": "4968",
@@ -543,8 +543,8 @@
           "depth_slot": null,
           "depth_rank": null,
           "pp_unit": null,
-          "status": "12",
-          "note": null
+          "status": "Injured Reserve",
+          "note": "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday."
         },
         {
           "espn_id": "4378656",
@@ -848,10 +848,80 @@
       "name": "Chicago Blackhawks",
       "counts": {
         "total": 27,
-        "starters": 0,
+        "starters": 5,
         "injured_or_flagged": 6
       },
       "players": [
+        {
+          "espn_id": "4565266",
+          "name": "Alex Vlasic",
+          "short_name": "A. Vlasic",
+          "jersey": "72",
+          "pos": "D",
+          "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4565266.png",
+          "starter": true,
+          "depth_slot": "LD",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": null
+        },
+        {
+          "espn_id": "5291935",
+          "name": "Anton Frondell",
+          "short_name": "A. Frondell",
+          "jersey": "16",
+          "pos": "C",
+          "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5291935.png",
+          "starter": true,
+          "depth_slot": "LW",
+          "depth_rank": 1,
+          "pp_unit": "PP1",
+          "status": "Healthy",
+          "note": null
+        },
+        {
+          "espn_id": "5149231",
+          "name": "Roman Kantserov",
+          "short_name": "R. Kantserov",
+          "jersey": "80",
+          "pos": "RW",
+          "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5149231.png",
+          "starter": true,
+          "depth_slot": "C",
+          "depth_rank": 1,
+          "pp_unit": "PP1",
+          "status": "Healthy",
+          "note": null
+        },
+        {
+          "espn_id": "4565234",
+          "name": "Spencer Knight",
+          "short_name": "S. Knight",
+          "jersey": "30",
+          "pos": "G",
+          "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4565234.png",
+          "starter": true,
+          "depth_slot": "G",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": null
+        },
+        {
+          "espn_id": "3042056",
+          "name": "Tyler Bertuzzi",
+          "short_name": "T. Bertuzzi",
+          "jersey": "59",
+          "pos": "LW",
+          "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3042056.png",
+          "starter": true,
+          "depth_slot": "RW",
+          "depth_rank": 1,
+          "pp_unit": "PP1",
+          "status": "Healthy",
+          "note": null
+        },
         {
           "espn_id": "4565225",
           "name": "Bowen Byram",
@@ -937,20 +1007,6 @@
           "note": "Greene (illness) likely won't play against Edmonton Sunday, per Mark Lazerus of The Athletic."
         },
         {
-          "espn_id": "4565266",
-          "name": "Alex Vlasic",
-          "short_name": "A. Vlasic",
-          "jersey": "72",
-          "pos": "D",
-          "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4565266.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
           "espn_id": "3149619",
           "name": "Andrew Mangiapane",
           "short_name": "A. Mangiapane",
@@ -960,21 +1016,7 @@
           "starter": false,
           "depth_slot": null,
           "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "5291935",
-          "name": "Anton Frondell",
-          "short_name": "A. Frondell",
-          "jersey": "16",
-          "pos": "C",
-          "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5291935.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
+          "pp_unit": "PP2",
           "status": "Healthy",
           "note": null
         },
@@ -988,7 +1030,7 @@
           "starter": false,
           "depth_slot": null,
           "depth_rank": null,
-          "pp_unit": null,
+          "pp_unit": "PP2",
           "status": "Healthy",
           "note": null
         },
@@ -1028,8 +1070,8 @@
           "pos": "G",
           "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4697450.png",
           "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
+          "depth_slot": "G",
+          "depth_rank": 2,
           "pp_unit": null,
           "status": "Healthy",
           "note": null
@@ -1056,9 +1098,9 @@
           "pos": "C",
           "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5080157.png",
           "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
+          "depth_slot": "C",
+          "depth_rank": 2,
+          "pp_unit": "PP1",
           "status": "Healthy",
           "note": null
         },
@@ -1070,8 +1112,8 @@
           "pos": "D",
           "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4991.png",
           "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
+          "depth_slot": "LD",
+          "depth_rank": 2,
           "pp_unit": null,
           "status": "Healthy",
           "note": null
@@ -1126,23 +1168,9 @@
           "pos": "C",
           "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5149194.png",
           "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "5149231",
-          "name": "Roman Kantserov",
-          "short_name": "R. Kantserov",
-          "jersey": "80",
-          "pos": "RW",
-          "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5149231.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
+          "depth_slot": "LW",
+          "depth_rank": 2,
+          "pp_unit": "PP2",
           "status": "Healthy",
           "note": null
         },
@@ -1154,9 +1182,9 @@
           "pos": "C",
           "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3115033.png",
           "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
+          "depth_slot": "RW",
+          "depth_rank": 2,
+          "pp_unit": "PP2",
           "status": "Healthy",
           "note": null
         },
@@ -1168,23 +1196,9 @@
           "pos": "D",
           "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5080173.png",
           "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "4565234",
-          "name": "Spencer Knight",
-          "short_name": "S. Knight",
-          "jersey": "30",
-          "pos": "G",
-          "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4565234.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
+          "depth_slot": "RD",
+          "depth_rank": 2,
+          "pp_unit": "PP1",
           "status": "Healthy",
           "note": null
         },
@@ -1212,21 +1226,7 @@
           "starter": false,
           "depth_slot": null,
           "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "3042056",
-          "name": "Tyler Bertuzzi",
-          "short_name": "T. Bertuzzi",
-          "jersey": "59",
-          "pos": "LW",
-          "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3042056.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
+          "pp_unit": "PP2",
           "status": "Healthy",
           "note": null
         }
@@ -1380,7 +1380,7 @@
           "depth_rank": null,
           "pp_unit": null,
           "status": "Injured Reserve",
-          "note": "Janmark (undisclosed) does not have a timetable for his return from injury."
+          "note": "Janmark (undisclosed) was loaned to AHL Bakersfield on Sunday for a conditioning stint."
         },
         {
           "espn_id": "5509",
@@ -1755,8 +1755,8 @@
           "depth_slot": null,
           "depth_rank": null,
           "pp_unit": null,
-          "status": "12",
-          "note": null
+          "status": "Injured Reserve",
+          "note": "ir"
         },
         {
           "espn_id": "4697399",
@@ -2117,8 +2117,8 @@
           "depth_slot": null,
           "depth_rank": null,
           "pp_unit": null,
-          "status": "Day-To-Day",
-          "note": "day-to-day"
+          "status": "Out",
+          "note": "out"
         },
         {
           "espn_id": "4894222",
@@ -2743,7 +2743,7 @@
       "counts": {
         "total": 28,
         "starters": 6,
-        "injured_or_flagged": 4
+        "injured_or_flagged": 5
       },
       "players": [
         {
@@ -2859,6 +2859,20 @@
           "note": "Soderblom (upper body) practiced in a non-contact sweater Friday, Seth Rorabaugh of Tribune-Review Sports reports."
         },
         {
+          "espn_id": "4697405",
+          "name": "Hendrix Lapierre",
+          "short_name": "H. Lapierre",
+          "jersey": "22",
+          "pos": "C",
+          "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4697405.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "out"
+        },
+        {
           "espn_id": "4565275",
           "name": "Nick Robertson",
           "short_name": "N. Robertson",
@@ -2869,8 +2883,8 @@
           "depth_slot": null,
           "depth_rank": null,
           "pp_unit": null,
-          "status": "12",
-          "note": null
+          "status": "Injured Reserve",
+          "note": "ir"
         },
         {
           "espn_id": "3042122",
@@ -2883,8 +2897,8 @@
           "depth_slot": null,
           "depth_rank": null,
           "pp_unit": null,
-          "status": "12",
-          "note": null
+          "status": "Injured Reserve",
+          "note": "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday."
         },
         {
           "espn_id": "5237802",
@@ -2999,20 +3013,6 @@
           "note": null
         },
         {
-          "espn_id": "4697405",
-          "name": "Hendrix Lapierre",
-          "short_name": "H. Lapierre",
-          "jersey": "22",
-          "pos": "C",
-          "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4697405.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": "PP2",
-          "status": "Healthy",
-          "note": null
-        },
-        {
           "espn_id": "4063605",
           "name": "Justin Brazeau",
           "short_name": "J. Brazeau",
@@ -3062,9 +3062,9 @@
           "pos": "RW",
           "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5080158.png",
           "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
+          "depth_slot": "LW",
+          "depth_rank": 2,
+          "pp_unit": "PP2",
           "status": "Healthy",
           "note": null
         },
@@ -3106,7 +3106,7 @@
           "starter": false,
           "depth_slot": null,
           "depth_rank": null,
-          "pp_unit": "PP2",
+          "pp_unit": null,
           "status": "Healthy",
           "note": null
         },
@@ -3118,8 +3118,8 @@
           "pos": "C",
           "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3942061.png",
           "starter": false,
-          "depth_slot": "LW",
-          "depth_rank": 2,
+          "depth_slot": null,
+          "depth_rank": null,
           "pp_unit": "PP2",
           "status": "Healthy",
           "note": null
@@ -3134,7 +3134,7 @@
           "starter": false,
           "depth_slot": null,
           "depth_rank": null,
-          "pp_unit": null,
+          "pp_unit": "PP2",
           "status": "Healthy",
           "note": null
         }
@@ -3273,8 +3273,8 @@
           "depth_slot": null,
           "depth_rank": null,
           "pp_unit": null,
-          "status": "12",
-          "note": null
+          "status": "Injured Reserve",
+          "note": "McCann (lower body) will be out for approximately 10 weeks, the team announced Sunday."
         },
         {
           "espn_id": "5657",
@@ -3537,7 +3537,7 @@
       "counts": {
         "total": 28,
         "starters": 6,
-        "injured_or_flagged": 3
+        "injured_or_flagged": 4
       },
       "players": [
         {
@@ -3651,6 +3651,20 @@
           "pp_unit": null,
           "status": "Injured Reserve",
           "note": "Keyser (upper body) was placed on non-roster injured reserve by the Sharks on Monday, Curtis Pashelka of The San Jose Mercury News reports."
+        },
+        {
+          "espn_id": "4272192",
+          "name": "Mason Marchment",
+          "short_name": "M. Marchment",
+          "jersey": "27",
+          "pos": "LW",
+          "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4272192.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "out"
         },
         {
           "espn_id": "5149209",
@@ -3807,20 +3821,6 @@
           "note": null
         },
         {
-          "espn_id": "4272192",
-          "name": "Mason Marchment",
-          "short_name": "M. Marchment",
-          "jersey": "27",
-          "pos": "LW",
-          "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4272192.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
           "espn_id": "5080215",
           "name": "Mattias Havelid",
           "short_name": "M. Havelid",
@@ -3939,9 +3939,9 @@
       "abbr": "STL",
       "name": "St. Louis Blues",
       "counts": {
-        "total": 25,
+        "total": 26,
         "starters": 6,
-        "injured_or_flagged": 3
+        "injured_or_flagged": 4
       },
       "players": [
         {
@@ -4039,8 +4039,8 @@
           "depth_slot": null,
           "depth_rank": null,
           "pp_unit": null,
-          "status": "12",
-          "note": null
+          "status": "Injured Reserve",
+          "note": "ir"
         },
         {
           "espn_id": "3042081",
@@ -4053,8 +4053,22 @@
           "depth_slot": null,
           "depth_rank": null,
           "pp_unit": null,
-          "status": "Day-To-Day",
-          "note": "day-to-day"
+          "status": "Out",
+          "note": "Buchnevich (upper body) won't play against Nashville on Sunday, according to Lou Korac of NHL.com."
+        },
+        {
+          "espn_id": "2952729",
+          "name": "Torey Krug",
+          "short_name": "Torey Krug",
+          "jersey": null,
+          "pos": "D",
+          "headshot": null,
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Injured Reserve",
+          "note": "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia."
         },
         {
           "espn_id": "4587904",
@@ -4067,8 +4081,8 @@
           "depth_slot": null,
           "depth_rank": null,
           "pp_unit": null,
-          "status": "12",
-          "note": null
+          "status": "Injured Reserve",
+          "note": "Tucker had arthroscopic knee surgery and will be re-assessed in six weeks, the team announced Wednesday."
         },
         {
           "espn_id": "5216884",
@@ -4301,9 +4315,9 @@
       "abbr": "WPG",
       "name": "Winnipeg Jets",
       "counts": {
-        "total": 27,
+        "total": 28,
         "starters": 6,
-        "injured_or_flagged": 2
+        "injured_or_flagged": 3
       },
       "players": [
         {
@@ -4401,8 +4415,8 @@
           "depth_slot": null,
           "depth_rank": null,
           "pp_unit": null,
-          "status": "12",
-          "note": null
+          "status": "Injured Reserve",
+          "note": "DeMelo (lower body) is expected to be out of action for 4-6 weeks, Mitchell Clinton of the Jets' official site reports Thursday."
         },
         {
           "espn_id": "5828",
@@ -4415,8 +4429,22 @@
           "depth_slot": null,
           "depth_rank": null,
           "pp_unit": null,
-          "status": "12",
-          "note": null
+          "status": "Injured Reserve",
+          "note": "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Connor Hellebuyck."
+        },
+        {
+          "espn_id": "2562622",
+          "name": "Vladislav Namestnikov",
+          "short_name": "Vladislav Namestnikov",
+          "jersey": null,
+          "pos": "C",
+          "headshot": null,
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Injured Reserve",
+          "note": "ir"
         },
         {
           "espn_id": "2563066",

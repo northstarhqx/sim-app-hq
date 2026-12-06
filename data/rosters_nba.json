@@ -2,7 +2,7 @@
   "meta": {
     "league": "NBA",
     "source": "ESPN public roster, depthchart & injuries feeds",
-    "fetched_at": "2026-12-06T17:53:12+00:00",
+    "fetched_at": "2026-12-06T22:24:55+00:00",
     "teams": 14
   },
   "teams": {
@@ -13,7 +13,7 @@
       "counts": {
         "total": 18,
         "starters": 5,
-        "injured_or_flagged": 5
+        "injured_or_flagged": 4
       },
       "players": [
         {
@@ -29,20 +29,6 @@
           "pp_unit": null,
           "status": "Out",
           "note": "Mobley (toe) has been cleared for full basketball activities and is expected to progress toward a return to play over the next 1-2 weeks."
-        },
-        {
-          "espn_id": "4066328",
-          "name": "Jarrett Allen",
-          "short_name": "J. Allen",
-          "jersey": "31",
-          "pos": "C",
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066328.png",
-          "starter": true,
-          "depth_slot": "C",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Day-To-Day",
-          "note": "Allen (oblique) is listed as questionable for Sunday's game versus Orlando."
         },
         {
           "espn_id": "3908809",
@@ -73,6 +59,20 @@
           "note": null
         },
         {
+          "espn_id": "4066328",
+          "name": "Jarrett Allen",
+          "short_name": "J. Allen",
+          "jersey": "31",
+          "pos": "C",
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066328.png",
+          "starter": true,
+          "depth_slot": "C",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": null
+        },
+        {
           "espn_id": "4576087",
           "name": "Peyton Watson",
           "short_name": "P. Watson",
@@ -97,8 +97,8 @@
           "depth_slot": "SF",
           "depth_rank": 2,
           "pp_unit": null,
-          "status": "Day-To-Day",
-          "note": "Thomas contributed 11 points (4-10 FG, 3-5 3Pt), two rebounds, four assists and two steals across 26 minutes during Tuesday's 124-107 loss to the Pacers."
+          "status": "Out",
+          "note": "Thomas (illness) has been downgraded to questionable for Sunday's game against Orlando."
         },
         {
           "espn_id": "5106268",
@@ -527,7 +527,7 @@
       "counts": {
         "total": 17,
         "starters": 5,
-        "injured_or_flagged": 2
+        "injured_or_flagged": 0
       },
       "players": [
         {
@@ -601,34 +601,6 @@
           "note": null
         },
         {
-          "espn_id": "4592857",
-          "name": "Isaiah Crawford",
-          "short_name": "I. Crawford",
-          "jersey": "27",
-          "pos": "F",
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4592857.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Day-To-Day",
-          "note": "Crawford (knee) is listed as questionable Sunday's game against Phoenix."
-        },
-        {
-          "espn_id": "4433192",
-          "name": "Tari Eason",
-          "short_name": "T. Eason",
-          "jersey": "17",
-          "pos": "F",
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433192.png",
-          "starter": false,
-          "depth_slot": "PF",
-          "depth_rank": 2,
-          "pp_unit": null,
-          "status": "Day-To-Day",
-          "note": "Eason (illness) is questionable for Sunday's game against the Suns."
-        },
-        {
           "espn_id": "3037789",
           "name": "Bogdan Bogdanovic",
           "short_name": "B. Bogdanovic",
@@ -663,6 +635,20 @@
           "jersey": "30",
           "pos": "C",
           "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3102529.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": null
+        },
+        {
+          "espn_id": "4592857",
+          "name": "Isaiah Crawford",
+          "short_name": "I. Crawford",
+          "jersey": "27",
+          "pos": "F",
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4592857.png",
           "starter": false,
           "depth_slot": null,
           "depth_rank": null,
@@ -763,6 +749,20 @@
           "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2991235.png",
           "starter": false,
           "depth_slot": "C",
+          "depth_rank": 2,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": null
+        },
+        {
+          "espn_id": "4433192",
+          "name": "Tari Eason",
+          "short_name": "T. Eason",
+          "jersey": "17",
+          "pos": "F",
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433192.png",
+          "starter": false,
+          "depth_slot": "PF",
           "depth_rank": 2,
           "pp_unit": null,
           "status": "Healthy",
@@ -1333,7 +1333,7 @@
       "counts": {
         "total": 18,
         "starters": 5,
-        "injured_or_flagged": 2
+        "injured_or_flagged": 1
       },
       "players": [
         {
@@ -1405,20 +1405,6 @@
           "pp_unit": null,
           "status": "Healthy",
           "note": null
-        },
-        {
-          "espn_id": "5214640",
-          "name": "Kasparas Jakucionis",
-          "short_name": "K. Jakucionis",
-          "jersey": "25",
-          "pos": "G",
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5214640.png",
-          "starter": false,
-          "depth_slot": "SG",
-          "depth_rank": 2,
-          "pp_unit": null,
-          "status": "Out",
-          "note": "Jakucionis (ankle) is listed as probable for Sunday's game against Utah."
         },
         {
           "espn_id": "3133628",
@@ -1542,6 +1528,20 @@
           "starter": false,
           "depth_slot": null,
           "depth_rank": null,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": null
+        },
+        {
+          "espn_id": "5214640",
+          "name": "Kasparas Jakucionis",
+          "short_name": "K. Jakucionis",
+          "jersey": "25",
+          "pos": "G",
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5214640.png",
+          "starter": false,
+          "depth_slot": "SG",
+          "depth_rank": 2,
           "pp_unit": null,
           "status": "Healthy",
           "note": null
@@ -1861,8 +1861,8 @@
           "depth_slot": "PF",
           "depth_rank": 1,
           "pp_unit": null,
-          "status": "Day-To-Day",
-          "note": "Anunoby is questionable for Sunday's game against the Wizards due to right hamstring tightness."
+          "status": "Out",
+          "note": "Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports."
         },
         {
           "espn_id": "3934672",
@@ -2640,7 +2640,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Out",
-          "note": "Murray is questionable for Sunday's game against the Rockets due to return to competition reconditioning."
+          "note": "Murray (reconditioning) won't play in Sunday's game against the Rockets, Duane Rankin of The Arizona Republic reports."
         },
         {
           "espn_id": "3136193",

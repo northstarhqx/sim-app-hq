@@ -2,7 +2,7 @@
   "meta": {
     "league": "NHL",
     "source": "Open-Meteo (free, no key)",
-    "fetched_at": "2026-12-06T17:51:39+00:00"
+    "fetched_at": "2026-12-06T22:23:48+00:00"
   },
   "games": {
     "nhl-401892871": {
@@ -22,12 +22,44 @@
         "state_match": true,
         "matched": "Pittsburgh, Pennsylvania, US"
       },
-      "temp_f": 58.7,
-      "feels_like_f": 53.5,
-      "wind_mph": 13.5,
-      "gust_mph": 32.2,
-      "wind_dir_deg": 135,
+      "temp_f": 58.2,
+      "feels_like_f": 53.7,
+      "wind_mph": 11.1,
+      "gust_mph": 35.6,
+      "wind_dir_deg": 144,
       "wind_dir": "SE",
+      "precip_prob_pct": 11,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-06T22:22:46+00:00"
+    },
+    "nhl-401892872": {
+      "game_id": "nhl-401892872",
+      "venue": "Enterprise Center",
+      "city": "St. Louis",
+      "state": "MO",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-06T22:00",
+      "location_match": {
+        "lat": 38.62727,
+        "lon": -90.19789,
+        "state_match": true,
+        "matched": "St Louis, Missouri, US"
+      },
+      "temp_f": 52.1,
+      "feels_like_f": 45.5,
+      "wind_mph": 15.7,
+      "gust_mph": 30.0,
+      "wind_dir_deg": 347,
+      "wind_dir": "NNW",
       "precip_prob_pct": 15,
       "precip_in": 0.0,
       "snow_in": 0.0,
@@ -35,23 +67,39 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-06T17:49:58+00:00"
-    },
-    "nhl-401892872": {
-      "game_id": "nhl-401892872",
-      "available": false,
-      "roof": "unknown",
-      "notes": [
-        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
-      ]
+      "fetched_at": "2026-12-06T22:22:46+00:00"
     },
     "nhl-401892873": {
       "game_id": "nhl-401892873",
-      "available": false,
-      "roof": "unknown",
+      "venue": "Bell Centre",
+      "city": "Montreal",
+      "state": "QC",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-07T00:00",
+      "location_match": {
+        "lat": 45.50884,
+        "lon": -73.58781,
+        "state_match": true,
+        "matched": "Montreal, Quebec, CA"
+      },
+      "temp_f": 32.3,
+      "feels_like_f": 23.5,
+      "wind_mph": 9.9,
+      "gust_mph": 14.3,
+      "wind_dir_deg": 138,
+      "wind_dir": "SE",
+      "precip_prob_pct": 1,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
       "notes": [
-        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
-      ]
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-06T22:22:47+00:00"
     },
     "nhl-401892874": {
       "game_id": "nhl-401892874",
