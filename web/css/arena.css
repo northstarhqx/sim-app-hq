@@ -329,6 +329,21 @@ a { color: inherit; }
 .over-prob { color: var(--ink); font-weight: 500; }
 .over-prob.hot { color: var(--ok); }
 
+
+/* ── stage 3: model language ─────────────────────────────────────────────── */
+.chip-model {
+  color: var(--accent) !important;
+  border-color: rgba(242, 169, 59, .32) !important;
+  background: rgba(242, 169, 59, .07) !important;
+}
+.sim-notes summary { cursor: pointer; list-style: none; }
+.sim-notes summary::-webkit-details-marker { display: none; }
+.sim-notes summary::after { content: " +"; color: var(--ink-3); }
+.sim-notes[open] summary::after { content: " –"; }
+.sim-notes summary:hover { color: var(--accent); }
+.sim-notes .gaps-list { margin-top: 12px; }
+.sim-notes .gaps-list b { color: var(--ink); font-weight: 600; }
+
 /* ── stage 2: one card per player, 50/50-first ordering ──────────────────── */
 .pm-team { color: var(--ink-3); font-weight: 500; }
 .pm-list { display: grid; gap: 2px; margin-top: 12px; }

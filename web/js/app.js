@@ -212,9 +212,9 @@
         </div>
 
         <div class="gc-foot">
-          <span class="chip">O/U ${total}</span>
-          <span class="chip">${esc(favLabel)}</span>
-          <span class="chip">OT ${otPct}</span>
+          <span class="chip chip-model" title="Model projection — APEX does not ingest sportsbook lines">MODEL ${total}</span>
+          <span class="chip" title="Model margin">${esc(favLabel)}</span>
+          <span class="chip" title="Probability the game needs overtime">OT ${otPct}</span>
           ${propsCount ? `<span class="chip">${propsCount} props</span>` : ""}
           <span class="card-cta">Open model →</span>
         </div>
@@ -621,7 +621,7 @@
           <div class="kpi-sub">Mean ${fmtNum(sim.score_mean?.home, dec)} · Med ${fmtNum(sim.score_median?.home, dec)}</div>
         </div>
         <div class="kpi-card">
-          <div class="kpi-label">Projected Total</div>
+          <div class="kpi-label">Model Total</div>
           <div class="kpi-value">${fmtNum(sim.total_mean, dec)}</div>
           <div class="kpi-sub">Margin (${esc(home.abbr)}): ${sim.margin_mean >= 0 ? "+" : ""}${fmtNum(sim.margin_mean, dec)}</div>
         </div>
@@ -691,6 +691,16 @@
           </ul>
         </div>
       ` : ""}
+
+      <details class="panel-card sim-notes">
+        <summary class="panel-title">How these numbers are computed</summary>
+        <ul class="gaps-list">
+          <li><b>${(sim.iterations || 50000).toLocaleString()}</b> independent Monte Carlo trials for this matchup, re-seeded deterministically each build.</li>
+          <li>Scoring basis: <b>${esc(String(sim.model_basis || "drive-based points baseline").replace(/_/g, " "))}</b> — built from team ratings, confirmed starters, goalie assignments, injury status and kickoff weather.</li>
+          <li>Every figure here is the model's own output. <b>APEX does not ingest sportsbook lines</b>, so no number on this site is a market price, an edge or a pick.</li>
+          <li>Spread and total show the model's mean margin and mean total; percentiles come from the same ${(sim.iterations || 50000).toLocaleString()}-trial sample.</li>
+        </ul>
+      </details>
     `;
   }
 
@@ -844,7 +854,7 @@
       </div>
       <div class="sb-center">
         <div class="sb-score-line">${fmtNum(sim.score_mean?.away, dec)} – ${fmtNum(sim.score_mean?.home, dec)}</div>
-        <div class="sb-vs">Projected Mean · O/U ${fmtNum(sim.total_mean, dec)}</div>
+        <div class="sb-vs">Model total ${fmtNum(sim.total_mean, dec)}${sim.iterations ? ` · ${(sim.iterations / 1000).toFixed(0)}k trials` : ""}</div>
       </div>
       <div class="sb-team home">
         <div>
