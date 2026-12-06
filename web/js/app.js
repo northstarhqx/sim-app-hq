@@ -11,8 +11,8 @@
     propsSport: "ALL",
     propsStat: "ALL",
     propsStartersOnly: false,
-    propsSort: "over",    // over | mean | name
-    propsLimit: 90,
+    propsSort: "flip",    // flip | mean | name
+    propsLimit: 36,
     newsSport: "ALL",
     newsMatchedOnly: false,
   };
@@ -279,11 +279,107 @@
     return out;
   }
 
+
+  function nearestLine(p) {
+    const ls = p.lines || [];
+    if (!ls.length) return null;
+    return ls.reduce((a, b) =>
+      Math.abs((b.over_prob ?? 0.5) - 0.5) < Math.abs((a.over_prob ?? 0.5) - 0.5) ? b : a);
+  }
+
+  function flipDistance(p) {
+    const l = nearestLine(p);
+    return l ? Math.abs((l.over_prob ?? 0.5) - 0.5) : 1;
+  }
+
+  function groupByPlayer(list) {
+    const map = new Map();
+    for (const p of list) {
+      const key = `${p.player}|${p.team}|${p.game_id}`;
+      let grp = map.get(key);
+      if (!grp) {
+        grp = {
+          player: p.player, team: p.team, pos: p.pos, sport: p.sport,
+          matchup: p.matchup, game_id: p.game_id, starter: false, status: "Healthy",
+          markets: [],
+        };
+        map.set(key, grp);
+      }
+      if (p.starter) grp.starter = true;
+      if (p.status && p.status !== "Healthy") grp.status = p.status;
+      grp.markets.push(p);
+    }
+    for (const grp of map.values()) {
+      grp.markets.sort((a, b) => flipDistance(a) - flipDistance(b));
+      grp.flip = flipDistance(grp.markets[0]);
+      grp.mean = Math.max(0, ...grp.markets.map(m => m.mean || 0));
+    }
+    return Array.from(map.values());
+  }
+
+  function propBar(p, line) {
+    const lo = p.p10 ?? 0, hi = p.p90 ?? 1;
+    const span = Math.max(1e-6, hi - lo);
+    const pos = line ? Math.max(0, Math.min(1, (line.line - lo) / span)) : 0.5;
+    return `<div class="pm-bar" aria-hidden="true">
+        <i class="pm-fill" style="width:${(pos * 100).toFixed(1)}%"></i>
+        <i class="pm-tick" style="left:${(pos * 100).toFixed(1)}%"></i>
+      </div>`;
+  }
+
+  function renderPlayerCard(grp, showMatchup = true) {
+    const stCls = statusBadgeClass(grp.status);
+    const CAP = 4;
+    const rows = grp.markets.map((p, mi) => {
+      const line = nearestLine(p);
+      const dist = line ? Math.abs((line.over_prob ?? 0.5) - 0.5) : 1;
+      const heat = dist <= 0.05 ? "split" : dist <= 0.11 ? "lean" : "";
+      const pills = (p.lines || []).map(x => {
+        const isNear = line && x.line === line.line;
+        const hot = (x.over_prob || 0) >= 0.55 ? "hot" : "";
+        return `<span class="line-pill ${isNear ? "near" : ""}">Over ${x.line} <b class="${hot}">${fmtPct(x.over_prob, 1)}</b></span>`;
+      }).join("");
+      return `
+        <div class="pm-row ${mi >= CAP ? "extra" : ""}">
+          <div class="pm-top">
+            <span class="pm-label">${esc(p.label)}</span>
+            <span class="pm-mean">${fmtNum(p.mean, 2)}</span>
+          </div>
+          ${propBar(p, line)}
+          <div class="pm-meta">
+            <span class="pm-line ${heat}">${line ? `Over ${line.line} · <b>${fmtPct(line.over_prob, 1)}</b>` : "—"}</span>
+            <span class="pm-range">P10 ${p.p10 ?? "—"} – P90 ${p.p90 ?? "—"}</span>
+          </div>
+          <div class="prop-lines">${pills}</div>
+        </div>`;
+    }).join("");
+
+    return `
+      <article class="prop-card">
+        <div class="prop-head">
+          <div>
+            <div class="prop-player">${esc(grp.player)} <span class="pm-team">· ${esc(grp.team)} ${esc(grp.pos)}</span></div>
+            <div class="prop-stat">${grp.markets.length} market${grp.markets.length === 1 ? "" : "s"}${showMatchup && grp.matchup ? ` · ${esc(grp.sport)} (${esc(grp.matchup)})` : ""}</div>
+          </div>
+          <div class="player-badges">
+            ${grp.starter ? `<span class="starter-badge">STARTER</span>` : ""}
+            ${grp.status && grp.status !== "Healthy" ? `<span class="status-badge ${stCls}">${esc(grp.status)}</span>` : ""}
+          </div>
+        </div>
+        <div class="pm-list">${rows}</div>
+        ${grp.markets.length > CAP
+          ? `<button class="pm-more" data-unfold="1" data-more="${grp.markets.length - CAP}" type="button">+${grp.markets.length - CAP} more market${grp.markets.length - CAP === 1 ? "" : "s"}</button>`
+          : ""}
+      </article>`;
+  }
+
   function renderPropCard(p, showMatchup = true) {
+    const nearL = nearestLine(p);
     const lines = (p.lines || []).map(l => {
       const hot = (l.over_prob || 0) >= 0.55 ? "hot" : "";
+      const isNear = nearL && l.line === nearL.line;
       return `
-        <div class="line-pill">
+        <div class="line-pill ${isNear ? "near" : ""}">
           <span>Over ${l.line}</span>
           <span class="over-prob ${hot}">${fmtPct(l.over_prob, 1)}</span>
         </div>
@@ -339,7 +435,7 @@
       </select>
       <button class="filter-chip ${state.propsStartersOnly ? "active" : ""}" id="props-starters-btn">Starters Only</button>
       <select class="toolbar-select" id="props-sort-select" aria-label="Sort props">
-        <option value="over" ${state.propsSort === "over" ? "selected" : ""}>Sort: Highest Over %</option>
+        <option value="flip" ${state.propsSort === "flip" ? "selected" : ""}>Sort: Closest to 50/50</option>
         <option value="mean" ${state.propsSort === "mean" ? "selected" : ""}>Sort: Highest Projection</option>
         <option value="name" ${state.propsSort === "name" ? "selected" : ""}>Sort: Player Name</option>
       </select>
@@ -355,23 +451,25 @@
       return true;
     });
 
-    const bestOver = p => Math.max(0, ...(p.lines || []).map(l => l.over_prob || 0));
-    if (state.propsSort === "over") filtered.sort((a, b) => bestOver(b) - bestOver(a));
-    else if (state.propsSort === "mean") filtered.sort((a, b) => (b.mean || 0) - (a.mean || 0));
-    else filtered.sort((a, b) => a.player.localeCompare(b.player));
+    const players = groupByPlayer(filtered);
+    if (state.propsSort === "flip") players.sort((a, b) => a.flip - b.flip || b.mean - a.mean);
+    else if (state.propsSort === "mean") players.sort((a, b) => b.mean - a.mean);
+    else players.sort((a, b) => a.player.localeCompare(b.player));
 
-    const visible = filtered.slice(0, state.propsLimit);
+    const visible = players.slice(0, state.propsLimit);
+    const shownMarkets = visible.reduce((n, g) => n + g.markets.length, 0);
+
     els.content.innerHTML = `
       <section class="section-block">
         <div class="section-head">
           <h2 class="section-title">Player Props Explorer</h2>
-          <span class="section-count">Showing ${visible.length} of ${filtered.length.toLocaleString()} props</span>
+          <span class="section-count">${visible.length.toLocaleString()} of ${players.length.toLocaleString()} players · ${shownMarkets.toLocaleString()} of ${filtered.length.toLocaleString()} markets</span>
         </div>
         ${visible.length
-          ? `<div class="props-grid">${visible.map(p => renderPropCard(p, true)).join("")}</div>`
+          ? `<div class="props-grid">${visible.map(g => renderPlayerCard(g, true)).join("")}</div>`
           : `<div class="status-card"><p>No player props match your filter.</p></div>`}
-        ${filtered.length > visible.length
-          ? `<div style="margin-top:18px;text-align:center;"><button class="filter-chip active" id="props-load-more">Show 90 More Props</button></div>`
+        ${players.length > visible.length
+          ? `<div style="margin-top:18px;text-align:center;"><button class="filter-chip active" id="props-load-more">Show 36 More Players</button></div>`
           : ""}
       </section>
     `;
@@ -785,7 +883,7 @@
 
     els.search.addEventListener("input", e => {
       state.search = e.target.value;
-      state.propsLimit = 90;
+      state.propsLimit = 36;
       renderMain();
     });
 
@@ -804,8 +902,15 @@
         openDrawer(card.dataset.gameId);
         return;
       }
+      const unfold = e.target.closest("[data-unfold]");
+      if (unfold) {
+        const card = unfold.closest(".prop-card");
+        const open = card.classList.toggle("open");
+        unfold.textContent = open ? "Show fewer markets" : `+${unfold.dataset.more} more market${unfold.dataset.more === "1" ? "" : "s"}`;
+        return;
+      }
       if (e.target.id === "props-load-more") {
-        state.propsLimit += 90;
+        state.propsLimit += 36;
         renderMain();
       }
     });
@@ -825,7 +930,7 @@
       if (ps) {
         state.propsSport = ps.dataset.psport;
         state.propsStat = "ALL";
-        state.propsLimit = 90;
+        state.propsLimit = 36;
         renderMain();
         return;
       }
@@ -849,7 +954,7 @@
     els.subToolbar.addEventListener("change", e => {
       if (e.target.id === "props-stat-select") {
         state.propsStat = e.target.value;
-        state.propsLimit = 90;
+        state.propsLimit = 36;
         renderMain();
       } else if (e.target.id === "props-sort-select") {
         state.propsSort = e.target.value;

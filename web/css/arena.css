@@ -328,6 +328,46 @@ a { color: inherit; }
 }
 .over-prob { color: var(--ink); font-weight: 500; }
 .over-prob.hot { color: var(--ok); }
+
+/* ── stage 2: one card per player, 50/50-first ordering ──────────────────── */
+.pm-team { color: var(--ink-3); font-weight: 500; }
+.pm-list { display: grid; gap: 2px; margin-top: 12px; }
+.pm-row { padding: 11px 0; border-top: 1px solid var(--line); }
+.pm-row:first-child { border-top: 0; padding-top: 2px; }
+.pm-top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.pm-label { font-size: 10px; letter-spacing: .15em; text-transform: uppercase; color: var(--ink-2); }
+.pm-mean { font-family: var(--mono); font-size: 19px; font-weight: 500; letter-spacing: -.02em; }
+.pm-bar {
+  position: relative; height: 4px; border-radius: 3px; margin: 9px 0 7px;
+  background: linear-gradient(90deg, rgba(255,255,255,.06), rgba(255,255,255,.035));
+  overflow: hidden;
+}
+.pm-fill { position: absolute; inset: 0 auto 0 0; background: linear-gradient(90deg, rgba(242,169,59,.30), var(--accent)); opacity: .9; }
+.pm-tick { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #fff; opacity: .9; box-shadow: 0 0 0 1px rgba(5,6,10,.7); }
+.pm-meta { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.pm-line {
+  font-family: var(--mono); font-size: 10.5px; color: var(--ink-2);
+  padding: 2px 0; letter-spacing: .03em;
+}
+.pm-line b { color: var(--ink); font-weight: 600; }
+.pm-line.split b { color: var(--accent); }
+.pm-line.lean b { color: #cfe3ff; }
+.pm-range { font-family: var(--mono); font-size: 9.5px; color: var(--ink-3); letter-spacing: .04em; white-space: nowrap; }
+.pm-row .prop-lines { margin-top: 8px; padding-top: 8px; }
+.pm-row.extra { display: none; }
+.prop-card.open .pm-row.extra { display: block; }
+.pm-more {
+  margin-top: 10px; width: 100%; padding: 7px 0; border-radius: 6px;
+  font-family: var(--mono); font-size: 9.5px; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--ink-3); border: 1px dashed var(--line-2); background: transparent;
+  transition: color .2s, border-color .2s;
+}
+.pm-more:hover { color: var(--accent); border-color: rgba(242,169,59,.45); }
+.line-pill b { color: var(--ink); font-weight: 500; }
+.line-pill b.hot { color: var(--ok); }
+.line-pill.near { border-color: rgba(242,169,59,.45); background: rgba(242,169,59,.08); color: var(--ink); }
+.props-grid { align-items: start; }
+
 .player-badges { display: flex; gap: 5px; flex: none; }
 .starter-badge {
   font-size: 8.5px; font-weight: 800; letter-spacing: .12em; padding: 2px 6px; border-radius: 4px;
