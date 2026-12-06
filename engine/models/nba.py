@@ -13,8 +13,11 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 import config  # noqa: E402
 import dist_util  # noqa: E402
+import form  # noqa: E402
+import prob_cal  # noqa: E402
 import numpy as np  # noqa: E402
 
 # ---- Tunable model constants (visible on purpose) ----
@@ -30,6 +33,11 @@ STARTER_OUT_PEN = 1.35             # pts per missing starter (Out / IR)
 STARTER_OUT_CAP = 4.50
 STARTER_Q_PEN = 0.45               # pts per Questionable / Day-To-Day starter
 STARTER_Q_CAP = 1.80
+
+# How uncertain this model should be, from engine/calibrate_probs.py. When the fit
+# has not earned a change this returns the constant above and nothing moves.
+TEAM_SD = prob_cal.team_sd("NBA", TEAM_SD)
+
 
 DATA_GAPS = [
     "Starter injury adjustments use per-starter point heuristics rather than player RAPM/BPM",
@@ -232,6 +240,22 @@ def main() -> None:
 
     usable = [r["stats"]["avgPointsFor"] for r in ratings.values() if "avgPointsFor" in r.get("stats", {})]
     league_avg = float(np.mean(usable))
+
+    # Recency is measured OFF for the NBA: over 1,885 games it cost 0.0014 Brier.
+    # The plan-tested records live in data/form_report.json; re-run engine/backtest_form.py
+    # before changing form.RECENCY["NBA"].
+    rates, weighted_avg = form.decayed_rates("NBA", config.DATA_DIR)
+    if rates:
+        refreshed = 0
+        for abbr, (pf, pa) in rates.items():
+            entry = ratings.get(abbr)
+            if entry and "stats" in entry:
+                entry["stats"]["avgPointsFor"] = pf
+                entry["stats"]["avgPointsAgainst"] = pa
+                refreshed += 1
+        if weighted_avg:
+            league_avg = weighted_avg
+        print(f"Recency: {refreshed} team ratings decay-weighted")
     rosters = load_rosters()
 
     run_id = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S")

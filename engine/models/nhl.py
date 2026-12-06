@@ -16,6 +16,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import config  # noqa: E402
 import dist_util  # noqa: E402
+import ratings_adj  # noqa: E402
 import numpy as np  # noqa: E402
 
 # ---- Tunable model constants (visible on purpose) ----
@@ -322,6 +323,14 @@ def main() -> None:
 
     league = League(teams, goalie_by_team)
     rosters = load_rosters()
+    # Opponent-adjusted strength corrections (engine/models/ratings_adj.py). Hockey only:
+    # the backtest prefers it here and rejects it for the NFL and NBA.
+    ADJ_CORR = ratings_adj.net_corrections("NHL", config.DATA_DIR)
+    if ADJ_CORR:
+        moved = sum(1 for v in ADJ_CORR.values() if abs(v) >= 0.05)
+        print(f"Opponent adjustment: {len(ADJ_CORR)} teams rated, "
+              f"{moved} moved by 0.05 goals or more")
+
     run_id = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S")
     t0 = time.time()
     results, skipped, labels = [], [], []
@@ -347,6 +356,16 @@ def main() -> None:
                 gaps.append(f"No goalie data for {abbr}; used a league-average goalie")
 
         shots_a, shots_h, p_a, p_h, st_a, st_h = matchup_inputs(away, home, g_a, g_h, league)
+
+        # Opponent adjustment, hockey only: over 2,074 games this beat the raw-goals rating
+        # by 0.0044 Brier with P(better)=1.00. The correction nudges each side's expected
+        # goals by half the difference in adjusted strength, so the total is untouched and
+        # only the margin moves.
+        if ADJ_CORR:
+            d = (ADJ_CORR.get(h_abbr, 0.0) - ADJ_CORR.get(a_abbr, 0.0)) / 2.0
+            if d:
+                p_h = float(np.clip(p_h + d / shots_h, 0.03, 0.30))
+                p_a = float(np.clip(p_a - d / shots_a, 0.03, 0.30))
         p_a = float(np.clip(p_a + inj_a["goals_delta"] / max(shots_a, 1.0), 0.03, 0.30))
         p_h = float(np.clip(p_h + inj_h["goals_delta"] / max(shots_h, 1.0), 0.03, 0.30))
         rng = config.rng_for_game(g["id"], run_id)

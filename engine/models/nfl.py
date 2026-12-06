@@ -13,8 +13,10 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 import config  # noqa: E402
 import dist_util  # noqa: E402
+import form  # noqa: E402
 import numpy as np  # noqa: E402
 
 # ---- Tunable model constants (visible on purpose) ----
@@ -396,6 +398,21 @@ def main() -> None:
         sys.exit(0)
 
     teams, L = build_teams(ratings, stats)
+
+    # Recency: season-long scoring averages treat a September game like last week's. For the
+    # NFL the backtest prefers decay-weighted rates (Brier 0.2197 -> 0.2177 over 585 games).
+    rates, weighted_avg = form.decayed_rates("NFL", config.DATA_DIR)
+    if rates:
+        refreshed = 0
+        for abbr, (pf, pa) in rates.items():
+            if abbr in teams:
+                teams[abbr]["pf"], teams[abbr]["pa"] = pf, pa
+                refreshed += 1
+        if weighted_avg:
+            L = weighted_avg
+        print(f"Recency: {refreshed} team ratings decay-weighted "
+              f"(half-life {form.HALF_LIFE['NFL']:.0f} days, league {L:.1f} pts)")
+
     weather_lookup = load_weather()
     rosters = load_rosters()
     run_id = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S")

@@ -21,6 +21,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import config  # noqa: E402
 import dist_util  # noqa: E402
+import prob_cal  # noqa: E402
 import numpy as np  # noqa: E402
 
 # ---- Tunable model constants (visible on purpose) ----
@@ -40,6 +41,11 @@ STARTER_OUT_PEN = 1.10             # pts per missing starter (Out / IR)
 STARTER_OUT_CAP = 3.00
 STARTER_Q_PEN = 0.40               # pts per Questionable / Day-To-Day starter
 STARTER_Q_CAP = 1.20
+
+# How uncertain this model should be, from engine/calibrate_probs.py. When the fit
+# has not earned a change this returns the constant above and nothing moves.
+TEAM_SD = prob_cal.team_sd("NCAAB", TEAM_SD)
+
 
 DATA_GAPS = [
     "No reliable injury feed for college teams: most games run with no player adjustment",

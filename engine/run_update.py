@@ -22,7 +22,8 @@ PY = sys.executable
 PRO_LEAGUES = ("nba", "nhl", "nfl")
 
 # Steps whose failure must not stop the night's build.
-SOFT_STEPS = ("Market lines", "Market picks", "Settle logged picks")
+SOFT_STEPS = ("Market lines", "Market picks", "Settle logged picks",
+              "Game log (recency & rest)", "Form backtest", "Probability calibration")
 
 
 def run_step(label: str, cmd: list[str]) -> bool:
@@ -71,6 +72,11 @@ def main() -> None:
         for lg in leagues:
             steps.append((f"Standings/Ratings ({lg.upper()})", [PY, "engine/ingest/espn_ratings.py", lg]))
 
+        # Game logs: scores with dates, which is what recency and rest are built from.
+        # Cheap (one concurrent sweep per league) and every model reads it.
+        steps.append(("Game log (recency & rest)", [PY, "engine/ingest/espn_results.py", *leagues,
+                                                   "--days", "120", "--merge"]))
+
         if "nhl" in leagues:
             steps.append(("NHL Team & Goalie Stats", [PY, "engine/ingest/nhl_stats.py"]))
         if "nfl" in leagues:
@@ -98,6 +104,12 @@ def main() -> None:
     # fitted weights are what today's picks are graded with.
     steps.append(("Settle logged picks", [PY, "engine/settle_picks.py"]))
     steps.append(("Market picks (model vs posted line)", [PY, "engine/picks.py", "--leagues", *leagues]))
+    # Keeps the answer to "does this feature actually help?" current, next to the data.
+    steps.append(("Form backtest", [PY, "engine/backtest_form.py"]))
+    # Re-measures how certain each model should be. Writes data/prob_calibration.json, which
+    # the models read at import: a change only takes effect once it beats the constant on a
+    # paired bootstrap.
+    steps.append(("Probability calibration", [PY, "engine/calibrate_probs.py"]))
     steps.append(("Assemble data/data.json", [PY, "engine/assemble.py"]))
 
     t_start = time.time()
