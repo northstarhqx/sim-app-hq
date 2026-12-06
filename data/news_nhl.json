@@ -2,17 +2,17 @@
   "meta": {
     "league": "NHL",
     "source": "ESPN public news feed",
-    "fetched_at": "2026-12-06T04:57:32+00:00",
+    "fetched_at": "2026-12-06T17:05:54+00:00",
     "count": 35,
-    "matched_to_schedule": 17
+    "matched_to_schedule": 11
   },
   "articles": [
     {
       "id": "nhl-50699606",
       "sport": "NHL",
       "headline": "Rangers sign Vladimir Tarasenko to bolster injury-depleted lineup",
-      "summary": "The injury-ravaged New York Rangers signed veteran forward and two-time Stanley Cup champion Vladimir Tarasenko on Saturday.",
-      "published": "2026-12-06T04:29:47Z",
+      "summary": "The injury-ravaged Rangers have signed veteran forward and two-time Stanley Cup champion Vladimir Tarasenko.",
+      "published": "2026-12-06T16:05:00Z",
       "byline": null,
       "url": "https://www.espn.com/nhl/story/_/id/50699606/rangers-sign-tarasenko-bolster-injury-depleted-lineup",
       "image": "https://a.espncdn.com/photo/2024/0522/r1336039_600x400_3-2.jpg",
@@ -28,6 +28,539 @@
       "players": [
         "Vladimir Tarasenko"
       ],
+      "game_ids": []
+    },
+    {
+      "id": "nhl-50692561",
+      "sport": "NHL",
+      "headline": "NHL Tonight: Senators-Canadiens, Jets-Ducks top Sunday's schedule",
+      "summary": "Find game previews, betting intel, broadcast information, stats and highlights here.",
+      "published": "2026-12-06T11:44:31Z",
+      "byline": "ESPN staff",
+      "url": "https://www.espn.com/nhl/story/_/id/50692561/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1756073_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "25",
+          "abbr": "ANA",
+          "name": "Anaheim Ducks"
+        },
+        {
+          "espn_id": "1",
+          "abbr": "BOS",
+          "name": "Boston Bruins"
+        },
+        {
+          "espn_id": "2",
+          "abbr": "BUF",
+          "name": "Buffalo Sabres"
+        },
+        {
+          "espn_id": "3",
+          "abbr": "CGY",
+          "name": "Calgary Flames"
+        },
+        {
+          "espn_id": "7",
+          "abbr": "CAR",
+          "name": "Carolina Hurricanes"
+        },
+        {
+          "espn_id": "4",
+          "abbr": "CHI",
+          "name": "Chicago Blackhawks"
+        },
+        {
+          "espn_id": "17",
+          "abbr": "COL",
+          "name": "Colorado Avalanche"
+        },
+        {
+          "espn_id": "29",
+          "abbr": "CBJ",
+          "name": "Columbus Blue Jackets"
+        },
+        {
+          "espn_id": "9",
+          "abbr": "DAL",
+          "name": "Dallas Stars"
+        },
+        {
+          "espn_id": "5",
+          "abbr": "DET",
+          "name": "Detroit Red Wings"
+        },
+        {
+          "espn_id": "6",
+          "abbr": "EDM",
+          "name": "Edmonton Oilers"
+        },
+        {
+          "espn_id": "26",
+          "abbr": "FLA",
+          "name": "Florida Panthers"
+        },
+        {
+          "espn_id": "8",
+          "abbr": "LA",
+          "name": "Los Angeles Kings"
+        },
+        {
+          "espn_id": "30",
+          "abbr": "MIN",
+          "name": "Minnesota Wild"
+        },
+        {
+          "espn_id": "10",
+          "abbr": "MTL",
+          "name": "Montreal Canadiens"
+        },
+        {
+          "espn_id": "27",
+          "abbr": "NSH",
+          "name": "Nashville Predators"
+        },
+        {
+          "espn_id": "11",
+          "abbr": "NJ",
+          "name": "New Jersey Devils"
+        },
+        {
+          "espn_id": "12",
+          "abbr": "NYI",
+          "name": "New York Islanders"
+        },
+        {
+          "espn_id": "13",
+          "abbr": "NYR",
+          "name": "New York Rangers"
+        },
+        {
+          "espn_id": "14",
+          "abbr": "OTT",
+          "name": "Ottawa Senators"
+        },
+        {
+          "espn_id": "15",
+          "abbr": "PHI",
+          "name": "Philadelphia Flyers"
+        },
+        {
+          "espn_id": "16",
+          "abbr": "PIT",
+          "name": "Pittsburgh Penguins"
+        },
+        {
+          "espn_id": "18",
+          "abbr": "SJ",
+          "name": "San Jose Sharks"
+        },
+        {
+          "espn_id": "124292",
+          "abbr": "SEA",
+          "name": "Seattle Kraken"
+        },
+        {
+          "espn_id": "19",
+          "abbr": "STL",
+          "name": "St. Louis Blues"
+        },
+        {
+          "espn_id": "20",
+          "abbr": "TB",
+          "name": "Tampa Bay Lightning"
+        },
+        {
+          "espn_id": "21",
+          "abbr": "TOR",
+          "name": "Toronto Maple Leafs"
+        },
+        {
+          "espn_id": "129764",
+          "abbr": "UTA",
+          "name": "Utah Mammoth"
+        },
+        {
+          "espn_id": "22",
+          "abbr": "VAN",
+          "name": "Vancouver Canucks"
+        },
+        {
+          "espn_id": "37",
+          "abbr": "VGK",
+          "name": "Vegas Golden Knights"
+        },
+        {
+          "espn_id": "23",
+          "abbr": "WSH",
+          "name": "Washington Capitals"
+        },
+        {
+          "espn_id": "28",
+          "abbr": "WPG",
+          "name": "Winnipeg Jets"
+        }
+      ],
+      "players": [],
+      "game_ids": [
+        "nhl-401892875",
+        "nhl-401892876",
+        "nhl-401892874",
+        "nhl-401892873",
+        "nhl-401892872",
+        "nhl-401892871"
+      ]
+    },
+    {
+      "id": "nhl-50700890",
+      "sport": "NHL",
+      "headline": "Colorado visits New York after shootout victory",
+      "summary": "Colorado Avalanche (19-7-3, in the Central Division) vs. New York Islanders (14-10-5, in the Metropolitan Division)",
+      "published": "2026-12-06T09:11:40Z",
+      "byline": null,
+      "url": "http://www.espn.com/nhl/preview?gameId=401892877",
+      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892877.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "12",
+          "abbr": "NYI",
+          "name": "New York Islanders"
+        },
+        {
+          "espn_id": "17",
+          "abbr": "COL",
+          "name": "Colorado Avalanche"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nhl-50700889",
+      "sport": "NHL",
+      "headline": "Winnipeg brings losing streak into matchup with Anaheim",
+      "summary": "Winnipeg Jets (14-12-5, in the Central Division) vs. Anaheim Ducks (13-15-2, in the Pacific Division)",
+      "published": "2026-12-06T09:11:39Z",
+      "byline": null,
+      "url": "http://www.espn.com/nhl/preview?gameId=401892875",
+      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892875.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "25",
+          "abbr": "ANA",
+          "name": "Anaheim Ducks"
+        },
+        {
+          "espn_id": "28",
+          "abbr": "WPG",
+          "name": "Winnipeg Jets"
+        }
+      ],
+      "players": [],
+      "game_ids": [
+        "nhl-401892875"
+      ]
+    },
+    {
+      "id": "nhl-50700888",
+      "sport": "NHL",
+      "headline": "Sharks visit the Penguins after Marchment's 2-goal game",
+      "summary": "San Jose Sharks (13-17-2, in the Pacific Division) vs. Pittsburgh Penguins (10-17-2, in the Metropolitan Division)",
+      "published": "2026-12-06T09:11:38Z",
+      "byline": null,
+      "url": "http://www.espn.com/nhl/preview?gameId=401892871",
+      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892871.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "16",
+          "abbr": "PIT",
+          "name": "Pittsburgh Penguins"
+        },
+        {
+          "espn_id": "18",
+          "abbr": "SJ",
+          "name": "San Jose Sharks"
+        }
+      ],
+      "players": [],
+      "game_ids": [
+        "nhl-401892871"
+      ]
+    },
+    {
+      "id": "nhl-50700887",
+      "sport": "NHL",
+      "headline": "Blue Jackets take win streak into matchup with the Lightning",
+      "summary": "Columbus Blue Jackets (12-14-1, in the Metropolitan Division) vs. Tampa Bay Lightning (17-9-2, in the Atlantic Division)",
+      "published": "2026-12-06T09:11:37Z",
+      "byline": null,
+      "url": "http://www.espn.com/nhl/preview?gameId=401892878",
+      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892878.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "20",
+          "abbr": "TB",
+          "name": "Tampa Bay Lightning"
+        },
+        {
+          "espn_id": "29",
+          "abbr": "CBJ",
+          "name": "Columbus Blue Jackets"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nhl-50700886",
+      "sport": "NHL",
+      "headline": "Montreal takes on Ottawa after Kapanen's 2-goal performance",
+      "summary": "Ottawa Senators (19-9-3, in the Atlantic Division) vs. Montreal Canadiens (15-10-5, in the Atlantic Division)",
+      "published": "2026-12-06T09:11:36Z",
+      "byline": null,
+      "url": "http://www.espn.com/nhl/preview?gameId=401892873",
+      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892873.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "10",
+          "abbr": "MTL",
+          "name": "Montreal Canadiens"
+        },
+        {
+          "espn_id": "14",
+          "abbr": "OTT",
+          "name": "Ottawa Senators"
+        }
+      ],
+      "players": [],
+      "game_ids": [
+        "nhl-401892873"
+      ]
+    },
+    {
+      "id": "nhl-50700885",
+      "sport": "NHL",
+      "headline": "Blues play the Predators after Snuggerud's 2-goal performance",
+      "summary": "Nashville Predators (15-8-6, in the Central Division) vs. St. Louis Blues (15-11-3, in the Central Division)",
+      "published": "2026-12-06T09:11:35Z",
+      "byline": null,
+      "url": "http://www.espn.com/nhl/preview?gameId=401892872",
+      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892872.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "19",
+          "abbr": "STL",
+          "name": "St. Louis Blues"
+        },
+        {
+          "espn_id": "27",
+          "abbr": "NSH",
+          "name": "Nashville Predators"
+        }
+      ],
+      "players": [],
+      "game_ids": [
+        "nhl-401892872"
+      ]
+    },
+    {
+      "id": "nhl-50700884",
+      "sport": "NHL",
+      "headline": "Devils take win streak into matchup against the Rangers",
+      "summary": "New Jersey Devils (22-8, in the Metropolitan Division) vs. New York Rangers (15-12-2, in the Metropolitan Division)",
+      "published": "2026-12-06T09:11:33Z",
+      "byline": null,
+      "url": "http://www.espn.com/nhl/preview?gameId=401892879",
+      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892879.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "13",
+          "abbr": "NYR",
+          "name": "New York Rangers"
+        },
+        {
+          "espn_id": "11",
+          "abbr": "NJ",
+          "name": "New Jersey Devils"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nhl-50700883",
+      "sport": "NHL",
+      "headline": "Capitals visit the Canucks after Jenner's 2-goal game",
+      "summary": "Washington Capitals (14-13, in the Metropolitan Division) vs. Vancouver Canucks (6-24-2, in the Pacific Division)",
+      "published": "2026-12-06T09:11:32Z",
+      "byline": null,
+      "url": "http://www.espn.com/nhl/preview?gameId=401892880",
+      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892880.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "22",
+          "abbr": "VAN",
+          "name": "Vancouver Canucks"
+        },
+        {
+          "espn_id": "23",
+          "abbr": "WSH",
+          "name": "Washington Capitals"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nhl-50700286",
+      "sport": "NHL",
+      "headline": "Rantanen has 2 goals and an assist in the Stars' 5-2 win over the Canucks",
+      "summary": "\u2014 Mikko Rantanen had two goals and an assist to help the Dallas Stars beat the Vancouver Canucks 5-2 on Saturday night for their third victory in four games.",
+      "published": "2026-12-06T06:01:33Z",
+      "byline": null,
+      "url": "http://www.espn.com/nhl/recap?gameId=401892870",
+      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892870.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "22",
+          "abbr": "VAN",
+          "name": "Vancouver Canucks"
+        },
+        {
+          "espn_id": "9",
+          "abbr": "DAL",
+          "name": "Dallas Stars"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nhl-50700209",
+      "sport": "NHL",
+      "headline": "Utah Mammoth vs. Los Angeles Kings: Game Highlights",
+      "summary": "Utah Mammoth vs. Los Angeles Kings: Game Highlights",
+      "published": "2026-12-06T05:45:34Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50700209/game-highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/d67ca66b-6d2c-4c00-ac65-16bbba86fcdf/d67ca66b-6d2c-4c00-ac65-16bbba86fcdf.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "129764",
+          "abbr": "UTA",
+          "name": "Utah Mammoth"
+        },
+        {
+          "espn_id": "8",
+          "abbr": "LA",
+          "name": "Los Angeles Kings"
+        }
+      ],
+      "players": [
+        "Adrian Kempe",
+        "Andre Lee",
+        "Alex Turcotte",
+        "Trevor Moore",
+        "Karel Vejmelka",
+        "Zac Jones"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nhl-50700198",
+      "sport": "NHL",
+      "headline": "Kings strike early, use big first period to beat Mammoth 4-1",
+      "summary": "\u2014 Andre Lee and Alex Turcotte each had a goal and an assist, and the Los Angeles Kings defeated the Utah Mammoth 4-1 on Saturday night.",
+      "published": "2026-12-06T05:42:32Z",
+      "byline": null,
+      "url": "http://www.espn.com/nhl/recap?gameId=401892869",
+      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892869.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "8",
+          "abbr": "LA",
+          "name": "Los Angeles Kings"
+        },
+        {
+          "espn_id": "129764",
+          "abbr": "UTA",
+          "name": "Utah Mammoth"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nhl-50700193",
+      "sport": "NHL",
+      "headline": "Dallas Stars vs. Vancouver Canucks: Game Highlights",
+      "summary": "Dallas Stars vs. Vancouver Canucks: Game Highlights",
+      "published": "2026-12-06T05:41:40Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50700193/game-highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/2d99ec1e-909f-4f3d-8e95-fd183bad2ca5/2d99ec1e-909f-4f3d-8e95-fd183bad2ca5.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "22",
+          "abbr": "VAN",
+          "name": "Vancouver Canucks"
+        },
+        {
+          "espn_id": "9",
+          "abbr": "DAL",
+          "name": "Dallas Stars"
+        }
+      ],
+      "players": [
+        "Mikko Rantanen",
+        "Roope Hintz",
+        "Liam Ohgren",
+        "Miro Heiskanen",
+        "Justin Hryckowian",
+        "Filip Hronek",
+        "Jonathan Lekkerimaki"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nhl-48431082",
+      "sport": "NHL",
+      "headline": "Which NHL coaches have the most wins in history?",
+      "summary": "Scotty Bowman leads all NHL coaches in wins all-time. Find out who else makes the list.",
+      "published": "2026-12-06T05:37:32Z",
+      "byline": "Keith Jenkins",
+      "url": "https://www.espn.com/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history",
+      "image": "https://a.espncdn.com/photo/2026/0408/r1640517_608x342_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [],
       "game_ids": []
     },
     {
@@ -594,576 +1127,6 @@
       ],
       "players": [],
       "game_ids": []
-    },
-    {
-      "id": "nhl-50695596",
-      "sport": "NHL",
-      "headline": "Nichushkin scores twice to lead the Blue Jackets over the Predators, 2-1",
-      "summary": "\u2014 Valeri Nichushkin scored twice, including the tiebreaking goal with 4:51 left in the third period, to lead the Columbus Blue Jackets to a 2-1 victory over the Nashville Predators on Saturday.",
-      "published": "2026-12-05T21:44:32Z",
-      "byline": null,
-      "url": "http://www.espn.com/nhl/recap?gameId=401892861",
-      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892861.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "27",
-          "abbr": "NSH",
-          "name": "Nashville Predators"
-        },
-        {
-          "espn_id": "29",
-          "abbr": "CBJ",
-          "name": "Columbus Blue Jackets"
-        }
-      ],
-      "players": [],
-      "game_ids": [
-        "nhl-401892872"
-      ]
-    },
-    {
-      "id": "nhl-50695545",
-      "sport": "NHL",
-      "headline": "Columbus Blue Jackets vs. Nashville Predators: Game Highlights",
-      "summary": "Columbus Blue Jackets vs. Nashville Predators: Game Highlights",
-      "published": "2026-12-05T21:38:14Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50695545/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1205/7075a7cf-77f3-4e10-aa66-ca97b6d8997f/7075a7cf-77f3-4e10-aa66-ca97b6d8997f.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "29",
-          "abbr": "CBJ",
-          "name": "Columbus Blue Jackets"
-        },
-        {
-          "espn_id": "27",
-          "abbr": "NSH",
-          "name": "Nashville Predators"
-        }
-      ],
-      "players": [
-        "Filip Forsberg",
-        "Adam Fantilli",
-        "Damon Severson",
-        "Valeri Nichushkin"
-      ],
-      "game_ids": [
-        "nhl-401892872"
-      ]
-    },
-    {
-      "id": "nhl-50695322",
-      "sport": "NHL",
-      "headline": "Suzuki gets go-ahead goal and Kapanen scores twice as the Canadiens beat the Panthers 4-2",
-      "summary": "\u2014 Nick Suzuki scored the go-ahead goal 22 seconds into the third period and the Montreal Canadiens beat the Florida Panthers 4-2 on Saturday to snap a six-game winless streak.",
-      "published": "2026-12-05T21:18:39Z",
-      "byline": null,
-      "url": "http://www.espn.com/nhl/recap?gameId=401892860",
-      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892860.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "10",
-          "abbr": "MTL",
-          "name": "Montreal Canadiens"
-        },
-        {
-          "espn_id": "26",
-          "abbr": "FLA",
-          "name": "Florida Panthers"
-        }
-      ],
-      "players": [],
-      "game_ids": [
-        "nhl-401892873"
-      ]
-    },
-    {
-      "id": "nhl-50695121",
-      "sport": "NHL",
-      "headline": "Detroit Red Wings vs. Boston Bruins: Game Highlights",
-      "summary": "Detroit Red Wings vs. Boston Bruins: Game Highlights",
-      "published": "2026-12-05T20:59:45Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50695121/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1205/a0556314-ef07-48bd-90f1-022a2e5fdeff/a0556314-ef07-48bd-90f1-022a2e5fdeff.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "5",
-          "abbr": "DET",
-          "name": "Detroit Red Wings"
-        },
-        {
-          "espn_id": "1",
-          "abbr": "BOS",
-          "name": "Boston Bruins"
-        }
-      ],
-      "players": [
-        "Andrew Copp",
-        "James Hagens",
-        "Morgan Geekie",
-        "Keegan Kolesar",
-        "Mason Lohrei",
-        "Casey Mittelstadt"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nhl-50695025",
-      "sport": "NHL",
-      "headline": "Florida Panthers vs. Montreal Canadiens: Game Highlights",
-      "summary": "Florida Panthers vs. Montreal Canadiens: Game Highlights",
-      "published": "2026-12-05T20:50:18Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50695025/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1205/4553828f-b4fc-4172-804f-93a1852455cb/4553828f-b4fc-4172-804f-93a1852455cb.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "10",
-          "abbr": "MTL",
-          "name": "Montreal Canadiens"
-        },
-        {
-          "espn_id": "26",
-          "abbr": "FLA",
-          "name": "Florida Panthers"
-        }
-      ],
-      "players": [
-        "Anton Lundell",
-        "Nick Suzuki",
-        "Akira Schmid",
-        "Oliver Kapanen",
-        "Sam Reinhart",
-        "Noah Dobson"
-      ],
-      "game_ids": [
-        "nhl-401892873"
-      ]
-    },
-    {
-      "id": "nhl-50690149",
-      "sport": "NHL",
-      "headline": "Celebrini extends goal streak to five as Sharks author 'big bounce-back game'",
-      "summary": "A night after a deflating 10-3 loss to the Rangers, Macklin Celebrini extended his goal streak to five as the Sharks authored what Mason Marchment labeled \"a big bounce-back game\" with a 3-2 win over the Islanders.",
-      "published": "2026-12-05T17:04:44Z",
-      "byline": null,
-      "url": "https://www.espn.com/nhl/story/_/id/50690149/celebrini-extends-goal-streak-five-games-sharks-win",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1755796_600x600_1-1.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "18",
-          "abbr": "SJ",
-          "name": "San Jose Sharks"
-        },
-        {
-          "espn_id": "12",
-          "abbr": "NYI",
-          "name": "New York Islanders"
-        }
-      ],
-      "players": [
-        "Macklin Celebrini"
-      ],
-      "game_ids": [
-        "nhl-401892871"
-      ]
-    },
-    {
-      "id": "nhl-50686185",
-      "sport": "NHL",
-      "headline": "NHL Tonight: Atlantic Division showdowns highlight 12-game Saturday schedule",
-      "summary": "Find game previews, betting intel, broadcast information, stats and highlights here.",
-      "published": "2026-12-05T12:08:05Z",
-      "byline": "ESPN staff",
-      "url": "https://www.espn.com/nhl/story/_/id/50686185/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
-      "image": "https://a.espncdn.com/photo/2026/1204/r1755636_1296x729_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "25",
-          "abbr": "ANA",
-          "name": "Anaheim Ducks"
-        },
-        {
-          "espn_id": "1",
-          "abbr": "BOS",
-          "name": "Boston Bruins"
-        },
-        {
-          "espn_id": "2",
-          "abbr": "BUF",
-          "name": "Buffalo Sabres"
-        },
-        {
-          "espn_id": "3",
-          "abbr": "CGY",
-          "name": "Calgary Flames"
-        },
-        {
-          "espn_id": "7",
-          "abbr": "CAR",
-          "name": "Carolina Hurricanes"
-        },
-        {
-          "espn_id": "4",
-          "abbr": "CHI",
-          "name": "Chicago Blackhawks"
-        },
-        {
-          "espn_id": "17",
-          "abbr": "COL",
-          "name": "Colorado Avalanche"
-        },
-        {
-          "espn_id": "29",
-          "abbr": "CBJ",
-          "name": "Columbus Blue Jackets"
-        },
-        {
-          "espn_id": "9",
-          "abbr": "DAL",
-          "name": "Dallas Stars"
-        },
-        {
-          "espn_id": "5",
-          "abbr": "DET",
-          "name": "Detroit Red Wings"
-        },
-        {
-          "espn_id": "6",
-          "abbr": "EDM",
-          "name": "Edmonton Oilers"
-        },
-        {
-          "espn_id": "26",
-          "abbr": "FLA",
-          "name": "Florida Panthers"
-        },
-        {
-          "espn_id": "8",
-          "abbr": "LA",
-          "name": "Los Angeles Kings"
-        },
-        {
-          "espn_id": "30",
-          "abbr": "MIN",
-          "name": "Minnesota Wild"
-        },
-        {
-          "espn_id": "10",
-          "abbr": "MTL",
-          "name": "Montreal Canadiens"
-        },
-        {
-          "espn_id": "27",
-          "abbr": "NSH",
-          "name": "Nashville Predators"
-        },
-        {
-          "espn_id": "11",
-          "abbr": "NJ",
-          "name": "New Jersey Devils"
-        },
-        {
-          "espn_id": "12",
-          "abbr": "NYI",
-          "name": "New York Islanders"
-        },
-        {
-          "espn_id": "13",
-          "abbr": "NYR",
-          "name": "New York Rangers"
-        },
-        {
-          "espn_id": "14",
-          "abbr": "OTT",
-          "name": "Ottawa Senators"
-        },
-        {
-          "espn_id": "15",
-          "abbr": "PHI",
-          "name": "Philadelphia Flyers"
-        },
-        {
-          "espn_id": "16",
-          "abbr": "PIT",
-          "name": "Pittsburgh Penguins"
-        },
-        {
-          "espn_id": "18",
-          "abbr": "SJ",
-          "name": "San Jose Sharks"
-        },
-        {
-          "espn_id": "124292",
-          "abbr": "SEA",
-          "name": "Seattle Kraken"
-        },
-        {
-          "espn_id": "19",
-          "abbr": "STL",
-          "name": "St. Louis Blues"
-        },
-        {
-          "espn_id": "20",
-          "abbr": "TB",
-          "name": "Tampa Bay Lightning"
-        },
-        {
-          "espn_id": "21",
-          "abbr": "TOR",
-          "name": "Toronto Maple Leafs"
-        },
-        {
-          "espn_id": "129764",
-          "abbr": "UTA",
-          "name": "Utah Mammoth"
-        },
-        {
-          "espn_id": "22",
-          "abbr": "VAN",
-          "name": "Vancouver Canucks"
-        },
-        {
-          "espn_id": "37",
-          "abbr": "VGK",
-          "name": "Vegas Golden Knights"
-        },
-        {
-          "espn_id": "23",
-          "abbr": "WSH",
-          "name": "Washington Capitals"
-        },
-        {
-          "espn_id": "28",
-          "abbr": "WPG",
-          "name": "Winnipeg Jets"
-        }
-      ],
-      "players": [],
-      "game_ids": [
-        "nhl-401892875",
-        "nhl-401892876",
-        "nhl-401892874",
-        "nhl-401892873",
-        "nhl-401892872",
-        "nhl-401892871"
-      ]
-    },
-    {
-      "id": "nhl-50690746",
-      "sport": "NHL",
-      "headline": "Edmonton visits Chicago after Podkolzin's 2-goal game",
-      "summary": "Edmonton Oilers (20-7-4, in the Pacific Division) vs. Chicago Blackhawks (12-16-2, in the Central Division)",
-      "published": "2026-12-05T09:11:34Z",
-      "byline": null,
-      "url": "http://www.espn.com/nhl/preview?gameId=401892874",
-      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892874.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "4",
-          "abbr": "CHI",
-          "name": "Chicago Blackhawks"
-        },
-        {
-          "espn_id": "6",
-          "abbr": "EDM",
-          "name": "Edmonton Oilers"
-        }
-      ],
-      "players": [],
-      "game_ids": [
-        "nhl-401892874"
-      ]
-    },
-    {
-      "id": "nhl-50690745",
-      "sport": "NHL",
-      "headline": "Vancouver hosts Dallas following Lekkerimaki's 2-goal game",
-      "summary": "Dallas Stars (17-9-2, in the Central Division) vs. Vancouver Canucks (6-23-2, in the Pacific Division)",
-      "published": "2026-12-05T09:11:33Z",
-      "byline": null,
-      "url": "http://www.espn.com/nhl/preview?gameId=401892870",
-      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892870.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "22",
-          "abbr": "VAN",
-          "name": "Vancouver Canucks"
-        },
-        {
-          "espn_id": "9",
-          "abbr": "DAL",
-          "name": "Dallas Stars"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nhl-50690744",
-      "sport": "NHL",
-      "headline": "Buffalo visits Seattle after Benson's 2-goal game",
-      "summary": "Buffalo Sabres (13-11-5, in the Atlantic Division) vs. Seattle Kraken (13-12-2, in the Pacific Division)",
-      "published": "2026-12-05T09:11:32Z",
-      "byline": null,
-      "url": "http://www.espn.com/nhl/preview?gameId=401892876",
-      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892876.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "124292",
-          "abbr": "SEA",
-          "name": "Seattle Kraken"
-        },
-        {
-          "espn_id": "2",
-          "abbr": "BUF",
-          "name": "Buffalo Sabres"
-        }
-      ],
-      "players": [],
-      "game_ids": [
-        "nhl-401892876"
-      ]
-    },
-    {
-      "id": "nhl-48431082",
-      "sport": "NHL",
-      "headline": "Which NHL coaches have the most wins in history?",
-      "summary": "Scotty Bowman leads all NHL coaches in wins all-time. Find out who else makes the list.",
-      "published": "2026-12-05T06:33:42Z",
-      "byline": "Keith Jenkins",
-      "url": "https://www.espn.com/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history",
-      "image": "https://a.espncdn.com/photo/2026/0408/r1640517_608x342_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nhl-50690067",
-      "sport": "NHL",
-      "headline": "Cutter Gauthier scores 25th goal of the season, helping the Ducks beat the Kraken 7-4",
-      "summary": "\u2014 Cutter Gauthier scored for the first time in December after his historic 20-goal November, helping the...",
-      "published": "2026-12-05T05:52:33Z",
-      "byline": null,
-      "url": "http://www.espn.com/nhl/recap?gameId=401892858",
-      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892858.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "25",
-          "abbr": "ANA",
-          "name": "Anaheim Ducks"
-        },
-        {
-          "espn_id": "124292",
-          "abbr": "SEA",
-          "name": "Seattle Kraken"
-        }
-      ],
-      "players": [],
-      "game_ids": [
-        "nhl-401892875",
-        "nhl-401892876"
-      ]
-    },
-    {
-      "id": "nhl-50690061",
-      "sport": "NHL",
-      "headline": "Seattle Kraken vs. Anaheim Ducks: Game Highlights",
-      "summary": "Seattle Kraken vs. Anaheim Ducks: Game Highlights",
-      "published": "2026-12-05T05:49:30Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50690061/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1205/ed867942-4b79-4d5d-b9ce-ec1888c7778a/ed867942-4b79-4d5d-b9ce-ec1888c7778a.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "124292",
-          "abbr": "SEA",
-          "name": "Seattle Kraken"
-        },
-        {
-          "espn_id": "25",
-          "abbr": "ANA",
-          "name": "Anaheim Ducks"
-        }
-      ],
-      "players": [
-        "Troy Terry",
-        "Cutter Gauthier",
-        "Brandon Montour",
-        "Ryan Poehling",
-        "Stian Solberg",
-        "Matthew Wood",
-        "Drew Helleson",
-        "Chandler Stephenson",
-        "Ryan Lindgren"
-      ],
-      "game_ids": [
-        "nhl-401892876",
-        "nhl-401892875"
-      ]
-    },
-    {
-      "id": "nhl-50689745",
-      "sport": "NHL",
-      "headline": "Buffalo Sabres vs. Vancouver Canucks: Game Highlights",
-      "summary": "Buffalo Sabres vs. Vancouver Canucks: Game Highlights",
-      "published": "2026-12-05T04:58:48Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50689745/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1205/d04ee438-d381-479f-a475-9c3190a83cd0/d04ee438-d381-479f-a475-9c3190a83cd0.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "22",
-          "abbr": "VAN",
-          "name": "Vancouver Canucks"
-        },
-        {
-          "espn_id": "2",
-          "abbr": "BUF",
-          "name": "Buffalo Sabres"
-        }
-      ],
-      "players": [
-        "Liam Ohgren",
-        "Rasmus Dahlin",
-        "Zach Benson",
-        "Konsta Helenius",
-        "Marco Rossi",
-        "Jonathan Lekkerimaki"
-      ],
-      "game_ids": [
-        "nhl-401892876"
-      ]
     }
   ]
 }

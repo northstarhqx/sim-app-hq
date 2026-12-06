@@ -2,7 +2,7 @@
   "meta": {
     "league": "NHL",
     "source": "ESPN public roster, depthchart & injuries feeds",
-    "fetched_at": "2026-12-06T04:57:25+00:00",
+    "fetched_at": "2026-12-06T17:05:46+00:00",
     "teams": 12
   },
   "teams": {
@@ -11,7 +11,7 @@
       "abbr": "ANA",
       "name": "Anaheim Ducks",
       "counts": {
-        "total": 31,
+        "total": 30,
         "starters": 6,
         "injured_or_flagged": 1
       },
@@ -317,20 +317,6 @@
           "jersey": "98",
           "pos": "D",
           "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5080154.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "5291946",
-          "name": "Roger McQueen",
-          "short_name": "R. McQueen",
-          "jersey": "95",
-          "pos": "C",
-          "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5291946.png",
           "starter": false,
           "depth_slot": null,
           "depth_rank": null,
@@ -863,7 +849,7 @@
       "counts": {
         "total": 27,
         "starters": 5,
-        "injured_or_flagged": 5
+        "injured_or_flagged": 6
       },
       "players": [
         {
@@ -881,16 +867,16 @@
           "note": null
         },
         {
-          "espn_id": "3149619",
-          "name": "Andrew Mangiapane",
-          "short_name": "A. Mangiapane",
-          "jersey": "26",
-          "pos": "LW",
-          "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3149619.png",
+          "espn_id": "5291935",
+          "name": "Anton Frondell",
+          "short_name": "A. Frondell",
+          "jersey": "16",
+          "pos": "C",
+          "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5291935.png",
           "starter": true,
           "depth_slot": "LW",
           "depth_rank": 1,
-          "pp_unit": "PP2",
+          "pp_unit": "PP1",
           "status": "Healthy",
           "note": null
         },
@@ -1007,16 +993,30 @@
           "note": "Kane (foot) was placed on injured reserve Friday, per the NHL media site."
         },
         {
-          "espn_id": "5291935",
-          "name": "Anton Frondell",
-          "short_name": "A. Frondell",
-          "jersey": "16",
+          "espn_id": "5080227",
+          "name": "Ryan Greene",
+          "short_name": "R. Greene",
+          "jersey": "20",
           "pos": "C",
-          "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5291935.png",
+          "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5080227.png",
           "starter": false,
           "depth_slot": null,
           "depth_rank": null,
-          "pp_unit": "PP1",
+          "pp_unit": null,
+          "status": "Out",
+          "note": null
+        },
+        {
+          "espn_id": "3149619",
+          "name": "Andrew Mangiapane",
+          "short_name": "A. Mangiapane",
+          "jersey": "26",
+          "pos": "LW",
+          "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3149619.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": "PP2",
           "status": "Healthy",
           "note": null
         },
@@ -1189,20 +1189,6 @@
           "note": null
         },
         {
-          "espn_id": "5080227",
-          "name": "Ryan Greene",
-          "short_name": "R. Greene",
-          "jersey": "20",
-          "pos": "C",
-          "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5080227.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
           "espn_id": "5080173",
           "name": "Sam Rinzel",
           "short_name": "S. Rinzel",
@@ -1251,7 +1237,7 @@
       "abbr": "EDM",
       "name": "Edmonton Oilers",
       "counts": {
-        "total": 28,
+        "total": 29,
         "starters": 6,
         "injured_or_flagged": 5
       },
@@ -1647,6 +1633,20 @@
           "pp_unit": null,
           "status": "Healthy",
           "note": null
+        },
+        {
+          "espn_id": "5188415",
+          "name": "Viljami Marjala",
+          "short_name": "V. Marjala",
+          "jersey": "57",
+          "pos": "LW",
+          "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5188415.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": null
         }
       ]
     },
@@ -1797,8 +1797,8 @@
           "depth_slot": null,
           "depth_rank": null,
           "pp_unit": null,
-          "status": "Out",
-          "note": "out"
+          "status": "Day-To-Day",
+          "note": "day-to-day"
         },
         {
           "espn_id": "5188450",
@@ -1838,7 +1838,7 @@
           "starter": false,
           "depth_slot": "RD",
           "depth_rank": 2,
-          "pp_unit": "PP2",
+          "pp_unit": null,
           "status": "Healthy",
           "note": null
         },
@@ -1866,7 +1866,7 @@
           "starter": false,
           "depth_slot": "LD",
           "depth_rank": 2,
-          "pp_unit": null,
+          "pp_unit": "PP2",
           "status": "Healthy",
           "note": null
         },
@@ -2088,7 +2088,7 @@
           "starter": true,
           "depth_slot": "C",
           "depth_rank": 1,
-          "pp_unit": "PP2",
+          "pp_unit": "PP1",
           "status": "Healthy",
           "note": null
         },
@@ -2117,8 +2117,8 @@
           "depth_slot": null,
           "depth_rank": null,
           "pp_unit": null,
-          "status": "Out",
-          "note": null
+          "status": "Day-To-Day",
+          "note": "day-to-day"
         },
         {
           "espn_id": "4894222",
@@ -2158,7 +2158,7 @@
           "starter": false,
           "depth_slot": "LD",
           "depth_rank": 2,
-          "pp_unit": "PP1",
+          "pp_unit": "PP2",
           "status": "Healthy",
           "note": null
         },
@@ -2270,7 +2270,7 @@
           "starter": false,
           "depth_slot": "RD",
           "depth_rank": 2,
-          "pp_unit": null,
+          "pp_unit": "PP2",
           "status": "Healthy",
           "note": null
         },
@@ -2298,7 +2298,7 @@
           "starter": false,
           "depth_slot": "RW",
           "depth_rank": 2,
-          "pp_unit": "PP2",
+          "pp_unit": null,
           "status": "Healthy",
           "note": null
         },
@@ -2422,7 +2422,7 @@
           "starter": true,
           "depth_slot": "LW",
           "depth_rank": 1,
-          "pp_unit": "PP2",
+          "pp_unit": null,
           "status": "Healthy",
           "note": null
         },
@@ -2590,7 +2590,7 @@
           "starter": false,
           "depth_slot": null,
           "depth_rank": null,
-          "pp_unit": null,
+          "pp_unit": "PP2",
           "status": "Healthy",
           "note": null
         },
@@ -3106,7 +3106,7 @@
           "starter": false,
           "depth_slot": null,
           "depth_rank": null,
-          "pp_unit": null,
+          "pp_unit": "PP2",
           "status": "Healthy",
           "note": null
         },
@@ -3134,7 +3134,7 @@
           "starter": false,
           "depth_slot": null,
           "depth_rank": null,
-          "pp_unit": "PP2",
+          "pp_unit": null,
           "status": "Healthy",
           "note": null
         }
@@ -4456,7 +4456,7 @@
           "starter": false,
           "depth_slot": null,
           "depth_rank": null,
-          "pp_unit": null,
+          "pp_unit": "PP2",
           "status": "Healthy",
           "note": null
         },
@@ -4694,7 +4694,7 @@
           "starter": false,
           "depth_slot": null,
           "depth_rank": null,
-          "pp_unit": "PP2",
+          "pp_unit": null,
           "status": "Healthy",
           "note": null
         },

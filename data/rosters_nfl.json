@@ -2,7 +2,7 @@
   "meta": {
     "league": "NFL",
     "source": "ESPN public roster, depthchart & injuries feeds",
-    "fetched_at": "2026-12-06T04:57:31+00:00",
+    "fetched_at": "2026-12-06T17:05:53+00:00",
     "teams": 24
   },
   "teams": {
@@ -1243,37 +1243,9 @@
       "counts": {
         "total": 79,
         "starters": 28,
-        "injured_or_flagged": 19
+        "injured_or_flagged": 18
       },
       "players": [
-        {
-          "espn_id": "4361510",
-          "name": "Cameron Thomas",
-          "short_name": "C. Thomas",
-          "jersey": "99",
-          "pos": "DE",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361510.png",
-          "starter": true,
-          "depth_slot": "WLB",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Questionable",
-          "note": "questionable"
-        },
-        {
-          "espn_id": "4567111",
-          "name": "DeMarcco Hellams",
-          "short_name": "D. Hellams",
-          "jersey": "23",
-          "pos": "S",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567111.png",
-          "starter": true,
-          "depth_slot": "SS",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Questionable",
-          "note": "Hellams (foot) is questionable for Sunday's game against the Lions, Tori McElhaney of the Falcons' official site reports."
-        },
         {
           "espn_id": "4361409",
           "name": "Jahan Dotson",
@@ -1286,49 +1258,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Out",
-          "note": "Dotson (hamstring) has been ruled out for Sunday's game against the Lions."
-        },
-        {
-          "espn_id": "4568510",
-          "name": "Matthew Bergeron",
-          "short_name": "M. Bergeron",
-          "jersey": "65",
-          "pos": "G",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4568510.png",
-          "starter": true,
-          "depth_slot": "LG",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Questionable",
-          "note": "Bergeron (back) is questionable for Sunday's game against the Lions."
-        },
-        {
-          "espn_id": "4360423",
-          "name": "Michael Penix Jr.",
-          "short_name": "M. Penix Jr.",
-          "jersey": "9",
-          "pos": "QB",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360423.png",
-          "starter": true,
-          "depth_slot": "QB",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Questionable",
-          "note": "Head coach Kevin Stefanski said Friday that Penix is questionable for Sunday's game against the Lions due to a back injury, Marc Raimondi of ESPN.com reports."
-        },
-        {
-          "espn_id": "4870612",
-          "name": "Zachariah Branch",
-          "short_name": "Z. Branch",
-          "jersey": "17",
-          "pos": "WR",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4870612.png",
-          "starter": true,
-          "depth_slot": "PR",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Questionable",
-          "note": "Branch (hamstring) is listed as questionable for Sunday's game against the Lions."
+          "note": "inactive"
         },
         {
           "espn_id": "4239995",
@@ -1356,7 +1286,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Healthy",
-          "note": "Robinson rushed 27 times for 151 yards and a touchdown and brought in both targets for 32 yards in the Falcons' 28-14 loss to the Vikings on Sunday."
+          "note": null
         },
         {
           "espn_id": "4427090",
@@ -1387,6 +1317,20 @@
           "note": null
         },
         {
+          "espn_id": "4361510",
+          "name": "Cameron Thomas",
+          "short_name": "C. Thomas",
+          "jersey": "99",
+          "pos": "DE",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361510.png",
+          "starter": true,
+          "depth_slot": "WLB",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": null
+        },
+        {
           "espn_id": "3672833",
           "name": "Chris Lindstrom",
           "short_name": "C. Lindstrom",
@@ -1409,6 +1353,20 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2973637.png",
           "starter": true,
           "depth_slot": "C",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": null
+        },
+        {
+          "espn_id": "4567111",
+          "name": "DeMarcco Hellams",
+          "short_name": "D. Hellams",
+          "jersey": "23",
+          "pos": "S",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567111.png",
+          "starter": true,
+          "depth_slot": "SS",
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Healthy",
@@ -1597,6 +1555,34 @@
           "note": null
         },
         {
+          "espn_id": "4568510",
+          "name": "Matthew Bergeron",
+          "short_name": "M. Bergeron",
+          "jersey": "65",
+          "pos": "G",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4568510.png",
+          "starter": true,
+          "depth_slot": "LG",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": null
+        },
+        {
+          "espn_id": "4360423",
+          "name": "Michael Penix Jr.",
+          "short_name": "M. Penix Jr.",
+          "jersey": "9",
+          "pos": "QB",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360423.png",
+          "starter": true,
+          "depth_slot": "QB",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": "Penix (back) is active for Sunday's Week 13 matchup against the Lions, Marc Raimondi of ESPN.com reports."
+        },
+        {
           "espn_id": "3917914",
           "name": "Olamide Zaccheaus",
           "short_name": "O. Zaccheaus",
@@ -1639,6 +1625,20 @@
           "note": null
         },
         {
+          "espn_id": "4870612",
+          "name": "Zachariah Branch",
+          "short_name": "Z. Branch",
+          "jersey": "17",
+          "pos": "WR",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4870612.png",
+          "starter": true,
+          "depth_slot": "PR",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": "Branch (hamstring) is active for Sunday's game against the Lions."
+        },
+        {
           "espn_id": "5150660",
           "name": "Anterio Thompson",
           "short_name": "A. Thompson",
@@ -1664,7 +1664,7 @@
           "depth_rank": 2,
           "pp_unit": null,
           "status": "Out",
-          "note": "Bowman (hamstring) has been ruled out for Sunday's game against the Lions, Tori McElhaney of the Falcons' official site reports."
+          "note": "inactive"
         },
         {
           "espn_id": "4241474",
@@ -1681,6 +1681,20 @@
           "note": null
         },
         {
+          "espn_id": "4685590",
+          "name": "Cameron Williams",
+          "short_name": "C. Williams",
+          "jersey": "73",
+          "pos": "OL",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685590.png",
+          "starter": false,
+          "depth_slot": "LT",
+          "depth_rank": 2,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
+        },
+        {
           "espn_id": "3126352",
           "name": "Da'Shawn Hand",
           "short_name": "D. Hand",
@@ -1693,6 +1707,20 @@
           "pp_unit": null,
           "status": "Injured Reserve",
           "note": null
+        },
+        {
+          "espn_id": "4261606",
+          "name": "Darren Hall",
+          "short_name": "D. Hall",
+          "jersey": "41",
+          "pos": "S",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4261606.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
         },
         {
           "espn_id": "4243457",
@@ -1751,6 +1779,20 @@
           "note": null
         },
         {
+          "espn_id": "5344782",
+          "name": "Jack Strand",
+          "short_name": "J. Strand",
+          "jersey": "18",
+          "pos": "QB",
+          "headshot": null,
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
+        },
+        {
           "espn_id": "4685597",
           "name": "Jalon Walker",
           "short_name": "J. Walker",
@@ -1777,6 +1819,20 @@
           "pp_unit": null,
           "status": "Injured Reserve",
           "note": null
+        },
+        {
+          "espn_id": "4575860",
+          "name": "Robert Longerbeam",
+          "short_name": "R. Longerbeam",
+          "jersey": "37",
+          "pos": "CB",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4575860.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
         },
         {
           "espn_id": "3045527",
@@ -1919,20 +1975,6 @@
           "note": null
         },
         {
-          "espn_id": "4685590",
-          "name": "Cameron Williams",
-          "short_name": "C. Williams",
-          "jersey": "73",
-          "pos": "OL",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685590.png",
-          "starter": false,
-          "depth_slot": "LT",
-          "depth_rank": 2,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
           "espn_id": "4240849",
           "name": "Charles Snowden",
           "short_name": "C. Snowden",
@@ -2003,20 +2045,6 @@
           "note": null
         },
         {
-          "espn_id": "4261606",
-          "name": "Darren Hall",
-          "short_name": "D. Hall",
-          "jersey": "41",
-          "pos": "S",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4261606.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
           "espn_id": "4363551",
           "name": "Dylan Drummond",
           "short_name": "D. Drummond",
@@ -2057,20 +2085,6 @@
           "pp_unit": null,
           "status": "Healthy",
           "note": null
-        },
-        {
-          "espn_id": "5344782",
-          "name": "Jack Strand",
-          "short_name": "J. Strand",
-          "jersey": "18",
-          "pos": "QB",
-          "headshot": null,
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": "Strand would be the Falcons' backup quarterback behind Andy Dalton if starter Michael Penix (back) is unable to play against the Lions on Sunday, Marc Raimondi of ESPN.com reports."
         },
         {
           "espn_id": "4685477",
@@ -2233,20 +2247,6 @@
           "jersey": "76",
           "pos": "OT",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431448.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "4575860",
-          "name": "Robert Longerbeam",
-          "short_name": "R. Longerbeam",
-          "jersey": "37",
-          "pos": "CB",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4575860.png",
           "starter": false,
           "depth_slot": null,
           "depth_rank": null,
@@ -4278,7 +4278,7 @@
           "depth_rank": 2,
           "pp_unit": null,
           "status": "Healthy",
-          "note": "Brooks will be active for Sunday's game against the Vikings, Steve Reed of the Associated Press reports."
+          "note": "Brooks (groin) is \"expected to return\" Sunday against the Vikings, Adam Schefter of ESPN reports."
         },
         {
           "espn_id": "4430482",
@@ -4555,7 +4555,7 @@
       "counts": {
         "total": 85,
         "starters": 27,
-        "injured_or_flagged": 17
+        "injured_or_flagged": 20
       },
       "players": [
         {
@@ -4570,21 +4570,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Out",
-          "note": "Coach Ben Johnson said Monday that Loveland (knee) should be able to return to action at some point this season, Courtney Cronin of ESPN.com reports."
-        },
-        {
-          "espn_id": "4426358",
-          "name": "Darnell Wright",
-          "short_name": "D. Wright",
-          "jersey": "58",
-          "pos": "OT",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426358.png",
-          "starter": true,
-          "depth_slot": "RT",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Questionable",
-          "note": "Wright (calf) is questionable for Sunday's game against the Jaguars."
+          "note": "inactive"
         },
         {
           "espn_id": "4361093",
@@ -4597,8 +4583,8 @@
           "depth_slot": "NB",
           "depth_rank": 1,
           "pp_unit": null,
-          "status": "Questionable",
-          "note": "Gordon (shoulder) is questionable for Sunday's game against the Jaguars."
+          "status": "Out",
+          "note": "inactive"
         },
         {
           "espn_id": "17427",
@@ -4655,6 +4641,20 @@
           "pp_unit": null,
           "status": "Healthy",
           "note": "Swift carried the ball nine times for 65 yards and a touchdown and caught seven of eight targets for 97 yards in Thursday's 39-35 win over the Lions."
+        },
+        {
+          "espn_id": "4426358",
+          "name": "Darnell Wright",
+          "short_name": "D. Wright",
+          "jersey": "58",
+          "pos": "OT",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426358.png",
+          "starter": true,
+          "depth_slot": "RT",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": null
         },
         {
           "espn_id": "4036261",
@@ -4979,6 +4979,20 @@
           "note": null
         },
         {
+          "espn_id": "15168",
+          "name": "Case Keenum",
+          "short_name": "C. Keenum",
+          "jersey": "11",
+          "pos": "QB",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/15168.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
+        },
+        {
           "espn_id": "4239094",
           "name": "Coby Bryant",
           "short_name": "C. Bryant",
@@ -5049,6 +5063,34 @@
           "note": "Large (abdomen) has been downgraded from questionable to out for Sunday's game against the Jaguars."
         },
         {
+          "espn_id": "4877376",
+          "name": "Jayden Loving",
+          "short_name": "J. Loving",
+          "jersey": "91",
+          "pos": "DT",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4877376.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
+        },
+        {
+          "espn_id": "4360319",
+          "name": "Jordan McFadden",
+          "short_name": "J. McFadden",
+          "jersey": "74",
+          "pos": "G",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360319.png",
+          "starter": false,
+          "depth_slot": "LG",
+          "depth_rank": 2,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
+        },
+        {
           "espn_id": "3116726",
           "name": "Kentavius Street",
           "short_name": "K. Street",
@@ -5061,6 +5103,20 @@
           "pp_unit": null,
           "status": "Injured Reserve",
           "note": null
+        },
+        {
+          "espn_id": "4911952",
+          "name": "Keyshaun Elliott",
+          "short_name": "K. Elliott",
+          "jersey": "49",
+          "pos": "LB",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4911952.png",
+          "starter": false,
+          "depth_slot": "MLB",
+          "depth_rank": 2,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
         },
         {
           "espn_id": "4241611",
@@ -5189,20 +5245,6 @@
           "note": null
         },
         {
-          "espn_id": "15168",
-          "name": "Case Keenum",
-          "short_name": "C. Keenum",
-          "jersey": "11",
-          "pos": "QB",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/15168.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
           "espn_id": "4362103",
           "name": "Christian Jones",
           "short_name": "C. Jones",
@@ -5242,7 +5284,7 @@
           "depth_rank": 2,
           "pp_unit": null,
           "status": "Healthy",
-          "note": "Jackson (elbow) is active for Thursday's Thanksgiving Day matchup versus the Lions."
+          "note": null
         },
         {
           "espn_id": "4360238",
@@ -5371,34 +5413,6 @@
           "note": null
         },
         {
-          "espn_id": "4877376",
-          "name": "Jayden Loving",
-          "short_name": "J. Loving",
-          "jersey": "91",
-          "pos": "DT",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4877376.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "4360319",
-          "name": "Jordan McFadden",
-          "short_name": "J. McFadden",
-          "jersey": "74",
-          "pos": "G",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360319.png",
-          "starter": false,
-          "depth_slot": "LG",
-          "depth_rank": 2,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
           "espn_id": "4875381",
           "name": "Jordan van den Berg",
           "short_name": "J. van den Berg",
@@ -5478,20 +5492,6 @@
           "starter": false,
           "depth_slot": null,
           "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "4911952",
-          "name": "Keyshaun Elliott",
-          "short_name": "K. Elliott",
-          "jersey": "49",
-          "pos": "LB",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4911952.png",
-          "starter": false,
-          "depth_slot": "MLB",
-          "depth_rank": 2,
           "pp_unit": null,
           "status": "Healthy",
           "note": null
@@ -5612,7 +5612,7 @@
           "espn_id": "4379769",
           "name": "Qadir Ismail",
           "short_name": "Q. Ismail",
-          "jersey": "80",
+          "jersey": null,
           "pos": "TE",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4379769.png",
           "starter": false,
@@ -5757,7 +5757,7 @@
       "counts": {
         "total": 73,
         "starters": 27,
-        "injured_or_flagged": 8
+        "injured_or_flagged": 11
       },
       "players": [
         {
@@ -5775,20 +5775,6 @@
           "note": "Knight (knee) has been downgraded from questionable to out for Sunday's game against the Browns."
         },
         {
-          "espn_id": "3915511",
-          "name": "Joe Burrow",
-          "short_name": "J. Burrow",
-          "jersey": "9",
-          "pos": "QB",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3915511.png",
-          "starter": true,
-          "depth_slot": "QB",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Questionable",
-          "note": "Burrow (ankle) is expected to play Sunday against the Browns, Geoff Hobson of the Bengals' official site reports."
-        },
-        {
           "espn_id": "4239993",
           "name": "Tee Higgins",
           "short_name": "T. Higgins",
@@ -5799,8 +5785,8 @@
           "depth_slot": "WR2",
           "depth_rank": 1,
           "pp_unit": null,
-          "status": "Questionable",
-          "note": "Higgins (hamstring) is listed as questionable for Sunday's game against the Browns after upgrading to full practice participation Friday."
+          "status": "Out",
+          "note": "Higgins (hamstring) is inactive for Sunday's game against the Browns, Jay Morrison of SI.com reports."
         },
         {
           "espn_id": "4431571",
@@ -5999,6 +5985,20 @@
           "note": "Chase caught just one of five targets for 15 yards in Sunday's 19-9 win over the Saints."
         },
         {
+          "espn_id": "3915511",
+          "name": "Joe Burrow",
+          "short_name": "J. Burrow",
+          "jersey": "9",
+          "pos": "QB",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3915511.png",
+          "starter": true,
+          "depth_slot": "QB",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": "Burrow (ankle) is listed as active for Sunday's game against the Browns."
+        },
+        {
           "espn_id": "3054840",
           "name": "Jonathan Allen",
           "short_name": "J. Allen",
@@ -6108,7 +6108,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Healthy",
-          "note": "The Bengals reinstated Bozeman (forearm) from injured reserve and list him as active  for Monday's game against the Commanders."
+          "note": null
         },
         {
           "espn_id": "2576188",
@@ -6139,6 +6139,20 @@
           "note": null
         },
         {
+          "espn_id": "4689117",
+          "name": "Brian Parker II",
+          "short_name": "B. Parker II",
+          "jersey": "62",
+          "pos": "OT",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4689117.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
+        },
+        {
           "espn_id": "4710752",
           "name": "Cashius Howell",
           "short_name": "C. Howell",
@@ -6151,6 +6165,20 @@
           "pp_unit": null,
           "status": "Injured Reserve",
           "note": null
+        },
+        {
+          "espn_id": "4870866",
+          "name": "Connor Lew",
+          "short_name": "C. Lew",
+          "jersey": "65",
+          "pos": "C",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4870866.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
         },
         {
           "espn_id": "4427834",
@@ -6179,6 +6207,34 @@
           "pp_unit": null,
           "status": "Injured Reserve",
           "note": null
+        },
+        {
+          "espn_id": "3125356",
+          "name": "Jalen Davis",
+          "short_name": "J. Davis",
+          "jersey": "35",
+          "pos": "CB",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3125356.png",
+          "starter": false,
+          "depth_slot": "NB",
+          "depth_rank": 2,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
+        },
+        {
+          "espn_id": "5081542",
+          "name": "Landon Robinson",
+          "short_name": "L. Robinson",
+          "jersey": "96",
+          "pos": "DT",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5081542.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
         },
         {
           "espn_id": "3051746",
@@ -6251,20 +6307,6 @@
           "note": null
         },
         {
-          "espn_id": "4689117",
-          "name": "Brian Parker II",
-          "short_name": "B. Parker II",
-          "jersey": "62",
-          "pos": "OT",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4689117.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
           "espn_id": "4687509",
           "name": "Caden Prieskorn",
           "short_name": "C. Prieskorn",
@@ -6319,20 +6361,6 @@
           "pp_unit": null,
           "status": "Healthy",
           "note": "Young brought in his lone target for a one-yard touchdown pass during the Bengals' 19-9 win over the Saints on Sunday."
-        },
-        {
-          "espn_id": "4870866",
-          "name": "Connor Lew",
-          "short_name": "C. Lew",
-          "jersey": "65",
-          "pos": "C",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4870866.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
         },
         {
           "espn_id": "4362502",
@@ -6461,20 +6489,6 @@
           "note": null
         },
         {
-          "espn_id": "3125356",
-          "name": "Jalen Davis",
-          "short_name": "J. Davis",
-          "jersey": "35",
-          "pos": "CB",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3125356.png",
-          "starter": false,
-          "depth_slot": "NB",
-          "depth_rank": 2,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": "The Bengals activated Davis (hamstring) from injured reserve Thursday."
-        },
-        {
           "espn_id": "4429010",
           "name": "Jalen Rivers",
           "short_name": "J. Rivers",
@@ -6599,20 +6613,6 @@
           "pp_unit": null,
           "status": "Healthy",
           "note": "Dugger (quadriceps) was not listed on the Bengals' injury report Wednesday."
-        },
-        {
-          "espn_id": "5081542",
-          "name": "Landon Robinson",
-          "short_name": "L. Robinson",
-          "jersey": "96",
-          "pos": "DT",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5081542.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
         },
         {
           "espn_id": "4690070",
@@ -6791,23 +6791,9 @@
       "counts": {
         "total": 78,
         "starters": 28,
-        "injured_or_flagged": 13
+        "injured_or_flagged": 17
       },
       "players": [
-        {
-          "espn_id": "4832800",
-          "name": "Denzel Boston",
-          "short_name": "D. Boston",
-          "jersey": "12",
-          "pos": "WR",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4832800.png",
-          "starter": true,
-          "depth_slot": "WR1",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Questionable",
-          "note": "Boston (quadriceps) remained a non-participant at Friday's practice, Daniel Oyefusi of ESPN.com reports."
-        },
         {
           "espn_id": "2515270",
           "name": "Michael Burton",
@@ -6877,6 +6863,20 @@
           "pp_unit": null,
           "status": "Healthy",
           "note": null
+        },
+        {
+          "espn_id": "4832800",
+          "name": "Denzel Boston",
+          "short_name": "D. Boston",
+          "jersey": "12",
+          "pos": "WR",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4832800.png",
+          "starter": true,
+          "depth_slot": "WR1",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": "Boston (quadriceps) is listed as active for Sunday's game against the Bengals."
         },
         {
           "espn_id": "3915535",
@@ -7128,7 +7128,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Healthy",
-          "note": "Head coach Todd Monken confirmed Monday that Sanders will take over as the Browns' starting quarterback after Deshaun Watson sustained a season-ending left knee injury in Sunday's 16-13 loss to the Raiders, Scott Petrak of the Elyria Chronicle-Telegram reports."
+          "note": null
         },
         {
           "espn_id": "4870723",
@@ -7226,7 +7226,7 @@
           "depth_rank": 2,
           "pp_unit": null,
           "status": "Out",
-          "note": "Barnett (hamstring) has been ruled out for Sunday's game against the Bengals, Scott Petrak of the Elyria Chronicle-Telegram reports."
+          "note": "inactive"
         },
         {
           "espn_id": "3122840",
@@ -7240,7 +7240,7 @@
           "depth_rank": null,
           "pp_unit": null,
           "status": "Injured Reserve",
-          "note": "Watson is expected to be sidelined for the entire 2027 season while recovering from multiple knee surgeries, Tom Pelissero of Netflix reports."
+          "note": "Watson, who underwent surgery Monday to repair a tibial plateau fracture and a torn LCL in his left knee, is slated to have a second operation in March to repair the torn ACL in his knee, Ian Rapoport and Adam Schefter of ESPN report."
         },
         {
           "espn_id": "4374280",
@@ -7271,6 +7271,20 @@
           "note": null
         },
         {
+          "espn_id": "4708486",
+          "name": "Jimmy Horn Jr.",
+          "short_name": "J. Horn Jr.",
+          "jersey": null,
+          "pos": "WR",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4708486.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
+        },
+        {
           "espn_id": "4565859",
           "name": "Joe Royer",
           "short_name": "J. Royer",
@@ -7283,6 +7297,20 @@
           "pp_unit": null,
           "status": "Out",
           "note": null
+        },
+        {
+          "espn_id": "5150249",
+          "name": "Justin Jefferson",
+          "short_name": "J. Jefferson",
+          "jersey": "17",
+          "pos": "LB",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5150249.png",
+          "starter": false,
+          "depth_slot": "SLB",
+          "depth_rank": 2,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
         },
         {
           "espn_id": "4243541",
@@ -7310,7 +7338,7 @@
           "depth_rank": 2,
           "pp_unit": null,
           "status": "Out",
-          "note": "Corley (quadriceps) has been ruled out for Sunday's game against the Bengals, Scott Petrak of the Elyria Chronicle-Telegram reports."
+          "note": "inactive"
         },
         {
           "espn_id": "4362895",
@@ -7325,6 +7353,48 @@
           "pp_unit": null,
           "status": "Out",
           "note": null
+        },
+        {
+          "espn_id": "4242516",
+          "name": "Noah Igbinoghene",
+          "short_name": "N. Igbinoghene",
+          "jersey": "20",
+          "pos": "CB",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242516.png",
+          "starter": false,
+          "depth_slot": "NB",
+          "depth_rank": 2,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
+        },
+        {
+          "espn_id": "4816090",
+          "name": "Parker Brailsford",
+          "short_name": "P. Brailsford",
+          "jersey": "52",
+          "pos": "C",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4816090.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
+        },
+        {
+          "espn_id": "4431325",
+          "name": "Taylen Green",
+          "short_name": "T. Green",
+          "jersey": "15",
+          "pos": "QB",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431325.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
         },
         {
           "espn_id": "4038457",
@@ -7450,7 +7520,7 @@
           "depth_rank": 2,
           "pp_unit": null,
           "status": "Healthy",
-          "note": "Following Deshaun Watson's season-ending knee injury in Sunday night's loss to the Raiders, Gabriel will be elevated to QB2 duties behind Shedeur Sanders, Kelsey Russo of the Browns' official site reports."
+          "note": null
         },
         {
           "espn_id": "4686027",
@@ -7517,34 +7587,6 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4808839.png",
           "starter": false,
           "depth_slot": "KR",
-          "depth_rank": 2,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "4708486",
-          "name": "Jimmy Horn Jr.",
-          "short_name": "J. Horn Jr.",
-          "jersey": null,
-          "pos": "WR",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4708486.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": "The Browns elevated Horn from the practice squad to the active roster Saturday."
-        },
-        {
-          "espn_id": "5150249",
-          "name": "Justin Jefferson",
-          "short_name": "J. Jefferson",
-          "jersey": "17",
-          "pos": "LB",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5150249.png",
-          "starter": false,
-          "depth_slot": "SLB",
           "depth_rank": 2,
           "pp_unit": null,
           "status": "Healthy",
@@ -7677,40 +7719,12 @@
           "note": null
         },
         {
-          "espn_id": "4242516",
-          "name": "Noah Igbinoghene",
-          "short_name": "N. Igbinoghene",
-          "jersey": "20",
-          "pos": "CB",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242516.png",
-          "starter": false,
-          "depth_slot": "NB",
-          "depth_rank": 2,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
           "espn_id": "4243386",
           "name": "Obinna Eze",
           "short_name": "O. Eze",
           "jersey": null,
           "pos": "OT",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4243386.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "4816090",
-          "name": "Parker Brailsford",
-          "short_name": "P. Brailsford",
-          "jersey": "52",
-          "pos": "C",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4816090.png",
           "starter": false,
           "depth_slot": null,
           "depth_rank": null,
@@ -7742,20 +7756,6 @@
           "starter": false,
           "depth_slot": "RDE",
           "depth_rank": 2,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "4431325",
-          "name": "Taylen Green",
-          "short_name": "T. Green",
-          "jersey": "15",
-          "pos": "QB",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431325.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
           "pp_unit": null,
           "status": "Healthy",
           "note": null
@@ -9027,37 +9027,9 @@
       "counts": {
         "total": 87,
         "starters": 27,
-        "injured_or_flagged": 22
+        "injured_or_flagged": 21
       },
       "players": [
-        {
-          "espn_id": "4692025",
-          "name": "Brian Branch",
-          "short_name": "B. Branch",
-          "jersey": "32",
-          "pos": "S",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4692025.png",
-          "starter": true,
-          "depth_slot": "SS",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Questionable",
-          "note": "Branch (shoulder) is listed as questionable for Sunday's game against the Falcons."
-        },
-        {
-          "espn_id": "4038849",
-          "name": "DJ Wonnum",
-          "short_name": "D. Wonnum",
-          "jersey": "98",
-          "pos": "LB",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4038849.png",
-          "starter": true,
-          "depth_slot": "RDE",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Questionable",
-          "note": "Wonnum (back) is listed as questionable for Sunday's game against the Panthers."
-        },
         {
           "espn_id": "4685461",
           "name": "Derrick Moore",
@@ -9069,22 +9041,8 @@
           "depth_slot": "LDE",
           "depth_rank": 1,
           "pp_unit": null,
-          "status": "Questionable",
-          "note": "Moore (ankle) is listed as questionable for Sunday's game against the Panthers."
-        },
-        {
-          "espn_id": "4429035",
-          "name": "Tate Ratledge",
-          "short_name": "T. Ratledge",
-          "jersey": "69",
-          "pos": "G",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429035.png",
-          "starter": true,
-          "depth_slot": "RG",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Questionable",
-          "note": "Ratledge (knee) is questionable for Sunday's game against the Falcons."
+          "status": "Out",
+          "note": "inactive"
         },
         {
           "espn_id": "4361662",
@@ -9129,6 +9087,20 @@
           "note": null
         },
         {
+          "espn_id": "4692025",
+          "name": "Brian Branch",
+          "short_name": "B. Branch",
+          "jersey": "32",
+          "pos": "S",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4692025.png",
+          "starter": true,
+          "depth_slot": "SS",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": null
+        },
+        {
           "espn_id": "4427864",
           "name": "Christian Mahogany",
           "short_name": "C. Mahogany",
@@ -9165,6 +9137,20 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3139387.png",
           "starter": true,
           "depth_slot": "LCB",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": null
+        },
+        {
+          "espn_id": "4038849",
+          "name": "DJ Wonnum",
+          "short_name": "D. Wonnum",
+          "jersey": "98",
+          "pos": "LB",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4038849.png",
+          "starter": true,
+          "depth_slot": "RDE",
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Healthy",
@@ -9350,7 +9336,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Healthy",
-          "note": "Ya-Sin logged 10 tackles (nine solo) in the Lions' 31-21 win over the Buccaneers on Sunday."
+          "note": null
         },
         {
           "espn_id": "4371973",
@@ -9379,6 +9365,20 @@
           "pp_unit": null,
           "status": "Healthy",
           "note": "LaPorta caught four of five targets for 44 yards and a touchdown in Thursday's 39-35 loss to the Bears."
+        },
+        {
+          "espn_id": "4429035",
+          "name": "Tate Ratledge",
+          "short_name": "T. Ratledge",
+          "jersey": "69",
+          "pos": "G",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429035.png",
+          "starter": true,
+          "depth_slot": "RG",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": null
         },
         {
           "espn_id": "5144894",
@@ -9504,7 +9504,7 @@
           "depth_rank": 2,
           "pp_unit": null,
           "status": "Out",
-          "note": "Rakestraw (shoulder) has been ruled out for Sunday's game against the Falcons."
+          "note": "inactive"
         },
         {
           "espn_id": "5209589",
@@ -9563,6 +9563,20 @@
           "note": null
         },
         {
+          "espn_id": "5093004",
+          "name": "Keith Abney II",
+          "short_name": "K. Abney II",
+          "jersey": "6",
+          "pos": "CB",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5093004.png",
+          "starter": false,
+          "depth_slot": "SS",
+          "depth_rank": 2,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
+        },
+        {
           "espn_id": "4685441",
           "name": "Kendrick Law",
           "short_name": "K. Law",
@@ -9588,7 +9602,7 @@
           "depth_rank": null,
           "pp_unit": null,
           "status": "Injured Reserve",
-          "note": "The Lions Tim Twentyman of the Lions' official site Rodriguez (ankle) on injured reserve Saturday."
+          "note": "Detroit placed Rodriguez (ankle) on injured reserve Saturday, Tim Twentyman of the Lions' official site reports."
         },
         {
           "espn_id": "4693332",
@@ -9603,6 +9617,20 @@
           "pp_unit": null,
           "status": "Out",
           "note": null
+        },
+        {
+          "espn_id": "5143915",
+          "name": "Nick Whiteside",
+          "short_name": "N. Whiteside",
+          "jersey": "38",
+          "pos": "CB",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5143915.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
         },
         {
           "espn_id": "4240269",
@@ -9955,20 +9983,6 @@
           "note": null
         },
         {
-          "espn_id": "5093004",
-          "name": "Keith Abney II",
-          "short_name": "K. Abney II",
-          "jersey": "6",
-          "pos": "CB",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5093004.png",
-          "starter": false,
-          "depth_slot": "SS",
-          "depth_rank": 2,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
           "espn_id": "4360383",
           "name": "Kerby Joseph",
           "short_name": "K. Joseph",
@@ -10101,20 +10115,6 @@
           "jersey": "27",
           "pos": "S",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4039010.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "5143915",
-          "name": "Nick Whiteside",
-          "short_name": "N. Whiteside",
-          "jersey": "38",
-          "pos": "CB",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5143915.png",
           "starter": false,
           "depth_slot": null,
           "depth_rank": null,
@@ -10257,65 +10257,9 @@
       "counts": {
         "total": 82,
         "starters": 27,
-        "injured_or_flagged": 21
+        "injured_or_flagged": 18
       },
       "players": [
-        {
-          "espn_id": "4248528",
-          "name": "Christian Watson",
-          "short_name": "C. Watson",
-          "jersey": "9",
-          "pos": "WR",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4248528.png",
-          "starter": true,
-          "depth_slot": "WR1",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Questionable",
-          "note": "Watson (concussion/rib) is expected to play against the Saints on Sunday, Tom Pelissero of Netflix reports."
-        },
-        {
-          "espn_id": "4688930",
-          "name": "Javon Bullard",
-          "short_name": "J. Bullard",
-          "jersey": "7",
-          "pos": "S",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4688930.png",
-          "starter": true,
-          "depth_slot": "NB",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Questionable",
-          "note": "Bullard (neck) is questionable for Sunday's game against the Saints."
-        },
-        {
-          "espn_id": "4047365",
-          "name": "Josh Jacobs",
-          "short_name": "J. Jacobs",
-          "jersey": "8",
-          "pos": "RB",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4047365.png",
-          "starter": true,
-          "depth_slot": "RB",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Questionable",
-          "note": "Jacobs (finger) is listed as questionable for Sunday's game in New Orleans."
-        },
-        {
-          "espn_id": "4259493",
-          "name": "Keisean Nixon",
-          "short_name": "K. Nixon",
-          "jersey": "25",
-          "pos": "CB",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4259493.png",
-          "starter": true,
-          "depth_slot": "LCB",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Questionable",
-          "note": "Nixon (foot) is questionable for Sunday's game against the Saints."
-        },
         {
           "espn_id": "14931",
           "name": "Kevin Zeitler",
@@ -10327,50 +10271,8 @@
           "depth_slot": "RG",
           "depth_rank": 1,
           "pp_unit": null,
-          "status": "Questionable",
-          "note": "Zeitler (back) is listed as questionable for Sunday's game against the Saints, Wes Hodkiewicz of the Packers' official site reports."
-        },
-        {
-          "espn_id": "4686906",
-          "name": "Lukas Van Ness",
-          "short_name": "L. Van Ness",
-          "jersey": "90",
-          "pos": "DE",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4686906.png",
-          "starter": true,
-          "depth_slot": "WLB",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Questionable",
-          "note": "Van Ness (toe) is questionable for Sunday's game against the Saints."
-        },
-        {
-          "espn_id": "4701936",
-          "name": "Matthew Golden",
-          "short_name": "M. Golden",
-          "jersey": "0",
-          "pos": "WR",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4701936.png",
-          "starter": true,
-          "depth_slot": "WR2",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Questionable",
-          "note": "Golden (ankle) is listed as questionable for Sunday's contest in New Orleans, Wes Hodkiewicz of the Packers' official site reports."
-        },
-        {
-          "espn_id": "3124005",
-          "name": "Zaire Franklin",
-          "short_name": "Z. Franklin",
-          "jersey": "44",
-          "pos": "LB",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3124005.png",
-          "starter": true,
-          "depth_slot": "LILB",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Questionable",
-          "note": "Franklin (shin) is questionable for Sunday's game against the Saints."
+          "status": "Out",
+          "note": "inactive"
         },
         {
           "espn_id": "4873706",
@@ -10413,6 +10315,20 @@
           "pp_unit": null,
           "status": "Healthy",
           "note": null
+        },
+        {
+          "espn_id": "4248528",
+          "name": "Christian Watson",
+          "short_name": "C. Watson",
+          "jersey": "9",
+          "pos": "WR",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4248528.png",
+          "starter": true,
+          "depth_slot": "WR1",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": "Watson (concussion/ribs) is active for Sunday's game against the Saints, Mike Garafolo of NFL Network reports."
         },
         {
           "espn_id": "4248789",
@@ -10471,6 +10387,20 @@
           "note": "McDuffie logged nine tackles (four solo) in the Packers' 26-13 loss to the Rams on Wednesday."
         },
         {
+          "espn_id": "4688930",
+          "name": "Javon Bullard",
+          "short_name": "J. Bullard",
+          "jersey": "7",
+          "pos": "S",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4688930.png",
+          "starter": true,
+          "depth_slot": "NB",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": null
+        },
+        {
           "espn_id": "4036378",
           "name": "Jordan Love",
           "short_name": "J. Love",
@@ -10499,6 +10429,20 @@
           "note": null
         },
         {
+          "espn_id": "4047365",
+          "name": "Josh Jacobs",
+          "short_name": "J. Jacobs",
+          "jersey": "8",
+          "pos": "RB",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4047365.png",
+          "starter": true,
+          "depth_slot": "RB",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": "Jacobs (finger) \"is slated to return\" Sunday against the Saints, Adam Schefter of ESPN reports."
+        },
+        {
           "espn_id": "4373423",
           "name": "Karl Brooks",
           "short_name": "K. Brooks",
@@ -10507,6 +10451,20 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4373423.png",
           "starter": true,
           "depth_slot": "LDE",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": null
+        },
+        {
+          "espn_id": "4259493",
+          "name": "Keisean Nixon",
+          "short_name": "K. Nixon",
+          "jersey": "25",
+          "pos": "CB",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4259493.png",
+          "starter": true,
+          "depth_slot": "LCB",
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Healthy",
@@ -10527,6 +10485,20 @@
           "note": null
         },
         {
+          "espn_id": "4686906",
+          "name": "Lukas Van Ness",
+          "short_name": "L. Van Ness",
+          "jersey": "90",
+          "pos": "DE",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4686906.png",
+          "starter": true,
+          "depth_slot": "WLB",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": null
+        },
+        {
           "espn_id": "4422336",
           "name": "Matt Orzech",
           "short_name": "M. Orzech",
@@ -10539,6 +10511,20 @@
           "pp_unit": null,
           "status": "Healthy",
           "note": null
+        },
+        {
+          "espn_id": "4701936",
+          "name": "Matthew Golden",
+          "short_name": "M. Golden",
+          "jersey": "0",
+          "pos": "WR",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4701936.png",
+          "starter": true,
+          "depth_slot": "WR2",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": "Golden (ankle) \"is good to go\" for Sunday's game against the Saints, Tom Pelissero of Netflix reports."
         },
         {
           "espn_id": "4361423",
@@ -10566,7 +10552,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Healthy",
-          "note": "Williams carried twice for 18 yards and caught one of three targets for three yards against the Rams in a Thanksgiving Eve loss Wednesday."
+          "note": null
         },
         {
           "espn_id": "4426411",
@@ -10639,6 +10625,34 @@
           "note": null
         },
         {
+          "espn_id": "3124005",
+          "name": "Zaire Franklin",
+          "short_name": "Z. Franklin",
+          "jersey": "44",
+          "pos": "LB",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3124005.png",
+          "starter": true,
+          "depth_slot": "LILB",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": null
+        },
+        {
+          "espn_id": "4258206",
+          "name": "Benjamin St-Juste",
+          "short_name": "B. St-Juste",
+          "jersey": "21",
+          "pos": "CB",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4258206.png",
+          "starter": false,
+          "depth_slot": "LCB",
+          "depth_rank": 2,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
+        },
+        {
           "espn_id": "4683059",
           "name": "Collin Oliver",
           "short_name": "C. Oliver",
@@ -10651,6 +10665,20 @@
           "pp_unit": null,
           "status": "Injured Reserve",
           "note": null
+        },
+        {
+          "espn_id": "4360887",
+          "name": "Donovan Jennings",
+          "short_name": "D. Jennings",
+          "jersey": "67",
+          "pos": "G",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360887.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
         },
         {
           "espn_id": "4430438",
@@ -10737,18 +10765,18 @@
           "note": "Ford (calf) has been downgraded to out for Sunday's game against the Saints."
         },
         {
-          "espn_id": "3054212",
-          "name": "Jonnu Smith",
-          "short_name": "J. Smith",
-          "jersey": "18",
-          "pos": "TE",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3054212.png",
+          "espn_id": "4240677",
+          "name": "Jordon Riley",
+          "short_name": "J. Riley",
+          "jersey": "97",
+          "pos": "DT",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240677.png",
           "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
+          "depth_slot": "NT",
+          "depth_rank": 2,
           "pp_unit": null,
-          "status": "Questionable",
-          "note": "Smith (glute) is questionable for Sunday's game against the Saints."
+          "status": "Out",
+          "note": "inactive"
         },
         {
           "espn_id": "4360086",
@@ -10777,6 +10805,34 @@
           "pp_unit": null,
           "status": "Out",
           "note": null
+        },
+        {
+          "espn_id": "4429023",
+          "name": "MarShawn Lloyd",
+          "short_name": "M. Lloyd",
+          "jersey": "32",
+          "pos": "RB",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429023.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
+        },
+        {
+          "espn_id": "4240090",
+          "name": "Mekhi Becton",
+          "short_name": "M. Becton",
+          "jersey": "74",
+          "pos": "G",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240090.png",
+          "starter": false,
+          "depth_slot": "RT",
+          "depth_rank": 2,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
         },
         {
           "espn_id": "4361027",
@@ -10863,20 +10919,6 @@
           "note": "Sorrell (thumb) was a full participant at the Packers' practice Wednesday, Paul Bretl of the Wisconsin State Journal reports."
         },
         {
-          "espn_id": "4258206",
-          "name": "Benjamin St-Juste",
-          "short_name": "B. St-Juste",
-          "jersey": "21",
-          "pos": "CB",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4258206.png",
-          "starter": false,
-          "depth_slot": "LCB",
-          "depth_rank": 2,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
           "espn_id": "4259305",
           "name": "Bo Melton",
           "short_name": "B. Melton",
@@ -10944,7 +10986,7 @@
           "depth_rank": null,
           "pp_unit": null,
           "status": "Healthy",
-          "note": "Brooks rushed once for four yards and caught four of five targets for 22 yards in Wednesday's Thanksgiving Eve loss to the Rams."
+          "note": null
         },
         {
           "espn_id": "4578436",
@@ -11009,20 +11051,6 @@
           "jersey": "20",
           "pos": "CB",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685402.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "4360887",
-          "name": "Donovan Jennings",
-          "short_name": "D. Jennings",
-          "jersey": "67",
-          "pos": "G",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360887.png",
           "starter": false,
           "depth_slot": null,
           "depth_rank": null,
@@ -11157,15 +11185,15 @@
           "note": null
         },
         {
-          "espn_id": "4240677",
-          "name": "Jordon Riley",
-          "short_name": "J. Riley",
-          "jersey": "97",
-          "pos": "DT",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240677.png",
+          "espn_id": "3054212",
+          "name": "Jonnu Smith",
+          "short_name": "J. Smith",
+          "jersey": "18",
+          "pos": "TE",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3054212.png",
           "starter": false,
-          "depth_slot": "NT",
-          "depth_rank": 2,
+          "depth_slot": null,
+          "depth_rank": null,
           "pp_unit": null,
           "status": "Healthy",
           "note": null
@@ -11241,20 +11269,6 @@
           "note": null
         },
         {
-          "espn_id": "4429023",
-          "name": "MarShawn Lloyd",
-          "short_name": "M. Lloyd",
-          "jersey": "32",
-          "pos": "RB",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429023.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": "Lloyd rushed once for 10 yards and caught his only target for six yards in Wednesday's Week 12 loss to the Rams."
-        },
-        {
           "espn_id": "4431346",
           "name": "Mark Redman",
           "short_name": "M. Redman",
@@ -11277,20 +11291,6 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426347.png",
           "starter": false,
           "depth_slot": "LDE",
-          "depth_rank": 2,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "4240090",
-          "name": "Mekhi Becton",
-          "short_name": "M. Becton",
-          "jersey": "74",
-          "pos": "G",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240090.png",
-          "starter": false,
-          "depth_slot": "RT",
           "depth_rank": 2,
           "pp_unit": null,
           "status": "Healthy",
@@ -11460,7 +11460,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Questionable",
-          "note": "Harrison (hamstring) is questionable for Sunday's game against the Steelers but is expected to play, Aaron Wilson of KPRC 2 Houston reports."
+          "note": "Harrison (hamstring) remains questionable for Sunday's game against the Steelers but is expected to play, Ian Rapoport of NFL Network reports."
         },
         {
           "espn_id": "4372716",
@@ -12062,7 +12062,7 @@
           "depth_rank": 2,
           "pp_unit": null,
           "status": "Questionable",
-          "note": "Dell (shoulder) was added to Houston's injury report Friday, as he's listed as questionable for Sunday's game at Pittsburgh after logging a limited practice."
+          "note": "Dell (shoulder) is expected to play Sunday night against the Steelers, Ian Rapoport of NFL Network reports."
         },
         {
           "espn_id": "5085942",
@@ -12648,7 +12648,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Out",
-          "note": "Tuten (ankle) wasn't spotted at Friday's practice, Ryan O'Halloran of The Florida Times-Union reports."
+          "note": "inactive"
         },
         {
           "espn_id": "4430539",
@@ -12662,7 +12662,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Out",
-          "note": "Strange (concussion) has been ruled out for Sunday's game against the Bears, SI.com's John Shipley reports."
+          "note": "inactive"
         },
         {
           "espn_id": "4432620",
@@ -12676,7 +12676,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Out",
-          "note": "Washington (shoulder) wasn't spotted at practice Friday, Ryan O'Halloran of the Florida Times-Union reports."
+          "note": "inactive"
         },
         {
           "espn_id": "4431463",
@@ -12690,7 +12690,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Out",
-          "note": "Milum (concussion) is out for Sunday's game against the Bears."
+          "note": "inactive"
         },
         {
           "espn_id": "2576336",
@@ -13015,6 +13015,20 @@
           "note": null
         },
         {
+          "espn_id": "4612298",
+          "name": "Albert Regis",
+          "short_name": "A. Regis",
+          "jersey": "98",
+          "pos": "DT",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4612298.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
+        },
+        {
           "espn_id": "4692525",
           "name": "Anton Harrison",
           "short_name": "A. Harrison",
@@ -13041,20 +13055,6 @@
           "pp_unit": null,
           "status": "Injured Reserve",
           "note": "Green (forearm) reverted to the Jaguars' injured reserve Wednesday."
-        },
-        {
-          "espn_id": "4683347",
-          "name": "Caleb Ransaw",
-          "short_name": "C. Ransaw",
-          "jersey": "27",
-          "pos": "S",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4683347.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Questionable",
-          "note": "The Jaguars activated Ransaw (knee) from injured reserve Friday, John Shipley of SI.com reports."
         },
         {
           "espn_id": "3915520",
@@ -13113,6 +13113,20 @@
           "note": null
         },
         {
+          "espn_id": "4912185",
+          "name": "Jalen Huskey",
+          "short_name": "J. Huskey",
+          "jersey": "22",
+          "pos": "S",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4912185.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
+        },
+        {
           "espn_id": "4426646",
           "name": "Jared Bartlett",
           "short_name": "J. Bartlett",
@@ -13151,8 +13165,8 @@
           "depth_slot": "SS",
           "depth_rank": 2,
           "pp_unit": null,
-          "status": "Questionable",
-          "note": "Merriweather (foot) is listed as questionable for Sunday's game against the Bears."
+          "status": "Out",
+          "note": "Merriweather (foot) is inactive for Sunday's game against the Bears."
         },
         {
           "espn_id": "4880861",
@@ -13167,20 +13181,6 @@
           "pp_unit": null,
           "status": "Injured Reserve",
           "note": null
-        },
-        {
-          "espn_id": "3863820",
-          "name": "Patrick Mekari",
-          "short_name": "P. Mekari",
-          "jersey": "65",
-          "pos": "G",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3863820.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Questionable",
-          "note": "The Jaguars activated Mekari (back) from injured reserve Friday, John Shipley of SI.com reports."
         },
         {
           "espn_id": "3129307",
@@ -13222,20 +13222,6 @@
           "depth_rank": null,
           "pp_unit": null,
           "status": "Injured Reserve",
-          "note": null
-        },
-        {
-          "espn_id": "4612298",
-          "name": "Albert Regis",
-          "short_name": "A. Regis",
-          "jersey": "98",
-          "pos": "DT",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4612298.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
           "note": null
         },
         {
@@ -13332,6 +13318,20 @@
           "starter": false,
           "depth_slot": "WR3",
           "depth_rank": 2,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": null
+        },
+        {
+          "espn_id": "4683347",
+          "name": "Caleb Ransaw",
+          "short_name": "C. Ransaw",
+          "jersey": "27",
+          "pos": "S",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4683347.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
           "pp_unit": null,
           "status": "Healthy",
           "note": null
@@ -13505,20 +13505,6 @@
           "note": null
         },
         {
-          "espn_id": "4912185",
-          "name": "Jalen Huskey",
-          "short_name": "J. Huskey",
-          "jersey": "22",
-          "pos": "S",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4912185.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
           "espn_id": "4576129",
           "name": "Jalen McLeod",
           "short_name": "J. McLeod",
@@ -13687,6 +13673,20 @@
           "note": "Boerkircher caught his only target for three yards during Sunday's 37-20 win over Tennessee."
         },
         {
+          "espn_id": "3863820",
+          "name": "Patrick Mekari",
+          "short_name": "P. Mekari",
+          "jersey": "65",
+          "pos": "G",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3863820.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": null
+        },
+        {
           "espn_id": "4889929",
           "name": "Quinn Ewers",
           "short_name": "Q. Ewers",
@@ -13821,7 +13821,7 @@
       "counts": {
         "total": 81,
         "starters": 29,
-        "injured_or_flagged": 22
+        "injured_or_flagged": 19
       },
       "players": [
         {
@@ -13836,7 +13836,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Out",
-          "note": "Henley (knee) has been ruled out for Sunday's game against the Bucs, Noah Furtado of The Athletic reports."
+          "note": "inactive"
         },
         {
           "espn_id": "4362477",
@@ -13850,63 +13850,21 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Out",
-          "note": "Davis (concussion) has been ruled out for Sunday's game against the Bucs, Noah Furtado of The Athletic reports."
+          "note": "inactive"
         },
         {
-          "espn_id": "4038941",
-          "name": "Justin Herbert",
-          "short_name": "J. Herbert",
-          "jersey": "10",
-          "pos": "QB",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4038941.png",
+          "espn_id": "4682789",
+          "name": "Logan Taylor",
+          "short_name": "L. Taylor",
+          "jersey": "65",
+          "pos": "G",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4682789.png",
           "starter": true,
-          "depth_slot": "QB",
+          "depth_slot": "LG",
           "depth_rank": 1,
           "pp_unit": null,
-          "status": "Questionable",
-          "note": "Herbert (concussion) is expected to start Sunday's game against the Buccaneers, Adam Schefter of ESPN reports."
-        },
-        {
-          "espn_id": "4432571",
-          "name": "Tarheeb Still",
-          "short_name": "T. Still",
-          "jersey": "4",
-          "pos": "CB",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432571.png",
-          "starter": true,
-          "depth_slot": "NB",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Questionable",
-          "note": "Still (ankle) is questionable for Sunday's game against the Bucs, Noah Furtado of The Athletic reports."
-        },
-        {
-          "espn_id": "4876658",
-          "name": "Travis Burke",
-          "short_name": "T. Burke",
-          "jersey": "77",
-          "pos": "OT",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4876658.png",
-          "starter": true,
-          "depth_slot": "RT",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Questionable",
-          "note": "questionable"
-        },
-        {
-          "espn_id": "4686612",
-          "name": "Tre' Harris",
-          "short_name": "T. Harris",
-          "jersey": "9",
-          "pos": "WR",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4686612.png",
-          "starter": true,
-          "depth_slot": "WR2",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Questionable",
-          "note": "Harris (back) is listed as questionable for Sunday's game at Tampa Bay."
+          "status": "Out",
+          "note": "inactive"
         },
         {
           "espn_id": "4427404",
@@ -13949,20 +13907,6 @@
           "pp_unit": null,
           "status": "Healthy",
           "note": "Kolar did not catch his only target during Sunday's 35-10 loss versus the Patriots."
-        },
-        {
-          "espn_id": "4051001",
-          "name": "Cole Strange",
-          "short_name": "C. Strange",
-          "jersey": "69",
-          "pos": "G",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4051001.png",
-          "starter": true,
-          "depth_slot": "LG",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
         },
         {
           "espn_id": "4240528",
@@ -14091,6 +14035,20 @@
           "note": null
         },
         {
+          "espn_id": "4038941",
+          "name": "Justin Herbert",
+          "short_name": "J. Herbert",
+          "jersey": "10",
+          "pos": "QB",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4038941.png",
+          "starter": true,
+          "depth_slot": "QB",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": "Herbert (concussion) is listed as active for Sunday's game against the Buccaneers."
+        },
+        {
           "espn_id": "4040842",
           "name": "Kayode Awosika",
           "short_name": "K. Awosika",
@@ -14189,6 +14147,20 @@
           "note": "Matlock didn't record any carries or draw any targets while playing 19 of the Chargers' 73 snaps on offense in Sunday's 35-10 loss to the Patriots."
         },
         {
+          "espn_id": "4432571",
+          "name": "Tarheeb Still",
+          "short_name": "T. Still",
+          "jersey": "4",
+          "pos": "CB",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432571.png",
+          "starter": true,
+          "depth_slot": "NB",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": "Still (ankle) is active for Sunday's game against the Buccaneers."
+        },
+        {
           "espn_id": "4374269",
           "name": "Teair Tart",
           "short_name": "T. Tart",
@@ -14215,6 +14187,34 @@
           "pp_unit": null,
           "status": "Healthy",
           "note": null
+        },
+        {
+          "espn_id": "4876658",
+          "name": "Travis Burke",
+          "short_name": "T. Burke",
+          "jersey": "77",
+          "pos": "OT",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4876658.png",
+          "starter": true,
+          "depth_slot": "RT",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": null
+        },
+        {
+          "espn_id": "4686612",
+          "name": "Tre' Harris",
+          "short_name": "T. Harris",
+          "jersey": "9",
+          "pos": "WR",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4686612.png",
+          "starter": true,
+          "depth_slot": "WR2",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": "Harris is listed as active for Sunday's game against the Buccaneers."
         },
         {
           "espn_id": "4431442",
@@ -14283,22 +14283,8 @@
           "depth_slot": null,
           "depth_rank": null,
           "pp_unit": null,
-          "status": "Questionable",
-          "note": "questionable"
-        },
-        {
-          "espn_id": "3123076",
-          "name": "David Njoku",
-          "short_name": "D. Njoku",
-          "jersey": "83",
-          "pos": "TE",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3123076.png",
-          "starter": false,
-          "depth_slot": "TE",
-          "depth_rank": 2,
-          "pp_unit": null,
-          "status": "Questionable",
-          "note": "Njoku (shoulder)  is listed as questionable for Sunday's game at Tampa Bay."
+          "status": "Out",
+          "note": "inactive"
         },
         {
           "espn_id": "4690171",
@@ -14354,7 +14340,35 @@
           "depth_rank": 2,
           "pp_unit": null,
           "status": "Suspension",
-          "note": "The Chargers placed Waxter (personal) on the reserve/suspended list Monday."
+          "note": null
+        },
+        {
+          "espn_id": "3886812",
+          "name": "Jake Browning",
+          "short_name": "J. Browning",
+          "jersey": "6",
+          "pos": "QB",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3886812.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "Browning (coach's decision) is inactive but will operate as the Chargers' emergency third quarterback against the Buccaneers on Sunday."
+        },
+        {
+          "espn_id": "4722893",
+          "name": "Jaleel McLaughlin",
+          "short_name": "J. McLaughlin",
+          "jersey": null,
+          "pos": "RB",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4722893.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
         },
         {
           "espn_id": "4430968",
@@ -14368,21 +14382,7 @@
           "depth_rank": null,
           "pp_unit": null,
           "status": "Out",
-          "note": "Vidal (knee) has been ruled out for Sunday's game at Tampa Bay."
-        },
-        {
-          "espn_id": "4682789",
-          "name": "Logan Taylor",
-          "short_name": "L. Taylor",
-          "jersey": "65",
-          "pos": "G",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4682789.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Out",
-          "note": "Taylor (concussion) is out for Sunday's game at Tampa Bay, Noah Furtado of The Athletic reports."
+          "note": "inactive"
         },
         {
           "espn_id": "4242283",
@@ -14539,6 +14539,20 @@
           "note": null
         },
         {
+          "espn_id": "4051001",
+          "name": "Cole Strange",
+          "short_name": "C. Strange",
+          "jersey": "69",
+          "pos": "G",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4051001.png",
+          "starter": false,
+          "depth_slot": "LG",
+          "depth_rank": 2,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": null
+        },
+        {
           "espn_id": "4429020",
           "name": "DJ Uiagalelei",
           "short_name": "D. Uiagalelei",
@@ -14565,6 +14579,20 @@
           "pp_unit": null,
           "status": "Healthy",
           "note": null
+        },
+        {
+          "espn_id": "3123076",
+          "name": "David Njoku",
+          "short_name": "D. Njoku",
+          "jersey": "83",
+          "pos": "TE",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3123076.png",
+          "starter": false,
+          "depth_slot": "TE",
+          "depth_rank": 2,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": "Njoku (shoulder) is active for Sunday's game against the Buccaneers."
         },
         {
           "espn_id": "2579621",
@@ -14621,34 +14649,6 @@
           "pp_unit": null,
           "status": "Healthy",
           "note": null
-        },
-        {
-          "espn_id": "3886812",
-          "name": "Jake Browning",
-          "short_name": "J. Browning",
-          "jersey": "6",
-          "pos": "QB",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3886812.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "4722893",
-          "name": "Jaleel McLaughlin",
-          "short_name": "J. McLaughlin",
-          "jersey": null,
-          "pos": "RB",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4722893.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": "The Chargers claimed McLaughlin off waivers from the Browns on Monday."
         },
         {
           "espn_id": "4372017",
@@ -14985,6 +14985,20 @@
           "note": "questionable"
         },
         {
+          "espn_id": "4271632",
+          "name": "Austin Jackson",
+          "short_name": "A. Jackson",
+          "jersey": "73",
+          "pos": "OT",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4271632.png",
+          "starter": true,
+          "depth_slot": "RT",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "Jackson (elbow/knee) is out for Sunday's game at Denver, Barry Jackson of the Miami Herald reports."
+        },
+        {
           "espn_id": "2977680",
           "name": "Bradley Pinion",
           "short_name": "B. Pinion",
@@ -15081,20 +15095,6 @@
           "pp_unit": null,
           "status": "Healthy",
           "note": "Johnson (toe) does not carry an injury designation into Sunday's game against the Broncos, David Furones of the South Florida Sun Sentinel reports."
-        },
-        {
-          "espn_id": "5144457",
-          "name": "Chukwuebuka Godrick",
-          "short_name": "C. Godrick",
-          "jersey": "79",
-          "pos": "OT",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5144457.png",
-          "starter": true,
-          "depth_slot": "RT",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
         },
         {
           "espn_id": "4685116",
@@ -15363,20 +15363,6 @@
           "note": null
         },
         {
-          "espn_id": "4271632",
-          "name": "Austin Jackson",
-          "short_name": "A. Jackson",
-          "jersey": "73",
-          "pos": "OT",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4271632.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Out",
-          "note": "Jackson (elbow/knee) is out for Sunday's game at Denver, Barry Jackson of the Miami Herald reports."
-        },
-        {
           "espn_id": "4361438",
           "name": "Cole Turner",
           "short_name": "C. Turner",
@@ -15622,8 +15608,8 @@
           "pos": "OT",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426446.png",
           "starter": false,
-          "depth_slot": "RT",
-          "depth_rank": 2,
+          "depth_slot": null,
+          "depth_rank": null,
           "pp_unit": null,
           "status": "Healthy",
           "note": null
@@ -15666,6 +15652,20 @@
           "starter": false,
           "depth_slot": null,
           "depth_rank": null,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": null
+        },
+        {
+          "espn_id": "5144457",
+          "name": "Chukwuebuka Godrick",
+          "short_name": "C. Godrick",
+          "jersey": "79",
+          "pos": "OT",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5144457.png",
+          "starter": false,
+          "depth_slot": "LT",
+          "depth_rank": 2,
           "pp_unit": null,
           "status": "Healthy",
           "note": null
@@ -16114,7 +16114,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Questionable",
-          "note": "Addison (thumb) is listed as questionable for Sunday's game against the Panthers."
+          "note": "Addison (thumb) has \"a realistic chance\" to play Sunday against the Panthers, per Ian Rapoport of NFL Network."
         },
         {
           "espn_id": "4430656",
@@ -17288,7 +17288,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Questionable",
-          "note": "questionable"
+          "note": "Campbell (ankle) is questionable for Sunday's game against the Bills but is expected to play, Ian Rapoport of NFL Network reports."
         },
         {
           "espn_id": "4569923",
@@ -18307,7 +18307,7 @@
       "counts": {
         "total": 77,
         "starters": 27,
-        "injured_or_flagged": 11
+        "injured_or_flagged": 15
       },
       "players": [
         {
@@ -18321,8 +18321,22 @@
           "depth_slot": "RCB",
           "depth_rank": 1,
           "pp_unit": null,
-          "status": "Questionable",
-          "note": "Emerson (shin) is questionable for Sunday's game against the Packers."
+          "status": "Out",
+          "note": "inactive"
+        },
+        {
+          "espn_id": "4076951",
+          "name": "Nathan Shepherd",
+          "short_name": "N. Shepherd",
+          "jersey": "93",
+          "pos": "DT",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4076951.png",
+          "starter": true,
+          "depth_slot": "NT",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
         },
         {
           "espn_id": "4360689",
@@ -18336,7 +18350,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Out",
-          "note": "Saints coach Kellen Moore said Wednesday that Shough (shoulder) is uncertain to return this season but won't be placed on injured reserve for now, Nick Underhill of NewOrleans.football reports."
+          "note": "inactive"
         },
         {
           "espn_id": "4698597",
@@ -18490,7 +18504,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Healthy",
-          "note": "Sanker recorded seven tackles (four solo) including 1.0 sacks during Sunday's 21-13 loss at Chicago."
+          "note": null
         },
         {
           "espn_id": "4360949",
@@ -18591,20 +18605,6 @@
           "note": null
         },
         {
-          "espn_id": "4076951",
-          "name": "Nathan Shepherd",
-          "short_name": "N. Shepherd",
-          "jersey": "93",
-          "pos": "DT",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4076951.png",
-          "starter": true,
-          "depth_slot": "NT",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
           "espn_id": "4241993",
           "name": "Pete Werner",
           "short_name": "P. Werner",
@@ -18689,6 +18689,20 @@
           "note": null
         },
         {
+          "espn_id": "4430379",
+          "name": "Asim Richards",
+          "short_name": "A. Richards",
+          "jersey": "72",
+          "pos": "OT",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430379.png",
+          "starter": false,
+          "depth_slot": "LT",
+          "depth_rank": 2,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
+        },
+        {
           "espn_id": "4428988",
           "name": "Bryan Bresee",
           "short_name": "B. Bresee",
@@ -18729,6 +18743,34 @@
           "pp_unit": null,
           "status": "Injured Reserve",
           "note": null
+        },
+        {
+          "espn_id": "4696488",
+          "name": "Easton Kilty",
+          "short_name": "E. Kilty",
+          "jersey": "73",
+          "pos": "OT",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4696488.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
+        },
+        {
+          "espn_id": "4566088",
+          "name": "Jaylan Ford",
+          "short_name": "J. Ford",
+          "jersey": "53",
+          "pos": "LB",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4566088.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
         },
         {
           "espn_id": "4573697",
@@ -18783,8 +18825,8 @@
           "depth_slot": "RCB",
           "depth_rank": 2,
           "pp_unit": null,
-          "status": "Questionable",
-          "note": "Riley (back) is questionable for Sunday's game against the Packers."
+          "status": "Out",
+          "note": "inactive"
         },
         {
           "espn_id": "4696043",
@@ -18869,20 +18911,6 @@
           "pp_unit": null,
           "status": "Healthy",
           "note": null
-        },
-        {
-          "espn_id": "4430379",
-          "name": "Asim Richards",
-          "short_name": "A. Richards",
-          "jersey": "72",
-          "pos": "OT",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430379.png",
-          "starter": false,
-          "depth_slot": "LT",
-          "depth_rank": 2,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": "Richards (knee) does not carry an official injury designation ahead of Sunday's game versus Green Bay."
         },
         {
           "espn_id": "4569682",
@@ -18994,7 +19022,7 @@
           "depth_rank": 2,
           "pp_unit": null,
           "status": "Healthy",
-          "note": "Stutsman recorded nine tackles (three solo) and an interception during Sunday's 21-13 loss at Chicago."
+          "note": null
         },
         {
           "espn_id": "4426507",
@@ -19020,20 +19048,6 @@
           "starter": false,
           "depth_slot": "LCB",
           "depth_rank": 2,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "4696488",
-          "name": "Easton Kilty",
-          "short_name": "E. Kilty",
-          "jersey": "73",
-          "pos": "OT",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4696488.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
           "pp_unit": null,
           "status": "Healthy",
           "note": null
@@ -19115,20 +19129,6 @@
           "jersey": "38",
           "pos": "CB",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4383391.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "4566088",
-          "name": "Jaylan Ford",
-          "short_name": "J. Ford",
-          "jersey": "53",
-          "pos": "LB",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4566088.png",
           "starter": false,
           "depth_slot": null,
           "depth_rank": null,
@@ -19411,8 +19411,8 @@
           "depth_slot": "SLB",
           "depth_rank": 1,
           "pp_unit": null,
-          "status": "Questionable",
-          "note": "Carter (neck) is listed as questionable for Sunday's game against the 49ers."
+          "status": "Out",
+          "note": "Carter (neck), who is listed as questionable for Sunday's game against the 49ers, is expected to go through a pregame workout before the Giants decide on his status, Ian Rapoport of NFL Network reports."
         },
         {
           "espn_id": "4696981",
@@ -19426,21 +19426,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Out",
-          "note": "Skattebo (calf) isn't practicing Friday for the third straight day, Jordan Raanan of ESPN.com reports."
-        },
-        {
-          "espn_id": "4428328",
-          "name": "Deonte Banks",
-          "short_name": "D. Banks",
-          "jersey": "2",
-          "pos": "CB",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4428328.png",
-          "starter": true,
-          "depth_slot": "LCB",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Questionable",
-          "note": "Banks (hamstring) is listed as questionable for Sunday's game against the 49ers."
+          "note": "inactive"
         },
         {
           "espn_id": "4870914",
@@ -19453,22 +19439,8 @@
           "depth_slot": "RG",
           "depth_rank": 1,
           "pp_unit": null,
-          "status": "Questionable",
-          "note": "Mauigoa (neck) is listed as questionable for Sunday's game against the 49ers."
-        },
-        {
-          "espn_id": "4595348",
-          "name": "Malik Nabers",
-          "short_name": "M. Nabers",
-          "jersey": "1",
-          "pos": "WR",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4595348.png",
-          "starter": true,
-          "depth_slot": "WR1",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Questionable",
-          "note": "Nabers (heel) isn't doing much at Friday's practice but may still play Sunday against the 49ers, according to Art Stapleton of Newsday."
+          "status": "Out",
+          "note": "inactive"
         },
         {
           "espn_id": "4259566",
@@ -19580,7 +19552,21 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Healthy",
-          "note": "Mooney caught his sole target for a loss of two yards and logged one carry for four yards in the Giants' 34-30 win over the Colts on Sunday."
+          "note": null
+        },
+        {
+          "espn_id": "4428328",
+          "name": "Deonte Banks",
+          "short_name": "D. Banks",
+          "jersey": "2",
+          "pos": "CB",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4428328.png",
+          "starter": true,
+          "depth_slot": "LCB",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": null
         },
         {
           "espn_id": "5082424",
@@ -19721,6 +19707,20 @@
           "pp_unit": null,
           "status": "Healthy",
           "note": null
+        },
+        {
+          "espn_id": "4595348",
+          "name": "Malik Nabers",
+          "short_name": "M. Nabers",
+          "jersey": "1",
+          "pos": "WR",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4595348.png",
+          "starter": true,
+          "depth_slot": "WR1",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": "Nabers (heel) is listed as active Sunday against the 49ers, Mike Garafolo of NFL Network reports."
         },
         {
           "espn_id": "4371961",
@@ -19891,6 +19891,20 @@
           "note": null
         },
         {
+          "espn_id": "5082353",
+          "name": "J.C. Davis",
+          "short_name": "J.C. Davis",
+          "jersey": "74",
+          "pos": "OT",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5082353.png",
+          "starter": false,
+          "depth_slot": "LT",
+          "depth_rank": 2,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
+        },
+        {
           "espn_id": "4361834",
           "name": "Jarrick Bernard-Converse",
           "short_name": "J. Bernard-Converse",
@@ -19986,7 +20000,7 @@
           "depth_rank": 2,
           "pp_unit": null,
           "status": "Out",
-          "note": "Thomas (hamstring) does not carry an injury designation into Sunday's game against the Giants."
+          "note": "inactive"
         },
         {
           "espn_id": "5151880",
@@ -20001,6 +20015,20 @@
           "pp_unit": null,
           "status": "Injured Reserve",
           "note": null
+        },
+        {
+          "espn_id": "4429148",
+          "name": "Theo Johnson",
+          "short_name": "T. Johnson",
+          "jersey": "84",
+          "pos": "TE",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429148.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
         },
         {
           "espn_id": "3929950",
@@ -20255,20 +20283,6 @@
           "note": null
         },
         {
-          "espn_id": "5082353",
-          "name": "J.C. Davis",
-          "short_name": "J.C. Davis",
-          "jersey": "74",
-          "pos": "OT",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5082353.png",
-          "starter": false,
-          "depth_slot": "LT",
-          "depth_rank": 2,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
           "espn_id": "4876380",
           "name": "Jack Kelly",
           "short_name": "J. Kelly",
@@ -20507,20 +20521,6 @@
           "note": null
         },
         {
-          "espn_id": "4429148",
-          "name": "Theo Johnson",
-          "short_name": "T. Johnson",
-          "jersey": "84",
-          "pos": "TE",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429148.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
           "espn_id": "4590292",
           "name": "Thomas Fidone II",
           "short_name": "T. Fidone II",
@@ -20532,7 +20532,7 @@
           "depth_rank": null,
           "pp_unit": null,
           "status": "Healthy",
-          "note": "Fidone caught one of his two targets for eight yards and logged two assisted tackles in the Giants' 34-30 win over the Colts on Sunday."
+          "note": null
         },
         {
           "espn_id": "4427207",
@@ -20628,7 +20628,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Questionable",
-          "note": "Smith (glute/elbow) is listed as questionable for Sunday's contest at Arizona."
+          "note": "Smith (glute/elbow) is considered likely to play Sunday against the Cardinals, according to Ian Rapoport of NFL Network."
         },
         {
           "espn_id": "2971027",
@@ -21718,7 +21718,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Questionable",
-          "note": "Pittman (foot) practiced fully Friday, but he is listed as questionable for Sunday night's game against the Texans."
+          "note": "Pittman (foot) is expected to play in Sunday night's 8:20 pm ET game against the Texans, Ian Rapoport of NFL Network reports."
         },
         {
           "espn_id": "4361411",
@@ -21732,7 +21732,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Questionable",
-          "note": "Freiermuth (illness) practiced fully Friday, but he is listed as questionable for Sunday night's game against the Texans."
+          "note": "Freiermuth (illness) is expected to play Sunday night against the Texans, Ian Rapoport of NFL Network reports."
         },
         {
           "espn_id": "4037333",
@@ -22839,20 +22839,6 @@
       },
       "players": [
         {
-          "espn_id": "2971282",
-          "name": "DeForest Buckner",
-          "short_name": "D. Buckner",
-          "jersey": "99",
-          "pos": "DT",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2971282.png",
-          "starter": true,
-          "depth_slot": "RDT",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Questionable",
-          "note": "Buckner (neck) is listed as questionable for Sunday's game against the Giants, Matt Barrows of The Athletic reports."
-        },
-        {
           "espn_id": "3126486",
           "name": "Deebo Samuel Sr.",
           "short_name": "D. Samuel Sr.",
@@ -22864,7 +22850,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Out",
-          "note": "Samuel (shoulder) has been ruled out for Sunday's game against the Giants, Adam Schefter of ESPN reports."
+          "note": "inactive"
         },
         {
           "espn_id": "5092959",
@@ -22877,22 +22863,8 @@
           "depth_slot": "RG",
           "depth_rank": 1,
           "pp_unit": null,
-          "status": "Questionable",
-          "note": "Puni (knee) is listed as questionable for Sunday's game against the Giants, Matt Barrows of The Athletic reports."
-        },
-        {
-          "espn_id": "16737",
-          "name": "Mike Evans",
-          "short_name": "M. Evans",
-          "jersey": "5",
-          "pos": "WR",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/16737.png",
-          "starter": true,
-          "depth_slot": "WR1",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Questionable",
-          "note": "Evans (Achilles) is listed as questionable for Sunday's game against the Giants, Matt Maiocco of NBC Sports Bay Area reports."
+          "status": "Out",
+          "note": "inactive"
         },
         {
           "espn_id": "4361741",
@@ -22906,7 +22878,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Healthy",
-          "note": "Purdy (personal) has joined the 49ers in New Jersey and will play in Sunday's game against the Giants, per Dianna Russini of BetUS TV."
+          "note": "Purdy (personal) has joined the 49ers in New Jersey and will start Sunday's game against the Giants, Dianna Russini of BetUS TV reports."
         },
         {
           "espn_id": "3117251",
@@ -22949,6 +22921,20 @@
           "pp_unit": null,
           "status": "Healthy",
           "note": null
+        },
+        {
+          "espn_id": "2971282",
+          "name": "DeForest Buckner",
+          "short_name": "D. Buckner",
+          "jersey": "99",
+          "pos": "DT",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2971282.png",
+          "starter": true,
+          "depth_slot": "RDT",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": "Buckner (neck) remains listed questionable for Sunday's game against the Giants but is expected to play, Adam Schefter of ESPN reports."
         },
         {
           "espn_id": "4242488",
@@ -23147,6 +23133,20 @@
           "note": null
         },
         {
+          "espn_id": "16737",
+          "name": "Mike Evans",
+          "short_name": "M. Evans",
+          "jersey": "5",
+          "pos": "WR",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/16737.png",
+          "starter": true,
+          "depth_slot": "WR1",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": "Evans (Achilles) is listed as active Sunday at the Giants, Nick Wagoner of ESPN.com reports."
+        },
+        {
           "espn_id": "4040605",
           "name": "Nick Bosa",
           "short_name": "N. Bosa",
@@ -23329,6 +23329,20 @@
           "note": "The 49ers are targeting Week 16 against the Chiefs as a return date for Stribling (ankle) from injured reserve, Harrison Rich of the San Francisco Chronicle reports."
         },
         {
+          "espn_id": "4685523",
+          "name": "Ephesians Prysock",
+          "short_name": "E. Prysock",
+          "jersey": "28",
+          "pos": "CB",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685523.png",
+          "starter": false,
+          "depth_slot": "LCB",
+          "depth_rank": 2,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
+        },
+        {
           "espn_id": "4685369",
           "name": "Gracen Halton",
           "short_name": "G. Halton",
@@ -23371,18 +23385,32 @@
           "note": null
         },
         {
-          "espn_id": "4241464",
-          "name": "Mac Jones",
-          "short_name": "M. Jones",
-          "jersey": "10",
-          "pos": "QB",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241464.png",
+          "espn_id": "4039029",
+          "name": "Khalid Kareem",
+          "short_name": "K. Kareem",
+          "jersey": "47",
+          "pos": "DE",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4039029.png",
           "starter": false,
-          "depth_slot": "QB",
-          "depth_rank": 2,
+          "depth_slot": null,
+          "depth_rank": null,
           "pp_unit": null,
-          "status": "Questionable",
-          "note": "Brock Purdy won't travel with the 49ers ahead of Sunday's game against the Giants for personal reasons, Matt Barrows of The Athletic reports, leaving the team's quarterback situation unclear and Jones (ankle) an option to start in Week 13."
+          "status": "Out",
+          "note": "inactive"
+        },
+        {
+          "espn_id": "4430431",
+          "name": "Kurtis Rourke",
+          "short_name": "K. Rourke",
+          "jersey": "14",
+          "pos": "QB",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430431.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
         },
         {
           "espn_id": "4696051",
@@ -23595,20 +23623,6 @@
           "note": null
         },
         {
-          "espn_id": "4685523",
-          "name": "Ephesians Prysock",
-          "short_name": "E. Prysock",
-          "jersey": "28",
-          "pos": "CB",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685523.png",
-          "starter": false,
-          "depth_slot": "LCB",
-          "depth_rank": 2,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
           "espn_id": "4242555",
           "name": "Foster Sarell",
           "short_name": "F. Sarell",
@@ -23791,40 +23805,12 @@
           "note": null
         },
         {
-          "espn_id": "4039029",
-          "name": "Khalid Kareem",
-          "short_name": "K. Kareem",
-          "jersey": "47",
-          "pos": "DE",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4039029.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
           "espn_id": "4699678",
           "name": "Khalil Dinkins",
           "short_name": "K. Dinkins",
           "jersey": "43",
           "pos": "TE",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4699678.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "4430431",
-          "name": "Kurtis Rourke",
-          "short_name": "K. Rourke",
-          "jersey": "14",
-          "pos": "QB",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430431.png",
           "starter": false,
           "depth_slot": null,
           "depth_rank": null,
@@ -23859,6 +23845,20 @@
           "pp_unit": null,
           "status": "Healthy",
           "note": null
+        },
+        {
+          "espn_id": "4241464",
+          "name": "Mac Jones",
+          "short_name": "M. Jones",
+          "jersey": "10",
+          "pos": "QB",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241464.png",
+          "starter": false,
+          "depth_slot": "QB",
+          "depth_rank": 2,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": "Jones (ankle) is active for Sunday's game at the Giants, Brooke Evans of the 49ers' official site reports."
         },
         {
           "espn_id": "4693337",
@@ -24051,7 +24051,7 @@
       "counts": {
         "total": 72,
         "starters": 28,
-        "injured_or_flagged": 5
+        "injured_or_flagged": 9
       },
       "players": [
         {
@@ -24066,7 +24066,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Out",
-          "note": "Winfield (ankle) has been ruled out for Sunday's game against the Chargers."
+          "note": "inactive"
         },
         {
           "espn_id": "3054857",
@@ -24458,21 +24458,77 @@
           "depth_rank": null,
           "pp_unit": null,
           "status": "Injured Reserve",
-          "note": "The Buccaneers placed Morrison (hamstring) on injured reserve Saturday."
+          "note": null
         },
         {
-          "espn_id": "4430834",
-          "name": "Jalen McMillan",
-          "short_name": "J. McMillan",
-          "jersey": "11",
-          "pos": "WR",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430834.png",
+          "espn_id": "4685549",
+          "name": "Billy Schrauth",
+          "short_name": "B. Schrauth",
+          "jersey": "75",
+          "pos": "G",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685549.png",
           "starter": false,
-          "depth_slot": "WR1",
+          "depth_slot": "LG",
           "depth_rank": 2,
           "pp_unit": null,
-          "status": "Questionable",
-          "note": "The Buccaneers activated McMillan (knee) from injured reserve Saturday, but he remains questionable for Sunday's game against the Chargers."
+          "status": "Out",
+          "note": "inactive"
+        },
+        {
+          "espn_id": "4429007",
+          "name": "DeMonte Capehart",
+          "short_name": "D. Capehart",
+          "jersey": "90",
+          "pos": "DT",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429007.png",
+          "starter": false,
+          "depth_slot": "RDE",
+          "depth_rank": 2,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
+        },
+        {
+          "espn_id": "3120590",
+          "name": "Easton Stick",
+          "short_name": "E. Stick",
+          "jersey": "16",
+          "pos": "QB",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3120590.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "Stick (coach's decision) is inactive but will serve as the emergency third quarterback against the Chargers on Sunday, Scott Smith of the Buccaneers' official site reports."
+        },
+        {
+          "espn_id": "4690795",
+          "name": "Elijah Roberts",
+          "short_name": "E. Roberts",
+          "jersey": "95",
+          "pos": "DE",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4690795.png",
+          "starter": false,
+          "depth_slot": "LDE",
+          "depth_rank": 2,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
+        },
+        {
+          "espn_id": "4566165",
+          "name": "JJ Roberts",
+          "short_name": "J. Roberts",
+          "jersey": "36",
+          "pos": "S",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4566165.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
         },
         {
           "espn_id": "4248533",
@@ -24587,20 +24643,6 @@
           "note": null
         },
         {
-          "espn_id": "4685549",
-          "name": "Billy Schrauth",
-          "short_name": "B. Schrauth",
-          "jersey": "75",
-          "pos": "G",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685549.png",
-          "starter": false,
-          "depth_slot": "LG",
-          "depth_rank": 2,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
           "espn_id": "4594338",
           "name": "Brandon Johnson",
           "short_name": "B. Johnson",
@@ -24654,7 +24696,7 @@
           "depth_rank": 2,
           "pp_unit": null,
           "status": "Healthy",
-          "note": "Rozeboom (finger) is active for Monday night's game against the Panthers, Scott Smith of the Buccaneers' official site reports."
+          "note": null
         },
         {
           "espn_id": "4421446",
@@ -24699,20 +24741,6 @@
           "note": null
         },
         {
-          "espn_id": "4429007",
-          "name": "DeMonte Capehart",
-          "short_name": "D. Capehart",
-          "jersey": "90",
-          "pos": "DT",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429007.png",
-          "starter": false,
-          "depth_slot": "RDE",
-          "depth_rank": 2,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
           "espn_id": "4875613",
           "name": "Dean Patterson",
           "short_name": "D. Patterson",
@@ -24722,34 +24750,6 @@
           "starter": false,
           "depth_slot": null,
           "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "3120590",
-          "name": "Easton Stick",
-          "short_name": "E. Stick",
-          "jersey": "16",
-          "pos": "QB",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3120590.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": "Stick (coach's decision) is inactive but will serve as the emergency third quarterback Monday night against the Panthers."
-        },
-        {
-          "espn_id": "4690795",
-          "name": "Elijah Roberts",
-          "short_name": "E. Roberts",
-          "jersey": "95",
-          "pos": "DE",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4690795.png",
-          "starter": false,
-          "depth_slot": "LDE",
-          "depth_rank": 2,
           "pp_unit": null,
           "status": "Healthy",
           "note": null
@@ -24825,18 +24825,18 @@
           "note": null
         },
         {
-          "espn_id": "4566165",
-          "name": "JJ Roberts",
-          "short_name": "J. Roberts",
-          "jersey": "36",
-          "pos": "S",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4566165.png",
+          "espn_id": "4430834",
+          "name": "Jalen McMillan",
+          "short_name": "J. McMillan",
+          "jersey": "11",
+          "pos": "WR",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430834.png",
           "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
+          "depth_slot": "WR1",
+          "depth_rank": 2,
           "pp_unit": null,
           "status": "Healthy",
-          "note": null
+          "note": "McMillan (knee) is active for Sunday's game against the Chargers, Scott Smith of the team's official site reports."
         },
         {
           "espn_id": "4596472",
@@ -25085,22 +25085,8 @@
           "depth_slot": "NB",
           "depth_rank": 1,
           "pp_unit": null,
-          "status": "Questionable",
-          "note": "Taylor (neck) is listed as questionable for Sunday's game against the Commanders, Jim Wyatt of the Titans' official site reports."
-        },
-        {
-          "espn_id": "4871023",
-          "name": "Carnell Tate",
-          "short_name": "C. Tate",
-          "jersey": "14",
-          "pos": "WR",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4871023.png",
-          "starter": true,
-          "depth_slot": "WR1",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Questionable",
-          "note": "Tate (shoulder/neck) is listed as questionable for Sunday's game against the Commanders after returning to a full practice Friday."
+          "status": "Out",
+          "note": "Taylor (neck) is inactive for Sunday's game against the Commanders."
         },
         {
           "espn_id": "4710661",
@@ -25114,7 +25100,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Out",
-          "note": "Zavala (hamstring) is out for Sunday's game against the Commanders."
+          "note": "inactive"
         },
         {
           "espn_id": "4240920",
@@ -25128,7 +25114,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Out",
-          "note": "Moore (biceps) has been ruled out ahead of Sunday's game against the Commanders, Jim Wyatt of the Titans' official site reports."
+          "note": "inactive"
         },
         {
           "espn_id": "3120464",
@@ -25141,8 +25127,8 @@
           "depth_slot": "LDT",
           "depth_rank": 1,
           "pp_unit": null,
-          "status": "Questionable",
-          "note": "Franklin-Myers (back) is officially listed as questionable for Sunday's game versus the Commanders, Jim Wyatt of the Titans' official site reports."
+          "status": "Out",
+          "note": "Franklin-Myers (back) is inactive for Sunday's game against the Commanders."
         },
         {
           "espn_id": "4870805",
@@ -25198,7 +25184,21 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Healthy",
-          "note": "Ward completed 27 of 36 passes for 253 yards with one touchdown and no interceptions and added seven carries for 43 yards and another score in the Titans' 37-20 loss to the Jaguars on Sunday."
+          "note": null
+        },
+        {
+          "espn_id": "4871023",
+          "name": "Carnell Tate",
+          "short_name": "C. Tate",
+          "jersey": "14",
+          "pos": "WR",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4871023.png",
+          "starter": true,
+          "depth_slot": "WR1",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": "Tate (shoulder/neck) is active for Sunday's game against the Commanders, Jim Wyatt of the Titans' official site reports."
         },
         {
           "espn_id": "4429834",
@@ -25537,6 +25537,20 @@
           "note": null
         },
         {
+          "espn_id": "4685145",
+          "name": "Jaylon Jones",
+          "short_name": "J. Jones",
+          "jersey": "42",
+          "pos": "CB",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685145.png",
+          "starter": false,
+          "depth_slot": "LCB",
+          "depth_rank": 2,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
+        },
+        {
           "espn_id": "4585317",
           "name": "Kendell Brooks",
           "short_name": "K. Brooks",
@@ -25575,8 +25589,8 @@
           "depth_slot": "SS",
           "depth_rank": 2,
           "pp_unit": null,
-          "status": "Questionable",
-          "note": "questionable"
+          "status": "Out",
+          "note": "Burgess (knee) is inactive for Sunday's game against Washington."
         },
         {
           "espn_id": "3915398",
@@ -25901,20 +25915,6 @@
           "note": null
         },
         {
-          "espn_id": "4685145",
-          "name": "Jaylon Jones",
-          "short_name": "J. Jones",
-          "jersey": "42",
-          "pos": "CB",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685145.png",
-          "starter": false,
-          "depth_slot": "LCB",
-          "depth_rank": 2,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
           "espn_id": "4362570",
           "name": "Joel Wilson",
           "short_name": "J. Wilson",
@@ -26217,7 +26217,7 @@
       "counts": {
         "total": 79,
         "starters": 27,
-        "injured_or_flagged": 13
+        "injured_or_flagged": 17
       },
       "players": [
         {
@@ -26232,7 +26232,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Out",
-          "note": "Robertson (ankle) has been ruled out for Sunday's game against the Titans, Nicki Jhabvala of The Athletic reports."
+          "note": "inactive"
         },
         {
           "espn_id": "5081432",
@@ -26246,7 +26246,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Out",
-          "note": "Williams (knee) underwent meniscus surgery Tuesday, Nicki Jhabvala of The Athletic reports."
+          "note": "inactive"
         },
         {
           "espn_id": "2576736",
@@ -26274,7 +26274,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Out",
-          "note": "McCaffrey (neck) has been ruled out ahead of Sunday's game against the Titans, Zach Selby of the Commanders' official site reports."
+          "note": "inactive"
         },
         {
           "espn_id": "4685030",
@@ -26386,7 +26386,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Healthy",
-          "note": "Croskey-Merritt notched 12 carries for 14 yards and two touchdowns to go with two catches (on four targets) for three yards during Sunday's 27-17 win in Arizona."
+          "note": null
         },
         {
           "espn_id": "4426348",
@@ -26400,7 +26400,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Healthy",
-          "note": "Daniels completed 21 of 30 passes for 160 yards, no touchdowns and one interception and took five carries for 27 yards during Sunday's 27-17 win at Arizona."
+          "note": null
         },
         {
           "espn_id": "3125248",
@@ -26610,7 +26610,21 @@
           "depth_rank": null,
           "pp_unit": null,
           "status": "Injured Reserve",
-          "note": "The Commanders placed Kaho (hamstring) from injured reserve Saturday."
+          "note": "The Commanders placed Kaho (hamstring) on injured reserve Saturday."
+        },
+        {
+          "espn_id": "4432722",
+          "name": "Athan Kaliakmanis",
+          "short_name": "A. Kaliakmanis",
+          "jersey": "16",
+          "pos": "QB",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432722.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "Kaliakmanis (coach's decision) is inactive but will serve as the Commanders' emergency third quarterback against the Titans on Sunday."
         },
         {
           "espn_id": "3925354",
@@ -26625,6 +26639,20 @@
           "pp_unit": null,
           "status": "Injured Reserve",
           "note": null
+        },
+        {
+          "espn_id": "5153070",
+          "name": "Esa Pole",
+          "short_name": "E. Pole",
+          "jersey": null,
+          "pos": "OT",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5153070.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
         },
         {
           "espn_id": "4259491",
@@ -26711,6 +26739,34 @@
           "note": null
         },
         {
+          "espn_id": "5151317",
+          "name": "Robert Henry Jr.",
+          "short_name": "R. Henry Jr.",
+          "jersey": "34",
+          "pos": "RB",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5151317.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "Henry (coach's decision) is inactive for Sunday's game against the Titans."
+        },
+        {
+          "espn_id": "4605488",
+          "name": "Tanoa Togiai",
+          "short_name": "T. Togiai",
+          "jersey": "62",
+          "pos": "G",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4605488.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "inactive"
+        },
+        {
           "espn_id": "3121422",
           "name": "Terry McLaurin",
           "short_name": "T. McLaurin",
@@ -26748,20 +26804,6 @@
           "starter": false,
           "depth_slot": "LT",
           "depth_rank": 2,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "4432722",
-          "name": "Athan Kaliakmanis",
-          "short_name": "A. Kaliakmanis",
-          "jersey": "16",
-          "pos": "QB",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432722.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
           "pp_unit": null,
           "status": "Healthy",
           "note": null
@@ -26919,20 +26961,6 @@
           "pp_unit": null,
           "status": "Healthy",
           "note": "The Commanders activated Brown (calf) from injured reserve Saturday and removed his designation for Sunday's game in Tennessee."
-        },
-        {
-          "espn_id": "5153070",
-          "name": "Esa Pole",
-          "short_name": "E. Pole",
-          "jersey": null,
-          "pos": "OT",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5153070.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
         },
         {
           "espn_id": "2971586",
@@ -27229,20 +27257,6 @@
           "note": "White rushed four times for 12 yards in Sunday's 27-17 win over the Cardinals. He added one catch for four yards on two targets."
         },
         {
-          "espn_id": "5151317",
-          "name": "Robert Henry Jr.",
-          "short_name": "R. Henry Jr.",
-          "jersey": "34",
-          "pos": "RB",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5151317.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
           "espn_id": "4361994",
           "name": "Sam Hartman",
           "short_name": "S. Hartman",
@@ -27263,20 +27277,6 @@
           "jersey": "59",
           "pos": "DE",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5278092.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "4605488",
-          "name": "Tanoa Togiai",
-          "short_name": "T. Togiai",
-          "jersey": "62",
-          "pos": "G",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4605488.png",
           "starter": false,
           "depth_slot": null,
           "depth_rank": null,

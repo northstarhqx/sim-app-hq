@@ -2,7 +2,7 @@
   "meta": {
     "league": "NBA",
     "source": "ESPN public standings feed (unofficial)",
-    "fetched_at": "2026-12-06T04:54:54+00:00",
+    "fetched_at": "2026-12-06T17:05:16+00:00",
     "team_count": 30
   },
   "teams": {
@@ -534,47 +534,47 @@
         "gamesAhead": 9.5
       }
     },
-    "MEM": {
-      "espn_id": "29",
-      "name": "Memphis Grizzlies",
+    "POR": {
+      "espn_id": "22",
+      "name": "Portland Trail Blazers",
       "stats": {
-        "avgPointsAgainst": 109.347824,
-        "avgPointsFor": 116.347824,
-        "differential": 7.0,
-        "divisionWinPercent": 0.5,
+        "avgPointsAgainst": 109.304344,
+        "avgPointsFor": 114.78261,
+        "differential": 5.5,
+        "divisionWinPercent": 0.625,
         "gamesBehind": 3.5,
-        "leagueWinPercent": 0.6666667,
+        "leagueWinPercent": 0.65,
         "losses": 8.0,
         "playoffSeed": 6.0,
-        "pointDifferential": 161.0,
+        "pointDifferential": 126.0,
         "points": 3.5,
-        "pointsAgainst": 2515.0,
-        "pointsFor": 2676.0,
-        "streak": -3.0,
+        "pointsAgainst": 2514.0,
+        "pointsFor": 2640.0,
+        "streak": -1.0,
         "winPercent": 0.65217394,
         "wins": 15.0,
         "gamesAhead": 12.0
       }
     },
-    "POR": {
-      "espn_id": "22",
-      "name": "Portland Trail Blazers",
+    "MEM": {
+      "espn_id": "29",
+      "name": "Memphis Grizzlies",
       "stats": {
-        "avgPointsAgainst": 109.63636,
-        "avgPointsFor": 116.0,
-        "differential": 6.400000000000006,
-        "divisionWinPercent": 0.625,
+        "avgPointsAgainst": 108.458336,
+        "avgPointsFor": 115.75,
+        "differential": 7.299999999999997,
+        "divisionWinPercent": 0.5,
         "gamesBehind": 3.0,
-        "leagueWinPercent": 0.68421054,
-        "losses": 7.0,
+        "leagueWinPercent": 0.6875,
+        "losses": 8.0,
         "playoffSeed": 5.0,
-        "pointDifferential": 140.0,
+        "pointDifferential": 175.0,
         "points": 4.0,
-        "pointsAgainst": 2412.0,
-        "pointsFor": 2552.0,
+        "pointsAgainst": 2603.0,
+        "pointsFor": 2778.0,
         "streak": 1.0,
-        "winPercent": 0.6818182,
-        "wins": 15.0,
+        "winPercent": 0.6666667,
+        "wins": 16.0,
         "gamesAhead": 12.5
       }
     },

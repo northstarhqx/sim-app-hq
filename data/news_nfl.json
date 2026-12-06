@@ -2,17 +2,477 @@
   "meta": {
     "league": "NFL",
     "source": "ESPN public news feed",
-    "fetched_at": "2026-12-06T04:57:32+00:00",
+    "fetched_at": "2026-12-06T17:05:54+00:00",
     "count": 35,
-    "matched_to_schedule": 18
+    "matched_to_schedule": 19
   },
   "articles": [
+    {
+      "id": "nfl-50703237",
+      "sport": "NFL",
+      "headline": "Bengals WR Tee Higgins a last-minute scratch vs. Browns; 2nd straight game out",
+      "summary": "Bengals wide receiver Tee Higgins was a last-minute scratch for Sunday's game against the Browns at FirstEnergy Stadium.",
+      "published": "2026-12-06T17:02:08Z",
+      "byline": "Ben Baby",
+      "url": "https://www.espn.com/nfl/story/_/id/50703237/bengals-wr-tee-higgins-last-minute-scratch-browns",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756357_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "4",
+          "abbr": "CIN",
+          "name": "Cincinnati Bengals"
+        }
+      ],
+      "players": [
+        "Tee Higgins"
+      ],
+      "game_ids": [
+        "nfl-401873097"
+      ]
+    },
+    {
+      "id": "nfl-50675196",
+      "sport": "NFL",
+      "headline": "Fantasy football Week 13 inactives: Who's in and who's out?",
+      "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
+      "published": "2026-12-06T16:57:51Z",
+      "byline": "Michael F. Florio",
+      "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active",
+      "image": "https://a.espncdn.com/photo/2026/1117/r1747129_800x450_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [
+        "Antonio Williams",
+        "Drew Lock",
+        "Dallas Goedert",
+        "Tyler Shough",
+        "Deshaun Watson",
+        "Colston Loveland",
+        "Carson Beck",
+        "DK Metcalf",
+        "Marvin Harrison Jr",
+        "David Montgomery",
+        "DeVonta Smith",
+        "Saquon Barkley",
+        "Romeo Doubs",
+        "Jordan Addison",
+        "Jonathon Brooks",
+        "Austin Ekeler",
+        "Carnell Tate",
+        "Mike Evans",
+        "Brock Purdy",
+        "Malik Nabers",
+        "Cam Skattebo",
+        "Justin Herbert",
+        "Brenton Strange",
+        "Parker Washington",
+        "Bhayshul Tuten",
+        "Josh Jacobs",
+        "Matthew Golden",
+        "Christian Watson",
+        "Denzel Boston",
+        "KC Concepcion",
+        "Harold Fannin Jr"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50679596",
+      "sport": "NFL",
+      "headline": "NFL Week 13 arrivals: Rome Odunze leads pregame fashion",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+      "published": "2026-12-06T16:51:55Z",
+      "byline": "ESPN staff",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756353_608x342_16-9.png",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "22",
+          "abbr": "ARI",
+          "name": "Arizona Cardinals"
+        },
+        {
+          "espn_id": "1",
+          "abbr": "ATL",
+          "name": "Atlanta Falcons"
+        },
+        {
+          "espn_id": "33",
+          "abbr": "BAL",
+          "name": "Baltimore Ravens"
+        },
+        {
+          "espn_id": "2",
+          "abbr": "BUF",
+          "name": "Buffalo Bills"
+        },
+        {
+          "espn_id": "29",
+          "abbr": "CAR",
+          "name": "Carolina Panthers"
+        },
+        {
+          "espn_id": "3",
+          "abbr": "CHI",
+          "name": "Chicago Bears"
+        },
+        {
+          "espn_id": "4",
+          "abbr": "CIN",
+          "name": "Cincinnati Bengals"
+        },
+        {
+          "espn_id": "5",
+          "abbr": "CLE",
+          "name": "Cleveland Browns"
+        },
+        {
+          "espn_id": "6",
+          "abbr": "DAL",
+          "name": "Dallas Cowboys"
+        },
+        {
+          "espn_id": "7",
+          "abbr": "DEN",
+          "name": "Denver Broncos"
+        },
+        {
+          "espn_id": "8",
+          "abbr": "DET",
+          "name": "Detroit Lions"
+        },
+        {
+          "espn_id": "34",
+          "abbr": "HOU",
+          "name": "Houston Texans"
+        },
+        {
+          "espn_id": "9",
+          "abbr": "GB",
+          "name": "Green Bay Packers"
+        },
+        {
+          "espn_id": "11",
+          "abbr": "IND",
+          "name": "Indianapolis Colts"
+        },
+        {
+          "espn_id": "30",
+          "abbr": "JAX",
+          "name": "Jacksonville Jaguars"
+        },
+        {
+          "espn_id": "12",
+          "abbr": "KC",
+          "name": "Kansas City Chiefs"
+        },
+        {
+          "espn_id": "13",
+          "abbr": "LV",
+          "name": "Las Vegas Raiders"
+        },
+        {
+          "espn_id": "24",
+          "abbr": "LAC",
+          "name": "Los Angeles Chargers"
+        },
+        {
+          "espn_id": "14",
+          "abbr": "LAR",
+          "name": "Los Angeles Rams"
+        },
+        {
+          "espn_id": "15",
+          "abbr": "MIA",
+          "name": "Miami Dolphins"
+        },
+        {
+          "espn_id": "16",
+          "abbr": "MIN",
+          "name": "Minnesota Vikings"
+        },
+        {
+          "espn_id": "17",
+          "abbr": "NE",
+          "name": "New England Patriots"
+        },
+        {
+          "espn_id": "18",
+          "abbr": "NO",
+          "name": "New Orleans Saints"
+        },
+        {
+          "espn_id": "19",
+          "abbr": "NYG",
+          "name": "New York Giants"
+        },
+        {
+          "espn_id": "20",
+          "abbr": "NYJ",
+          "name": "New York Jets"
+        },
+        {
+          "espn_id": "21",
+          "abbr": "PHI",
+          "name": "Philadelphia Eagles"
+        },
+        {
+          "espn_id": "23",
+          "abbr": "PIT",
+          "name": "Pittsburgh Steelers"
+        },
+        {
+          "espn_id": "25",
+          "abbr": "SF",
+          "name": "San Francisco 49ers"
+        },
+        {
+          "espn_id": "26",
+          "abbr": "SEA",
+          "name": "Seattle Seahawks"
+        },
+        {
+          "espn_id": "27",
+          "abbr": "TB",
+          "name": "Tampa Bay Buccaneers"
+        },
+        {
+          "espn_id": "10",
+          "abbr": "TEN",
+          "name": "Tennessee Titans"
+        },
+        {
+          "espn_id": "28",
+          "abbr": "WSH",
+          "name": "Washington Commanders"
+        }
+      ],
+      "players": [],
+      "game_ids": [
+        "nfl-401873104",
+        "nfl-401873098",
+        "nfl-401873105",
+        "nfl-401873106",
+        "nfl-401873100",
+        "nfl-401873097",
+        "nfl-401873103",
+        "nfl-401873107",
+        "nfl-401873099",
+        "nfl-401873101",
+        "nfl-401873095",
+        "nfl-401873102"
+      ]
+    },
+    {
+      "id": "nfl-50702100",
+      "sport": "NFL",
+      "headline": "Week 13 NFL highlights: Best plays, moments, touchdowns, more",
+      "summary": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
+      "published": "2026-12-06T16:39:50Z",
+      "byline": "NFL Nation",
+      "url": "https://www.espn.com/nfl/story/_/id/50702100/week-13-highlights-sunday-best-plays-touchdowns-2026",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756299_608x342_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "29",
+          "abbr": "CAR",
+          "name": "Carolina Panthers"
+        },
+        {
+          "espn_id": "4",
+          "abbr": "CIN",
+          "name": "Cincinnati Bengals"
+        },
+        {
+          "espn_id": "34",
+          "abbr": "HOU",
+          "name": "Houston Texans"
+        },
+        {
+          "espn_id": "30",
+          "abbr": "JAX",
+          "name": "Jacksonville Jaguars"
+        },
+        {
+          "espn_id": "24",
+          "abbr": "LAC",
+          "name": "Los Angeles Chargers"
+        },
+        {
+          "espn_id": "15",
+          "abbr": "MIA",
+          "name": "Miami Dolphins"
+        },
+        {
+          "espn_id": "16",
+          "abbr": "MIN",
+          "name": "Minnesota Vikings"
+        },
+        {
+          "espn_id": "18",
+          "abbr": "NO",
+          "name": "New Orleans Saints"
+        },
+        {
+          "espn_id": "19",
+          "abbr": "NYG",
+          "name": "New York Giants"
+        },
+        {
+          "espn_id": "25",
+          "abbr": "SF",
+          "name": "San Francisco 49ers"
+        },
+        {
+          "espn_id": "27",
+          "abbr": "TB",
+          "name": "Tampa Bay Buccaneers"
+        },
+        {
+          "espn_id": "10",
+          "abbr": "TEN",
+          "name": "Tennessee Titans"
+        },
+        {
+          "espn_id": "28",
+          "abbr": "WSH",
+          "name": "Washington Commanders"
+        },
+        {
+          "espn_id": "3",
+          "abbr": "CHI",
+          "name": "Chicago Bears"
+        },
+        {
+          "espn_id": "2",
+          "abbr": "BUF",
+          "name": "Buffalo Bills"
+        },
+        {
+          "espn_id": "17",
+          "abbr": "NE",
+          "name": "New England Patriots"
+        },
+        {
+          "espn_id": "8",
+          "abbr": "DET",
+          "name": "Detroit Lions"
+        },
+        {
+          "espn_id": "1",
+          "abbr": "ATL",
+          "name": "Atlanta Falcons"
+        },
+        {
+          "espn_id": "5",
+          "abbr": "CLE",
+          "name": "Cleveland Browns"
+        },
+        {
+          "espn_id": "9",
+          "abbr": "GB",
+          "name": "Green Bay Packers"
+        },
+        {
+          "espn_id": "7",
+          "abbr": "DEN",
+          "name": "Denver Broncos"
+        },
+        {
+          "espn_id": "21",
+          "abbr": "PHI",
+          "name": "Philadelphia Eagles"
+        },
+        {
+          "espn_id": "22",
+          "abbr": "ARI",
+          "name": "Arizona Cardinals"
+        },
+        {
+          "espn_id": "23",
+          "abbr": "PIT",
+          "name": "Pittsburgh Steelers"
+        }
+      ],
+      "players": [],
+      "game_ids": [
+        "nfl-401873106",
+        "nfl-401873097",
+        "nfl-401873107",
+        "nfl-401873100",
+        "nfl-401873101",
+        "nfl-401873103",
+        "nfl-401873099",
+        "nfl-401873095",
+        "nfl-401873102",
+        "nfl-401873105",
+        "nfl-401873098",
+        "nfl-401873104"
+      ]
+    },
+    {
+      "id": "nfl-50693557",
+      "sport": "NFL",
+      "headline": "Chargers QB Justin Herbert ready for return, to start vs. Buccaneers",
+      "summary": "Chargers quarterback Justin Herbert will start Sunday's game against the Buccaneers.",
+      "published": "2026-12-06T16:35:18Z",
+      "byline": null,
+      "url": "https://www.espn.com/nfl/story/_/id/50693557/sources-chargers-qb-herbert-return-buccaneers",
+      "image": "https://a.espncdn.com/photo/2026/1109/r1743392_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "24",
+          "abbr": "LAC",
+          "name": "Los Angeles Chargers"
+        }
+      ],
+      "players": [
+        "Justin Herbert"
+      ],
+      "game_ids": [
+        "nfl-401873101"
+      ]
+    },
+    {
+      "id": "nfl-50701416",
+      "sport": "NFL",
+      "headline": "Falcons QB Michael Penix Jr. expected to start vs. Lions, sources say",
+      "summary": "Falcons quarterback Michael Penix Jr. will start against the Lions after a back injury popped up during the week and kept him out of practice Friday.",
+      "published": "2026-12-06T16:33:01Z",
+      "byline": null,
+      "url": "https://www.espn.com/nfl/story/_/id/50701416/sources-falcons-qb-michael-penix-jr-set-start-vs-lions",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753384_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "1",
+          "abbr": "ATL",
+          "name": "Atlanta Falcons"
+        }
+      ],
+      "players": [
+        "Michael Penix Jr"
+      ],
+      "game_ids": [
+        "nfl-401873098"
+      ]
+    },
     {
       "id": "nfl-50693489",
       "sport": "NFL",
       "headline": "Sources: QB Shough fined $50K for taking knee, not leaving field after injury",
       "summary": "Saints quarterback Tyler Shough was fined $50,000 by the NFL this week for taking a knee instead of leaving the playing field after injuring his shoulder in what the league determined was an attempt to delay the game, according to sources.",
-      "published": "2026-12-06T02:48:14Z",
+      "published": "2026-12-06T15:22:37Z",
       "byline": "Mike Garafolo",
       "url": "https://www.espn.com/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game",
       "image": "https://a.espncdn.com/photo/2026/1129/r1753167_600x400_3-2.jpg",
@@ -30,6 +490,380 @@
       ],
       "game_ids": [
         "nfl-401873099"
+      ]
+    },
+    {
+      "id": "nfl-50702168",
+      "sport": "NFL",
+      "headline": "Schefter: Surgery could mean end of Deshaun Watson's playing career",
+      "summary": "Schefter: Surgery could mean end of Deshaun Watson's playing career",
+      "published": "2026-12-06T15:04:55Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50702168/surgery-mean-end-deshaun-watson-playing-career",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_watson/dm_261206_watson.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "5",
+          "abbr": "CLE",
+          "name": "Cleveland Browns"
+        }
+      ],
+      "players": [
+        "Deshaun Watson"
+      ],
+      "game_ids": [
+        "nfl-401873097"
+      ]
+    },
+    {
+      "id": "nfl-50697224",
+      "sport": "NFL",
+      "headline": "Sources: Seahawks tried to sign Daniel Jones, but QB chose to stay with Falcons",
+      "summary": "The Seahawks tried to sign Daniel Jones off the Falcons' practice squad, but the QB chose to stay in Atlanta, sources told NFL Network.",
+      "published": "2026-12-06T15:01:06Z",
+      "byline": "Ian Rapoport",
+      "url": "https://www.espn.com/nfl/story/_/id/50697224/sources-seahawks-tried-sign-daniel-jones-falcons",
+      "image": "https://a.espncdn.com/photo/2026/1125/r1750980_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "1",
+          "abbr": "ATL",
+          "name": "Atlanta Falcons"
+        },
+        {
+          "espn_id": "26",
+          "abbr": "SEA",
+          "name": "Seattle Seahawks"
+        }
+      ],
+      "players": [
+        "Daniel Jones"
+      ],
+      "game_ids": [
+        "nfl-401873098"
+      ]
+    },
+    {
+      "id": "nfl-50691775",
+      "sport": "NFL",
+      "headline": "Deshaun Watson set for March surgery after LCL repair, but QB's future in doubt",
+      "summary": "Deshaun Watson's second knee surgery is not expected until March, making it challenging for the QB to return next season, sources told NFL Network and ESPN.",
+      "published": "2026-12-06T14:50:41Z",
+      "byline": "Ian Rapoport and Adam Schefter",
+      "url": "https://www.espn.com/nfl/story/_/id/50691775/deshaun-watson-set-2nd-surgery-march-lcl-repair",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753586_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "5",
+          "abbr": "CLE",
+          "name": "Cleveland Browns"
+        }
+      ],
+      "players": [
+        "Deshaun Watson",
+        "Shedeur Sanders"
+      ],
+      "game_ids": [
+        "nfl-401873097"
+      ]
+    },
+    {
+      "id": "nfl-50672149",
+      "sport": "NFL",
+      "headline": "Week 13 betting preview: Analysis, best bets, TD predictions for Sunday",
+      "summary": "Our experts dive into the odds and player props for Week 13 and offer their betting tips and favorite plays.",
+      "published": "2026-12-06T14:29:20Z",
+      "byline": "Ben Solak, Seth Walder, Matt Bowen and Mike Clay",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50672149/week-13-nfl-odds-touchdown-props-best-bets-sunday-games",
+      "image": "https://a.espncdn.com/photo/2026/1203/r1755144_608x342_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "3",
+          "abbr": "CHI",
+          "name": "Chicago Bears"
+        },
+        {
+          "espn_id": "30",
+          "abbr": "JAX",
+          "name": "Jacksonville Jaguars"
+        },
+        {
+          "espn_id": "16",
+          "abbr": "MIN",
+          "name": "Minnesota Vikings"
+        },
+        {
+          "espn_id": "8",
+          "abbr": "DET",
+          "name": "Detroit Lions"
+        },
+        {
+          "espn_id": "9",
+          "abbr": "GB",
+          "name": "Green Bay Packers"
+        },
+        {
+          "espn_id": "4",
+          "abbr": "CIN",
+          "name": "Cincinnati Bengals"
+        },
+        {
+          "espn_id": "7",
+          "abbr": "DEN",
+          "name": "Denver Broncos"
+        },
+        {
+          "espn_id": "2",
+          "abbr": "BUF",
+          "name": "Buffalo Bills"
+        }
+      ],
+      "players": [
+        "Woody Marks",
+        "Chris Bell",
+        "Xavier Hutchinson",
+        "Chris Olave",
+        "Bijan Robinson",
+        "JJ McCarthy",
+        "Chop Robinson",
+        "Jeffery Simmons",
+        "Carson Schwesinger"
+      ],
+      "game_ids": [
+        "nfl-401873100",
+        "nfl-401873106",
+        "nfl-401873098",
+        "nfl-401873099",
+        "nfl-401873097",
+        "nfl-401873103",
+        "nfl-401873105"
+      ]
+    },
+    {
+      "id": "nfl-50671782",
+      "sport": "NFL",
+      "headline": "Texans-Steelers betting preview: Tips, analysis and top prop plays",
+      "summary": "Odds, analysis and recommended plays to help you bet Sunday night's Texans-Steelers game.",
+      "published": "2026-12-06T14:14:01Z",
+      "byline": "Ben Solak",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50671782/nfl-week-13-odds-texans-steelers-betting-preview-props",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756223_608x342_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "34",
+          "abbr": "HOU",
+          "name": "Houston Texans"
+        },
+        {
+          "espn_id": "23",
+          "abbr": "PIT",
+          "name": "Pittsburgh Steelers"
+        }
+      ],
+      "players": [
+        "Rico Dowdle",
+        "Xavier Hutchinson",
+        "Darnell Washington"
+      ],
+      "game_ids": [
+        "nfl-401873107"
+      ]
+    },
+    {
+      "id": "nfl-50644681",
+      "sport": "NFL",
+      "headline": "Fantasy football flex and superflex rankings for Week 13",
+      "summary": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
+      "published": "2026-12-06T13:31:39Z",
+      "byline": "Eric Karabell",
+      "url": "https://www.espn.com/fantasy/football/story/_/id/50644681/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+      "image": "https://a.espncdn.com/photo/2026/0902/r1710593_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-49797082",
+      "sport": "NFL",
+      "headline": "Fantasy football rankings Week 13: PPR and superflex",
+      "summary": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
+      "published": "2026-12-06T13:31:17Z",
+      "byline": "ESPN Fantasy",
+      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
+      "image": "https://a.espncdn.com/photo/2026/0903/r1711051_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50648261",
+      "sport": "NFL",
+      "headline": "Fantasy football rankings for Week 13: Wide receiver",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "published": "2026-12-06T13:30:55Z",
+      "byline": "ESPN Fantasy",
+      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648261/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
+      "image": "https://a.espncdn.com/photo/2026/0903/r1711058_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50648539",
+      "sport": "NFL",
+      "headline": "Fantasy football rankings for Week 13: D/ST",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "published": "2026-12-06T13:30:38Z",
+      "byline": "ESPN Fantasy",
+      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648539/nfl-fantasy-football-rankings-2026-dst-defense",
+      "image": "https://a.espncdn.com/photo/2026/1027/r1736992_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50648044",
+      "sport": "NFL",
+      "headline": "Fantasy football rankings for Week 13: Running back",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "published": "2026-12-06T13:30:20Z",
+      "byline": "ESPN Fantasy",
+      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648044/nfl-fantasy-football-rankings-2026-rb-running-back",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753758_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50648358",
+      "sport": "NFL",
+      "headline": "Fantasy football rankings for Week 13: Tight end",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "published": "2026-12-06T13:30:02Z",
+      "byline": "ESPN Fantasy",
+      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648358/nfl-fantasy-football-rankings-2026-te-tight-end",
+      "image": "https://a.espncdn.com/photo/2026/1123/r1750172_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50647884",
+      "sport": "NFL",
+      "headline": "Fantasy football rankings for Week 13: Quarterback",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "published": "2026-12-06T13:29:44Z",
+      "byline": "ESPN Fantasy",
+      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50647884/nfl-fantasy-football-rankings-2026-qb-quarterback",
+      "image": "https://a.espncdn.com/photo/2026/1108/r1743046_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50648493",
+      "sport": "NFL",
+      "headline": "Fantasy football rankings for Week 13: Kicker",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "published": "2026-12-06T13:29:21Z",
+      "byline": "ESPN Fantasy",
+      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648493/nfl-fantasy-football-rankings-2026-k-kicker",
+      "image": "https://a.espncdn.com/photo/2026/0903/r1711066_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50648638",
+      "sport": "NFL",
+      "headline": "Fantasy football rankings for Week 13: IDP",
+      "summary": "Weekly fantasy football draft rankings for IDP leagues from Mike Clay, Tristan H. Cockcroft and Eric Moody.",
+      "published": "2026-12-06T13:29:02Z",
+      "byline": "ESPN Fantasy",
+      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648638/nfl-fantasy-football-rankings-2026-idp",
+      "image": "https://a.espncdn.com/photo/2026/0922/r1720597_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50678214",
+      "sport": "NFL",
+      "headline": "Why Geno Smith's production through 12 games is in line with only Tom Brady",
+      "summary": "New York QB Geno Smith's numbers through 12 games are in a realm in which only future Hall of Famer Tom Brady knows.",
+      "published": "2026-12-06T12:42:48Z",
+      "byline": "Rich Cimini",
+      "url": "https://www.espn.com/nfl/story/_/id/50678214/jets-four-wins-geno-smith-accomplishments",
+      "image": "https://a.espncdn.com/photo/2026/1204/r1755550_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "20",
+          "abbr": "NYJ",
+          "name": "New York Jets"
+        }
+      ],
+      "players": [
+        "Geno Smith"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50687893",
+      "sport": "NFL",
+      "headline": "Weekly Patriots notes: Rookie tight end Eli Raridon emerging as solid contributor",
+      "summary": "Raridon is coming off what coach Mike Vrabel called one of his best games of his rookie season. And he could be key for New England vs. the Bills.",
+      "published": "2026-12-06T11:00:01Z",
+      "byline": "Mike Reiss",
+      "url": "https://www.espn.com/nfl/story/_/id/50687893/patriots-notebook-eli-raridon-rookie-emerging",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1755710_608x342_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "17",
+          "abbr": "NE",
+          "name": "New England Patriots"
+        }
+      ],
+      "players": [
+        "Drake Maye",
+        "Tommy DeVito",
+        "Morgan Moses",
+        "Reggie Gilliam",
+        "Charles Woods"
+      ],
+      "game_ids": [
+        "nfl-401873105"
       ]
     },
     {
@@ -270,31 +1104,6 @@
       "game_ids": []
     },
     {
-      "id": "nfl-50677208",
-      "sport": "NFL",
-      "headline": "Igbinosun has been one of NFL's best since giving up game winner vs. Patriots",
-      "summary": "Buffalo's second-round pick has used a short memory to help him earn the starting nod and improve over the season.",
-      "published": "2026-12-05T23:37:21Z",
-      "byline": "Nick Suss",
-      "url": "https://www.espn.com/nfl/story/_/id/50677208/bills-rookie-cb-davison-igbinosun-thriving",
-      "image": "https://a.espncdn.com/photo/2026/1204/r1755513_608x342_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "2",
-          "abbr": "BUF",
-          "name": "Buffalo Bills"
-        }
-      ],
-      "players": [
-        "Davison Igbinosun"
-      ],
-      "game_ids": [
-        "nfl-401873105"
-      ]
-    },
-    {
       "id": "nfl-40699880",
       "sport": "NFL",
       "headline": "Fantasy football buzz: How much does Price injury impact Charbonnet?",
@@ -378,31 +1187,6 @@
       ]
     },
     {
-      "id": "nfl-50693557",
-      "sport": "NFL",
-      "headline": "Sources: Chargers QB Justin Herbert ready for return, to start vs. Buccaneers",
-      "summary": "Chargers quarterback Justin Herbert will start Sunday's game against the Buccaneers, sources told ESPN and NFL Network.",
-      "published": "2026-12-05T18:49:56Z",
-      "byline": null,
-      "url": "https://www.espn.com/nfl/story/_/id/50693557/sources-chargers-qb-herbert-return-buccaneers",
-      "image": "https://a.espncdn.com/photo/2026/1109/r1743392_1296x729_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "24",
-          "abbr": "LAC",
-          "name": "Los Angeles Chargers"
-        }
-      ],
-      "players": [
-        "Justin Herbert"
-      ],
-      "game_ids": [
-        "nfl-401873101"
-      ]
-    },
-    {
       "id": "nfl-50674973",
       "sport": "NFL",
       "headline": "Fantasy football last-minute pickups: Lemon, Perine among top candidates",
@@ -424,141 +1208,6 @@
         "Cam Ward",
         "Joe Milton III"
       ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50644681",
-      "sport": "NFL",
-      "headline": "Fantasy football flex and superflex rankings for Week 13",
-      "summary": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
-      "published": "2026-12-05T18:06:14Z",
-      "byline": "Eric Karabell",
-      "url": "https://www.espn.com/fantasy/football/story/_/id/50644681/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
-      "image": "https://a.espncdn.com/photo/2026/0902/r1710593_1296x729_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-49797082",
-      "sport": "NFL",
-      "headline": "Fantasy football rankings Week 13: PPR and superflex",
-      "summary": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
-      "published": "2026-12-05T18:05:41Z",
-      "byline": "ESPN Fantasy",
-      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
-      "image": "https://a.espncdn.com/photo/2026/0903/r1711051_1296x729_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50648261",
-      "sport": "NFL",
-      "headline": "Fantasy football rankings for Week 13: Wide receiver",
-      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-      "published": "2026-12-05T18:05:21Z",
-      "byline": "ESPN Fantasy",
-      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648261/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
-      "image": "https://a.espncdn.com/photo/2026/0903/r1711058_1296x729_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50648044",
-      "sport": "NFL",
-      "headline": "Fantasy football rankings for Week 13: Running back",
-      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-      "published": "2026-12-05T18:04:51Z",
-      "byline": "ESPN Fantasy",
-      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648044/nfl-fantasy-football-rankings-2026-rb-running-back",
-      "image": "https://a.espncdn.com/photo/2026/1130/r1753758_1296x729_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50648539",
-      "sport": "NFL",
-      "headline": "Fantasy football rankings for Week 13: D/ST",
-      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-      "published": "2026-12-05T18:04:04Z",
-      "byline": "ESPN Fantasy",
-      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648539/nfl-fantasy-football-rankings-2026-dst-defense",
-      "image": "https://a.espncdn.com/photo/2026/1027/r1736992_1296x729_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50648358",
-      "sport": "NFL",
-      "headline": "Fantasy football rankings for Week 13: Tight end",
-      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-      "published": "2026-12-05T18:03:32Z",
-      "byline": "ESPN Fantasy",
-      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648358/nfl-fantasy-football-rankings-2026-te-tight-end",
-      "image": "https://a.espncdn.com/photo/2026/1123/r1750172_1296x729_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50647884",
-      "sport": "NFL",
-      "headline": "Fantasy football rankings for Week 13: Quarterback",
-      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-      "published": "2026-12-05T18:02:39Z",
-      "byline": "ESPN Fantasy",
-      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50647884/nfl-fantasy-football-rankings-2026-qb-quarterback",
-      "image": "https://a.espncdn.com/photo/2026/1108/r1743046_1296x729_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50648493",
-      "sport": "NFL",
-      "headline": "Fantasy football rankings for Week 13: Kicker",
-      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-      "published": "2026-12-05T18:02:16Z",
-      "byline": "ESPN Fantasy",
-      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648493/nfl-fantasy-football-rankings-2026-k-kicker",
-      "image": "https://a.espncdn.com/photo/2026/0903/r1711066_1296x729_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50648638",
-      "sport": "NFL",
-      "headline": "Fantasy football rankings for Week 13: IDP",
-      "summary": "Weekly fantasy football draft rankings for IDP leagues from Mike Clay, Tristan H. Cockcroft and Eric Moody.",
-      "published": "2026-12-05T18:01:49Z",
-      "byline": "ESPN Fantasy",
-      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648638/nfl-fantasy-football-rankings-2026-idp",
-      "image": "https://a.espncdn.com/photo/2026/0922/r1720597_1296x729_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [],
       "game_ids": []
     },
     {
@@ -599,33 +1248,6 @@
       ],
       "game_ids": [
         "nfl-401873100"
-      ]
-    },
-    {
-      "id": "nfl-50686648",
-      "sport": "NFL",
-      "headline": "Brock Purdy's ankle better as 49ers list QB as questionable for personal reasons",
-      "summary": "49ers coach Kyle Shanahan says Brock Purdy is \"good to go\" following an ankle injury, though the 49ers have listed the quarterback as questionable for personal reasons.",
-      "published": "2026-12-05T12:56:45Z",
-      "byline": "Nick Wagoner",
-      "url": "https://www.espn.com/nfl/story/_/id/50686648/49ers-qb-purdy-ankle-good-go-vs-giants-says-shanahan",
-      "image": "https://a.espncdn.com/photo/2026/1124/r1750666_2_600x400_3-2.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "25",
-          "abbr": "SF",
-          "name": "San Francisco 49ers"
-        }
-      ],
-      "players": [
-        "Brock Purdy",
-        "Mac Jones",
-        "Kurtis Rourke"
-      ],
-      "game_ids": [
-        "nfl-401873095"
       ]
     },
     {
@@ -749,67 +1371,6 @@
       ]
     },
     {
-      "id": "nfl-50686588",
-      "sport": "NFL",
-      "headline": "Bengals' Joe Burrow navigates ankle injury like wily vet",
-      "summary": "Joe Burrow has dealt with enough injuries in his career to know when something is worth worrying about.",
-      "published": "2026-12-05T11:00:10Z",
-      "byline": "Ben Baby",
-      "url": "https://www.espn.com/nfl/story/_/id/50686588/bengals-joe-burrow-navigates-ankle",
-      "image": "https://a.espncdn.com/photo/2026/1129/r1753161_2_608x342_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "4",
-          "abbr": "CIN",
-          "name": "Cincinnati Bengals"
-        }
-      ],
-      "players": [
-        "Joe Burrow"
-      ],
-      "game_ids": [
-        "nfl-401873097"
-      ]
-    },
-    {
-      "id": "nfl-50687174",
-      "sport": "NFL",
-      "headline": "Like Barry and Emmitt, Jahmyr Gibbs and Bijan Robinson push each other to the top",
-      "summary": "The NFL's newest running back rivalry is reminiscent of one of the classics: Barry Sanders vs. Emmitt Smith. And the Hall of Fame RBs agree.",
-      "published": "2026-12-05T11:00:08Z",
-      "byline": "Eric Woodyard",
-      "url": "https://www.espn.com/nfl/story/_/id/50687174/gibbs-robinson-barry-sanders-emmitt-smith-rb-rivalry",
-      "image": "https://a.espncdn.com/photo/2026/1203/nfl_rb-rivals_16x9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "6",
-          "abbr": "DAL",
-          "name": "Dallas Cowboys"
-        },
-        {
-          "espn_id": "8",
-          "abbr": "DET",
-          "name": "Detroit Lions"
-        },
-        {
-          "espn_id": "1",
-          "abbr": "ATL",
-          "name": "Atlanta Falcons"
-        }
-      ],
-      "players": [
-        "Jahmyr Gibbs",
-        "Bijan Robinson"
-      ],
-      "game_ids": [
-        "nfl-401873098"
-      ]
-    },
-    {
       "id": "nfl-50675566",
       "sport": "NFL",
       "headline": "How Raiders GM John Spytek honors late daughter through 'My Cause My Cleats'",
@@ -829,226 +1390,6 @@
       ],
       "players": [],
       "game_ids": []
-    },
-    {
-      "id": "nfl-50675196",
-      "sport": "NFL",
-      "headline": "Fantasy football Week 13 inactives: Who's in and who's out?",
-      "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-      "published": "2026-12-05T02:23:43Z",
-      "byline": "Michael F. Florio",
-      "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active",
-      "image": "https://a.espncdn.com/photo/2026/1117/r1747129_800x450_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [
-        "Antonio Williams",
-        "Drew Lock",
-        "Dallas Goedert",
-        "Tyler Shough",
-        "Deshaun Watson",
-        "Colston Loveland",
-        "Carson Beck",
-        "DK Metcalf",
-        "Marvin Harrison Jr",
-        "David Montgomery",
-        "DeVonta Smith",
-        "Saquon Barkley",
-        "Romeo Doubs",
-        "Jordan Addison",
-        "Jonathon Brooks",
-        "Austin Ekeler",
-        "Carnell Tate",
-        "Mike Evans",
-        "Brock Purdy",
-        "Malik Nabers",
-        "Cam Skattebo",
-        "Justin Herbert",
-        "Brenton Strange",
-        "Parker Washington",
-        "Bhayshul Tuten",
-        "Josh Jacobs",
-        "Matthew Golden",
-        "Christian Watson",
-        "Denzel Boston",
-        "KC Concepcion",
-        "Harold Fannin Jr"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50677030",
-      "sport": "NFL",
-      "headline": "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
-      "summary": "The Niners have elite red zone efficiency, with the NFL's best scoring rates since at least 1978. What makes them so unstoppable inside the 20?",
-      "published": "2026-12-05T00:22:21Z",
-      "byline": "Nick Wagoner",
-      "url": "https://www.espn.com/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle",
-      "image": "https://a.espncdn.com/photo/2026/1203/r1755247_608x342_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "25",
-          "abbr": "SF",
-          "name": "San Francisco 49ers"
-        }
-      ],
-      "players": [
-        "Brock Purdy",
-        "Mike Evans",
-        "Christian McCaffrey",
-        "George Kittle"
-      ],
-      "game_ids": [
-        "nfl-401873095"
-      ]
-    },
-    {
-      "id": "nfl-50687151",
-      "sport": "NFL",
-      "headline": "Los Angeles Rams star Myles Garrett week-to-week with hamstring strain",
-      "summary": "Outside linebacker Myles Garrett, 30, is week-to-week with a hamstring strain, a Los Angeles Rams spokesperson said Friday, a day after the veteran said he \"tweaked\" both of his hamstrings on separate plays in a loss to the Kansas City Chiefs.",
-      "published": "2026-12-04T23:44:06Z",
-      "byline": "Sarah Barshop",
-      "url": "https://www.espn.com/nfl/story/_/id/50687151/rams-star-myles-garrett-week-week-hamstring-strain",
-      "image": "https://a.espncdn.com/photo/2026/1204/r1755670_600x600_1-1.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "14",
-          "abbr": "LAR",
-          "name": "Los Angeles Rams"
-        }
-      ],
-      "players": [
-        "Myles Garrett"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50646292",
-      "sport": "NFL",
-      "headline": "Fantasy playbook: Week 13's lineup locks and projected scores for each game",
-      "summary": "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
-      "published": "2026-12-04T22:52:38Z",
-      "byline": "Mike Clay",
-      "url": "https://www.espn.com/fantasy/football/story/_/id/50646292/fantasy-playbook-projections-lineup-locks-week-13-shadow",
-      "image": "https://a.espncdn.com/photo/2026/1203/r1755012_576x324_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50679283",
-      "sport": "NFL",
-      "headline": "Dolphins DE Chop Robinson hits stride in third year",
-      "summary": "Great practice habits, dedication to his game have brought Chop Robinson to verge of stardom.",
-      "published": "2026-12-04T22:17:40Z",
-      "byline": "Marcel Louis-Jacques",
-      "url": "https://www.espn.com/nfl/story/_/id/50679283/dolphins-chop-robinson-improvement-pass-rusher",
-      "image": "https://a.espncdn.com/photo/2026/1203/r1755306_608x342_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "15",
-          "abbr": "MIA",
-          "name": "Miami Dolphins"
-        }
-      ],
-      "players": [
-        "Chop Robinson"
-      ],
-      "game_ids": [
-        "nfl-401873103"
-      ]
-    },
-    {
-      "id": "nfl-50686885",
-      "sport": "NFL",
-      "headline": "Giants rule out Cam Skattebo vs. 49ers; Malik Nabers, Abdul Carter questionable",
-      "summary": "The Giants have some real injury concerns entering Sunday's game against the 49ers, including running back Cam Skattebo being declared out and wide receiver Malik Nabers and outside linebacker Abdul Carter listed as questionable.",
-      "published": "2026-12-04T22:13:30Z",
-      "byline": "Jordan Raanan",
-      "url": "https://www.espn.com/nfl/story/_/id/50686885/giants-rule-cam-skattebo-49ers-game-malik-nabers-abdul-carter-questionable",
-      "image": "https://a.espncdn.com/photo/2026/1204/r1755659_600x400_3-2.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "19",
-          "abbr": "NYG",
-          "name": "New York Giants"
-        }
-      ],
-      "players": [
-        "Cam Skattebo",
-        "Malik Nabers",
-        "Abdul Carter"
-      ],
-      "game_ids": [
-        "nfl-401873095"
-      ]
-    },
-    {
-      "id": "nfl-50686423",
-      "sport": "NFL",
-      "headline": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns",
-      "summary": "Bengals QB Joe Burrow and WR Tee Higgins are listed as questionable, but coach Zac Taylor says he \"feels good\" about the pair's chances to play against the Browns.",
-      "published": "2026-12-04T21:01:49Z",
-      "byline": "Ben Baby",
-      "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
-      "image": "https://a.espncdn.com/photo/2024/0715/r1359105_2_600x400_3-2.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "4",
-          "abbr": "CIN",
-          "name": "Cincinnati Bengals"
-        }
-      ],
-      "players": [
-        "Joe Burrow",
-        "Tee Higgins",
-        "Demetrius Knight Jr",
-        "Dalton Risner"
-      ],
-      "game_ids": [
-        "nfl-401873097"
-      ]
-    },
-    {
-      "id": "nfl-50686323",
-      "sport": "NFL",
-      "headline": "Bears rule out TE Colston Loveland; RT Wright questionable after practice injury",
-      "summary": "The Bears will be without tight end Colston Loveland and have listed right tackle Darnell Wright and cornerback Kyler Gordon as questionable against the Jaguars.",
-      "published": "2026-12-04T20:50:47Z",
-      "byline": "Courtney Cronin",
-      "url": "https://www.espn.com/nfl/story/_/id/50686323/bears-te-loveland-rt-wright-cb-gordon-questionable",
-      "image": "https://a.espncdn.com/photo/2025/0402/r1472699_1296x729_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "3",
-          "abbr": "CHI",
-          "name": "Chicago Bears"
-        }
-      ],
-      "players": [
-        "Colston Loveland",
-        "Darnell Wright",
-        "Kyler Gordon"
-      ],
-      "game_ids": [
-        "nfl-401873100"
-      ]
     }
   ]
 }
