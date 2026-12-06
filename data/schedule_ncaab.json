@@ -1,0 +1,131 @@
+{
+  "meta": {
+    "league": "NCAAB",
+    "date_et": "20261206",
+    "source": "ESPN public scoreboard feed (unofficial)",
+    "fetched_at": "2026-12-06T17:49:39+00:00",
+    "game_count": 4
+  },
+  "games": [
+    {
+      "id": "ncaab-401906776",
+      "sport": "NCAAB",
+      "start_time": "2026-12-06T17:00Z",
+      "status": "in",
+      "status_detail": "Halftime",
+      "neutral": false,
+      "venue": {
+        "name": "Tower Hill Arena",
+        "city": "Gainesville",
+        "state": "FL",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "261",
+          "name": "Vermont Catamounts",
+          "abbr": "UVM",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/261.png",
+          "record": "3-8"
+        },
+        "home": {
+          "espn_id": "57",
+          "name": "Florida Gators",
+          "abbr": "FLA",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
+          "record": "7-2"
+        }
+      }
+    },
+    {
+      "id": "ncaab-401909791",
+      "sport": "NCAAB",
+      "start_time": "2026-12-06T22:00Z",
+      "status": "pre",
+      "status_detail": "Scheduled",
+      "neutral": true,
+      "venue": {
+        "name": "T-Mobile Center",
+        "city": "Kansas City",
+        "state": "MO",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "2305",
+          "name": "Kansas Jayhawks",
+          "abbr": "KU",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2305.png",
+          "record": "8-1"
+        },
+        "home": {
+          "espn_id": "142",
+          "name": "Missouri Tigers",
+          "abbr": "MIZ",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
+          "record": "7-2"
+        }
+      }
+    },
+    {
+      "id": "ncaab-401906855",
+      "sport": "NCAAB",
+      "start_time": "2026-12-07T00:00Z",
+      "status": "pre",
+      "status_detail": "Scheduled",
+      "neutral": true,
+      "venue": {
+        "name": "Bridgestone Arena",
+        "city": "Nashville",
+        "state": "TN",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "152",
+          "name": "NC State Wolfpack",
+          "abbr": "NCSU",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/152.png",
+          "record": "7-2"
+        },
+        "home": {
+          "espn_id": "2633",
+          "name": "Tennessee Volunteers",
+          "abbr": "TENN",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png",
+          "record": "8-1"
+        }
+      }
+    },
+    {
+      "id": "ncaab-401918059",
+      "sport": "NCAAB",
+      "start_time": "2026-12-07T01:00Z",
+      "status": "pre",
+      "status_detail": "Scheduled",
+      "neutral": false,
+      "venue": {
+        "name": "Haas Pavilion",
+        "city": "Berkeley",
+        "state": "CA",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "238",
+          "name": "Vanderbilt Commodores",
+          "abbr": "VAN",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/238.png",
+          "record": "9-0"
+        },
+        "home": {
+          "espn_id": "25",
+          "name": "California Golden Bears",
+          "abbr": "CAL",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/25.png",
+          "record": "7-2"
+        }
+      }
+    }
+  ]
+}

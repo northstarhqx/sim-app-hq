@@ -2,11 +2,39 @@
   "meta": {
     "league": "NHL",
     "source": "ESPN public news feed",
-    "fetched_at": "2026-12-06T17:05:54+00:00",
+    "fetched_at": "2026-12-06T17:53:53+00:00",
     "count": 35,
     "matched_to_schedule": 11
   },
   "articles": [
+    {
+      "id": "nhl-50699525",
+      "sport": "NHL",
+      "headline": "Maple Leafs rookie Gavin McKenna misses first game with upper-body injury",
+      "summary": "Toronto Maple Leafs rookie forward Gavin McKenna, 18, this year's No. 1 pick, missed a game for the first time this season Saturday night, as his club dropped a 4-3 decision to the Carolina Hurricanes at Lenovo Center.",
+      "published": "2026-12-06T17:08:26Z",
+      "byline": null,
+      "url": "https://www.espn.com/nhl/story/_/id/50699525/gavin-mckenna-misses-first-nhl-game-maple-leafs-fall",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756187_600x600_1-1.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "7",
+          "abbr": "CAR",
+          "name": "Carolina Hurricanes"
+        },
+        {
+          "espn_id": "21",
+          "abbr": "TOR",
+          "name": "Toronto Maple Leafs"
+        }
+      ],
+      "players": [
+        "Gavin McKenna"
+      ],
+      "game_ids": []
+    },
     {
       "id": "nhl-50699606",
       "sport": "NHL",
@@ -561,34 +589,6 @@
       "source": "ESPN",
       "teams": [],
       "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nhl-50699525",
-      "sport": "NHL",
-      "headline": "Toronto Maple Leafs rookie Gavin McKenna misses 1st game with upper-body injury",
-      "summary": "Toronto Maple Leafs rookie forward Gavin McKenna, 18, this year's No. 1 pick, missed a game for the first time this season Saturday night, as his club dropped a 4-3 decision to the Carolina Hurricanes at Lenovo Center.",
-      "published": "2026-12-06T04:19:58Z",
-      "byline": null,
-      "url": "https://www.espn.com/nhl/story/_/id/50699525/gavin-mckenna-misses-first-nhl-game-maple-leafs-fall",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756187_600x600_1-1.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "7",
-          "abbr": "CAR",
-          "name": "Carolina Hurricanes"
-        },
-        {
-          "espn_id": "21",
-          "abbr": "TOR",
-          "name": "Toronto Maple Leafs"
-        }
-      ],
-      "players": [
-        "Gavin McKenna"
-      ],
       "game_ids": []
     },
     {

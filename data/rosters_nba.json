@@ -2,7 +2,7 @@
   "meta": {
     "league": "NBA",
     "source": "ESPN public roster, depthchart & injuries feeds",
-    "fetched_at": "2026-12-06T17:05:42+00:00",
+    "fetched_at": "2026-12-06T17:53:12+00:00",
     "teams": 14
   },
   "teams": {
@@ -13,7 +13,7 @@
       "counts": {
         "total": 18,
         "starters": 5,
-        "injured_or_flagged": 4
+        "injured_or_flagged": 5
       },
       "players": [
         {
@@ -85,6 +85,20 @@
           "pp_unit": null,
           "status": "Healthy",
           "note": null
+        },
+        {
+          "espn_id": "5041951",
+          "name": "Meleek Thomas",
+          "short_name": "M. Thomas",
+          "jersey": "15",
+          "pos": "G",
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5041951.png",
+          "starter": false,
+          "depth_slot": "SF",
+          "depth_rank": 2,
+          "pp_unit": null,
+          "status": "Day-To-Day",
+          "note": "Thomas contributed 11 points (4-10 FG, 3-5 3Pt), two rebounds, four assists and two steals across 26 minutes during Tuesday's 124-107 loss to the Pacers."
         },
         {
           "espn_id": "5106268",
@@ -180,20 +194,6 @@
           "starter": false,
           "depth_slot": null,
           "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "5041951",
-          "name": "Meleek Thomas",
-          "short_name": "M. Thomas",
-          "jersey": "15",
-          "pos": "G",
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5041951.png",
-          "starter": false,
-          "depth_slot": "SF",
-          "depth_rank": 2,
           "pp_unit": null,
           "status": "Healthy",
           "note": null
@@ -1597,9 +1597,23 @@
       "counts": {
         "total": 17,
         "starters": 5,
-        "injured_or_flagged": 4
+        "injured_or_flagged": 5
       },
       "players": [
+        {
+          "espn_id": "4431671",
+          "name": "Jaden McDaniels",
+          "short_name": "J. McDaniels",
+          "jersey": "3",
+          "pos": "F",
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431671.png",
+          "starter": true,
+          "depth_slot": "PF",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Day-To-Day",
+          "note": "McDaniels (illness) has been downgraded to questionable for Sunday's game against the Clippers."
+        },
         {
           "espn_id": "4432816",
           "name": "LaMelo Ball",
@@ -1623,20 +1637,6 @@
           "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397002.png",
           "starter": true,
           "depth_slot": "SG",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "4431671",
-          "name": "Jaden McDaniels",
-          "short_name": "J. McDaniels",
-          "jersey": "3",
-          "pos": "F",
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431671.png",
-          "starter": true,
-          "depth_slot": "PF",
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Healthy",
@@ -3487,8 +3487,8 @@
           "depth_slot": "C",
           "depth_rank": 2,
           "pp_unit": null,
-          "status": "Day-To-Day",
-          "note": "Ayton (illness) is listed as questionable for Sunday's game against the Knicks."
+          "status": "Out",
+          "note": "Ayton (illness) has been ruled out for Sunday's game against the Knicks."
         },
         {
           "espn_id": "5105841",
