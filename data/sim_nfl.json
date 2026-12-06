@@ -1,9 +1,2904 @@
 {
   "meta": {
     "league": "NFL",
-    "generated_at": "2026-12-05T04:55:31+00:00",
-    "schedule_date_et": "20261205",
-    "games": 0
+    "run_id": "20261206T045733",
+    "generated_at": "2026-12-06T04:57:33+00:00",
+    "iterations": 50000,
+    "schedule_date_et": "20261206",
+    "model_basis": "drive_based_points_baseline",
+    "constants": {
+      "home_adv_net": 1.8,
+      "shrink": 0.4,
+      "drives_mean": 11.0,
+      "strength_sd": 2.0,
+      "weather": {
+        "wind_start_mph": 10.0,
+        "wind_per_mph": 0.0035,
+        "wind_cap": 0.06,
+        "rain_per_inch": 0.35,
+        "rain_cap": 0.04,
+        "snow_per_inch": 0.5,
+        "snow_cap": 0.03,
+        "cold_below_32": 0.01,
+        "cold_below_20": 0.02,
+        "total_cap": 0.1,
+        "calibrated": false
+      }
+    },
+    "league_avg_ppg": 23.054450757575758,
+    "is_sample": false
   },
-  "games": []
+  "games": [
+    {
+      "id": "nfl-401873098",
+      "sport": "NFL",
+      "start_time": "2026-12-06T18:00Z",
+      "status": "pre",
+      "venue": {
+        "name": "Mercedes-Benz Stadium",
+        "city": "Atlanta",
+        "state": "GA",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "8",
+          "name": "Detroit Lions",
+          "abbr": "DET",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
+          "record": "8-3"
+        },
+        "home": {
+          "espn_id": "1",
+          "name": "Atlanta Falcons",
+          "abbr": "ATL",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
+          "record": "3-8"
+        }
+      },
+      "simulation": {
+        "iterations": 50000,
+        "model_basis": "drive_based_points_baseline",
+        "win_prob": {
+          "away": 0.65594,
+          "home": 0.34174,
+          "tie": 0.00232
+        },
+        "overtime_prob": 0.0579,
+        "score_mean": {
+          "away": 27.89016,
+          "home": 22.32326
+        },
+        "score_median": {
+          "away": 27.0,
+          "home": 22.0
+        },
+        "regulation_score_mean": {
+          "away": 27.7227,
+          "home": 22.19192
+        },
+        "total_mean": 50.21342,
+        "margin_mean": -5.5669,
+        "percentiles": {
+          "away_points": {
+            "p10": 14.0,
+            "p25": 20.0,
+            "p50": 27.0,
+            "p75": 35.0,
+            "p90": 41.0
+          },
+          "home_points": {
+            "p10": 10.0,
+            "p25": 16.0,
+            "p50": 22.0,
+            "p75": 29.0,
+            "p90": 35.0
+          },
+          "total_points": {
+            "p10": 31.0,
+            "p25": 40.0,
+            "p50": 50.0,
+            "p75": 60.0,
+            "p90": 70.0
+          },
+          "margin": {
+            "p10": -24.0,
+            "p25": -15.0,
+            "p50": -6.0,
+            "p75": 4.0,
+            "p90": 13.0
+          }
+        },
+        "game_script": {
+          "one_score_within_8": 0.42396,
+          "multi_score_9_plus": 0.57604,
+          "blowout_14_plus": 0.38594,
+          "blowout_17_plus": 0.28848,
+          "overtime": 0.0579
+        },
+        "top_scorelines": [
+          {
+            "away": 24,
+            "home": 17,
+            "prob": 0.00578
+          },
+          {
+            "away": 27,
+            "home": 20,
+            "prob": 0.0057
+          },
+          {
+            "away": 24,
+            "home": 20,
+            "prob": 0.00564
+          },
+          {
+            "away": 30,
+            "home": 24,
+            "prob": 0.00544
+          },
+          {
+            "away": 27,
+            "home": 24,
+            "prob": 0.00526
+          }
+        ],
+        "total_distribution": [
+          {
+            "range": "0-9",
+            "prob": 0.00054
+          },
+          {
+            "range": "10-19",
+            "prob": 0.01272
+          },
+          {
+            "range": "20-29",
+            "prob": 0.0622
+          },
+          {
+            "range": "30-39",
+            "prob": 0.1609
+          },
+          {
+            "range": "40-49",
+            "prob": 0.25278
+          },
+          {
+            "range": "50-59",
+            "prob": 0.2499
+          },
+          {
+            "range": "60-69",
+            "prob": 0.15882
+          },
+          {
+            "range": "70-79",
+            "prob": 0.07236
+          },
+          {
+            "range": "80-89",
+            "prob": 0.02336
+          },
+          {
+            "range": "90-99",
+            "prob": 0.0054
+          },
+          {
+            "range": "100-109",
+            "prob": 0.00102
+          }
+        ],
+        "inputs": {
+          "expected_points_before_noise": {
+            "away": 27.707291666666663,
+            "home": 22.1436553030303
+          },
+          "season_ppg": {
+            "away": 29.363636363636363,
+            "home": 19.545454545454547
+          },
+          "season_papg": {
+            "away": 23.545454545454547,
+            "home": 26.0
+          },
+          "league_avg_ppg": 23.054450757575758,
+          "games_played": {
+            "away": 11.0,
+            "home": 11.0
+          },
+          "injury_adjustment": {
+            "away": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            },
+            "home": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            }
+          }
+        }
+      },
+      "lineups": null,
+      "weather": {
+        "available": true,
+        "indoor": true,
+        "summary": "Indoor or retractable-roof stadium; roof assumed closed, no weather impact modeled"
+      },
+      "props": [],
+      "news_ids": [],
+      "data_gaps": [
+        "QB and starter injury adjustments use heuristic point weights rather than player-level EPA",
+        "Rest days / bye weeks / short weeks / travel not yet included",
+        "Pass vs. rush matchup and turnover effects not modeled: opponent yardage allowed is unavailable from this source, so defense is measured by points allowed",
+        "Possessions per team per game assumed at 11 (not in our data)"
+      ]
+    },
+    {
+      "id": "nfl-401873100",
+      "sport": "NFL",
+      "start_time": "2026-12-06T18:00Z",
+      "status": "pre",
+      "venue": {
+        "name": "Soldier Field",
+        "city": "Chicago",
+        "state": "IL",
+        "indoor": false
+      },
+      "teams": {
+        "away": {
+          "espn_id": "30",
+          "name": "Jacksonville Jaguars",
+          "abbr": "JAX",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
+          "record": "8-3"
+        },
+        "home": {
+          "espn_id": "3",
+          "name": "Chicago Bears",
+          "abbr": "CHI",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
+          "record": "9-2"
+        }
+      },
+      "simulation": {
+        "iterations": 50000,
+        "model_basis": "drive_based_points_baseline",
+        "win_prob": {
+          "away": 0.55602,
+          "home": 0.44088,
+          "tie": 0.0031
+        },
+        "overtime_prob": 0.06182,
+        "score_mean": {
+          "away": 25.04512,
+          "home": 23.09456
+        },
+        "score_median": {
+          "away": 24.0,
+          "home": 23.0
+        },
+        "regulation_score_mean": {
+          "away": 24.88096,
+          "home": 22.94696
+        },
+        "total_mean": 48.13968,
+        "margin_mean": -1.95056,
+        "percentiles": {
+          "away_points": {
+            "p10": 13.0,
+            "p25": 17.0,
+            "p50": 24.0,
+            "p75": 31.0,
+            "p90": 38.0
+          },
+          "home_points": {
+            "p10": 10.0,
+            "p25": 16.0,
+            "p50": 23.0,
+            "p75": 30.0,
+            "p90": 37.0
+          },
+          "total_points": {
+            "p10": 30.0,
+            "p25": 37.0,
+            "p50": 47.0,
+            "p75": 58.0,
+            "p90": 68.0
+          },
+          "margin": {
+            "p10": -20.0,
+            "p25": -11.0,
+            "p50": -3.0,
+            "p75": 7.0,
+            "p90": 16.0
+          }
+        },
+        "game_script": {
+          "one_score_within_8": 0.45318,
+          "multi_score_9_plus": 0.54682,
+          "blowout_14_plus": 0.347,
+          "blowout_17_plus": 0.25276,
+          "overtime": 0.06182
+        },
+        "top_scorelines": [
+          {
+            "away": 23,
+            "home": 17,
+            "prob": 0.00636
+          },
+          {
+            "away": 20,
+            "home": 17,
+            "prob": 0.00622
+          },
+          {
+            "away": 30,
+            "home": 24,
+            "prob": 0.0058
+          },
+          {
+            "away": 27,
+            "home": 24,
+            "prob": 0.0056
+          },
+          {
+            "away": 27,
+            "home": 17,
+            "prob": 0.00538
+          }
+        ],
+        "total_distribution": [
+          {
+            "range": "0-9",
+            "prob": 0.00134
+          },
+          {
+            "range": "10-19",
+            "prob": 0.01606
+          },
+          {
+            "range": "20-29",
+            "prob": 0.0785
+          },
+          {
+            "range": "30-39",
+            "prob": 0.18718
+          },
+          {
+            "range": "40-49",
+            "prob": 0.26416
+          },
+          {
+            "range": "50-59",
+            "prob": 0.23374
+          },
+          {
+            "range": "60-69",
+            "prob": 0.14074
+          },
+          {
+            "range": "70-79",
+            "prob": 0.05634
+          },
+          {
+            "range": "80-89",
+            "prob": 0.01766
+          },
+          {
+            "range": "90-99",
+            "prob": 0.00356
+          },
+          {
+            "range": "100-109",
+            "prob": 0.00072
+          }
+        ],
+        "inputs": {
+          "expected_points_before_noise": {
+            "away": 24.816382575757572,
+            "home": 22.907291666666666
+          },
+          "season_ppg": {
+            "away": 29.454545454545453,
+            "home": 27.363636363636363
+          },
+          "season_papg": {
+            "away": 17.0,
+            "home": 21.09090909090909
+          },
+          "league_avg_ppg": 23.054450757575758,
+          "games_played": {
+            "away": 11.0,
+            "home": 11.0
+          },
+          "injury_adjustment": {
+            "away": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            },
+            "home": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            }
+          }
+        }
+      },
+      "lineups": null,
+      "weather": {
+        "available": false,
+        "indoor": false,
+        "summary": "Outdoor stadium; weather not yet loaded or applied to this simulation"
+      },
+      "props": [],
+      "news_ids": [],
+      "data_gaps": [
+        "QB and starter injury adjustments use heuristic point weights rather than player-level EPA",
+        "Rest days / bye weeks / short weeks / travel not yet included",
+        "Pass vs. rush matchup and turnover effects not modeled: opponent yardage allowed is unavailable from this source, so defense is measured by points allowed",
+        "Possessions per team per game assumed at 11 (not in our data)"
+      ]
+    },
+    {
+      "id": "nfl-401873097",
+      "sport": "NFL",
+      "start_time": "2026-12-06T18:00Z",
+      "status": "pre",
+      "venue": {
+        "name": "Huntington Bank Field",
+        "city": "Cleveland",
+        "state": "OH",
+        "indoor": false
+      },
+      "teams": {
+        "away": {
+          "espn_id": "4",
+          "name": "Cincinnati Bengals",
+          "abbr": "CIN",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
+          "record": "8-3"
+        },
+        "home": {
+          "espn_id": "5",
+          "name": "Cleveland Browns",
+          "abbr": "CLE",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
+          "record": "6-5"
+        }
+      },
+      "simulation": {
+        "iterations": 50000,
+        "model_basis": "drive_based_points_baseline",
+        "win_prob": {
+          "away": 0.65056,
+          "home": 0.34584,
+          "tie": 0.0036
+        },
+        "overtime_prob": 0.05824,
+        "score_mean": {
+          "away": 24.56196,
+          "home": 19.4362
+        },
+        "score_median": {
+          "away": 24.0,
+          "home": 19.0
+        },
+        "regulation_score_mean": {
+          "away": 24.40884,
+          "home": 19.30924
+        },
+        "total_mean": 43.99816,
+        "margin_mean": -5.12576,
+        "percentiles": {
+          "away_points": {
+            "p10": 12.0,
+            "p25": 17.0,
+            "p50": 24.0,
+            "p75": 31.0,
+            "p90": 38.0
+          },
+          "home_points": {
+            "p10": 9.0,
+            "p25": 13.0,
+            "p50": 19.0,
+            "p75": 26.0,
+            "p90": 31.0
+          },
+          "total_points": {
+            "p10": 26.0,
+            "p25": 34.0,
+            "p50": 43.0,
+            "p75": 53.0,
+            "p90": 62.0
+          },
+          "margin": {
+            "p10": -22.0,
+            "p25": -14.0,
+            "p50": -6.0,
+            "p75": 4.0,
+            "p90": 12.0
+          }
+        },
+        "game_script": {
+          "one_score_within_8": 0.44888,
+          "multi_score_9_plus": 0.55112,
+          "blowout_14_plus": 0.3556,
+          "blowout_17_plus": 0.25886,
+          "overtime": 0.05824
+        },
+        "top_scorelines": [
+          {
+            "away": 17,
+            "home": 20,
+            "prob": 0.0068
+          },
+          {
+            "away": 24,
+            "home": 13,
+            "prob": 0.00646
+          },
+          {
+            "away": 24,
+            "home": 20,
+            "prob": 0.0063
+          },
+          {
+            "away": 17,
+            "home": 13,
+            "prob": 0.00628
+          },
+          {
+            "away": 17,
+            "home": 23,
+            "prob": 0.006
+          }
+        ],
+        "total_distribution": [
+          {
+            "range": "0-9",
+            "prob": 0.00218
+          },
+          {
+            "range": "10-19",
+            "prob": 0.02894
+          },
+          {
+            "range": "20-29",
+            "prob": 0.11432
+          },
+          {
+            "range": "30-39",
+            "prob": 0.23922
+          },
+          {
+            "range": "40-49",
+            "prob": 0.27456
+          },
+          {
+            "range": "50-59",
+            "prob": 0.2006
+          },
+          {
+            "range": "60-69",
+            "prob": 0.09876
+          },
+          {
+            "range": "70-79",
+            "prob": 0.03236
+          },
+          {
+            "range": "80-89",
+            "prob": 0.00774
+          },
+          {
+            "range": "90-99",
+            "prob": 0.00114
+          },
+          {
+            "range": "100-109",
+            "prob": 0.00018
+          }
+        ],
+        "inputs": {
+          "expected_points_before_noise": {
+            "away": 24.422366298768942,
+            "home": 19.288972207859846
+          },
+          "season_ppg": {
+            "away": 28.818181818181817,
+            "home": 18.272727272727273
+          },
+          "season_papg": {
+            "away": 20.363636363636363,
+            "home": 21.454545454545453
+          },
+          "league_avg_ppg": 23.054450757575758,
+          "games_played": {
+            "away": 11.0,
+            "home": 11.0
+          },
+          "injury_adjustment": {
+            "away": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            },
+            "home": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            }
+          }
+        }
+      },
+      "lineups": null,
+      "weather": {
+        "game_id": "nfl-401873097",
+        "venue": "Huntington Bank Field",
+        "city": "Cleveland",
+        "state": "OH",
+        "roof": "outdoor",
+        "indoor": false,
+        "source": "Open-Meteo",
+        "available": true,
+        "affects_model": true,
+        "forecast_hour_utc": "2026-12-06T18:00",
+        "location_match": {
+          "lat": 41.4995,
+          "lon": -81.69541,
+          "state_match": true,
+          "matched": "Cleveland, Ohio, US"
+        },
+        "temp_f": 58.9,
+        "feels_like_f": 56.6,
+        "wind_mph": 8.8,
+        "gust_mph": 21.7,
+        "wind_dir_deg": 154,
+        "wind_dir": "SSE",
+        "precip_prob_pct": 53,
+        "precip_in": 0.0,
+        "snow_in": 0.0,
+        "condition": "Overcast",
+        "notes": [
+          "Mild conditions: no meaningful weather penalty expected."
+        ],
+        "fetched_at": "2026-12-06T04:56:52+00:00",
+        "model_adjustment": {
+          "applied": true,
+          "scoring_multiplier": 0.990655,
+          "components": {
+            "effective_wind_mph": 12.670000000000002,
+            "wind": 0.009345000000000006,
+            "rain": 0.0,
+            "snow": 0.0,
+            "cold": 0.0,
+            "total_reduction": 0.009345000000000006
+          },
+          "assumptions": "General football rules of thumb, not yet calibrated against results"
+        }
+      },
+      "props": [],
+      "news_ids": [],
+      "data_gaps": [
+        "QB and starter injury adjustments use heuristic point weights rather than player-level EPA",
+        "Rest days / bye weeks / short weeks / travel not yet included",
+        "Pass vs. rush matchup and turnover effects not modeled: opponent yardage allowed is unavailable from this source, so defense is measured by points allowed",
+        "Possessions per team per game assumed at 11 (not in our data)"
+      ]
+    },
+    {
+      "id": "nfl-401873102",
+      "sport": "NFL",
+      "start_time": "2026-12-06T18:00Z",
+      "status": "pre",
+      "venue": {
+        "name": "Nissan Stadium",
+        "city": "Nashville",
+        "state": "TN",
+        "indoor": false
+      },
+      "teams": {
+        "away": {
+          "espn_id": "28",
+          "name": "Washington Commanders",
+          "abbr": "WSH",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
+          "record": "5-5-1"
+        },
+        "home": {
+          "espn_id": "10",
+          "name": "Tennessee Titans",
+          "abbr": "TEN",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
+          "record": "1-10"
+        }
+      },
+      "simulation": {
+        "iterations": 50000,
+        "model_basis": "drive_based_points_baseline",
+        "win_prob": {
+          "away": 0.60314,
+          "home": 0.39474,
+          "tie": 0.00212
+        },
+        "overtime_prob": 0.06092,
+        "score_mean": {
+          "away": 25.88994,
+          "home": 22.43504
+        },
+        "score_median": {
+          "away": 26.0,
+          "home": 22.0
+        },
+        "regulation_score_mean": {
+          "away": 25.72338,
+          "home": 22.29932
+        },
+        "total_mean": 48.32498,
+        "margin_mean": -3.4549,
+        "percentiles": {
+          "away_points": {
+            "p10": 13.0,
+            "p25": 19.0,
+            "p50": 26.0,
+            "p75": 33.0,
+            "p90": 39.0
+          },
+          "home_points": {
+            "p10": 10.0,
+            "p25": 16.0,
+            "p50": 22.0,
+            "p75": 29.0,
+            "p90": 35.0
+          },
+          "total_points": {
+            "p10": 30.0,
+            "p25": 39.0,
+            "p50": 48.0,
+            "p75": 58.0,
+            "p90": 67.0
+          },
+          "margin": {
+            "p10": -20.0,
+            "p25": -13.0,
+            "p50": -4.0,
+            "p75": 6.0,
+            "p90": 14.0
+          }
+        },
+        "game_script": {
+          "one_score_within_8": 0.46404,
+          "multi_score_9_plus": 0.53596,
+          "blowout_14_plus": 0.32908,
+          "blowout_17_plus": 0.23602,
+          "overtime": 0.06092
+        },
+        "top_scorelines": [
+          {
+            "away": 23,
+            "home": 20,
+            "prob": 0.00672
+          },
+          {
+            "away": 26,
+            "home": 20,
+            "prob": 0.00628
+          },
+          {
+            "away": 23,
+            "home": 17,
+            "prob": 0.00518
+          },
+          {
+            "away": 26,
+            "home": 23,
+            "prob": 0.0049
+          },
+          {
+            "away": 30,
+            "home": 20,
+            "prob": 0.00454
+          }
+        ],
+        "total_distribution": [
+          {
+            "range": "0-9",
+            "prob": 0.0009
+          },
+          {
+            "range": "10-19",
+            "prob": 0.01378
+          },
+          {
+            "range": "20-29",
+            "prob": 0.0724
+          },
+          {
+            "range": "30-39",
+            "prob": 0.18716
+          },
+          {
+            "range": "40-49",
+            "prob": 0.2703
+          },
+          {
+            "range": "50-59",
+            "prob": 0.24112
+          },
+          {
+            "range": "60-69",
+            "prob": 0.14128
+          },
+          {
+            "range": "70-79",
+            "prob": 0.05568
+          },
+          {
+            "range": "80-89",
+            "prob": 0.01446
+          },
+          {
+            "range": "90-99",
+            "prob": 0.00252
+          },
+          {
+            "range": "100-109",
+            "prob": 0.0004
+          }
+        ],
+        "inputs": {
+          "expected_points_before_noise": {
+            "away": 25.689109848484847,
+            "home": 22.307291666666664
+          },
+          "season_ppg": {
+            "away": 22.272727272727273,
+            "home": 19.727272727272727
+          },
+          "season_papg": {
+            "away": 23.636363636363637,
+            "home": 29.727272727272727
+          },
+          "league_avg_ppg": 23.054450757575758,
+          "games_played": {
+            "away": 11.0,
+            "home": 11.0
+          },
+          "injury_adjustment": {
+            "away": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            },
+            "home": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            }
+          }
+        }
+      },
+      "lineups": null,
+      "weather": {
+        "available": false,
+        "indoor": false,
+        "summary": "Outdoor stadium; weather not yet loaded or applied to this simulation"
+      },
+      "props": [],
+      "news_ids": [],
+      "data_gaps": [
+        "QB and starter injury adjustments use heuristic point weights rather than player-level EPA",
+        "Rest days / bye weeks / short weeks / travel not yet included",
+        "Pass vs. rush matchup and turnover effects not modeled: opponent yardage allowed is unavailable from this source, so defense is measured by points allowed",
+        "Possessions per team per game assumed at 11 (not in our data)"
+      ]
+    },
+    {
+      "id": "nfl-401873099",
+      "sport": "NFL",
+      "start_time": "2026-12-06T18:00Z",
+      "status": "pre",
+      "venue": {
+        "name": "Caesars Superdome",
+        "city": "New Orleans",
+        "state": "LA",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "9",
+          "name": "Green Bay Packers",
+          "abbr": "GB",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
+          "record": "6-5"
+        },
+        "home": {
+          "espn_id": "18",
+          "name": "New Orleans Saints",
+          "abbr": "NO",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
+          "record": "3-8"
+        }
+      },
+      "simulation": {
+        "iterations": 50000,
+        "model_basis": "drive_based_points_baseline",
+        "win_prob": {
+          "away": 0.5146,
+          "home": 0.48108,
+          "tie": 0.00432
+        },
+        "overtime_prob": 0.06666,
+        "score_mean": {
+          "away": 22.77504,
+          "home": 22.17632
+        },
+        "score_median": {
+          "away": 23.0,
+          "home": 21.0
+        },
+        "regulation_score_mean": {
+          "away": 22.61004,
+          "home": 22.0166
+        },
+        "total_mean": 44.95136,
+        "margin_mean": -0.59872,
+        "percentiles": {
+          "away_points": {
+            "p10": 10.0,
+            "p25": 16.0,
+            "p50": 23.0,
+            "p75": 30.0,
+            "p90": 36.0
+          },
+          "home_points": {
+            "p10": 10.0,
+            "p25": 14.0,
+            "p50": 21.0,
+            "p75": 28.0,
+            "p90": 35.0
+          },
+          "total_points": {
+            "p10": 27.0,
+            "p25": 35.0,
+            "p50": 44.0,
+            "p75": 54.0,
+            "p90": 64.0
+          },
+          "margin": {
+            "p10": -18.0,
+            "p25": -10.0,
+            "p50": -1.0,
+            "p75": 9.0,
+            "p90": 17.0
+          }
+        },
+        "game_script": {
+          "one_score_within_8": 0.4651,
+          "multi_score_9_plus": 0.5349,
+          "blowout_14_plus": 0.33656,
+          "blowout_17_plus": 0.24406,
+          "overtime": 0.06666
+        },
+        "top_scorelines": [
+          {
+            "away": 20,
+            "home": 17,
+            "prob": 0.00666
+          },
+          {
+            "away": 17,
+            "home": 23,
+            "prob": 0.0063
+          },
+          {
+            "away": 17,
+            "home": 20,
+            "prob": 0.00606
+          },
+          {
+            "away": 23,
+            "home": 17,
+            "prob": 0.0059
+          },
+          {
+            "away": 17,
+            "home": 24,
+            "prob": 0.00576
+          }
+        ],
+        "total_distribution": [
+          {
+            "range": "0-9",
+            "prob": 0.00218
+          },
+          {
+            "range": "10-19",
+            "prob": 0.02616
+          },
+          {
+            "range": "20-29",
+            "prob": 0.10622
+          },
+          {
+            "range": "30-39",
+            "prob": 0.2278
+          },
+          {
+            "range": "40-49",
+            "prob": 0.26984
+          },
+          {
+            "range": "50-59",
+            "prob": 0.20966
+          },
+          {
+            "range": "60-69",
+            "prob": 0.10678
+          },
+          {
+            "range": "70-79",
+            "prob": 0.0389
+          },
+          {
+            "range": "80-89",
+            "prob": 0.01028
+          },
+          {
+            "range": "90-99",
+            "prob": 0.00184
+          },
+          {
+            "range": "100-109",
+            "prob": 0.00034
+          }
+        ],
+        "inputs": {
+          "expected_points_before_noise": {
+            "away": 22.580018939393938,
+            "home": 21.980018939393943
+          },
+          "season_ppg": {
+            "away": 21.727272727272727,
+            "home": 20.363636363636363
+          },
+          "season_papg": {
+            "away": 22.454545454545453,
+            "home": 25.09090909090909
+          },
+          "league_avg_ppg": 23.054450757575758,
+          "games_played": {
+            "away": 11.0,
+            "home": 11.0
+          },
+          "injury_adjustment": {
+            "away": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            },
+            "home": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            }
+          }
+        }
+      },
+      "lineups": null,
+      "weather": {
+        "game_id": "nfl-401873099",
+        "venue": "Caesars Superdome",
+        "city": "New Orleans",
+        "state": "LA",
+        "roof": "indoor",
+        "indoor": true,
+        "source": "Open-Meteo",
+        "available": true,
+        "affects_model": false,
+        "forecast_hour_utc": "2026-12-06T18:00",
+        "location_match": {
+          "lat": 29.95465,
+          "lon": -90.07507,
+          "state_match": true,
+          "matched": "New Orleans, Louisiana, US"
+        },
+        "temp_f": 74.4,
+        "feels_like_f": 77.6,
+        "wind_mph": 14.5,
+        "gust_mph": 33.1,
+        "wind_dir_deg": 194,
+        "wind_dir": "SSW",
+        "precip_prob_pct": 16,
+        "precip_in": 0.087,
+        "snow_in": 0.0,
+        "condition": "Rain showers",
+        "notes": [
+          "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+        ],
+        "fetched_at": "2026-12-06T04:57:13+00:00",
+        "model_adjustment": {
+          "applied": false,
+          "scoring_multiplier": 1.0,
+          "components": {},
+          "assumptions": "General football rules of thumb, not yet calibrated against results"
+        }
+      },
+      "props": [],
+      "news_ids": [],
+      "data_gaps": [
+        "QB and starter injury adjustments use heuristic point weights rather than player-level EPA",
+        "Rest days / bye weeks / short weeks / travel not yet included",
+        "Pass vs. rush matchup and turnover effects not modeled: opponent yardage allowed is unavailable from this source, so defense is measured by points allowed",
+        "Possessions per team per game assumed at 11 (not in our data)"
+      ]
+    },
+    {
+      "id": "nfl-401873095",
+      "sport": "NFL",
+      "start_time": "2026-12-06T18:00Z",
+      "status": "pre",
+      "venue": {
+        "name": "MetLife Stadium",
+        "city": "East Rutherford",
+        "state": "NJ",
+        "indoor": false
+      },
+      "teams": {
+        "away": {
+          "espn_id": "25",
+          "name": "San Francisco 49ers",
+          "abbr": "SF",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+          "record": "10-1"
+        },
+        "home": {
+          "espn_id": "19",
+          "name": "New York Giants",
+          "abbr": "NYG",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
+          "record": "7-3-1"
+        }
+      },
+      "simulation": {
+        "iterations": 50000,
+        "model_basis": "drive_based_points_baseline",
+        "win_prob": {
+          "away": 0.60018,
+          "home": 0.39676,
+          "tie": 0.00306
+        },
+        "overtime_prob": 0.05558,
+        "score_mean": {
+          "away": 26.32488,
+          "home": 22.7262
+        },
+        "score_median": {
+          "away": 27.0,
+          "home": 23.0
+        },
+        "regulation_score_mean": {
+          "away": 26.17548,
+          "home": 22.5948
+        },
+        "total_mean": 49.05108,
+        "margin_mean": -3.59868,
+        "percentiles": {
+          "away_points": {
+            "p10": 13.0,
+            "p25": 19.0,
+            "p50": 27.0,
+            "p75": 34.0,
+            "p90": 41.0
+          },
+          "home_points": {
+            "p10": 10.0,
+            "p25": 16.0,
+            "p50": 23.0,
+            "p75": 30.0,
+            "p90": 36.0
+          },
+          "total_points": {
+            "p10": 30.0,
+            "p25": 38.0,
+            "p50": 48.0,
+            "p75": 59.0,
+            "p90": 69.0
+          },
+          "margin": {
+            "p10": -22.0,
+            "p25": -14.0,
+            "p50": -4.0,
+            "p75": 6.0,
+            "p90": 15.0
+          }
+        },
+        "game_script": {
+          "one_score_within_8": 0.44078,
+          "multi_score_9_plus": 0.55922,
+          "blowout_14_plus": 0.36698,
+          "blowout_17_plus": 0.27158,
+          "overtime": 0.05558
+        },
+        "top_scorelines": [
+          {
+            "away": 28,
+            "home": 20,
+            "prob": 0.0059
+          },
+          {
+            "away": 21,
+            "home": 20,
+            "prob": 0.00584
+          },
+          {
+            "away": 21,
+            "home": 13,
+            "prob": 0.00578
+          },
+          {
+            "away": 14,
+            "home": 20,
+            "prob": 0.00578
+          },
+          {
+            "away": 24,
+            "home": 20,
+            "prob": 0.0057
+          }
+        ],
+        "total_distribution": [
+          {
+            "range": "0-9",
+            "prob": 0.0009
+          },
+          {
+            "range": "10-19",
+            "prob": 0.01374
+          },
+          {
+            "range": "20-29",
+            "prob": 0.0725
+          },
+          {
+            "range": "30-39",
+            "prob": 0.1809
+          },
+          {
+            "range": "40-49",
+            "prob": 0.25336
+          },
+          {
+            "range": "50-59",
+            "prob": 0.23966
+          },
+          {
+            "range": "60-69",
+            "prob": 0.1477
+          },
+          {
+            "range": "70-79",
+            "prob": 0.06446
+          },
+          {
+            "range": "80-89",
+            "prob": 0.02122
+          },
+          {
+            "range": "90-99",
+            "prob": 0.00434
+          },
+          {
+            "range": "100-109",
+            "prob": 0.00122
+          }
+        ],
+        "inputs": {
+          "expected_points_before_noise": {
+            "away": 26.125473484848484,
+            "home": 22.634564393939392
+          },
+          "season_ppg": {
+            "away": 30.545454545454547,
+            "home": 23.636363636363637
+          },
+          "season_papg": {
+            "away": 20.272727272727273,
+            "home": 22.181818181818183
+          },
+          "league_avg_ppg": 23.054450757575758,
+          "games_played": {
+            "away": 11.0,
+            "home": 11.0
+          },
+          "injury_adjustment": {
+            "away": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            },
+            "home": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            }
+          }
+        }
+      },
+      "lineups": null,
+      "weather": {
+        "game_id": "nfl-401873095",
+        "venue": "MetLife Stadium",
+        "city": "East Rutherford",
+        "state": "NJ",
+        "roof": "outdoor",
+        "indoor": false,
+        "source": "Open-Meteo",
+        "available": true,
+        "affects_model": true,
+        "forecast_hour_utc": "2026-12-06T18:00",
+        "location_match": {
+          "lat": 40.83399,
+          "lon": -74.09709,
+          "state_match": true,
+          "matched": "East Rutherford, New Jersey, US"
+        },
+        "temp_f": 47.0,
+        "feels_like_f": 40.7,
+        "wind_mph": 7.8,
+        "gust_mph": 12.8,
+        "wind_dir_deg": 108,
+        "wind_dir": "ESE",
+        "precip_prob_pct": 2,
+        "precip_in": 0.0,
+        "snow_in": 0.0,
+        "condition": "Overcast",
+        "notes": [
+          "Mild conditions: no meaningful weather penalty expected."
+        ],
+        "fetched_at": "2026-12-06T04:57:14+00:00",
+        "model_adjustment": {
+          "applied": true,
+          "scoring_multiplier": 1.0,
+          "components": {
+            "effective_wind_mph": 9.3,
+            "wind": 0.0,
+            "rain": 0.0,
+            "snow": 0.0,
+            "cold": 0.0,
+            "total_reduction": 0.0
+          },
+          "assumptions": "General football rules of thumb, not yet calibrated against results"
+        }
+      },
+      "props": [],
+      "news_ids": [],
+      "data_gaps": [
+        "QB and starter injury adjustments use heuristic point weights rather than player-level EPA",
+        "Rest days / bye weeks / short weeks / travel not yet included",
+        "Pass vs. rush matchup and turnover effects not modeled: opponent yardage allowed is unavailable from this source, so defense is measured by points allowed",
+        "Possessions per team per game assumed at 11 (not in our data)"
+      ]
+    },
+    {
+      "id": "nfl-401873101",
+      "sport": "NFL",
+      "start_time": "2026-12-06T18:00Z",
+      "status": "pre",
+      "venue": {
+        "name": "Raymond James Stadium",
+        "city": "Tampa",
+        "state": "FL",
+        "indoor": false
+      },
+      "teams": {
+        "away": {
+          "espn_id": "24",
+          "name": "Los Angeles Chargers",
+          "abbr": "LAC",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
+          "record": "1-10"
+        },
+        "home": {
+          "espn_id": "27",
+          "name": "Tampa Bay Buccaneers",
+          "abbr": "TB",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
+          "record": "3-8"
+        }
+      },
+      "simulation": {
+        "iterations": 50000,
+        "model_basis": "drive_based_points_baseline",
+        "win_prob": {
+          "away": 0.25394,
+          "home": 0.74338,
+          "tie": 0.00268
+        },
+        "overtime_prob": 0.05516,
+        "score_mean": {
+          "away": 17.77894,
+          "home": 26.22872
+        },
+        "score_median": {
+          "away": 17.0,
+          "home": 26.0
+        },
+        "regulation_score_mean": {
+          "away": 17.67382,
+          "home": 26.07152
+        },
+        "total_mean": 44.00766,
+        "margin_mean": 8.44978,
+        "percentiles": {
+          "away_points": {
+            "p10": 6.0,
+            "p25": 12.0,
+            "p50": 17.0,
+            "p75": 23.0,
+            "p90": 30.0
+          },
+          "home_points": {
+            "p10": 13.0,
+            "p25": 20.0,
+            "p50": 26.0,
+            "p75": 33.0,
+            "p90": 40.0
+          },
+          "total_points": {
+            "p10": 27.0,
+            "p25": 34.0,
+            "p50": 43.0,
+            "p75": 53.0,
+            "p90": 62.0
+          },
+          "margin": {
+            "p10": -8.0,
+            "p25": -1.0,
+            "p50": 8.0,
+            "p75": 17.0,
+            "p90": 25.0
+          }
+        },
+        "game_script": {
+          "one_score_within_8": 0.40648,
+          "multi_score_9_plus": 0.59352,
+          "blowout_14_plus": 0.39462,
+          "blowout_17_plus": 0.29954,
+          "overtime": 0.05516
+        },
+        "top_scorelines": [
+          {
+            "away": 17,
+            "home": 23,
+            "prob": 0.0067
+          },
+          {
+            "away": 20,
+            "home": 23,
+            "prob": 0.00642
+          },
+          {
+            "away": 13,
+            "home": 20,
+            "prob": 0.00628
+          },
+          {
+            "away": 13,
+            "home": 23,
+            "prob": 0.00606
+          },
+          {
+            "away": 20,
+            "home": 26,
+            "prob": 0.006
+          }
+        ],
+        "total_distribution": [
+          {
+            "range": "0-9",
+            "prob": 0.00168
+          },
+          {
+            "range": "10-19",
+            "prob": 0.0264
+          },
+          {
+            "range": "20-29",
+            "prob": 0.1159
+          },
+          {
+            "range": "30-39",
+            "prob": 0.23984
+          },
+          {
+            "range": "40-49",
+            "prob": 0.2798
+          },
+          {
+            "range": "50-59",
+            "prob": 0.20326
+          },
+          {
+            "range": "60-69",
+            "prob": 0.09616
+          },
+          {
+            "range": "70-79",
+            "prob": 0.03002
+          },
+          {
+            "range": "80-89",
+            "prob": 0.00616
+          },
+          {
+            "range": "90-99",
+            "prob": 0.0007
+          },
+          {
+            "range": "100-109",
+            "prob": 8e-05
+          }
+        ],
+        "inputs": {
+          "expected_points_before_noise": {
+            "away": 17.663506240530303,
+            "home": 25.95093314962121
+          },
+          "season_ppg": {
+            "away": 16.181818181818183,
+            "home": 22.09090909090909
+          },
+          "season_papg": {
+            "away": 27.363636363636363,
+            "home": 22.454545454545453
+          },
+          "league_avg_ppg": 23.054450757575758,
+          "games_played": {
+            "away": 11.0,
+            "home": 11.0
+          },
+          "injury_adjustment": {
+            "away": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            },
+            "home": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            }
+          }
+        }
+      },
+      "lineups": null,
+      "weather": {
+        "game_id": "nfl-401873101",
+        "venue": "Raymond James Stadium",
+        "city": "Tampa",
+        "state": "FL",
+        "roof": "outdoor",
+        "indoor": false,
+        "source": "Open-Meteo",
+        "available": true,
+        "affects_model": true,
+        "forecast_hour_utc": "2026-12-06T18:00",
+        "location_match": {
+          "lat": 27.94752,
+          "lon": -82.45843,
+          "state_match": true,
+          "matched": "Tampa, Florida, US"
+        },
+        "temp_f": 81.3,
+        "feels_like_f": 86.0,
+        "wind_mph": 8.8,
+        "gust_mph": 13.2,
+        "wind_dir_deg": 162,
+        "wind_dir": "SSE",
+        "precip_prob_pct": 0,
+        "precip_in": 0.0,
+        "snow_in": 0.0,
+        "condition": "Partly cloudy",
+        "notes": [
+          "Mild conditions: no meaningful weather penalty expected."
+        ],
+        "fetched_at": "2026-12-06T04:57:15+00:00",
+        "model_adjustment": {
+          "applied": true,
+          "scoring_multiplier": 0.99958,
+          "components": {
+            "effective_wind_mph": 10.120000000000001,
+            "wind": 0.0004200000000000035,
+            "rain": 0.0,
+            "snow": 0.0,
+            "cold": 0.0,
+            "total_reduction": 0.0004200000000000035
+          },
+          "assumptions": "General football rules of thumb, not yet calibrated against results"
+        }
+      },
+      "props": [],
+      "news_ids": [],
+      "data_gaps": [
+        "QB and starter injury adjustments use heuristic point weights rather than player-level EPA",
+        "Rest days / bye weeks / short weeks / travel not yet included",
+        "Pass vs. rush matchup and turnover effects not modeled: opponent yardage allowed is unavailable from this source, so defense is measured by points allowed",
+        "Possessions per team per game assumed at 11 (not in our data)"
+      ]
+    },
+    {
+      "id": "nfl-401873103",
+      "sport": "NFL",
+      "start_time": "2026-12-06T21:05Z",
+      "status": "pre",
+      "venue": {
+        "name": "Empower Field at Mile High",
+        "city": "Denver",
+        "state": "CO",
+        "indoor": false
+      },
+      "teams": {
+        "away": {
+          "espn_id": "15",
+          "name": "Miami Dolphins",
+          "abbr": "MIA",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
+          "record": "1-10"
+        },
+        "home": {
+          "espn_id": "7",
+          "name": "Denver Broncos",
+          "abbr": "DEN",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
+          "record": "8-3"
+        }
+      },
+      "simulation": {
+        "iterations": 50000,
+        "model_basis": "drive_based_points_baseline",
+        "win_prob": {
+          "away": 0.2703,
+          "home": 0.72572,
+          "tie": 0.00398
+        },
+        "overtime_prob": 0.05874,
+        "score_mean": {
+          "away": 16.69222,
+          "home": 24.44994
+        },
+        "score_median": {
+          "away": 16.0,
+          "home": 24.0
+        },
+        "regulation_score_mean": {
+          "away": 16.58038,
+          "home": 24.28362
+        },
+        "total_mean": 41.14216,
+        "margin_mean": 7.75772,
+        "percentiles": {
+          "away_points": {
+            "p10": 6.0,
+            "p25": 10.0,
+            "p50": 16.0,
+            "p75": 23.0,
+            "p90": 28.0
+          },
+          "home_points": {
+            "p10": 13.0,
+            "p25": 17.0,
+            "p50": 24.0,
+            "p75": 31.0,
+            "p90": 37.0
+          },
+          "total_points": {
+            "p10": 24.0,
+            "p25": 32.0,
+            "p50": 40.0,
+            "p75": 50.0,
+            "p90": 59.0
+          },
+          "margin": {
+            "p10": -9.0,
+            "p25": -2.0,
+            "p50": 7.0,
+            "p75": 17.0,
+            "p90": 24.0
+          }
+        },
+        "game_script": {
+          "one_score_within_8": 0.42452,
+          "multi_score_9_plus": 0.57548,
+          "blowout_14_plus": 0.37888,
+          "blowout_17_plus": 0.28644,
+          "overtime": 0.05874
+        },
+        "top_scorelines": [
+          {
+            "away": 13,
+            "home": 20,
+            "prob": 0.00714
+          },
+          {
+            "away": 17,
+            "home": 23,
+            "prob": 0.00652
+          },
+          {
+            "away": 10,
+            "home": 20,
+            "prob": 0.00646
+          },
+          {
+            "away": 13,
+            "home": 27,
+            "prob": 0.0064
+          },
+          {
+            "away": 10,
+            "home": 23,
+            "prob": 0.00604
+          }
+        ],
+        "total_distribution": [
+          {
+            "range": "0-9",
+            "prob": 0.00344
+          },
+          {
+            "range": "10-19",
+            "prob": 0.04218
+          },
+          {
+            "range": "20-29",
+            "prob": 0.15032
+          },
+          {
+            "range": "30-39",
+            "prob": 0.26746
+          },
+          {
+            "range": "40-49",
+            "prob": 0.27198
+          },
+          {
+            "range": "50-59",
+            "prob": 0.17162
+          },
+          {
+            "range": "60-69",
+            "prob": 0.07004
+          },
+          {
+            "range": "70-79",
+            "prob": 0.01828
+          },
+          {
+            "range": "80-89",
+            "prob": 0.00418
+          },
+          {
+            "range": "90-99",
+            "prob": 0.00042
+          },
+          {
+            "range": "100-109",
+            "prob": 8e-05
+          }
+        ],
+        "inputs": {
+          "expected_points_before_noise": {
+            "away": 16.6345643939394,
+            "home": 24.325473484848487
+          },
+          "season_ppg": {
+            "away": 15.363636363636363,
+            "home": 21.90909090909091
+          },
+          "season_papg": {
+            "away": 24.818181818181817,
+            "home": 21.545454545454547
+          },
+          "league_avg_ppg": 23.054450757575758,
+          "games_played": {
+            "away": 11.0,
+            "home": 11.0
+          },
+          "injury_adjustment": {
+            "away": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            },
+            "home": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            }
+          }
+        }
+      },
+      "lineups": null,
+      "weather": {
+        "game_id": "nfl-401873103",
+        "venue": "Empower Field at Mile High",
+        "city": "Denver",
+        "state": "CO",
+        "roof": "outdoor",
+        "indoor": false,
+        "source": "Open-Meteo",
+        "available": true,
+        "affects_model": true,
+        "forecast_hour_utc": "2026-12-06T21:00",
+        "location_match": {
+          "lat": 39.73915,
+          "lon": -104.9847,
+          "state_match": true,
+          "matched": "Denver, Colorado, US"
+        },
+        "temp_f": 32.1,
+        "feels_like_f": 27.1,
+        "wind_mph": 1.1,
+        "gust_mph": 9.2,
+        "wind_dir_deg": 355,
+        "wind_dir": "N",
+        "precip_prob_pct": 15,
+        "precip_in": 0.0,
+        "snow_in": 0.0,
+        "condition": "Overcast",
+        "notes": [
+          "Mild conditions: no meaningful weather penalty expected."
+        ],
+        "fetched_at": "2026-12-06T04:57:15+00:00",
+        "model_adjustment": {
+          "applied": true,
+          "scoring_multiplier": 1.0,
+          "components": {
+            "effective_wind_mph": 3.5300000000000002,
+            "wind": 0.0,
+            "rain": 0.0,
+            "snow": 0.0,
+            "cold": 0.0,
+            "total_reduction": 0.0
+          },
+          "assumptions": "General football rules of thumb, not yet calibrated against results"
+        }
+      },
+      "props": [],
+      "news_ids": [],
+      "data_gaps": [
+        "QB and starter injury adjustments use heuristic point weights rather than player-level EPA",
+        "Rest days / bye weeks / short weeks / travel not yet included",
+        "Pass vs. rush matchup and turnover effects not modeled: opponent yardage allowed is unavailable from this source, so defense is measured by points allowed",
+        "Possessions per team per game assumed at 11 (not in our data)"
+      ]
+    },
+    {
+      "id": "nfl-401873104",
+      "sport": "NFL",
+      "start_time": "2026-12-06T21:05Z",
+      "status": "pre",
+      "venue": {
+        "name": "State Farm Stadium",
+        "city": "Glendale",
+        "state": "AZ",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "21",
+          "name": "Philadelphia Eagles",
+          "abbr": "PHI",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
+          "record": "4-7"
+        },
+        "home": {
+          "espn_id": "22",
+          "name": "Arizona Cardinals",
+          "abbr": "ARI",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
+          "record": "3-9"
+        }
+      },
+      "simulation": {
+        "iterations": 50000,
+        "model_basis": "drive_based_points_baseline",
+        "win_prob": {
+          "away": 0.54404,
+          "home": 0.4524,
+          "tie": 0.00356
+        },
+        "overtime_prob": 0.0602,
+        "score_mean": {
+          "away": 23.41686,
+          "home": 21.86252
+        },
+        "score_median": {
+          "away": 23.0,
+          "home": 21.0
+        },
+        "regulation_score_mean": {
+          "away": 23.27184,
+          "home": 21.72032
+        },
+        "total_mean": 45.27938,
+        "margin_mean": -1.55434,
+        "percentiles": {
+          "away_points": {
+            "p10": 10.0,
+            "p25": 17.0,
+            "p50": 23.0,
+            "p75": 30.0,
+            "p90": 37.0
+          },
+          "home_points": {
+            "p10": 10.0,
+            "p25": 16.0,
+            "p50": 21.0,
+            "p75": 28.0,
+            "p90": 34.0
+          },
+          "total_points": {
+            "p10": 27.0,
+            "p25": 36.0,
+            "p50": 44.0,
+            "p75": 54.0,
+            "p90": 64.0
+          },
+          "margin": {
+            "p10": -19.0,
+            "p25": -11.0,
+            "p50": -2.0,
+            "p75": 7.0,
+            "p90": 16.0
+          }
+        },
+        "game_script": {
+          "one_score_within_8": 0.47696,
+          "multi_score_9_plus": 0.52304,
+          "blowout_14_plus": 0.31948,
+          "blowout_17_plus": 0.22778,
+          "overtime": 0.0602
+        },
+        "top_scorelines": [
+          {
+            "away": 17,
+            "home": 20,
+            "prob": 0.00688
+          },
+          {
+            "away": 20,
+            "home": 23,
+            "prob": 0.00668
+          },
+          {
+            "away": 17,
+            "home": 23,
+            "prob": 0.00654
+          },
+          {
+            "away": 17,
+            "home": 13,
+            "prob": 0.00564
+          },
+          {
+            "away": 24,
+            "home": 20,
+            "prob": 0.0054
+          }
+        ],
+        "total_distribution": [
+          {
+            "range": "0-9",
+            "prob": 0.00154
+          },
+          {
+            "range": "10-19",
+            "prob": 0.0246
+          },
+          {
+            "range": "20-29",
+            "prob": 0.10224
+          },
+          {
+            "range": "30-39",
+            "prob": 0.22356
+          },
+          {
+            "range": "40-49",
+            "prob": 0.27322
+          },
+          {
+            "range": "50-59",
+            "prob": 0.21288
+          },
+          {
+            "range": "60-69",
+            "prob": 0.11104
+          },
+          {
+            "range": "70-79",
+            "prob": 0.0394
+          },
+          {
+            "range": "80-89",
+            "prob": 0.00996
+          },
+          {
+            "range": "90-99",
+            "prob": 0.00144
+          },
+          {
+            "range": "100-109",
+            "prob": 0.00012
+          }
+        ],
+        "inputs": {
+          "expected_points_before_noise": {
+            "away": 23.225473484848486,
+            "home": 21.689109848484847
+          },
+          "season_ppg": {
+            "away": 18.727272727272727,
+            "home": 17.333333333333332
+          },
+          "season_papg": {
+            "away": 25.0,
+            "home": 29.166666666666668
+          },
+          "league_avg_ppg": 23.054450757575758,
+          "games_played": {
+            "away": 11.0,
+            "home": 12.0
+          },
+          "injury_adjustment": {
+            "away": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            },
+            "home": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            }
+          }
+        }
+      },
+      "lineups": null,
+      "weather": {
+        "game_id": "nfl-401873104",
+        "venue": "State Farm Stadium",
+        "city": "Glendale",
+        "state": "AZ",
+        "roof": "indoor",
+        "indoor": true,
+        "source": "Open-Meteo",
+        "available": true,
+        "affects_model": false,
+        "forecast_hour_utc": "2026-12-06T21:00",
+        "location_match": {
+          "lat": 33.53865,
+          "lon": -112.18599,
+          "state_match": true,
+          "matched": "Glendale, Arizona, US"
+        },
+        "temp_f": 63.7,
+        "feels_like_f": 58.5,
+        "wind_mph": 3.5,
+        "gust_mph": 5.8,
+        "wind_dir_deg": 54,
+        "wind_dir": "NE",
+        "precip_prob_pct": 0,
+        "precip_in": 0.0,
+        "snow_in": 0.0,
+        "condition": "Clear",
+        "notes": [
+          "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+        ],
+        "fetched_at": "2026-12-06T04:57:16+00:00",
+        "model_adjustment": {
+          "applied": false,
+          "scoring_multiplier": 1.0,
+          "components": {},
+          "assumptions": "General football rules of thumb, not yet calibrated against results"
+        }
+      },
+      "props": [],
+      "news_ids": [],
+      "data_gaps": [
+        "QB and starter injury adjustments use heuristic point weights rather than player-level EPA",
+        "Rest days / bye weeks / short weeks / travel not yet included",
+        "Pass vs. rush matchup and turnover effects not modeled: opponent yardage allowed is unavailable from this source, so defense is measured by points allowed",
+        "Possessions per team per game assumed at 11 (not in our data)"
+      ]
+    },
+    {
+      "id": "nfl-401873106",
+      "sport": "NFL",
+      "start_time": "2026-12-06T21:25Z",
+      "status": "pre",
+      "venue": {
+        "name": "U.S. Bank Stadium",
+        "city": "Minneapolis",
+        "state": "MN",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "29",
+          "name": "Carolina Panthers",
+          "abbr": "CAR",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
+          "record": "6-5"
+        },
+        "home": {
+          "espn_id": "16",
+          "name": "Minnesota Vikings",
+          "abbr": "MIN",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
+          "record": "8-3"
+        }
+      },
+      "simulation": {
+        "iterations": 50000,
+        "model_basis": "drive_based_points_baseline",
+        "win_prob": {
+          "away": 0.37916,
+          "home": 0.61812,
+          "tie": 0.00272
+        },
+        "overtime_prob": 0.05348,
+        "score_mean": {
+          "away": 20.00984,
+          "home": 23.94012
+        },
+        "score_median": {
+          "away": 20.0,
+          "home": 23.0
+        },
+        "regulation_score_mean": {
+          "away": 19.89746,
+          "home": 23.7984
+        },
+        "total_mean": 43.94996,
+        "margin_mean": 3.93028,
+        "percentiles": {
+          "away_points": {
+            "p10": 7.0,
+            "p25": 13.0,
+            "p50": 20.0,
+            "p75": 27.0,
+            "p90": 34.0
+          },
+          "home_points": {
+            "p10": 12.0,
+            "p25": 17.0,
+            "p50": 23.0,
+            "p75": 30.0,
+            "p90": 36.0
+          },
+          "total_points": {
+            "p10": 26.0,
+            "p25": 34.0,
+            "p50": 43.0,
+            "p75": 53.0,
+            "p90": 62.0
+          },
+          "margin": {
+            "p10": -13.0,
+            "p25": -5.0,
+            "p50": 5.0,
+            "p75": 13.0,
+            "p90": 21.0
+          }
+        },
+        "game_script": {
+          "one_score_within_8": 0.45752,
+          "multi_score_9_plus": 0.54248,
+          "blowout_14_plus": 0.32986,
+          "blowout_17_plus": 0.2361,
+          "overtime": 0.05348
+        },
+        "top_scorelines": [
+          {
+            "away": 17,
+            "home": 20,
+            "prob": 0.0074
+          },
+          {
+            "away": 17,
+            "home": 23,
+            "prob": 0.00726
+          },
+          {
+            "away": 20,
+            "home": 23,
+            "prob": 0.0068
+          },
+          {
+            "away": 10,
+            "home": 16,
+            "prob": 0.00558
+          },
+          {
+            "away": 20,
+            "home": 26,
+            "prob": 0.00556
+          }
+        ],
+        "total_distribution": [
+          {
+            "range": "0-9",
+            "prob": 0.0018
+          },
+          {
+            "range": "10-19",
+            "prob": 0.02878
+          },
+          {
+            "range": "20-29",
+            "prob": 0.1171
+          },
+          {
+            "range": "30-39",
+            "prob": 0.23758
+          },
+          {
+            "range": "40-49",
+            "prob": 0.27828
+          },
+          {
+            "range": "50-59",
+            "prob": 0.19884
+          },
+          {
+            "range": "60-69",
+            "prob": 0.09836
+          },
+          {
+            "range": "70-79",
+            "prob": 0.03082
+          },
+          {
+            "range": "80-89",
+            "prob": 0.00728
+          },
+          {
+            "range": "90-99",
+            "prob": 0.00104
+          },
+          {
+            "range": "100-109",
+            "prob": 0.00012
+          }
+        ],
+        "inputs": {
+          "expected_points_before_noise": {
+            "away": 19.96183712121212,
+            "home": 23.72547348484848
+          },
+          "season_ppg": {
+            "away": 26.545454545454547,
+            "home": 19.454545454545453
+          },
+          "season_papg": {
+            "away": 26.272727272727273,
+            "home": 15.909090909090908
+          },
+          "league_avg_ppg": 23.054450757575758,
+          "games_played": {
+            "away": 11.0,
+            "home": 11.0
+          },
+          "injury_adjustment": {
+            "away": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            },
+            "home": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            }
+          }
+        }
+      },
+      "lineups": null,
+      "weather": {
+        "game_id": "nfl-401873106",
+        "venue": "U.S. Bank Stadium",
+        "city": "Minneapolis",
+        "state": "MN",
+        "roof": "indoor",
+        "indoor": true,
+        "source": "Open-Meteo",
+        "available": true,
+        "affects_model": false,
+        "forecast_hour_utc": "2026-12-06T21:00",
+        "location_match": {
+          "lat": 44.97997,
+          "lon": -93.26384,
+          "state_match": true,
+          "matched": "Minneapolis, Minnesota, US"
+        },
+        "temp_f": 34.6,
+        "feels_like_f": 23.9,
+        "wind_mph": 15.5,
+        "gust_mph": 30.0,
+        "wind_dir_deg": 338,
+        "wind_dir": "NNW",
+        "precip_prob_pct": 0,
+        "precip_in": 0.0,
+        "snow_in": 0.0,
+        "condition": "Overcast",
+        "notes": [
+          "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+        ],
+        "fetched_at": "2026-12-06T04:57:16+00:00",
+        "model_adjustment": {
+          "applied": false,
+          "scoring_multiplier": 1.0,
+          "components": {},
+          "assumptions": "General football rules of thumb, not yet calibrated against results"
+        }
+      },
+      "props": [],
+      "news_ids": [],
+      "data_gaps": [
+        "QB and starter injury adjustments use heuristic point weights rather than player-level EPA",
+        "Rest days / bye weeks / short weeks / travel not yet included",
+        "Pass vs. rush matchup and turnover effects not modeled: opponent yardage allowed is unavailable from this source, so defense is measured by points allowed",
+        "Possessions per team per game assumed at 11 (not in our data)"
+      ]
+    },
+    {
+      "id": "nfl-401873105",
+      "sport": "NFL",
+      "start_time": "2026-12-06T21:25Z",
+      "status": "pre",
+      "venue": {
+        "name": "Gillette Stadium",
+        "city": "Foxborough",
+        "state": "MA",
+        "indoor": false
+      },
+      "teams": {
+        "away": {
+          "espn_id": "2",
+          "name": "Buffalo Bills",
+          "abbr": "BUF",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
+          "record": "10-1"
+        },
+        "home": {
+          "espn_id": "17",
+          "name": "New England Patriots",
+          "abbr": "NE",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+          "record": "6-5"
+        }
+      },
+      "simulation": {
+        "iterations": 50000,
+        "model_basis": "drive_based_points_baseline",
+        "win_prob": {
+          "away": 0.60732,
+          "home": 0.3897,
+          "tie": 0.00298
+        },
+        "overtime_prob": 0.05828,
+        "score_mean": {
+          "away": 26.15232,
+          "home": 22.30394
+        },
+        "score_median": {
+          "away": 26.0,
+          "home": 21.0
+        },
+        "regulation_score_mean": {
+          "away": 25.99008,
+          "home": 22.17614
+        },
+        "total_mean": 48.45626,
+        "margin_mean": -3.84838,
+        "percentiles": {
+          "away_points": {
+            "p10": 13.0,
+            "p25": 19.0,
+            "p50": 26.0,
+            "p75": 33.0,
+            "p90": 40.0
+          },
+          "home_points": {
+            "p10": 10.0,
+            "p25": 14.0,
+            "p50": 21.0,
+            "p75": 29.0,
+            "p90": 36.0
+          },
+          "total_points": {
+            "p10": 30.0,
+            "p25": 38.0,
+            "p50": 48.0,
+            "p75": 58.0,
+            "p90": 68.0
+          },
+          "margin": {
+            "p10": -22.0,
+            "p25": -13.0,
+            "p50": -4.0,
+            "p75": 6.0,
+            "p90": 14.0
+          }
+        },
+        "game_script": {
+          "one_score_within_8": 0.4356,
+          "multi_score_9_plus": 0.5644,
+          "blowout_14_plus": 0.36184,
+          "blowout_17_plus": 0.26678,
+          "overtime": 0.05828
+        },
+        "top_scorelines": [
+          {
+            "away": 23,
+            "home": 17,
+            "prob": 0.0079
+          },
+          {
+            "away": 30,
+            "home": 24,
+            "prob": 0.00682
+          },
+          {
+            "away": 27,
+            "home": 21,
+            "prob": 0.00632
+          },
+          {
+            "away": 20,
+            "home": 24,
+            "prob": 0.00628
+          },
+          {
+            "away": 20,
+            "home": 17,
+            "prob": 0.00612
+          }
+        ],
+        "total_distribution": [
+          {
+            "range": "0-9",
+            "prob": 0.0013
+          },
+          {
+            "range": "10-19",
+            "prob": 0.01578
+          },
+          {
+            "range": "20-29",
+            "prob": 0.07502
+          },
+          {
+            "range": "30-39",
+            "prob": 0.18528
+          },
+          {
+            "range": "40-49",
+            "prob": 0.26072
+          },
+          {
+            "range": "50-59",
+            "prob": 0.23624
+          },
+          {
+            "range": "60-69",
+            "prob": 0.1432
+          },
+          {
+            "range": "70-79",
+            "prob": 0.0582
+          },
+          {
+            "range": "80-89",
+            "prob": 0.01884
+          },
+          {
+            "range": "90-99",
+            "prob": 0.0045
+          },
+          {
+            "range": "100-109",
+            "prob": 0.00092
+          }
+        ],
+        "inputs": {
+          "expected_points_before_noise": {
+            "away": 26.016382575757575,
+            "home": 22.1436553030303
+          },
+          "season_ppg": {
+            "away": 29.636363636363637,
+            "home": 23.272727272727273
+          },
+          "season_papg": {
+            "away": 19.818181818181817,
+            "home": 22.90909090909091
+          },
+          "league_avg_ppg": 23.054450757575758,
+          "games_played": {
+            "away": 11.0,
+            "home": 11.0
+          },
+          "injury_adjustment": {
+            "away": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            },
+            "home": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            }
+          }
+        }
+      },
+      "lineups": null,
+      "weather": {
+        "game_id": "nfl-401873105",
+        "venue": "Gillette Stadium",
+        "city": "Foxborough",
+        "state": "MA",
+        "roof": "outdoor",
+        "indoor": false,
+        "source": "Open-Meteo",
+        "available": true,
+        "affects_model": true,
+        "forecast_hour_utc": "2026-12-06T21:00",
+        "location_match": {
+          "lat": 42.06538,
+          "lon": -71.24783,
+          "state_match": true,
+          "matched": "Foxborough, Massachusetts, US"
+        },
+        "temp_f": 39.5,
+        "feels_like_f": 33.8,
+        "wind_mph": 5.9,
+        "gust_mph": 12.5,
+        "wind_dir_deg": 117,
+        "wind_dir": "ESE",
+        "precip_prob_pct": 0,
+        "precip_in": 0.0,
+        "snow_in": 0.0,
+        "condition": "Overcast",
+        "notes": [
+          "Mild conditions: no meaningful weather penalty expected."
+        ],
+        "fetched_at": "2026-12-06T04:57:16+00:00",
+        "model_adjustment": {
+          "applied": true,
+          "scoring_multiplier": 1.0,
+          "components": {
+            "effective_wind_mph": 7.880000000000001,
+            "wind": 0.0,
+            "rain": 0.0,
+            "snow": 0.0,
+            "cold": 0.0,
+            "total_reduction": 0.0
+          },
+          "assumptions": "General football rules of thumb, not yet calibrated against results"
+        }
+      },
+      "props": [],
+      "news_ids": [],
+      "data_gaps": [
+        "QB and starter injury adjustments use heuristic point weights rather than player-level EPA",
+        "Rest days / bye weeks / short weeks / travel not yet included",
+        "Pass vs. rush matchup and turnover effects not modeled: opponent yardage allowed is unavailable from this source, so defense is measured by points allowed",
+        "Possessions per team per game assumed at 11 (not in our data)"
+      ]
+    },
+    {
+      "id": "nfl-401873107",
+      "sport": "NFL",
+      "start_time": "2026-12-07T01:20Z",
+      "status": "pre",
+      "venue": {
+        "name": "Acrisure Stadium",
+        "city": "Pittsburgh",
+        "state": "PA",
+        "indoor": false
+      },
+      "teams": {
+        "away": {
+          "espn_id": "34",
+          "name": "Houston Texans",
+          "abbr": "HOU",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
+          "record": "5-6"
+        },
+        "home": {
+          "espn_id": "23",
+          "name": "Pittsburgh Steelers",
+          "abbr": "PIT",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
+          "record": "7-4"
+        }
+      },
+      "simulation": {
+        "iterations": 50000,
+        "model_basis": "drive_based_points_baseline",
+        "win_prob": {
+          "away": 0.45136,
+          "home": 0.54534,
+          "tie": 0.0033
+        },
+        "overtime_prob": 0.06542,
+        "score_mean": {
+          "away": 20.99886,
+          "home": 22.57144
+        },
+        "score_median": {
+          "away": 20.0,
+          "home": 22.0
+        },
+        "regulation_score_mean": {
+          "away": 20.84916,
+          "home": 22.40548
+        },
+        "total_mean": 43.5703,
+        "margin_mean": 1.57258,
+        "percentiles": {
+          "away_points": {
+            "p10": 9.0,
+            "p25": 14.0,
+            "p50": 20.0,
+            "p75": 27.0,
+            "p90": 34.0
+          },
+          "home_points": {
+            "p10": 10.0,
+            "p25": 16.0,
+            "p50": 22.0,
+            "p75": 29.0,
+            "p90": 35.0
+          },
+          "total_points": {
+            "p10": 26.0,
+            "p25": 34.0,
+            "p50": 43.0,
+            "p75": 53.0,
+            "p90": 62.0
+          },
+          "margin": {
+            "p10": -15.0,
+            "p25": -7.0,
+            "p50": 3.0,
+            "p75": 10.0,
+            "p90": 18.0
+          }
+        },
+        "game_script": {
+          "one_score_within_8": 0.48148,
+          "multi_score_9_plus": 0.51852,
+          "blowout_14_plus": 0.30994,
+          "blowout_17_plus": 0.21676,
+          "overtime": 0.06542
+        },
+        "top_scorelines": [
+          {
+            "away": 17,
+            "home": 23,
+            "prob": 0.00738
+          },
+          {
+            "away": 20,
+            "home": 23,
+            "prob": 0.0065
+          },
+          {
+            "away": 17,
+            "home": 20,
+            "prob": 0.00624
+          },
+          {
+            "away": 20,
+            "home": 26,
+            "prob": 0.00556
+          },
+          {
+            "away": 13,
+            "home": 16,
+            "prob": 0.00538
+          }
+        ],
+        "total_distribution": [
+          {
+            "range": "0-9",
+            "prob": 0.00276
+          },
+          {
+            "range": "10-19",
+            "prob": 0.03016
+          },
+          {
+            "range": "20-29",
+            "prob": 0.11978
+          },
+          {
+            "range": "30-39",
+            "prob": 0.2458
+          },
+          {
+            "range": "40-49",
+            "prob": 0.27424
+          },
+          {
+            "range": "50-59",
+            "prob": 0.19722
+          },
+          {
+            "range": "60-69",
+            "prob": 0.092
+          },
+          {
+            "range": "70-79",
+            "prob": 0.02994
+          },
+          {
+            "range": "80-89",
+            "prob": 0.00688
+          },
+          {
+            "range": "90-99",
+            "prob": 0.00102
+          },
+          {
+            "range": "100-109",
+            "prob": 0.0002
+          }
+        ],
+        "inputs": {
+          "expected_points_before_noise": {
+            "away": 20.86295163068182,
+            "home": 22.360931267045455
+          },
+          "season_ppg": {
+            "away": 25.90909090909091,
+            "home": 21.90909090909091
+          },
+          "season_papg": {
+            "away": 22.272727272727273,
+            "home": 18.727272727272727
+          },
+          "league_avg_ppg": 23.054450757575758,
+          "games_played": {
+            "away": 11.0,
+            "home": 11.0
+          },
+          "injury_adjustment": {
+            "away": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            },
+            "home": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            }
+          }
+        }
+      },
+      "lineups": null,
+      "weather": {
+        "game_id": "nfl-401873107",
+        "venue": "Acrisure Stadium",
+        "city": "Pittsburgh",
+        "state": "PA",
+        "roof": "outdoor",
+        "indoor": false,
+        "source": "Open-Meteo",
+        "available": true,
+        "affects_model": true,
+        "forecast_hour_utc": "2026-12-07T01:00",
+        "location_match": {
+          "lat": 40.44062,
+          "lon": -79.99589,
+          "state_match": true,
+          "matched": "Pittsburgh, Pennsylvania, US"
+        },
+        "temp_f": 56.6,
+        "feels_like_f": 53.0,
+        "wind_mph": 11.1,
+        "gust_mph": 25.7,
+        "wind_dir_deg": 151,
+        "wind_dir": "SSE",
+        "precip_prob_pct": 90,
+        "precip_in": 0.0,
+        "snow_in": 0.0,
+        "condition": "Overcast",
+        "notes": [
+          "Breezy or gusty (11 mph, gusts 26): can hurt deep passing and kicking."
+        ],
+        "fetched_at": "2026-12-06T04:57:17+00:00",
+        "model_adjustment": {
+          "applied": true,
+          "scoring_multiplier": 0.98082,
+          "components": {
+            "effective_wind_mph": 15.48,
+            "wind": 0.019180000000000003,
+            "rain": 0.0,
+            "snow": 0.0,
+            "cold": 0.0,
+            "total_reduction": 0.019180000000000003
+          },
+          "assumptions": "General football rules of thumb, not yet calibrated against results"
+        }
+      },
+      "props": [],
+      "news_ids": [],
+      "data_gaps": [
+        "QB and starter injury adjustments use heuristic point weights rather than player-level EPA",
+        "Rest days / bye weeks / short weeks / travel not yet included",
+        "Pass vs. rush matchup and turnover effects not modeled: opponent yardage allowed is unavailable from this source, so defense is measured by points allowed",
+        "Possessions per team per game assumed at 11 (not in our data)"
+      ]
+    }
+  ]
 }

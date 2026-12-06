@@ -2,107 +2,11 @@
   "meta": {
     "league": "NHL",
     "source": "Open-Meteo (free, no key)",
-    "fetched_at": "2026-12-05T04:55:16+00:00"
+    "fetched_at": "2026-12-06T04:56:12+00:00"
   },
   "games": {
-    "nhl-401892859": {
-      "game_id": "nhl-401892859",
-      "venue": "TD Garden",
-      "city": "Boston",
-      "state": "MA",
-      "roof": "indoor",
-      "indoor": true,
-      "source": "Open-Meteo",
-      "available": true,
-      "affects_model": false,
-      "forecast_hour_utc": "2026-12-05T18:00",
-      "location_match": {
-        "lat": 42.35843,
-        "lon": -71.05977,
-        "state_match": true,
-        "matched": "Boston, Massachusetts, US"
-      },
-      "temp_f": 61.6,
-      "feels_like_f": 59.3,
-      "wind_mph": 9.4,
-      "gust_mph": 22.4,
-      "wind_dir_deg": 281,
-      "wind_dir": "W",
-      "precip_prob_pct": 2,
-      "precip_in": 0.0,
-      "snow_in": 0.0,
-      "condition": "Clear",
-      "notes": [
-        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
-      ],
-      "fetched_at": "2026-12-05T04:53:10+00:00"
-    },
-    "nhl-401892860": {
-      "game_id": "nhl-401892860",
-      "venue": "Bell Centre",
-      "city": "Montreal",
-      "state": "QC",
-      "roof": "indoor",
-      "indoor": true,
-      "source": "Open-Meteo",
-      "available": true,
-      "affects_model": false,
-      "forecast_hour_utc": "2026-12-05T18:00",
-      "location_match": {
-        "lat": 45.50884,
-        "lon": -73.58781,
-        "state_match": true,
-        "matched": "Montreal, Quebec, CA"
-      },
-      "temp_f": 42.1,
-      "feels_like_f": 35.7,
-      "wind_mph": 8.8,
-      "gust_mph": 22.8,
-      "wind_dir_deg": 337,
-      "wind_dir": "NNW",
-      "precip_prob_pct": 3,
-      "precip_in": 0.0,
-      "snow_in": 0.0,
-      "condition": "Overcast",
-      "notes": [
-        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
-      ],
-      "fetched_at": "2026-12-05T04:53:11+00:00"
-    },
-    "nhl-401892861": {
-      "game_id": "nhl-401892861",
-      "venue": "Bridgestone Arena",
-      "city": "Nashville",
-      "state": "TN",
-      "roof": "indoor",
-      "indoor": true,
-      "source": "Open-Meteo",
-      "available": true,
-      "affects_model": false,
-      "forecast_hour_utc": "2026-12-05T19:00",
-      "location_match": {
-        "lat": 36.16589,
-        "lon": -86.78444,
-        "state_match": true,
-        "matched": "Nashville, Tennessee, US"
-      },
-      "temp_f": 69.6,
-      "feels_like_f": 70.8,
-      "wind_mph": 7.9,
-      "gust_mph": 16.3,
-      "wind_dir_deg": 242,
-      "wind_dir": "WSW",
-      "precip_prob_pct": 0,
-      "precip_in": 0.0,
-      "snow_in": 0.0,
-      "condition": "Overcast",
-      "notes": [
-        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
-      ],
-      "fetched_at": "2026-12-05T04:53:12+00:00"
-    },
-    "nhl-401892862": {
-      "game_id": "nhl-401892862",
+    "nhl-401892871": {
+      "game_id": "nhl-401892871",
       "venue": "PPG Paints Arena",
       "city": "Pittsburgh",
       "state": "PA",
@@ -111,134 +15,110 @@
       "source": "Open-Meteo",
       "available": true,
       "affects_model": false,
-      "forecast_hour_utc": "2026-12-05T20:00",
+      "forecast_hour_utc": "2026-12-06T20:00",
       "location_match": {
         "lat": 40.44062,
         "lon": -79.99589,
         "state_match": true,
         "matched": "Pittsburgh, Pennsylvania, US"
       },
-      "temp_f": 58.3,
-      "feels_like_f": 57.5,
-      "wind_mph": 4.1,
-      "gust_mph": 8.5,
-      "wind_dir_deg": 287,
-      "wind_dir": "WNW",
-      "precip_prob_pct": 3,
+      "temp_f": 58.0,
+      "feels_like_f": 53.9,
+      "wind_mph": 10.6,
+      "gust_mph": 27.7,
+      "wind_dir_deg": 136,
+      "wind_dir": "SE",
+      "precip_prob_pct": 18,
       "precip_in": 0.0,
       "snow_in": 0.0,
       "condition": "Overcast",
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-05T04:53:13+00:00"
+      "fetched_at": "2026-12-06T04:55:09+00:00"
     },
-    "nhl-401892863": {
-      "game_id": "nhl-401892863",
-      "venue": "Scotiabank Saddledome",
-      "city": "Calgary",
-      "state": "AB",
+    "nhl-401892872": {
+      "game_id": "nhl-401892872",
+      "venue": "Enterprise Center",
+      "city": "St. Louis",
+      "state": "MO",
       "roof": "indoor",
       "indoor": true,
       "source": "Open-Meteo",
       "available": true,
       "affects_model": false,
-      "forecast_hour_utc": "2026-12-05T20:00",
+      "forecast_hour_utc": "2026-12-06T22:00",
       "location_match": {
-        "lat": 51.05011,
-        "lon": -114.08529,
+        "lat": 38.62727,
+        "lon": -90.19789,
         "state_match": true,
-        "matched": "Calgary, Alberta, CA"
+        "matched": "St Louis, Missouri, US"
       },
-      "temp_f": 39.5,
-      "feels_like_f": 31.3,
-      "wind_mph": 5.4,
-      "gust_mph": 12.5,
-      "wind_dir_deg": 340,
-      "wind_dir": "NNW",
-      "precip_prob_pct": 0,
-      "precip_in": 0.0,
-      "snow_in": 0.0,
-      "condition": "Clear",
-      "notes": [
-        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
-      ],
-      "fetched_at": "2026-12-05T04:53:13+00:00"
-    },
-    "nhl-401892864": {
-      "game_id": "nhl-401892864",
-      "venue": "Canadian Tire Centre",
-      "city": "Ottawa",
-      "state": "ON",
-      "roof": "indoor",
-      "indoor": true,
-      "source": "Open-Meteo",
-      "available": true,
-      "affects_model": false,
-      "forecast_hour_utc": "2026-12-06T00:00",
-      "location_match": {
-        "lat": 45.41117,
-        "lon": -75.69812,
-        "state_match": true,
-        "matched": "Ottawa, Ontario, CA"
-      },
-      "temp_f": 32.5,
-      "feels_like_f": 26.3,
-      "wind_mph": 4.7,
-      "gust_mph": 13.0,
-      "wind_dir_deg": 354,
-      "wind_dir": "N",
-      "precip_prob_pct": 0,
+      "temp_f": 58.8,
+      "feels_like_f": 57.1,
+      "wind_mph": 8.7,
+      "gust_mph": 17.4,
+      "wind_dir_deg": 323,
+      "wind_dir": "NW",
+      "precip_prob_pct": 37,
       "precip_in": 0.0,
       "snow_in": 0.0,
       "condition": "Overcast",
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-05T04:53:14+00:00"
+      "fetched_at": "2026-12-06T04:55:10+00:00"
     },
-    "nhl-401892865": {
-      "game_id": "nhl-401892865",
+    "nhl-401892873": {
+      "game_id": "nhl-401892873",
+      "venue": "Bell Centre",
+      "city": "Montreal",
+      "state": "QC",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-07T00:00",
+      "location_match": {
+        "lat": 45.50884,
+        "lon": -73.58781,
+        "state_match": true,
+        "matched": "Montreal, Quebec, CA"
+      },
+      "temp_f": 34.8,
+      "feels_like_f": 25.0,
+      "wind_mph": 12.7,
+      "gust_mph": 21.9,
+      "wind_dir_deg": 141,
+      "wind_dir": "SE",
+      "precip_prob_pct": 4,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-06T04:55:11+00:00"
+    },
+    "nhl-401892874": {
+      "game_id": "nhl-401892874",
       "available": false,
       "roof": "unknown",
       "notes": [
         "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
       ]
     },
-    "nhl-401892866": {
-      "game_id": "nhl-401892866",
+    "nhl-401892875": {
+      "game_id": "nhl-401892875",
       "available": false,
       "roof": "unknown",
       "notes": [
         "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
       ]
     },
-    "nhl-401892867": {
-      "game_id": "nhl-401892867",
-      "available": false,
-      "roof": "unknown",
-      "notes": [
-        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
-      ]
-    },
-    "nhl-401892868": {
-      "game_id": "nhl-401892868",
-      "available": false,
-      "roof": "unknown",
-      "notes": [
-        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
-      ]
-    },
-    "nhl-401892869": {
-      "game_id": "nhl-401892869",
-      "available": false,
-      "roof": "unknown",
-      "notes": [
-        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
-      ]
-    },
-    "nhl-401892870": {
-      "game_id": "nhl-401892870",
+    "nhl-401892876": {
+      "game_id": "nhl-401892876",
       "available": false,
       "roof": "unknown",
       "notes": [

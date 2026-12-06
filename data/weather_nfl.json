@@ -2,7 +2,320 @@
   "meta": {
     "league": "NFL",
     "source": "Open-Meteo (free, no key)",
-    "fetched_at": "2026-12-05T04:55:16+00:00"
+    "fetched_at": "2026-12-06T04:57:17+00:00"
   },
-  "games": {}
+  "games": {
+    "nfl-401873098": {
+      "game_id": "nfl-401873098",
+      "available": false,
+      "roof": "unknown",
+      "notes": [
+        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
+      ]
+    },
+    "nfl-401873100": {
+      "game_id": "nfl-401873100",
+      "available": false,
+      "roof": "unknown",
+      "notes": [
+        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
+      ]
+    },
+    "nfl-401873097": {
+      "game_id": "nfl-401873097",
+      "venue": "Huntington Bank Field",
+      "city": "Cleveland",
+      "state": "OH",
+      "roof": "outdoor",
+      "indoor": false,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": true,
+      "forecast_hour_utc": "2026-12-06T18:00",
+      "location_match": {
+        "lat": 41.4995,
+        "lon": -81.69541,
+        "state_match": true,
+        "matched": "Cleveland, Ohio, US"
+      },
+      "temp_f": 58.9,
+      "feels_like_f": 56.6,
+      "wind_mph": 8.8,
+      "gust_mph": 21.7,
+      "wind_dir_deg": 154,
+      "wind_dir": "SSE",
+      "precip_prob_pct": 53,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
+      "notes": [
+        "Mild conditions: no meaningful weather penalty expected."
+      ],
+      "fetched_at": "2026-12-06T04:56:52+00:00"
+    },
+    "nfl-401873102": {
+      "game_id": "nfl-401873102",
+      "available": false,
+      "roof": "unknown",
+      "notes": [
+        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
+      ]
+    },
+    "nfl-401873099": {
+      "game_id": "nfl-401873099",
+      "venue": "Caesars Superdome",
+      "city": "New Orleans",
+      "state": "LA",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-06T18:00",
+      "location_match": {
+        "lat": 29.95465,
+        "lon": -90.07507,
+        "state_match": true,
+        "matched": "New Orleans, Louisiana, US"
+      },
+      "temp_f": 74.4,
+      "feels_like_f": 77.6,
+      "wind_mph": 14.5,
+      "gust_mph": 33.1,
+      "wind_dir_deg": 194,
+      "wind_dir": "SSW",
+      "precip_prob_pct": 16,
+      "precip_in": 0.087,
+      "snow_in": 0.0,
+      "condition": "Rain showers",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-06T04:57:13+00:00"
+    },
+    "nfl-401873095": {
+      "game_id": "nfl-401873095",
+      "venue": "MetLife Stadium",
+      "city": "East Rutherford",
+      "state": "NJ",
+      "roof": "outdoor",
+      "indoor": false,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": true,
+      "forecast_hour_utc": "2026-12-06T18:00",
+      "location_match": {
+        "lat": 40.83399,
+        "lon": -74.09709,
+        "state_match": true,
+        "matched": "East Rutherford, New Jersey, US"
+      },
+      "temp_f": 47.0,
+      "feels_like_f": 40.7,
+      "wind_mph": 7.8,
+      "gust_mph": 12.8,
+      "wind_dir_deg": 108,
+      "wind_dir": "ESE",
+      "precip_prob_pct": 2,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
+      "notes": [
+        "Mild conditions: no meaningful weather penalty expected."
+      ],
+      "fetched_at": "2026-12-06T04:57:14+00:00"
+    },
+    "nfl-401873101": {
+      "game_id": "nfl-401873101",
+      "venue": "Raymond James Stadium",
+      "city": "Tampa",
+      "state": "FL",
+      "roof": "outdoor",
+      "indoor": false,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": true,
+      "forecast_hour_utc": "2026-12-06T18:00",
+      "location_match": {
+        "lat": 27.94752,
+        "lon": -82.45843,
+        "state_match": true,
+        "matched": "Tampa, Florida, US"
+      },
+      "temp_f": 81.3,
+      "feels_like_f": 86.0,
+      "wind_mph": 8.8,
+      "gust_mph": 13.2,
+      "wind_dir_deg": 162,
+      "wind_dir": "SSE",
+      "precip_prob_pct": 0,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Partly cloudy",
+      "notes": [
+        "Mild conditions: no meaningful weather penalty expected."
+      ],
+      "fetched_at": "2026-12-06T04:57:15+00:00"
+    },
+    "nfl-401873103": {
+      "game_id": "nfl-401873103",
+      "venue": "Empower Field at Mile High",
+      "city": "Denver",
+      "state": "CO",
+      "roof": "outdoor",
+      "indoor": false,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": true,
+      "forecast_hour_utc": "2026-12-06T21:00",
+      "location_match": {
+        "lat": 39.73915,
+        "lon": -104.9847,
+        "state_match": true,
+        "matched": "Denver, Colorado, US"
+      },
+      "temp_f": 32.1,
+      "feels_like_f": 27.1,
+      "wind_mph": 1.1,
+      "gust_mph": 9.2,
+      "wind_dir_deg": 355,
+      "wind_dir": "N",
+      "precip_prob_pct": 15,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
+      "notes": [
+        "Mild conditions: no meaningful weather penalty expected."
+      ],
+      "fetched_at": "2026-12-06T04:57:15+00:00"
+    },
+    "nfl-401873104": {
+      "game_id": "nfl-401873104",
+      "venue": "State Farm Stadium",
+      "city": "Glendale",
+      "state": "AZ",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-06T21:00",
+      "location_match": {
+        "lat": 33.53865,
+        "lon": -112.18599,
+        "state_match": true,
+        "matched": "Glendale, Arizona, US"
+      },
+      "temp_f": 63.7,
+      "feels_like_f": 58.5,
+      "wind_mph": 3.5,
+      "gust_mph": 5.8,
+      "wind_dir_deg": 54,
+      "wind_dir": "NE",
+      "precip_prob_pct": 0,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Clear",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-06T04:57:16+00:00"
+    },
+    "nfl-401873106": {
+      "game_id": "nfl-401873106",
+      "venue": "U.S. Bank Stadium",
+      "city": "Minneapolis",
+      "state": "MN",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-06T21:00",
+      "location_match": {
+        "lat": 44.97997,
+        "lon": -93.26384,
+        "state_match": true,
+        "matched": "Minneapolis, Minnesota, US"
+      },
+      "temp_f": 34.6,
+      "feels_like_f": 23.9,
+      "wind_mph": 15.5,
+      "gust_mph": 30.0,
+      "wind_dir_deg": 338,
+      "wind_dir": "NNW",
+      "precip_prob_pct": 0,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-06T04:57:16+00:00"
+    },
+    "nfl-401873105": {
+      "game_id": "nfl-401873105",
+      "venue": "Gillette Stadium",
+      "city": "Foxborough",
+      "state": "MA",
+      "roof": "outdoor",
+      "indoor": false,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": true,
+      "forecast_hour_utc": "2026-12-06T21:00",
+      "location_match": {
+        "lat": 42.06538,
+        "lon": -71.24783,
+        "state_match": true,
+        "matched": "Foxborough, Massachusetts, US"
+      },
+      "temp_f": 39.5,
+      "feels_like_f": 33.8,
+      "wind_mph": 5.9,
+      "gust_mph": 12.5,
+      "wind_dir_deg": 117,
+      "wind_dir": "ESE",
+      "precip_prob_pct": 0,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
+      "notes": [
+        "Mild conditions: no meaningful weather penalty expected."
+      ],
+      "fetched_at": "2026-12-06T04:57:16+00:00"
+    },
+    "nfl-401873107": {
+      "game_id": "nfl-401873107",
+      "venue": "Acrisure Stadium",
+      "city": "Pittsburgh",
+      "state": "PA",
+      "roof": "outdoor",
+      "indoor": false,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": true,
+      "forecast_hour_utc": "2026-12-07T01:00",
+      "location_match": {
+        "lat": 40.44062,
+        "lon": -79.99589,
+        "state_match": true,
+        "matched": "Pittsburgh, Pennsylvania, US"
+      },
+      "temp_f": 56.6,
+      "feels_like_f": 53.0,
+      "wind_mph": 11.1,
+      "gust_mph": 25.7,
+      "wind_dir_deg": 151,
+      "wind_dir": "SSE",
+      "precip_prob_pct": 90,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
+      "notes": [
+        "Breezy or gusty (11 mph, gusts 26): can hurt deep passing and kicking."
+      ],
+      "fetched_at": "2026-12-06T04:57:17+00:00"
+    }
+  }
 }
