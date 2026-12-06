@@ -439,6 +439,32 @@
     `;
   }
 
+
+  // ── Prop record ────────────────────────────────────────────────────────
+  function renderPropRecord() {
+    const rec = state.data.prop_record || {};
+    const graded = rec.graded || 0;
+    if (!graded) {
+      return `
+        <div class="record-strip empty">
+          <span class="rec-title">Prop record</span>
+          <span class="rec-body">Nothing graded yet. Every prop line is written to the repo before
+          kickoff; once the box scores land, each one is scored against what the player actually did.</span>
+        </div>`;
+    }
+    const o = rec.overall || {};
+    const pct = v => (typeof v === "number" ? `${v >= 0 ? "+" : ""}${(v * 100).toFixed(1)}%` : "—");
+    return `
+      <div class="record-strip">
+        <span class="rec-title">Prop record</span>
+        <span class="rec-num">${o.wins ?? 0}–${o.losses ?? 0}${o.pushes ? `–${o.pushes}` : ""}</span>
+        <span class="rec-item"><em>ROI</em><b class="${(o.roi ?? 0) >= 0 ? "pos" : "neg"}">${pct(o.roi)}</b></span>
+        <span class="rec-item"><em>Brier</em><b>${o.brier != null ? o.brier.toFixed(4) : "—"}</b></span>
+        <span class="rec-item"><em>Graded</em><b>${graded.toLocaleString()}</b></span>
+        ${rec.pending ? `<span class="rec-item"><em>Pending</em><b>${rec.pending.toLocaleString()}</b></span>` : ""}
+      </div>`;
+  }
+
   function renderPropsView() {
     const all = allPropsList();
     const q = state.search.trim().toLowerCase();
@@ -494,6 +520,7 @@
           <h2 class="section-title">Player Props Explorer</h2>
           <span class="section-count">${visible.length.toLocaleString()} of ${players.length.toLocaleString()} players · ${shownMarkets.toLocaleString()} of ${filtered.length.toLocaleString()} markets</span>
         </div>
+        ${renderPropRecord()}
         ${visible.length
           ? `<div class="props-grid">${visible.map(g => renderPlayerCard(g, true)).join("")}</div>`
           : `<div class="status-card"><p>No player props match your filter.</p></div>`}

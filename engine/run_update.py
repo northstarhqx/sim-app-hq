@@ -23,7 +23,8 @@ PRO_LEAGUES = ("nba", "nhl", "nfl")
 
 # Steps whose failure must not stop the night's build.
 SOFT_STEPS = ("Market lines", "Market picks", "Settle logged picks",
-              "Game log (recency & rest)", "Form backtest", "Probability calibration")
+              "Game log (recency & rest)", "Form backtest", "Probability calibration",
+              "Player box scores", "Log prop lines", "Settle props")
 
 
 def run_step(label: str, cmd: list[str]) -> bool:
@@ -100,9 +101,14 @@ def main() -> None:
 
     if pro_leagues:
         steps.append(("Player Props Simulation", [PY, "engine/props/simulate_props.py", *pro_leagues, *sim_flags]))
+        # Props are logged before kickoff exactly like picks: the line and the probability go
+        # into git first, so nothing can be re-simulated after the player has played.
+        steps.append(("Log prop lines", [PY, "engine/log_props.py"]))
     # Settle yesterday's card first: the record feeds engine/calibrate.py, and the
     # fitted weights are what today's picks are graded with.
     steps.append(("Settle logged picks", [PY, "engine/settle_picks.py"]))
+    steps.append(("Player box scores", [PY, "engine/ingest/espn_boxscores.py", *leagues, "--days", "7"]))
+    steps.append(("Settle props", [PY, "engine/settle_props.py"]))
     steps.append(("Market picks (model vs posted line)", [PY, "engine/picks.py", "--leagues", *leagues]))
     # Keeps the answer to "does this feature actually help?" current, next to the data.
     steps.append(("Form backtest", [PY, "engine/backtest_form.py"]))

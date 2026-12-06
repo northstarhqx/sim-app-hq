@@ -49,6 +49,12 @@ jobs:
         continue-on-error: true
         run: python engine/backtest_form.py
 
+      # Props are graded from box scores; non-blocking so a missing box score never
+      # takes down the night's build.
+      - name: Show the prop record
+        continue-on-error: true
+        run: python engine/settle_props.py --report
+
       - name: Show the pick record
         continue-on-error: true
         run: python engine/settle_picks.py --report
