@@ -344,6 +344,17 @@ a { color: inherit; }
 .sim-notes .gaps-list { margin-top: 12px; }
 .sim-notes .gaps-list b { color: var(--ink); font-weight: 600; }
 
+/* ── stage 5: walk the slate from inside the drawer ──────────────────────── */
+.drawer-nav { display: flex; align-items: center; gap: 4px; margin-left: auto; }
+.drawer-arrow {
+  width: 28px; height: 28px; border-radius: 7px; display: grid; place-items: center;
+  font-size: 16px; line-height: 1; color: var(--ink-2);
+  border: 1px solid var(--line); transition: color .18s, border-color .18s, background .18s;
+}
+.drawer-arrow:hover { color: #fff; border-color: var(--line-2); background: #10151d; }
+.drawer-pos { font-family: var(--mono); font-size: 9.5px; letter-spacing: .08em; color: var(--ink-3); min-width: 38px; text-align: center; }
+.game-card:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
 /* ── stage 2: one card per player, 50/50-first ordering ──────────────────── */
 .pm-team { color: var(--ink-3); font-weight: 500; }
 .pm-list { display: grid; gap: 2px; margin-top: 12px; }

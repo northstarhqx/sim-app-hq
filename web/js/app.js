@@ -545,9 +545,9 @@
   }
 
   // ---- Detail Drawer ----
-  function openDrawer(gameId) {
+  function openDrawer(gameId, opts = {}) {
     state.activeGameId = gameId;
-    state.drawerTab = "sim";
+    if (!opts.keepTab) state.drawerTab = "sim";
     state.drawerPropsTeam = "ALL";
     renderDrawer();
     els.backdrop.classList.add("open");
@@ -558,6 +558,7 @@
   }
 
   function closeDrawer() {
+    state.activeGameId = null;
     els.backdrop.classList.remove("open");
     els.drawer.classList.remove("open");
     els.backdrop.setAttribute("aria-hidden", "true");
@@ -832,6 +833,39 @@
     return `<div class="news-grid">${matched.map(renderNewsCard).join("")}</div>`;
   }
 
+
+  /* ── Stepping through the slate without closing the drawer ─────────────── */
+  function navOrderIds() {
+    const q = state.search.trim().toLowerCase();
+    const order = ["NBA", "NHL", "NFL"].includes(state.view) ? [state.view] : ["NBA", "NHL", "NFL"];
+    const ids = [];
+    for (const sp of order) {
+      for (const g of state.data.games || []) {
+        if (g.sport === sp && matchesSearch(g, q)) ids.push(g.id);
+      }
+    }
+    return ids;
+  }
+
+  function drawerStep(dir) {
+    const ids = navOrderIds();
+    if (!ids.length || !state.activeGameId) return;
+    const i = ids.indexOf(state.activeGameId);
+    if (i === -1) return;
+    openDrawer(ids[(i + dir + ids.length) % ids.length], { keepTab: true });
+  }
+
+  function cardStep(dir) {
+    const cards = Array.from(document.querySelectorAll(".game-card"));
+    if (!cards.length) return;
+    const active = document.activeElement && document.activeElement.closest
+      ? document.activeElement.closest(".game-card") : null;
+    const i = active ? cards.indexOf(active) : -1;
+    const next = cards[(i + dir + cards.length) % cards.length];
+    next.focus({ preventScroll: true });
+    next.scrollIntoView({ block: "center", behavior: "smooth" });
+  }
+
   function renderDrawer() {
     const g = (state.data.games || []).find(x => x.id === state.activeGameId);
     if (!g) return;
@@ -843,6 +877,10 @@
     els.drawerSport.textContent = g.sport;
     els.drawerSport.setAttribute("data-sport", g.sport);
     els.drawerTime.textContent = `${fmtTime(g.start_time)} · ${g.venue?.name || ""}`;
+
+    const ids = navOrderIds();
+    const pos = document.getElementById("drawer-pos");
+    if (pos) pos.textContent = ids.length ? `${ids.indexOf(g.id) + 1} / ${ids.length}` : "—";
 
     els.drawerScoreboard.innerHTML = `
       <div class="sb-team">
@@ -898,11 +936,18 @@
     });
 
     document.addEventListener("keydown", e => {
-      if (e.key === "/" && document.activeElement !== els.search) {
+      const typing = /^(INPUT|SELECT|TEXTAREA)$/.test(document.activeElement?.tagName || "");
+      if (e.key === "/" && document.activeElement !== els.search && !typing) {
         e.preventDefault();
         els.search.focus();
       } else if (e.key === "Escape") {
         closeDrawer();
+      } else if (state.activeGameId && e.key === "ArrowRight") {
+        e.preventDefault(); drawerStep(1);
+      } else if (state.activeGameId && e.key === "ArrowLeft") {
+        e.preventDefault(); drawerStep(-1);
+      } else if (!state.activeGameId && !typing && (e.key === "j" || e.key === "k")) {
+        e.preventDefault(); cardStep(e.key === "j" ? 1 : -1);
       }
     });
 
@@ -971,6 +1016,11 @@
         renderMain();
       }
     });
+
+    const prevBtn = document.getElementById("drawer-prev");
+    const nextBtn = document.getElementById("drawer-next");
+    if (prevBtn) prevBtn.addEventListener("click", () => drawerStep(-1));
+    if (nextBtn) nextBtn.addEventListener("click", () => drawerStep(1));
 
     els.drawerClose.addEventListener("click", closeDrawer);
     els.backdrop.addEventListener("click", closeDrawer);

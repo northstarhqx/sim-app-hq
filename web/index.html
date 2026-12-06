@@ -64,7 +64,7 @@
         <input id="search-input" type="search" placeholder="Search teams, players, props, venues…" autocomplete="off" spellcheck="false" aria-label="Search slate" />
         <kbd>/</kbd>
       </div>
-      <div class="toolbar-hint">Press <b>/</b> to search · <b>↵</b> opens the model · <b>esc</b> closes</div>
+      <div class="toolbar-hint">Press <b>/</b> to search · <b>↵</b> opens the model · <b>←</b> <b>→</b> steps matchups · <b>j</b>/<b>k</b> walks the board · <b>esc</b> closes</div>
     </section>
 
     <div id="sub-toolbar" class="sub-toolbar hidden"></div>
@@ -93,6 +93,11 @@
       <div class="drawer-title-row">
         <span class="sport-badge" id="drawer-sport-badge" data-sport="NBA">NBA</span>
         <span class="drawer-meta-time" id="drawer-meta-time">—</span>
+        <div class="drawer-nav">
+          <button class="drawer-arrow" id="drawer-prev" type="button" aria-label="Previous matchup">‹</button>
+          <span class="drawer-pos" id="drawer-pos">—</span>
+          <button class="drawer-arrow" id="drawer-next" type="button" aria-label="Next matchup">›</button>
+        </div>
         <button class="drawer-close" id="drawer-close" type="button" aria-label="Close matchup detail">
           <svg viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" /></svg>
         </button>
