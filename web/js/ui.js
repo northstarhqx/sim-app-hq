@@ -1,5 +1,5 @@
 /* ==========================================================================
-   APEX SIM — ARENA UI
+   VELO PICKS — ARENA UI
    Presentation only: Athens clock, card reveals, header state, keyboard.
    app.js owns the data, filters and the matchup drawer.
    ========================================================================== */
