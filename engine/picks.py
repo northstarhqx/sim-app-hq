@@ -29,6 +29,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import config  # noqa: E402
 import dist_util  # noqa: E402
+import prop_picks  # noqa: E402
 
 LEAGUES = ["nba", "nhl", "nfl", "ncaab", "ncaaf"]
 
@@ -71,7 +72,12 @@ def league_weight(league: str) -> float:
     return MARKET_WEIGHT_BY_LEAGUE.get(lg, MARKET_WEIGHT)
 
 
-MAX_PICKS = 8            # a daily card people can actually read
+MAX_PICKS = 20           # the value card: every gradeable side, not an arbitrary eight
+MAX_PER_GAME = 2         # a moneyline and a total can both be worth saying
+CONF_MIN = 0.62          # confidence lane: the model's own probability on that side
+CONF_MAX = 12
+PROP_MAX = 12
+PARLAY_MAX = 3
 PRICE_FLOOR = -450.0     # ignore lottery-ticket dogs and unwieldy favourites
 PRICE_CEIL = 450.0
 
@@ -321,6 +327,158 @@ def evaluate_game(sim_game: dict, line: dict) -> dict | None:
     }
 
 
+def decimal_odds(price):
+    ml = float(price)
+    return 1.0 + (100.0 / abs(ml) if ml < 0 else ml / 100.0)
+
+
+def american_from_decimal(dec: float) -> float:
+    if dec <= 1.0:
+        return 0.0
+    if dec >= 2.0:
+        return round((dec - 1.0) * 100.0)
+    return round(-100.0 / (dec - 1.0))
+
+
+def confidence_candidates(picks: list[dict]) -> list[dict]:
+    """Every side of every game market the model likes in absolute terms.
+
+    This is the lane that answers "I want the ones that are likely to come in".
+    It is deliberately separated from the graded card: probability is not edge,
+    and a 75% favourite at -400 is a worse bet than a 45% dog at +250.
+    """
+    out = []
+    for p in picks:
+        for e in p.get("edges") or []:
+            if e.get("model_prob") is None or e.get("price") is None:
+                continue
+            if e["model_prob"] < CONF_MIN:
+                continue
+            price = float(e["price"])
+            if not (PRICE_FLOOR <= price <= PRICE_CEIL):
+                continue
+            out.append({
+                "game_id": p.get("game_id"), "sport": p.get("sport"),
+                "start_time": p.get("start_time"), "home": p.get("home"), "away": p.get("away"),
+                "market": e.get("market"), "side": e.get("side"), "line": e.get("line"),
+                "side_line": e.get("side_line"), "label": e.get("label"),
+                "price": price, "price_source": e.get("price_source"),
+                "model_prob": e.get("model_prob"), "market_prob": e.get("market_prob"),
+                "blended_prob": e.get("blended_prob"), "edge": e.get("edge"),
+                "ev_pct": e.get("ev_pct"),
+                "conf": round(float(e["model_prob"]), 4),
+                "kind": "game",
+            })
+    out.sort(key=lambda c: (c["conf"], c["ev_pct"] or 0.0), reverse=True)
+    # one per game, so twelve cards are twelve games and not two teams
+    seen, kept = set(), []
+    for c in out:
+        if c["game_id"] in seen:
+            continue
+        seen.add(c["game_id"])
+        kept.append(c)
+    return kept[:CONF_MAX]
+
+
+def prop_candidates(games: list[dict]) -> list[dict]:
+    """Prop lines a book would actually deal, backed the way the model leans."""
+    out = []
+    for g in games:
+        for item in prop_picks.select(g.get("props") or []):
+            out.append({
+                "game_id": g.get("id"), "sport": g.get("sport"),
+                "start_time": g.get("start_time"),
+                "home": (g.get("teams") or {}).get("home", {}).get("abbr"),
+                "away": (g.get("teams") or {}).get("away", {}).get("abbr"),
+                "player": item["player"], "team": item["team"], "pos": item.get("pos"),
+                "stat": item["stat"], "stat_label": item["label"],
+                "market": "prop", "side": item["side"], "line": item["line"],
+                "price": DEFAULT_PRICE, "price_source": "standard -110",
+                "model_prob": item["prob"], "market_prob": None, "blended_prob": None,
+                "edge": None, "ev_pct": None,
+                "conf": item["prob"], "starter": item["starter"], "kind": "prop",
+                "label": f'{item["player"]} {item["side"]} {item["line"]:g} {item["label"]}',
+            })
+    out.sort(key=lambda c: (c["starter"], c["conf"]), reverse=True)
+    seen_players, per_stat, kept = set(), {}, []
+    for c in out:
+        if c["player"] in seen_players:
+            continue
+        stat = c.get("stat") or "?"
+        if per_stat.get(stat, 0) >= prop_picks.MAX_PER_STAT:
+            continue
+        seen_players.add(c["player"])
+        per_stat[stat] = per_stat.get(stat, 0) + 1
+        kept.append(c)
+    return kept[:PROP_MAX]
+
+
+def build_parlays(legs: list[dict]) -> list[dict]:
+    """Tickets from the most confident legs, across different games.
+
+    Built to answer the question people actually ask ("what would a safe-looking
+    ticket pay?"), with the combined probability and EV shown rather than implied.
+    If the legs are priced out of value, the number says so.
+    """
+    pool = [l for l in legs if l.get("price") is not None]
+    pool.sort(key=lambda l: l["conf"], reverse=True)
+    tickets = []
+    used_keys = set()
+    def leg_key(l):
+        return (l.get("game_id"), l.get("market"))
+    for size in (3, 2):
+        # a second ticket that repeats the first one's legs is the same ticket
+        pool.sort(key=lambda l: (leg_key(l) in used_keys, -l["conf"]))
+        chosen, used_games, used_sports = [], set(), set()
+        for leg in pool:
+            if len(chosen) == size:
+                break
+            if leg["game_id"] in used_games:
+                continue
+            # spread the ticket across sports rather than stacking one game's story
+            if leg["sport"] in used_sports and len(chosen) < size - 1:
+                continue
+            chosen.append(leg)
+            used_games.add(leg["game_id"])
+            used_sports.add(leg["sport"])
+        if len(chosen) < size:
+            continue
+        for l in chosen:
+            used_keys.add(leg_key(l))
+        prob = 1.0
+        dec = 1.0
+        for leg in chosen:
+            # blended, not raw: the raw model probability is the number the market
+            # has already been allowed to correct, so compounding it would invent edge
+            prob *= float(leg.get("blended_prob") or leg.get("model_prob") or leg["conf"])
+            dec *= decimal_odds(leg["price"])
+        price = american_from_decimal(dec)
+        ev = prob * (dec - 1.0) - (1.0 - prob)
+        tickets.append({
+            "game_id": f'parlay-{size}-{(chosen[0].get("game_id") or "")[:8]}',
+            "sport": " / ".join(sorted({l["sport"] for l in chosen})),
+            "start_time": min((l.get("start_time") or "") for l in chosen) or None,
+            "home": None, "away": None,
+            "legs": [{"label": l.get("label"), "sport": l.get("sport"), "price": l.get("price"),
+                      "model_prob": l.get("model_prob"), "conf": l.get("conf"),
+                      "game_id": l.get("game_id"), "market": l.get("market"),
+                      "side": l.get("side"), "side_line": l.get("side_line"),
+                      "line": l.get("line"), "player": l.get("player"),
+                      "price_source": l.get("price_source")} for l in chosen],
+            "best": {
+                "market": "parlay", "side": "multi", "label": f"{size}-leg ticket",
+                "price": price, "price_source": "combined",
+                "model_prob": round(prob, 4), "market_prob": None,
+                "blended_prob": round(prob, 4), "edge": None,
+                "ev_pct": round(ev * 100.0, 2), "conf": round(prob, 4), "legs": size,
+            },
+            "kind": "parlay", "legs_count": size,
+        })
+    for t in tickets:
+        t["conf"] = t["best"]["conf"]
+    return tickets
+
+
 def log_history(picks: list[dict], meta: dict) -> int:
     """Append this run's graded picks to the immutable history file.
 
@@ -335,7 +493,7 @@ def log_history(picks: list[dict], meta: dict) -> int:
         for line in path.read_text().splitlines():
             try:
                 prev = json.loads(line)
-                seen.add((prev.get("game_id"), prev.get("market")))
+                seen.add((prev.get("game_id"), prev.get("market"), prev.get("lane")))
             except json.JSONDecodeError:
                 continue
 
@@ -343,9 +501,9 @@ def log_history(picks: list[dict], meta: dict) -> int:
     rows = []
     for pick in picks:
         best = pick.get("best") or {}
-        if not best.get("grade"):
+        if not (best.get("grade") or pick.get("lane") in ("CONFIDENCE", "PARLAY")):
             continue
-        key = (pick.get("game_id"), best.get("market"))
+        key = (pick.get("game_id"), best.get("market"), pick.get("lane"))
         if key in seen:
             continue
         seen.add(key)
@@ -355,7 +513,13 @@ def log_history(picks: list[dict], meta: dict) -> int:
             "sport": pick.get("sport"),
             "date_et": None,
             "start_time": pick.get("start_time"),
+            "lane": pick.get("lane") or "VALUE",
             "market": best.get("market"),
+            "player": best.get("player"),
+            "stat": best.get("stat"),
+            "conf": best.get("conf"),
+            "ev_pct": best.get("ev_pct"),
+            "legs": best.get("legs"),
             "side": best.get("side"),
             "line": best.get("line"),
             "side_line": best.get("side_line"),
@@ -386,6 +550,7 @@ def main() -> None:
     leagues = args.leagues or LEAGUES
 
     picks = []
+    all_games = []
     scanned = 0
     for lg in leagues:
         sim = load(f"sim_{lg}.json")
@@ -394,6 +559,7 @@ def main() -> None:
             continue
         lines = odds.get("games") or {}
         for g in sim.get("games") or []:
+            all_games.append(g)
             line = lines.get(g.get("id"))
             if not line:
                 continue
@@ -403,34 +569,102 @@ def main() -> None:
                 pick["sport"] = (g.get("sport") or lg.upper())
                 picks.append(pick)
 
+    # ---- VALUE: every graded side, two per game at most, in edge order ----
     picks.sort(key=lambda p: p["best"]["edge"], reverse=True)
-    graded_picks = [p for p in picks if p["best"].get("grade")]
-    for i, p in enumerate(graded_picks):
-        p["on_card"] = i < MAX_PICKS
+    value = []
+    per_game = {}
     for p in picks:
-        p.setdefault("on_card", False)
-    picks = graded_picks + [p for p in picks if not p.get("on_card")]
+        gid = p.get("game_id")
+        if per_game.get(gid, 0) >= MAX_PER_GAME:
+            continue
+        per_game[gid] = per_game.get(gid, 0) + 1
+        if not p["best"].get("grade"):
+            continue
+        p["lane"] = "VALUE"
+        value.append(p)
+    value = value[:MAX_PICKS]
+    on_card_ids = {id(v) for v in value}
+    for p in picks:
+        p.setdefault("lane", "VALUE")
+        p["on_card"] = id(p) in on_card_ids
 
-    counts = {name: sum(1 for p in picks if p["best"].get("grade") == name) for name, _ in GRADES}
-    counts["CARD"] = sum(1 for p in picks if p.get("on_card"))
+    # ---- CONFIDENCE: the sides most likely to come in, price and EV beside them ----
+    conf = confidence_candidates(picks)
+    for c in conf:
+        c["lane"] = "CONFIDENCE"
+
+    # ---- PROPS: the lines a book would deal, backed the way the model leans ----
+    props = prop_candidates(all_games)
+    for pr in props:
+        pr["lane"] = "PROP"
+
+    # ---- PARLAYS: built from the most confident legs, legs listed ----
+    parlays = build_parlays([c for c in conf])
+    for t in parlays:
+        t["lane"] = "PARLAY"
+
+    counts = {name: sum(1 for p in value if p["best"].get("grade") == name) for name, _ in GRADES}
+    counts["CARD"] = len(value)
+
+    def card_item(obj):
+        """One shape for the four lanes, so the page renders one card component."""
+        # value picks carry a nested "best"; confidence/prop rows are already flat
+        best = obj.get("best") or obj
+        return {
+            "lane": obj.get("lane"), "game_id": obj.get("game_id"), "sport": obj.get("sport"),
+            "start_time": obj.get("start_time"), "home": obj.get("home"), "away": obj.get("away"),
+            "player": obj.get("player"), "team": obj.get("team"), "stat": obj.get("stat"),
+            "stat_label": obj.get("stat_label"), "starter": obj.get("starter"),
+            "legs": obj.get("legs") or [],
+            "best": {
+                "label": best.get("label"), "market": best.get("market"),
+                "side": best.get("side"), "line": best.get("line"),
+                "side_line": best.get("side_line"), "price": best.get("price"),
+                "price_source": best.get("price_source"), "grade": best.get("grade"),
+                "model_prob": best.get("model_prob"), "market_prob": best.get("market_prob"),
+                "blended_prob": best.get("blended_prob"), "edge": best.get("edge"),
+                "ev_pct": best.get("ev_pct"), "conf": best.get("conf"),
+                "player": obj.get("player"), "stat": obj.get("stat"),
+                "legs": best.get("legs"),
+            },
+        }
+
+    card = [card_item(p) for p in value]
+    card += [card_item(c) for c in conf]
+    card += [card_item(pr) for pr in props]
+    card += [card_item(t) for t in parlays]
 
     out = {
         "meta": {
             "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             "games_scanned": scanned,
-            "games_with_pick": len(graded_picks),
+            "games_with_pick": len({p["game_id"] for p in value}),
             "grades": counts,
             "thresholds": {name: floor for name, floor in GRADES},
             "market_weight": MARKET_WEIGHT,
             "market_weight_by_league": MARKET_WEIGHT_BY_LEAGUE,
             "max_picks": MAX_PICKS,
+            "lanes": {
+                "VALUE": len(value), "CONFIDENCE": len(conf),
+                "PROP": len(props), "PARLAY": len(parlays),
+            },
+            "lane_rules": {
+                "VALUE": f"edge >= {min(floor for _, floor in GRADES) * 100:.0f}%, two per game at most",
+                "CONFIDENCE": f"model probability >= {CONF_MIN * 100:.0f}%, one per game",
+                "PROP": f"nearest line, model side {prop_picks.PROB_MIN * 100:.0f}-{prop_picks.PROB_MAX * 100:.0f}% (what a -110 price looks like)",
+                "PARLAY": "3-leg and 2-leg tickets from the most confident legs, different games",
+            },
             "note": ("Edge = blended probability minus the de-vigged market probability. "
                      "The model is pulled 70% of the way toward the market before grading, "
                      "because the market forecasts better than the simulation. Lines come from "
-                     "the ESPN feed (provider shown per pick); spread and total prices are the "
-                     "standard -110 unless the feed posts one."),
+                     "the ESPN feed; spread and total prices are the standard -110 unless the "
+                     "feed posts one. Prop markets post no price, so their ROI is graded at -110."),
         },
-        "picks": picks,
+        "picks": value,
+        "confidence": conf,
+        "props": props,
+        "parlays": parlays,
+        "card": card,
     }
 
     config.DATA_DIR.mkdir(exist_ok=True)
@@ -441,16 +675,28 @@ def main() -> None:
     for name, _ in GRADES:
         print(f"  {name:<6}{counts[name]:>3}")
     print(f"  CARD  {counts['CARD']:>3}")
+    print(f"Confidence lane: {len(conf)} | props: {len(props)} | parlays: {len(parlays)}")
     print()
-    if graded_picks:
+    if value:
         print(f"{'GRADE':<6}{'LEAGUE':<6}{'PICK':<26}{'EDGE':>7}{'RAW':>7}{'EV%':>7}  MARKET")
-        for p in graded_picks[:MAX_PICKS]:
+        for p in value:
             b = p["best"]
             print(f"{b['grade']:<6}{p['sport']:<6}{b['label'][:25]:<26}"
                   f"{b['edge'] * 100:>6.1f}{b['raw_edge'] * 100:>7.1f}{b['ev_pct']:>7.1f}  {b['market']}")
     else:
         print("No play clears the thresholds today. That is a normal outcome.")
-    logged = log_history(picks, out["meta"])
+    if conf:
+        print("\nConfidence lane (probability, then what the price pays):")
+        for c in conf[:6]:
+            print(f"  {c['sport']:<6}{c['label'][:26]:<28}{c['conf'] * 100:>5.1f}%"
+                  f"  price {c['price']:+.0f}  EV {c['ev_pct']:>6.1f}%")
+    if parlays:
+        print("\nTickets:")
+        for t in parlays:
+            print(f"  {t['legs_count']}-leg  {t['best']['model_prob'] * 100:>5.1f}%"
+                  f"  price {t['best']['price']:+.0f}  EV {t['best']['ev_pct']:>6.1f}%")
+
+    logged = log_history(card, out["meta"])
     if logged:
         print(f"Logged {logged} graded pick(s) to data/pick_history.jsonl (locked before kickoff)")
     print(f"\nSaved to: {path}")

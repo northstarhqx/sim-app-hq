@@ -349,6 +349,7 @@ def main() -> None:
         "overall": bucket(graded),
         "by_league": {},
         "by_stat": {},
+        "picks": bucket([r for r in graded if r.get("pick")]),
         "calibration": calibration(graded),
         "recent": [
             {"player": r["player"], "stat": r["stat"], "line": r["line"],

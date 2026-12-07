@@ -1598,3 +1598,46 @@ body[data-view]:not([data-view="all"]) #search-row { padding-top: 10px; }
 .record-strip.empty::before { display: none; }
 .record-strip.empty .rec-title { color: var(--accent-soft); }
 .record-strip.empty .rec-body { font-size: var(--t-body); color: var(--ink-3); }
+
+/* ==========================================================================
+   17. Four lanes
+   Value, confidence, props and tickets are different questions. They share a
+   card so the page stays one page, and each prints the number that lets you
+   judge it: edge for value, EV for confidence, chance for a ticket.
+   ========================================================================== */
+.lane-group { padding-bottom: 2px; }
+.lane-chip b { color: var(--ink-3); font-weight: 500; }
+.lane-chip.active b { color: var(--accent-soft); }
+
+.pk-grade.conf {
+  background: rgba(123, 116, 240, .16); color: var(--accent-soft);
+  border-color: rgba(123, 116, 240, .28);
+}
+.pk-grade.starter { background: none; color: var(--ink-3); border-color: var(--line); }
+
+.conf-meter, .prop-pick-bar {
+  position: relative; height: 5px; border-radius: 99px; overflow: hidden;
+  background: rgba(255, 255, 255, .06); margin: 4px 0 2px;
+}
+.conf-meter i, .prop-pick-bar i {
+  display: block; height: 100%; border-radius: 99px;
+  background: linear-gradient(90deg, #6f66e8, #a89fff);
+}
+.prop-pick-bar i { background: linear-gradient(90deg, rgba(123,116,240,.5), var(--accent-soft)); }
+
+.conf-pick { border-color: rgba(123, 116, 240, .22); }
+
+.ticket-legs { list-style: none; margin: 10px 0 2px; padding: 0; display: grid; gap: 6px; }
+.ticket-legs li { display: flex; align-items: baseline; gap: 8px; font-size: var(--t-body); }
+.ticket-legs li span {
+  font-family: var(--mono); font-size: 9px; color: var(--ink-3);
+  width: 14px; height: 14px; border-radius: 50%; border: 1px solid var(--line);
+  display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto;
+}
+.ticket-legs li b { font-weight: 500; color: var(--ink); flex: 1 1 auto; min-width: 0; }
+.ticket-legs li em {
+  font-style: normal; font-family: var(--mono); font-size: var(--t-data); color: var(--ink-2);
+}
+.pick-card.ticket { background: linear-gradient(180deg, rgba(30,27,52,.62), rgba(13,12,23,.6)); }
+.pk-stat b.pos { color: var(--accent-soft); }
+.pk-stat b.neg { color: #f0809a; }

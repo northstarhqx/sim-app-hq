@@ -172,9 +172,32 @@ def finish_bucket(bucket: dict) -> dict:
     return bucket
 
 
+def settle_parlay(entry: dict, settled_index: dict) -> str | None:
+    """A ticket wins when every leg wins. None means a leg is still open.
+
+    Legs are ordinary logged picks, so they are settled by the same code and the
+    ticket reads their results rather than re-grading anything.
+    """
+    legs = entry.get("legs") or []
+    if not legs:
+        return None
+    outcomes = []
+    for leg in legs:
+        key = (leg.get("game_id"), leg.get("market"), "CONFIDENCE")
+        found = settled_index.get(key) or settled_index.get((leg.get("game_id"), leg.get("market"), "VALUE"))
+        if not found:
+            return None
+        outcomes.append(found)
+    if any(o == "lost" for o in outcomes):
+        return "lost"
+    if all(o == "won" for o in outcomes):
+        return "won"
+    return "push"
+
+
 def build_record(results: list[dict]) -> dict:
     overall = blank_bucket()
-    by_grade, by_league, by_market, by_card = {}, {}, {}, {}
+    by_grade, by_league, by_market, by_card, by_lane = {}, {}, {}, {}, {}
     for entry in results:
         result = entry["result"]
         add_to_bucket(overall, entry, result)
@@ -185,8 +208,11 @@ def build_record(results: list[dict]) -> dict:
         card_key = "on_card" if entry.get("on_card") else "off_card"
         by_card.setdefault(card_key, blank_bucket())
         add_to_bucket(by_card[card_key], entry, result)
+        lane_key = entry.get("lane") or "VALUE"
+        by_lane.setdefault(lane_key, blank_bucket())
+        add_to_bucket(by_lane[lane_key], entry, result)
 
-    for bucket_map in (by_grade, by_league, by_market, by_card):
+    for bucket_map in (by_grade, by_league, by_market, by_card, by_lane):
         for bucket in bucket_map.values():
             finish_bucket(bucket)
     finish_bucket(overall)
@@ -204,6 +230,7 @@ def build_record(results: list[dict]) -> dict:
         "by_league": by_league,
         "by_market": by_market,
         "by_card": by_card,
+        "by_lane": by_lane,
         "recent": recent,
     }
 
@@ -226,6 +253,10 @@ def main() -> None:
     done = {(r.get("game_id"), r.get("market")) for r in results}
 
     pending = [h for h in history if (h.get("game_id"), h.get("market")) not in done]
+
+    # tickets settle from their legs, never from the scoreboard directly
+    parlay_pending = [h for h in pending if h.get("market") == "parlay"]
+    pending = [h for h in pending if h.get("market") != "parlay"]
     print(f"History: {len(history)} pick(s) | already settled: {len(results)} | pending: {len(pending)}")
     if not pending:
         print("Nothing new to settle.")
@@ -267,6 +298,28 @@ def main() -> None:
             for record in newly:
                 fh.write(json.dumps(record) + "\n")
         results.extend(newly)
+
+    if parlay_pending:
+        index = {(r.get("game_id"), r.get("market"), r.get("lane")): r.get("result")
+                 for r in results}
+        resolved = []
+        for entry in parlay_pending:
+            outcome = settle_parlay(entry, index)
+            if outcome is None:
+                continue
+            record = dict(entry)
+            record.update({
+                "result": outcome,
+                "settled_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+            })
+            resolved.append(record)
+            pending = [h for h in pending if h is not entry]
+        if resolved:
+            with results_path.open("a") as fh:
+                for record in resolved:
+                    fh.write(json.dumps(record) + "\n")
+            results.extend(resolved)
+            print(f"  tickets: settled {len(resolved)}")
 
     record_block = build_record(results)
     settled_keys = {(r.get("game_id"), r.get("market")) for r in results}

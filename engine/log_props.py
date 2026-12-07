@@ -18,6 +18,15 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 HISTORY = "prop_history.jsonl"
+
+# Which of the published lines are actually picks: the ones a book would deal
+# near -110, backed the way the model leans. Same function engine/picks.py uses,
+# so the card and the record can never disagree about which line was picked.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+try:
+    import prop_picks
+except Exception:                                # pragma: no cover
+    prop_picks = None
 LEAGUES = {"nba": "NBA", "nfl": "NFL", "nhl": "NHL"}
 
 
@@ -54,6 +63,9 @@ def main() -> None:
                 continue
             doc = json.loads(src.read_text())
             for game_id, rows in (doc.get("games") or {}).items():
+                picked = set()
+                if prop_picks is not None:
+                    picked = {prop_picks.key_of(item) for item in prop_picks.select(rows)}
                 for row in rows or []:
                     for line_block in row.get("lines") or []:
                         key = (game_id, row.get("player"), row.get("stat"), line_block.get("line"))
@@ -70,6 +82,7 @@ def main() -> None:
                             "line": line_block.get("line"),
                             "over_prob": line_block.get("over_prob"),
                             "mean": row.get("mean"),
+                            "pick": (row.get("player"), row.get("stat"), line_block.get("line")) in picked,
                         }) + "\n")
                         added += 1
     total = sum(1 for _ in path.open())

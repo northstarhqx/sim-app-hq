@@ -15,6 +15,7 @@
     propsLimit: 36,
     newsSport: "ALL",
     newsMatchedOnly: false,
+    picksLane: "VALUE",   // VALUE | CONFIDENCE | PROP | PARLAY
     picksGrade: "ALL",    // ALL | PLAY | LEAN | WATCH
     picksSport: "ALL",
     picksCardOnly: true,
@@ -666,31 +667,121 @@
     `;
   }
 
-  function renderPickCard(p) {
-    const b = p.best || {};
+  const LANES = {
+    VALUE: { title: "The card", note: "value" },
+    CONFIDENCE: { title: "Likely to land", note: "confidence" },
+    PROP: { title: "Player props", note: "props" },
+    PARLAY: { title: "Tickets", note: "parlays" },
+  };
+
+  function laneItems(lane) {
+    const q = state.search.trim().toLowerCase();
+    return (state.data.picks_card || []).filter(c => c.lane === lane).filter(c => {
+      const b = c.best || {};
+      if (lane === "VALUE") {
+        if (state.picksGrade !== "ALL" && b.grade !== state.picksGrade) return false;
+      }
+      if (state.picksSport !== "ALL" && c.sport !== state.picksSport) return false;
+      if (q) {
+        const hay = `${c.away || ""} ${c.home || ""} ${c.player || ""} ${c.sport} ${b.label || ""} ${(c.legs || []).map(l => l.label).join(" ")}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+  }
+
+  function laneRecord(lane) {
+    const rec = state.data.pick_record || {};
+    if (lane === "PROP") return (state.data.prop_record || {}).picks || null;
+    const bucket = (rec.by_lane || {})[lane];
+    return bucket && bucket.n ? bucket : null;
+  }
+
+  function priceText(b) {
+    if (b.price == null) return "--";
+    const p = fmtOdds(b.price);
+    return b.price_source === "posted" ? p : `${p} <em>std</em>`;
+  }
+
+  function renderLaneCard(c) {
+    const b = c.best || {};
+    const lane = c.lane;
+
+    if (lane === "PARLAY") {
+      const legs = c.legs || [];
+      return `
+        <article class="pick-card ticket" data-game-id="${esc(c.game_id)}" tabindex="0"
+                 aria-label="${legs.length}-leg ticket">
+          <div class="pk-head">
+            <span class="sport-badge" data-sport="MULTI">${legs.length} LEG</span>
+            <span class="pk-match">${esc(c.sport || "")}</span>
+            <span class="pk-grade conf">TICKET</span>
+          </div>
+          <div class="pk-label">${fmtPct(b.model_prob, 1)} to land</div>
+          <div class="pk-sub">COMBINED · ${fmtOdds(b.price)}</div>
+          <ol class="ticket-legs">
+            ${legs.map((l, i) => `<li><span>${i + 1}</span><b>${esc(l.label || "")}</b><em>${fmtOdds(l.price)}</em></li>`).join("")}
+          </ol>
+          <div class="pk-foot">
+            <span class="pk-stat"><em>Chance</em><b>${fmtPct(b.model_prob, 1)}</b></span>
+            <span class="pk-stat"><em>Pays</em><b>${fmtOdds(b.price)}</b></span>
+            <span class="pk-stat"><em>EV</em><b class="${(b.ev_pct ?? 0) >= 0 ? "pos" : "neg"}">${(b.ev_pct ?? 0) >= 0 ? "+" : ""}${(b.ev_pct ?? 0).toFixed(1)}%</b></span>
+          </div>
+        </article>`;
+    }
+
+    if (lane === "PROP") {
+      return `
+        <article class="pick-card prop-pick" data-game-id="${esc(c.game_id)}" tabindex="0"
+                 aria-label="${esc(b.label || "")}">
+          <div class="pk-head">
+            <span class="sport-badge" data-sport="${esc(c.sport)}">${esc(c.sport)}</span>
+            <span class="pk-match">${esc(c.away || "")} @ ${esc(c.home || "")}</span>
+            ${c.starter ? `<span class="pk-grade starter">STARTER</span>` : ""}
+          </div>
+          <div class="pk-label">${esc(c.player || "")}</div>
+          <div class="pk-sub">${esc((c.stat_label || b.stat || "").toUpperCase())} · ${esc(b.side || "")} ${b.line != null ? b.line : ""}</div>
+          <div class="prop-pick-bar"><i style="width:${((b.model_prob || 0) * 100).toFixed(1)}%"></i></div>
+          <div class="pk-foot">
+            <span class="pk-stat"><em>Model</em><b>${fmtPct(b.model_prob, 1)}</b></span>
+            <span class="pk-stat"><em>Line</em><b>${b.line != null ? b.line : "--"}</b></span>
+            <span class="pk-stat"><em>Price</em><b>${priceText(b)}</b></span>
+          </div>
+        </article>`;
+    }
+
+    // VALUE and CONFIDENCE share a card; only what the foot reports changes
+    const isConf = lane === "CONFIDENCE";
     const grade = String(b.grade || "").toLowerCase();
-    const priceTag = b.price_source === "posted" ? fmtOdds(b.price) : `${fmtOdds(b.price)} <em>std</em>`;
     return `
-      <article class="pick-card grade-${esc(grade)}" data-game-id="${esc(p.game_id)}" tabindex="0"
-               aria-label="${esc(p.away)} at ${esc(p.home)} — ${esc(b.label)}">
+      <article class="pick-card ${isConf ? "conf-pick" : `grade-${esc(grade)}`}" data-game-id="${esc(c.game_id)}" tabindex="0"
+               aria-label="${esc(c.away || "")} at ${esc(c.home || "")} — ${esc(b.label || "")}">
         <div class="pk-head">
-          <span class="sport-badge" data-sport="${esc(p.sport)}">${esc(p.sport)}</span>
-          <span class="pk-match">${esc(p.away)} @ ${esc(p.home)}</span>
-          <span class="pk-grade ${esc(grade)}">${esc(b.grade)}</span>
+          <span class="sport-badge" data-sport="${esc(c.sport)}">${esc(c.sport)}</span>
+          <span class="pk-match">${esc(c.away || "")} @ ${esc(c.home || "")}</span>
+          ${isConf
+            ? `<span class="pk-grade conf">${fmtPct(b.model_prob, 0)}</span>`
+            : `<span class="pk-grade ${esc(grade)}">${esc(b.grade || "")}</span>`}
         </div>
-        <div class="pk-label">${esc(b.label)}</div>
-        <div class="pk-sub">${esc((b.market || "").toUpperCase())} · ${esc(fmtTime(p.start_time))}</div>
-        ${renderEdgeBar(b.model_prob, b.market_prob)}
+        <div class="pk-label">${esc(b.label || "")}</div>
+        <div class="pk-sub">${esc((b.market || "").toUpperCase())} · ${esc(fmtTime(c.start_time))}</div>
+        ${isConf
+          ? `<div class="conf-meter"><i style="width:${((b.model_prob || 0) * 100).toFixed(1)}%"></i></div>`
+          : renderEdgeBar(b.model_prob, b.market_prob)}
         <div class="pk-foot">
-          <span class="pk-stat"><em>Edge</em><b>${fmtSignedEdge(b.edge)}</b></span>
-          <span class="pk-stat"><em>EV</em><b>${typeof b.ev_pct === "number" ? `${b.ev_pct >= 0 ? "+" : ""}${b.ev_pct.toFixed(1)}%` : "--"}</b></span>
-          <span class="pk-stat"><em>Price</em><b>${priceTag}</b></span>
-          <span class="pk-stat"><em>Blend</em><b>${fmtPct(b.blended_prob, 1)}</b></span>
+          ${isConf
+            ? `<span class="pk-stat"><em>Chance</em><b>${fmtPct(b.model_prob, 1)}</b></span>
+               <span class="pk-stat"><em>Price</em><b>${priceText(b)}</b></span>
+               <span class="pk-stat"><em>EV</em><b class="${(b.ev_pct ?? 0) >= 0 ? "pos" : "neg"}">${(b.ev_pct ?? 0) >= 0 ? "+" : ""}${(b.ev_pct ?? 0).toFixed(1)}%</b></span>
+               <span class="pk-stat"><em>Edge</em><b>${fmtSignedEdge(b.edge)}</b></span>`
+            : `<span class="pk-stat"><em>Edge</em><b>${fmtSignedEdge(b.edge)}</b></span>
+               <span class="pk-stat"><em>EV</em><b>${typeof b.ev_pct === "number" ? `${b.ev_pct >= 0 ? "+" : ""}${b.ev_pct.toFixed(1)}%` : "--"}</b></span>
+               <span class="pk-stat"><em>Price</em><b>${priceText(b)}</b></span>
+               <span class="pk-stat"><em>Blend</em><b>${fmtPct(b.blended_prob, 1)}</b></span>`}
         </div>
       </article>
     `;
   }
-
 
   // ── Record & learning ──────────────────────────────────────────────────
   function renderRecordStrip() {
@@ -728,45 +819,102 @@
       </div>`;
   }
 
+  function renderLaneRecord(lane) {
+    const b = laneRecord(lane);
+    const label = lane === "PROP" ? "Prop picks" : lane === "CONFIDENCE" ? "Confidence" : lane === "PARLAY" ? "Tickets" : "Value card";
+    if (!b) {
+      const why = lane === "VALUE"
+        ? "Picks are written before kickoff and scored after it."
+        : lane === "PROP"
+          ? "Prop picks are logged before kickoff and graded on the box score."
+          : "Nothing settled in this lane yet.";
+      return `<div class="record-strip empty">
+        <span class="rec-title">${label}</span>
+        <span class="rec-body">${lane === "VALUE" || lane === "PROP" ? "No settled picks yet. " + why : why}</span>
+      </div>`;
+    }
+    const pct = v => (typeof v === "number" ? `${v >= 0 ? "+" : ""}${(v * 100).toFixed(1)}%` : "—");
+    return `<div class="record-strip">
+      <span class="rec-title">${label}</span>
+      <span class="rec-num">${b.wins ?? 0}–${b.losses ?? 0}${b.pushes ? `–${b.pushes}` : ""}</span>
+      <span class="rec-item"><em>ROI</em><b class="${(b.roi ?? 0) >= 0 ? "pos" : "neg"}">${pct(b.roi)}</b></span>
+      <span class="rec-item"><em>Hit rate</em><b>${b.hit_rate != null ? `${(b.hit_rate * 100).toFixed(1)}%` : "—"}</b></span>
+      <span class="rec-item"><em>Settled</em><b>${b.n ?? 0}</b></span>
+    </div>`;
+  }
+
+  function laneHeadNote(lane, meta) {
+    if (lane === "VALUE") {
+      return `model pulled ${Math.round((meta.market_weight ?? 0.7) * 100)}% toward the market · ${esc(String(meta.games_scanned ?? 0))} lined games`;
+    }
+    if (lane === "CONFIDENCE") {
+      return "picked by probability, not by price · read the EV column";
+    }
+    if (lane === "PROP") {
+      return "lines a market would deal · no prop prices in the feed, graded at −110";
+    }
+    return "built from the most confident legs · the payout is the product of every leg";
+  }
+
+  function laneFoot(lane, meta) {
+    if (lane === "VALUE") {
+      return `Edge = blended − market · PLAY ≥ ${((meta.thresholds?.PLAY ?? 0.05) * 100).toFixed(1)} ·
+        LEAN ≥ ${((meta.thresholds?.LEAN ?? 0.025) * 100).toFixed(1)} ·
+        WATCH ≥ ${((meta.thresholds?.WATCH ?? 0.01) * 100).toFixed(1)} · unpriced lines −110 · not advice`;
+    }
+    if (lane === "CONFIDENCE") {
+      return "Probability is what the model thinks will happen. EV is what the price pays if it is right. A 76% side at −237 is worth nothing; a 46% side at +250 is worth a lot. That gap is the whole point of the card.";
+    }
+    if (lane === "PROP") {
+      return "Every prop line is published before kickoff and graded against the box score. The feed posts no prop prices, so the ROI is counted at −110 and no edge is claimed.";
+    }
+    return "A leg that loses loses the ticket. Tickets inherit whatever the legs are worth — if the EV is negative, that is the honest number and it is printed rather than hidden.";
+  }
+
   function renderPicksView() {
     const meta = state.data.picks_meta || {};
-    const all = state.data.picks || [];
-    const candidates = pickCandidates();
+    const lane = state.picksLane || "VALUE";
+    const card = state.data.picks_card || [];
+    const lanes = ["VALUE", "CONFIDENCE", "PROP", "PARLAY"].filter(l => card.some(c => c.lane === l));
+    const items = laneItems(lane);
+    const counts = { VALUE: 0, CONFIDENCE: 0, PROP: 0, PARLAY: 0 };
+    card.forEach(c => { counts[c.lane] = (counts[c.lane] || 0) + 1; });
 
     const grades = meta.grades || {};
+    const laneLabel = { VALUE: "Value", CONFIDENCE: "Confidence", PROP: "Props", PARLAY: "Tickets" };
+
     els.subToolbar.classList.remove("hidden");
     els.subToolbar.innerHTML = `
-      <div class="toolbar-group">
-        ${["ALL", ...GRADE_ORDER].map(g => `
-          <button class="filter-chip ${state.picksGrade === g ? "active" : ""}" data-pgrade="${g}">${g === "ALL" ? "All grades" : g}${g !== "ALL" && grades[g] != null ? ` <b>${grades[g]}</b>` : ""}</button>
+      <div class="toolbar-group lane-group">
+        ${lanes.map(l => `
+          <button class="filter-chip lane-chip ${lane === l ? "active" : ""}" data-lane="${l}">${laneLabel[l]} <b>${counts[l]}</b></button>
         `).join("")}
       </div>
       <div class="toolbar-group">
-        ${pickSportList().map(sp => `
-          <button class="filter-chip ${state.picksSport === sp ? "active" : ""}" data-pksport="${sp}">${sp === "ALL" ? "All leagues" : sp}</button>
-        `).join("")}
+        ${lane === "VALUE"
+          ? ["ALL", ...GRADE_ORDER].map(g => `
+              <button class="filter-chip ${state.picksGrade === g ? "active" : ""}" data-pgrade="${g}">${g === "ALL" ? "All grades" : g}${g !== "ALL" && grades[g] != null ? ` <b>${grades[g]}</b>` : ""}</button>
+            `).join("")
+          : pickSportList().map(sp => `
+              <button class="filter-chip ${state.picksSport === sp ? "active" : ""}" data-pksport="${sp}">${sp === "ALL" ? "All leagues" : sp}</button>
+            `).join("")}
       </div>
-      <button class="filter-chip ${state.picksCardOnly ? "active" : ""}" id="picks-cardonly-btn">Card only</button>
     `;
 
-    const header = `
+    const head = `
       <section class="section-block">
         <div class="section-head picks-head">
-          <h2 class="section-title">Today's card</h2>
-          <span class="head-note">model pulled ${Math.round((meta.market_weight ?? 0.7) * 100)}% toward the market · ${esc(String(meta.games_scanned ?? 0))} lined games</span>
+          <h2 class="section-title">${LANES[lane].title}</h2>
+          <span class="head-note">${laneHeadNote(lane, meta)}</span>
         </div>
-        ${renderRecordStrip()}
-        ${candidates.length
-          ? `<div class="picks-grid">${candidates.map(renderPickCard).join("")}</div>`
-          : `<div class="status-card"><p>No pick meets the bar with this filter. On a thin slate that is the correct answer — the model does not force a play every day.</p></div>`}
-        <p class="picks-foot">
-          Edge = blended − market · PLAY ≥ ${((meta.thresholds?.PLAY ?? 0.05) * 100).toFixed(1)} ·
-          LEAN ≥ ${((meta.thresholds?.LEAN ?? 0.025) * 100).toFixed(1)} ·
-          WATCH ≥ ${((meta.thresholds?.WATCH ?? 0.01) * 100).toFixed(1)} · unpriced lines −110 · not advice
-        </p>
+        ${renderLaneRecord(lane)}
+        ${items.length
+          ? `<div class="picks-grid">${items.map(renderLaneCard).join("")}</div>`
+          : `<div class="status-card"><p>Nothing in this lane with that filter. On a thin slate that is the correct answer — the model does not force a pick every day.</p></div>`}
+        <p class="picks-foot">${laneFoot(lane, meta)}</p>
       </section>
     `;
-    els.content.innerHTML = header;
+    els.content.innerHTML = head;
   }
 
   function renderMarketPanel(g) {
@@ -1373,6 +1521,13 @@
       }
       if (e.target.id === "props-starters-btn") {
         state.propsStartersOnly = !state.propsStartersOnly;
+        renderMain();
+        return;
+      }
+      const ln = e.target.closest("[data-lane]");
+      if (ln) {
+        state.picksLane = ln.dataset.lane;
+        state.picksSport = "ALL";
         renderMain();
         return;
       }

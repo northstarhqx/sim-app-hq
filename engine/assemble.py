@@ -99,7 +99,7 @@ def load_picks_block():
     data = load_optional(config.DATA_DIR / "picks.json") or {}
     picks = data.get("picks") or []
     by_game = {p.get("game_id"): p for p in picks if p.get("game_id")}
-    return data.get("meta") or {}, picks, by_game
+    return data.get("meta") or {}, picks, by_game, data
 
 
 def main() -> None:
@@ -114,7 +114,7 @@ def main() -> None:
     wx_attached = 0
     lineups_attached = 0
     bad_games = []
-    picks_meta, all_picks, picks_by_game = load_picks_block()
+    picks_meta, all_picks, picks_by_game, picks_doc = load_picks_block()
 
     for lg in LEAGUES:
         news_data = load_optional(config.DATA_DIR / f"news_{lg}.json") or {}
@@ -161,6 +161,9 @@ def main() -> None:
             game["props"] = props_map.get(game["id"], game.get("props") or [])
             game["market"] = odds_map.get(game["id"])
             game["pick"] = picks_by_game.get(game["id"])
+            # every lane that mentions this game, so the drawer can show the ticket too
+            game["lane_picks"] = [c for c in (picks_doc.get("card") or [])
+                                  if c.get("game_id") == game["id"] and c.get("lane") != "VALUE"][:4]
             game["news_ids"] = news_by_game.get(game["id"], [])
 
             issues = validate_game(game)
@@ -206,6 +209,10 @@ def main() -> None:
         "games": all_games,
         "news": all_news,
         "picks": all_picks,
+        "picks_card": picks_doc.get("card") or [],
+        "confidence": picks_doc.get("confidence") or [],
+        "prop_picks": picks_doc.get("props") or [],
+        "parlays": picks_doc.get("parlays") or [],
         "picks_meta": picks_meta,
         "pick_record": load_optional(config.DATA_DIR / "pick_record.json") or {},
         "prop_record": load_optional(config.DATA_DIR / "prop_record.json") or {},
