@@ -77,9 +77,8 @@
     try {
       return d.toLocaleString("en-GB", {
         timeZone: "Europe/Athens",
-        month: "short", day: "numeric",
         hour: "2-digit", minute: "2-digit", hour12: false,
-      }).replace(",", " ·") + " ATH";
+      }) + " ATH";
     } catch {
       return d.toLocaleString(undefined, { month: "short", day: "numeric", hour: "2-digit", minute: "2-digit" });
     }
@@ -164,8 +163,11 @@
 
   function wxSummaryPill(g) {
     const w = g.weather || {};
+    // An indoor arena is the default in four of five leagues: printing "Dome" on
+    // thirteen cards is noise, and the drawer's weather tab still says so.
+    if (w.indoor) return "";
     if (!w.available || typeof w.temp_f !== "number") {
-      return `<span class="wx-pill">${w.indoor ? "Indoor" : "Weather N/A"}</span>`;
+      return `<span class="wx-pill">Weather N/A</span>`;
     }
     const applied = w.model_adjustment && w.model_adjustment.applied;
     const tag = w.indoor ? "Indoor" : `${Math.round(w.wind_mph || 0)} mph`;
@@ -218,20 +220,16 @@
         <div class="gc-split" aria-label="Win probability split"><i style="width:${(wpA * 100).toFixed(1)}%"></i></div>
         <div class="gc-pcts">
           <span>${fmtPct(wpA, 0)}</span>
-          <span class="dim">win probability</span>
+          <span class="dim">win %</span>
           <span>${fmtPct(wpH, 0)}</span>
         </div>
 
         <div class="gc-foot">
-          <div class="gc-chips">
-          <span class="chip chip-model" title="Model projection: mean total from the simulation">MODEL ${total}</span>
-          <span class="chip" title="Model margin">${esc(favLabel)}</span>
-          <span class="chip" title="Probability the game needs overtime">OT ${otPct}</span>
-          ${propsCount ? `<span class="chip">${propsCount} props</span>` : ""}
-          ${g.pick && g.pick.on_card ? `<span class="chip chip-pick ${esc(String(g.pick.best.grade || "").toLowerCase())}" title="Model vs posted line">${esc(g.pick.best.label)} · ${esc(g.pick.best.grade)}</span>` : ""}
-          ${g.market ? `<span class="chip chip-line" title="Line as posted in the ESPN feed">${esc(g.market.details || "line")}${g.market.total != null ? ` · ${Number(g.market.total).toFixed(1)}` : ""}</span>` : ""}
+          <div class="gc-nums" title="Model total · model margin · overtime chance · prop markets · posted line, all from this build">
+            <b>${total}</b> total<i>·</i><b>${esc(favLabel)}</b><i>·</i>OT <b>${otPct}</b>${propsCount ? `<i>·</i><b>${propsCount}</b> props` : ""}${g.market ? `<i>·</i>${esc(g.market.details || "line")}${g.market.total != null ? ` <b>${Number(g.market.total).toFixed(1)}</b>` : ""}` : ""}
           </div>
-          <span class="card-cta">Open model →</span>
+          ${g.pick && g.pick.on_card ? `<span class="gc-pick grade-${esc(String(g.pick.best.grade || "").toLowerCase())}">${esc(g.pick.best.label)}<em>${esc(g.pick.best.grade)}</em></span>` : ""}
+          <span class="card-cta" aria-hidden="true">→</span>
         </div>
       </article>
     `;
@@ -367,10 +365,12 @@
       const line = nearestLine(p);
       const dist = line ? Math.abs((line.over_prob ?? 0.5) - 0.5) : 1;
       const heat = dist <= 0.05 ? "split" : dist <= 0.11 ? "lean" : "";
-      const pills = (p.lines || []).map(x => {
-        const isNear = line && x.line === line.line;
+      // the nearest line is already spelled out above the bar, so the pills only carry the
+      // alternatives - unless the nearest is the only line there is
+      const alt = (p.lines || []).filter(x => !line || x.line !== line.line);
+      const pills = (alt.length ? alt : (p.lines || [])).map(x => {
         const hot = (x.over_prob || 0) >= 0.55 ? "hot" : "";
-        return `<span class="line-pill ${isNear ? "near" : ""}">Over ${x.line} <b class="${hot}">${fmtPct(x.over_prob, 1)}</b></span>`;
+        return `<span class="line-pill">Over ${x.line} <b class="${hot}">${fmtPct(x.over_prob, 1)}</b></span>`;
       }).join("");
       return `
         <div class="pm-row ${mi >= CAP ? "extra" : ""}">
@@ -460,9 +460,7 @@
       return `
         <div class="record-strip empty">
           <span class="rec-title">Prop record</span>
-          <span class="rec-body">${waiting || "Nothing graded yet."}
-          Every prop line is written to the repo before kickoff; once the games finish, each one is
-          scored against what the player actually did.</span>
+          <span class="rec-body">${waiting || "Nothing graded yet."} Written before kickoff, scored after.</span>
         </div>`;
     }
     const o = rec.overall || {};
@@ -503,7 +501,7 @@
       </select>
       <button class="filter-chip ${state.propsStartersOnly ? "active" : ""}" id="props-starters-btn">Starters Only</button>
       <select class="toolbar-select" id="props-sort-select" aria-label="Sort props">
-        <option value="flip" ${state.propsSort === "flip" ? "selected" : ""}>Sort: Closest to 50/50</option>
+        <option value="flip" ${state.propsSort === "flip" ? "selected" : ""}>Closest to 50/50</option>
         <option value="mean" ${state.propsSort === "mean" ? "selected" : ""}>Sort: Highest Projection</option>
         <option value="name" ${state.propsSort === "name" ? "selected" : ""}>Sort: Player Name</option>
       </select>
@@ -545,7 +543,15 @@
   }
 
   function renderNewsCard(a) {
-    const teamTags = (a.teams || []).map(t => `<span class="tag-pill">${esc(t.abbr || t.name)}</span>`).join("");
+    // ESPN summaries are often the headline again, minus a comma. If the summary adds
+    // nothing, it does not get a paragraph.
+    const norm = t => String(t || "").toLowerCase().replace(/[^a-z0-9 ]/g, "").replace(/\s+/g, " ").trim();
+    const sameAsHeadline = a.summary && (norm(a.summary) === norm(a.headline)
+      || norm(a.headline).includes(norm(a.summary))
+      || norm(a.summary).includes(norm(a.headline)));
+    const teamList = a.teams || [];
+    const teamTags = teamList.slice(0, 3).map(t => `<span class="tag-pill">${esc(t.abbr || t.name)}</span>`).join("")
+      + (teamList.length > 3 ? `<span class="tag-pill more">+${teamList.length - 3}</span>` : "");
     const playerTags = (a.players || []).slice(0, 2).map(pl => `<span class="tag-pill">${esc(pl)}</span>`).join("");
     const matchTag = (a.game_ids || []).length
       ? `<span class="tag-pill" style="color:var(--ok);">Slate Match (${a.game_ids.length})</span>`
@@ -559,9 +565,9 @@
             <span>${esc(fmtTime(a.published))}</span>
           </div>
           <h3 class="news-headline">${esc(a.headline)}</h3>
-          ${a.summary ? `<p class="news-summary">${esc(a.summary)}</p>` : ""}
+          ${a.summary && !sameAsHeadline ? `<p class="news-summary">${esc(a.summary)}</p>` : ""}
           <div class="news-tags">${matchTag}${teamTags}${playerTags}</div>
-          ${a.url ? `<a class="news-link" href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">Read full story on ESPN →</a>` : ""}
+          ${a.url ? `<a class="news-link" href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">ESPN <span class="ext">↗</span></a>` : ""}
         </div>
       </article>
     `;
@@ -673,7 +679,7 @@
           <span class="pk-grade ${esc(grade)}">${esc(b.grade)}</span>
         </div>
         <div class="pk-label">${esc(b.label)}</div>
-        <div class="pk-sub">${esc((b.market || "").toUpperCase())} · ${esc(p.provider || "line source")} · ${esc(fmtTime(p.start_time))}</div>
+        <div class="pk-sub">${esc((b.market || "").toUpperCase())} · ${esc(fmtTime(p.start_time))}</div>
         ${renderEdgeBar(b.model_prob, b.market_prob)}
         <div class="pk-foot">
           <span class="pk-stat"><em>Edge</em><b>${fmtSignedEdge(b.edge)}</b></span>
@@ -699,8 +705,7 @@
       return `
         <div class="record-strip empty">
           <span class="rec-title">Record</span>
-          <span class="rec-body">No settled picks yet. Every pick is written to the repo before kickoff,
-          so when results land they are scored against a card that could not have been edited afterwards.</span>
+          <span class="rec-body">No settled picks yet. Picks are written before kickoff and scored after it.</span>
         </div>`;
     }
 
@@ -748,17 +753,16 @@
       <section class="section-block">
         <div class="section-head picks-head">
           <h2 class="section-title">Today's card</h2>
-          <span class="head-note">model pulled ${Math.round((meta.market_weight ?? 0.7) * 100)}% to ${esc((state.data.odds_meta?.NBA?.provider) || "the market")} · ${esc(String(meta.games_scanned ?? 0))} lined games</span>
+          <span class="head-note">model pulled ${Math.round((meta.market_weight ?? 0.7) * 100)}% toward the market · ${esc(String(meta.games_scanned ?? 0))} lined games</span>
         </div>
         ${renderRecordStrip()}
         ${candidates.length
           ? `<div class="picks-grid">${candidates.map(renderPickCard).join("")}</div>`
           : `<div class="status-card"><p>No pick meets the bar with this filter. On a thin slate that is the correct answer — the model does not force a play every day.</p></div>`}
         <p class="picks-foot">
-          Edge = blended − market. ≥ ${((meta.thresholds?.PLAY ?? 0.05) * 100).toFixed(1)} PLAY ·
-          ≥ ${((meta.thresholds?.LEAN ?? 0.025) * 100).toFixed(1)} LEAN ·
-          ≥ ${((meta.thresholds?.WATCH ?? 0.01) * 100).toFixed(1)} WATCH.
-          Unpriced spreads and totals use −110. Nothing here is advice.
+          Edge = blended − market · PLAY ≥ ${((meta.thresholds?.PLAY ?? 0.05) * 100).toFixed(1)} ·
+          LEAN ≥ ${((meta.thresholds?.LEAN ?? 0.025) * 100).toFixed(1)} ·
+          WATCH ≥ ${((meta.thresholds?.WATCH ?? 0.01) * 100).toFixed(1)} · unpriced lines −110 · not advice
         </p>
       </section>
     `;
@@ -778,7 +782,7 @@
       <div class="panel-card market-panel">
         <h3 class="panel-title">Market &amp; Model Edge</h3>
         <div class="market-line">${lineBits.join("  ·  ")}</div>
-        <div class="market-src">Posted by ${esc(mkt.provider || "the feed")} · ${esc(mkt.details || "")}</div>
+        <div class="market-src">Posted line · ${esc(mkt.details || "as in the feed")}</div>
         ${best ? `
           <div class="market-pick grade-${esc(String(best.grade || "").toLowerCase())}">
             <span class="mp-label">${esc(best.label)}</span>

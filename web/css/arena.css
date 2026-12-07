@@ -1517,3 +1517,84 @@ body[data-view]:not([data-view="all"]) .hero { padding: 22px 0 12px; }
 @media (prefers-reduced-motion: reduce) {
   .eye-logo .eye-blink { animation: none; }
 }
+
+/* ==========================================================================
+   16. Unclatter
+   Nothing was taken away from the data; the repetition around it was. Each
+   number still appears once, and the labels that repeated on every card now
+   appear once per section instead.
+   ========================================================================== */
+
+/* Picks, props and the wire do not need the masthead slogan again: the nav pill
+   and the section title already say where you are. That was ~330px of chrome
+   between the top bar and the first card. */
+body[data-view]:not([data-view="all"]) .hero,
+body[data-view]:not([data-view="all"]) .ticker { display: none; }
+
+body[data-view]:not([data-view="all"]) #search-row { padding-top: 10px; }
+
+/* the card foot is a line of numbers, not a row of boxes */
+.gc-nums {
+  font-family: var(--mono); font-size: var(--t-data); color: var(--ink);
+  letter-spacing: -.01em; line-height: 1.5;
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 6px;
+}
+.gc-nums b { font-weight: 500; color: var(--ink-hi); }
+.gc-nums i { font-style: normal; color: rgba(232, 229, 245, .26); }
+.gc-pick {
+  font-family: var(--mono); font-size: var(--t-label); letter-spacing: .04em;
+  text-transform: uppercase; white-space: nowrap;
+  display: inline-flex; align-items: baseline; gap: 6px;
+  color: var(--accent-soft);
+}
+.gc-pick em {
+  font-style: normal; font-size: 9px; letter-spacing: .1em;
+  padding: 2px 5px; border-radius: 4px;
+  background: rgba(123, 116, 240, .14); color: var(--accent-soft);
+}
+.gc-pick.grade-play em { background: rgba(123,116,240,.24); color: #fff; }
+
+/* tighter cards: the air around the foot was doing nothing */
+.game-card { padding-bottom: 14px; }
+.gc-foot { padding-top: 12px; margin-top: 12px; }
+.gc-teams { gap: 8px; }
+.gc-pcts { margin-bottom: 10px; }
+
+.wx-pill.quiet { background: none; border-color: transparent; color: rgba(232,229,245,.34); padding-left: 0; }
+
+/* news: one line of tags, no paragraph that repeats the headline */
+.news-summary {
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
+  overflow: hidden; font-size: var(--t-body); line-height: 1.5;
+}
+.news-link { font-size: var(--t-label); letter-spacing: .08em; }
+.news-link .ext { opacity: .6; }
+.tag-pill.more { color: rgba(232,229,245,.4); }
+
+/* props: two alternative lines sit evenly under the bar now that the third
+   pill is not repeating the line printed above it */
+.prop-lines { gap: 8px; }
+.prop-lines .line-pill { flex: 1 1 0; justify-content: center; }
+
+/* the foot is one line of numbers with a single arrow at the end, in flow:
+   the pill button needed reserved space that the numbers were spilling into */
+.gc-foot { align-items: flex-end; gap: 10px; flex-wrap: nowrap; }
+.gc-nums { flex: 1 1 auto; min-width: 0; }
+.gc-foot .card-cta {
+  margin-left: 0; padding: 0; border: none; background: none; box-shadow: none;
+  font-size: 15px; line-height: 1; letter-spacing: 0; color: rgba(232, 229, 245, .3);
+  flex: 0 0 auto;
+}
+.game-card:hover .gc-foot .card-cta {
+  background: none; box-shadow: none; color: var(--accent); transform: translateX(2px);
+}
+.gc-pick { flex: 0 0 auto; }
+
+/* a record with nothing in it yet does not need a glass panel and a border */
+.record-strip.empty {
+  background: none; border: none; box-shadow: none; padding: 0;
+  margin: 14px 0 6px;
+}
+.record-strip.empty::before { display: none; }
+.record-strip.empty .rec-title { color: var(--accent-soft); }
+.record-strip.empty .rec-body { font-size: var(--t-body); color: var(--ink-3); }
