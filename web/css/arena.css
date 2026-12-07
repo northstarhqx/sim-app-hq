@@ -340,9 +340,11 @@ a { color: inherit; }
 
 /* ── stage 3: model language ─────────────────────────────────────────────── */
 .chip-model {
+  /* flat on purpose - the card footer reads as one line of data, not seven badges */
   color: var(--accent) !important;
-  border-color: rgba(46, 214, 155, .32) !important;
-  background: rgba(46, 214, 155, .07) !important;
+  border-color: transparent !important;
+  background: none !important;
+  font-weight: 600;
 }
 .sim-notes summary { cursor: pointer; list-style: none; }
 .sim-notes summary::-webkit-details-marker { display: none; }
@@ -872,3 +874,258 @@ body::before {
   .game-card, .pick-card, .prop-card, .player-card, .news-card, .filter-chip { transition: none; }
   .game-card:hover, .pick-card:hover, .prop-card:hover, .player-card:hover, .news-card:hover { transform: none; }
 }
+
+/* ==========================================================================
+   12. Refine — quieter type, liquid glass
+   Visual polish only. No markup contract changes: the same ids, the same data,
+   the same drawer. What changes is scale, weight, spacing and surface finish.
+   Rule of thumb: one loud thing per screen (the headline), everything else
+   speaks quietly.
+   ========================================================================== */
+
+/* ---- type: stop shouting ---- */
+.hero { padding: 46px 0 30px; align-items: flex-start; }
+.hero-kicker {
+  font-size: 9px; font-weight: 600; letter-spacing: .24em; color: var(--ink-3);
+  margin-bottom: 14px;
+}
+.hero-title {
+  font-family: var(--display); font-weight: 600; text-transform: none;
+  font-size: clamp(30px, 3.9vw, 46px); line-height: 1.02; letter-spacing: -.022em;
+  color: var(--ink); text-wrap: balance;
+}
+.hero-title em { font-weight: 600; color: var(--accent); }
+.hero-sub {
+  margin-top: 14px; max-width: 60ch; font-size: 12.5px; line-height: 1.66; color: var(--ink-3);
+}
+.hero-stat { padding: 7px 0; border-top-color: rgba(126, 255, 214, .06); }
+.hero-stat-k { font-size: 8.5px; letter-spacing: .2em; }
+.hero-stat b { font-size: 11.5px; font-weight: 500; color: var(--ink-2); }
+.hero-pills { margin-top: 14px; gap: 5px; }
+.telemetry-pill {
+  font-size: 9px; letter-spacing: .08em; padding: 4px 9px; border-radius: 999px;
+  background: rgba(255, 255, 255, .028); border: 1px solid rgba(255, 255, 255, .055);
+  color: var(--ink-3);
+}
+
+/* league + section headings: labels, not headlines */
+.league-head { border-bottom: 1px solid rgba(126, 255, 214, .07); padding-bottom: 10px; margin-bottom: 18px; }
+.league-title {
+  font-family: var(--display); font-size: 12.5px; font-weight: 600;
+  letter-spacing: .16em; text-transform: uppercase; color: var(--ink-2);
+}
+.league-title em {
+  font-weight: 400; font-size: 11.5px; letter-spacing: .04em;
+  text-transform: none; color: var(--ink-3);
+}
+.league-count { font-size: 9.5px; letter-spacing: .14em; color: var(--ink-3); }
+.section-head { border-bottom: 1px solid rgba(126, 255, 214, .07); padding-bottom: 10px; margin-bottom: 18px; }
+.section-title {
+  font-family: var(--display); font-size: 16px; font-weight: 600;
+  letter-spacing: -.012em; text-transform: none; color: var(--ink);
+}
+.section-block { margin-top: 42px; }
+.panel-title { font-size: 9px; font-weight: 600; letter-spacing: .2em; color: var(--ink-3); }
+
+/* ---- de-clutter the card footer: flat meta + one real button ---- */
+.gc-foot, .card-footer {
+  gap: 0; margin-top: 15px; padding-top: 12px;
+  border-top: 1px solid rgba(126, 255, 214, .07);
+}
+.chip {
+  background: none; border: none; padding: 0;
+  font-family: var(--mono); font-size: 9.5px; letter-spacing: .03em; color: var(--ink-3);
+}
+.chip-model { color: var(--ink-2); }
+.chip-line { color: var(--ink-3); opacity: .9; }
+/* the grade badge is the one chip allowed to look like a button - it carries the call */
+.chip.chip-pick {
+  padding: 3px 8px; border-radius: 999px; font-size: 8.5px; letter-spacing: .09em;
+  font-weight: 700; border: 1px solid transparent;
+}
+.chip.chip-pick + .chip::before, .chip + .chip.chip-pick::before { content: none; }
+.chip-pick.play  { background: linear-gradient(180deg, #57eeae, #24c78c); color: #04160f; box-shadow: 0 6px 16px -10px rgba(46, 214, 155, .9); }
+.chip-pick.lean  { background: linear-gradient(180deg, #b6f0dc, #8ce4c6); color: #04211a; }
+.chip-pick.watch { background: rgba(255, 255, 255, .06); color: var(--ink-2); border-color: rgba(255, 255, 255, .09); }
+.gc-pcts { margin-top: 7px; }
+.gc-pcts .dim { font-size: 8px; letter-spacing: .22em; opacity: .8; }
+
+/* the CTA becomes a small glass button */
+.card-cta {
+  margin-left: auto; padding: 6px 11px; border-radius: 999px;
+  font-size: 8.5px; font-weight: 700; letter-spacing: .14em; color: var(--ink-2);
+  background: linear-gradient(180deg, rgba(255, 255, 255, .07), rgba(255, 255, 255, .02));
+  border: 1px solid rgba(255, 255, 255, .08);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .10);
+  transition: color .25s var(--ease), background .25s var(--ease), box-shadow .25s var(--ease), transform .25s var(--ease);
+}
+.game-card:hover .card-cta {
+  color: #04160f; border-color: transparent;
+  background: linear-gradient(180deg, #4ceaa9, #1fbb85);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .35), 0 10px 24px -14px rgba(46, 214, 155, .95);
+  transform: translateX(1px);
+}
+
+/* ---- liquid glass: a lit edge, a sheen, a deep shadow ---- */
+.game-card, .matchup-card, .pick-card, .prop-card, .player-card, .news-card,
+.panel-card, .kpi-card, .status-card, .record-strip {
+  background:
+    radial-gradient(125% 85% at 8% -12%, rgba(255, 255, 255, .085), transparent 56%),
+    linear-gradient(166deg, rgba(30, 62, 52, .52), rgba(8, 20, 17, .60) 46%, rgba(5, 13, 11, .68));
+  border: 1px solid rgba(255, 255, 255, .055);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, .09),
+    inset 0 -26px 44px -34px rgba(46, 214, 155, .45),
+    0 26px 55px -36px rgba(0, 0, 0, .95);
+}
+/* the lit rim: a 1px gradient ring, brighter at the top-left, emerald at the base */
+.game-card::before, .pick-card::before, .prop-card::before, .player-card::before,
+.panel-card::before, .record-strip::before {
+  content: ""; position: absolute; inset: 0; height: auto; border-radius: inherit;
+  padding: 1px; pointer-events: none; opacity: 1;
+  background: linear-gradient(145deg,
+    rgba(255, 255, 255, .26), rgba(46, 214, 155, .16) 26%,
+    rgba(255, 255, 255, .02) 52%, rgba(46, 214, 155, .22) 100%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor; mask-composite: exclude;
+  transition: opacity .3s var(--ease);
+}
+.game-card:hover, .pick-card:hover, .prop-card:hover, .player-card:hover, .news-card:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, .13),
+    inset 0 -30px 50px -34px rgba(46, 214, 155, .55),
+    0 34px 70px -40px rgba(0, 0, 0, .98),
+    0 0 44px -22px rgba(46, 214, 155, .32);
+}
+.game-card:hover::before, .pick-card:hover::before, .prop-card:hover::before,
+.panel-card:hover::before {
+  background: linear-gradient(145deg,
+    rgba(255, 255, 255, .40), rgba(46, 214, 155, .34) 28%,
+    rgba(255, 255, 255, .05) 54%, rgba(46, 214, 155, .40) 100%);
+}
+
+/* ---- liquid controls ---- */
+.nav-pill {
+  background: transparent; border: 1px solid transparent; border-radius: 999px;
+  box-shadow: none;
+}
+.nav-pill:hover { background: rgba(255, 255, 255, .05); }
+.nav-pill.active {
+  background: linear-gradient(180deg, rgba(46, 214, 155, .34), rgba(46, 214, 155, .12));
+  border-color: rgba(46, 214, 155, .38); color: #eafff7;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .26), 0 10px 26px -16px rgba(46, 214, 155, .9);
+}
+.seg {
+  background: rgba(255, 255, 255, .022);
+  border: 1px solid rgba(255, 255, 255, .06);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .05);
+}
+.search, .toolbar-select, .filter-chip, .drawer-arrow, .drawer-tab {
+  background: linear-gradient(180deg, rgba(255, 255, 255, .055), rgba(255, 255, 255, .014));
+  border: 1px solid rgba(255, 255, 255, .07);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .08);
+}
+.filter-chip:hover, .drawer-arrow:hover {
+  background: linear-gradient(180deg, rgba(255, 255, 255, .09), rgba(255, 255, 255, .03));
+  border-color: rgba(46, 214, 155, .28); color: #eafff7;
+}
+.filter-chip.active {
+  background: linear-gradient(180deg, rgba(46, 214, 155, .30), rgba(46, 214, 155, .10));
+  border-color: rgba(46, 214, 155, .40); color: #effff9;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .24);
+}
+.search:focus-within {
+  border-color: rgba(46, 214, 155, .42);
+  background: rgba(255, 255, 255, .045);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .10), 0 0 0 4px rgba(46, 214, 155, .10);
+}
+.drawer-tab.active { border-bottom-color: var(--accent); }
+
+/* ---- atmosphere: a slow vertical wash + a whisper of grain ---- */
+body {
+  background-image:
+    radial-gradient(1150px 640px at 84% -14%, rgba(46, 214, 155, .15), transparent 64%),
+    radial-gradient(900px 560px at -4% 0%, rgba(18, 122, 104, .22), transparent 62%),
+    linear-gradient(180deg, #06100e 0%, #040a09 46%, #030807 100%);
+}
+body::after {
+  content: ""; position: fixed; inset: 0; z-index: 0; pointer-events: none;
+  opacity: .045; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.topbar {
+  background: linear-gradient(180deg, rgba(6, 16, 14, .78), rgba(4, 12, 10, .62));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .05), 0 20px 44px -38px #000;
+}
+
+/* nothing moves if the OS asks it not to */
+@media (prefers-reduced-motion: reduce) {
+  .card-cta, .nav-pill, .filter-chip, .game-card, .pick-card, .prop-card, .panel-card { transition: none; }
+}
+
+/* card footer, settled: the chips read as one sentence and wrap freely, while the
+   button is pinned to the card's floor so every card in a row shares one baseline.
+   The card reserves the button's band in its padding, so nothing can collide. */
+.game-card { padding-bottom: 52px; }
+.gc-foot, .card-footer {
+  display: block; margin-top: 15px; padding: 12px 108px 0 0;
+  border-top: 1px solid rgba(126, 255, 214, .07);
+}
+.gc-chips, .card-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 11px; }
+.gc-foot .chip, .card-footer .chip { display: inline; }
+.card-cta { position: absolute; right: 16px; bottom: 15px; margin: 0; }
+.game-card:hover .card-cta { transform: none; }
+
+/* ---- props: a line is data, not a button ---- */
+.prop-lines { border-top: 1px solid rgba(126, 255, 214, .06); }
+.line-pill {
+  display: inline-flex; align-items: center; gap: 7px;
+  background: none; border: none; padding: 1px 0; border-radius: 0;
+  font-family: var(--mono); font-size: 10px; color: var(--ink-3);
+}
+.line-pill + .line-pill { margin-left: 16px; }
+.line-pill b { color: var(--ink-2); font-weight: 500; }
+.line-pill b.hot, .over-prob.hot { color: var(--ok); }
+/* only the line sitting closest to a coin-flip keeps a chip - it is the one that matters */
+.line-pill.near {
+  padding: 3px 10px; border-radius: 999px;
+  background: linear-gradient(180deg, rgba(46, 214, 155, .16), rgba(46, 214, 155, .06));
+  border: 1px solid rgba(46, 214, 155, .34); color: var(--ink);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .12);
+}
+
+/* ---- record strips: a quiet band, not a capsule ---- */
+.record-strip {
+  align-items: flex-start; gap: 8px 16px;
+  margin: 18px 0 6px; padding: 13px 16px; border-radius: 12px;
+  background: rgba(255, 255, 255, .018);
+  border: 1px solid rgba(255, 255, 255, .05);
+  box-shadow: none;
+}
+.record-strip::before { display: none; }
+.rec-title { padding-top: 2px; }
+.rec-body { font-size: 12px; line-height: 1.55; color: var(--ink-3); max-width: 92ch; }
+
+/* ---- filter chips: tinted, not filled ---- */
+.filter-chip.active {
+  background: linear-gradient(180deg, rgba(46, 214, 155, .20), rgba(46, 214, 155, .06));
+  border-color: rgba(46, 214, 155, .34);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .12);
+}
+
+/* ---- drawer tabs stay underlines: five bordered buttons was the clutter ---- */
+.drawer-tab {
+  background: none; border: none; border-bottom: 2px solid transparent;
+  border-radius: 0; box-shadow: none;
+}
+.drawer-tab:hover { background: rgba(255, 255, 255, .035); color: var(--ink); }
+.drawer-tab.active { border-bottom-color: var(--accent); background: none; }
+
+/* ---- news tags: quiet metadata ---- */
+.tag-pill {
+  background: rgba(255, 255, 255, .035); border: 1px solid rgba(255, 255, 255, .055);
+  color: var(--ink-3); font-size: 9px; letter-spacing: .08em; padding: 3px 7px; border-radius: 6px;
+}
+.news-link { letter-spacing: .12em; font-size: 9.5px; }

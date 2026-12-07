@@ -221,12 +221,14 @@
         </div>
 
         <div class="gc-foot">
+          <div class="gc-chips">
           <span class="chip chip-model" title="Model projection: mean total from the simulation">MODEL ${total}</span>
           <span class="chip" title="Model margin">${esc(favLabel)}</span>
           <span class="chip" title="Probability the game needs overtime">OT ${otPct}</span>
           ${propsCount ? `<span class="chip">${propsCount} props</span>` : ""}
           ${g.pick && g.pick.on_card ? `<span class="chip chip-pick ${esc(String(g.pick.best.grade || "").toLowerCase())}" title="Model vs posted line">${esc(g.pick.best.label)} · ${esc(g.pick.best.grade)}</span>` : ""}
           ${g.market ? `<span class="chip chip-line" title="Line as posted in the ESPN feed">${esc(g.market.details || "line")}${g.market.total != null ? ` · ${Number(g.market.total).toFixed(1)}` : ""}</span>` : ""}
+          </div>
           <span class="card-cta">Open model →</span>
         </div>
       </article>
@@ -526,7 +528,7 @@
     els.content.innerHTML = `
       <section class="section-block">
         <div class="section-head">
-          <h2 class="section-title">Player Props Explorer</h2>
+          <h2 class="section-title">Player props</h2>
           <span class="section-count">${visible.length.toLocaleString()} of ${players.length.toLocaleString()} players · ${shownMarkets.toLocaleString()} of ${filtered.length.toLocaleString()} markets</span>
         </div>
         ${renderPropRecord()}
@@ -592,7 +594,7 @@
     els.content.innerHTML = `
       <section class="section-block">
         <div class="section-head">
-          <h2 class="section-title">League Intelligence &amp; News Hub</h2>
+          <h2 class="section-title">The wire</h2>
           <span class="section-count">${articles.length} headline${articles.length === 1 ? "" : "s"}</span>
         </div>
         ${articles.length
@@ -744,7 +746,7 @@
       <section class="section-block">
         <div class="section-head picks-head">
           <div>
-            <h2 class="section-title">Today's Card</h2>
+            <h2 class="section-title">Today's card</h2>
             <p class="picks-lede">
               Model probabilities against the posted line, from
               <b>${esc((state.data.odds_meta?.NBA?.provider) || "the ESPN feed")}</b>.
