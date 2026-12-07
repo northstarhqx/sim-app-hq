@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Velo Picks — Monte Carlo Sports Desk</title>
   <meta name="description" content="Fifty thousand Monte Carlo trials per matchup across the NBA, NHL and NFL, settled every morning at 06:00 Athens." />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2716%27 fill=%27%23040a09%27/%3E%3Cpath d=%27M16 16l16 30 16-30%27 fill=%27none%27 stroke=%27%232ed69b%27 stroke-width=%275%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3Cpath d=%27M25 50h14%27 stroke=%27%237effd6%27 stroke-opacity=%27.55%27 stroke-width=%273.5%27 stroke-linecap=%27round%27/%3E%3C/svg%3E" />
-  <meta name="theme-color" content="#040a09" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2716%27 fill=%27%2305050a%27/%3E%3Cpath d=%27M16 16l16 30 16-30%27 fill=%27none%27 stroke=%27%237b74f0%27 stroke-width=%275%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3Cpath d=%27M25 50h14%27 stroke=%27%23c9c4ff%27 stroke-opacity=%27.55%27 stroke-width=%273.5%27 stroke-linecap=%27round%27/%3E%3C/svg%3E" />
+  <meta name="theme-color" content="#05050a" />
   <meta name="color-scheme" content="dark" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Velo Picks" />
@@ -28,7 +28,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/arena.css" />
   <script defer src="js/app.js"></script>
   <script defer src="js/ui.js"></script>
@@ -68,17 +68,19 @@
 
     <!-- ── Masthead ──────────────────────────────────────────────────────── -->
     <section class="hero">
-      <div class="hero-left">
-        <div class="hero-kicker">MONTE CARLO DESK · FIVE LEAGUES · ATHENS</div>
-        <h1 class="hero-title">Model vs. <em>market</em></h1>
-        <p class="hero-sub">Fifty thousand simulations per game, run on live rosters, confirmed starters, goalie assignments and kickoff weather — then priced against the market. Graded every morning at 06:00 Athens.</p>
-      </div>
-      <div class="hero-right">
+      <div class="hero-kicker">Monte Carlo desk · five leagues · Athens</div>
+      <h1 class="hero-title">model vs. <em>market</em></h1>
+      <p class="hero-sub">Fifty thousand simulations per game, run on live rosters, confirmed starters, goalie assignments and kickoff weather — then priced against the market.</p>
+      <div class="hero-stats">
         <div class="hero-stat"><span class="hero-stat-k">Slate</span><b id="status-trials">—</b></div>
         <div class="hero-stat"><span class="hero-stat-k">Last build</span><b id="status-updated">—</b></div>
-        <div class="hero-pills" id="telemetry-stats"></div>
+        <div class="hero-stat"><span class="hero-stat-k">Graded</span><b id="status-graded">06:00 ATH</b></div>
       </div>
+      <div class="hero-pills" id="telemetry-stats"></div>
     </section>
+
+    <!-- live ticker: the board, in one moving line -->
+    <section class="ticker" id="board-ticker" aria-label="Slate ticker"><div class="ticker-track" id="ticker-track"></div></section>
 
     <!-- ── Toolbar ───────────────────────────────────────────────────────── -->
     <section class="toolbar" aria-label="Search and filters">

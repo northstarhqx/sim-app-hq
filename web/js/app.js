@@ -29,6 +29,7 @@
     statusTrials: document.getElementById("status-trials"),
     statusUpdated: document.getElementById("status-updated"),
     telemetryStats: document.getElementById("telemetry-stats"),
+    tickerTrack: document.getElementById("ticker-track"),
     subToolbar: document.getElementById("sub-toolbar"),
     content: document.getElementById("content-root"),
     backdrop: document.getElementById("drawer-backdrop"),
@@ -122,6 +123,7 @@
       try {
         const res = await fetch(url, { cache: "no-store" });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        state.bundleUrl = url;   // remembered so the 90s refresh re-reads the same path
         return await res.json();
       } catch (err) {
         lastErr = err;
@@ -807,12 +809,121 @@
     `;
   }
 
+  // ---- data motion -------------------------------------------------------
+  // The board is the only thing that moves: a ticker of the slate, numbers that
+  // roll to their value once, countdowns that keep ticking, and a background
+  // refresh that swaps the page when the next build lands.
+
+  const REDUCE = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function countUpNodes(root, selector, dur = 620) {
+    if (!root || REDUCE) return;
+    root.querySelectorAll(selector).forEach(el => {
+      const raw = el.textContent.trim();
+      const m = raw.match(/^(-?[\d,]+(?:\.\d+)?)(.*)$/);
+      if (!m) return;
+      const target = parseFloat(m[1].replace(/,/g, ""));
+      if (!isFinite(target) || Math.abs(target) > 1e7) return;
+      const suffix = m[2] || "";
+      const dec = (m[1].split(".")[1] || "").length;
+      const t0 = performance.now();
+      const step = now => {
+        const k = Math.min(1, (now - t0) / dur);
+        const eased = 1 - Math.pow(1 - k, 3);
+        el.textContent = (target * eased).toFixed(dec) + suffix;
+        if (k < 1) requestAnimationFrame(step);
+        else el.textContent = raw;
+      };
+      requestAnimationFrame(step);
+    });
+  }
+
+  function startIn(iso) {
+    const t = Date.parse(iso || "");
+    if (!isFinite(t)) return "";
+    const mins = Math.round((t - Date.now()) / 60000);
+    if (mins <= 0) return "";   // already under way; the card carries the time
+    if (mins < 60) return `in ${mins}m`;
+    const h = Math.floor(mins / 60), mm = mins % 60;
+    return mm ? `in ${h}h ${mm}m` : `in ${h}h`;
+  }
+
+  function tickerItems(games) {
+    const out = [];
+    games.slice().sort((a, b) => (Date.parse(a.start_time || 0) || 0) - (Date.parse(b.start_time || 0) || 0))
+      .forEach(g => {
+        const wp = g.simulation?.win_prob || {};
+        const home = g.teams?.home || {}, away = g.teams?.away || {};
+        const fav = (wp.home || 0) >= (wp.away || 0) ? home : away;
+        const favPct = Math.round(Math.max(wp.home || 0, wp.away || 0) * 100);
+        const pick = g.pick && g.pick.on_card ? g.pick.best : null;
+        out.push(`<span class="tk">
+          <span class="tk-sport">${esc(g.sport || "")}</span>
+          <span class="tk-team">${esc(away.abbr || "")} @ ${esc(home.abbr || "")}</span>
+          <span class="tk-pct">${esc(fav.abbr || "")} ${favPct}%</span>
+          <span class="tk-count" data-start="${esc(g.start_time || "")}">${esc(startIn(g.start_time))}</span>
+          ${pick ? `<span class="tk-pick">${esc(pick.label || "")}</span>` : ""}
+          ${pick && pick.grade ? `<span class="tk-grade">${esc(pick.grade)}</span>` : ""}
+          <span class="tk-sep">/</span>
+        </span>`);
+      });
+    return out;
+  }
+
+  function renderTicker() {
+    if (!els.tickerTrack || !state.data) return;
+    const games = state.data.games || [];
+    const items = tickerItems(games);
+    if (!items.length) { els.tickerTrack.innerHTML = ""; return; }
+    // two copies, so the -50% translate loops seamlessly
+    els.tickerTrack.innerHTML = items.join("") + items.join("");
+    document.querySelectorAll(".tk-count").forEach(el => {
+      const t = startIn(el.dataset.start);
+      if (t) el.textContent = t;
+    });
+  }
+
+  function refreshCountdowns() {
+    document.querySelectorAll(".tk-count").forEach(el => {
+      const t = startIn(el.dataset.start);
+      if (t) el.textContent = t;
+    });
+  }
+
+  function flash(el) {
+    if (!el || REDUCE) return;
+    el.classList.remove("flash");
+    void el.offsetWidth;
+    el.classList.add("flash");
+  }
+
+  function watchForNewBuild() {
+    // every 90s: if the Action has written a newer data.json, swap it in without a reload
+    const seen = state.data?.meta?.generated_at;
+    setInterval(async () => {
+      try {
+        const url = state.bundleUrl || "../data/data.json";
+        const res = await fetch(`${url}?_=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) return;
+        const next = await res.json();
+        if (!next?.meta?.generated_at || next.meta.generated_at === seen) return;
+        state.data = next;
+        updateCountsAndTelemetry();
+        renderMain();
+        renderTicker();
+        flash(els.statusUpdated);
+      } catch { /* offline or between builds: keep what we have */ }
+    }, 90000);
+  }
+
   function renderMain() {
     if (!state.data) return;
+    document.body.dataset.view = state.view;   // the masthead compresses away from the board
     if (state.view === "picks") renderPicksView();
     else if (state.view === "props") renderPropsView();
     else if (state.view === "news") renderNewsView();
     else renderGamesView();
+    countUpNodes(els.content, ".gc-score");
   }
 
   // ---- Detail Drawer ----
@@ -1189,6 +1300,10 @@
     else if (state.drawerTab === "weather") els.drawerBody.innerHTML = renderDrawerWeather(g);
     else if (state.drawerTab === "props") els.drawerBody.innerHTML = renderDrawerProps(g);
     else if (state.drawerTab === "news") els.drawerBody.innerHTML = renderDrawerNews(g);
+
+    // the drawer's headline numbers roll once, like the board
+    countUpNodes(els.drawerBody, ".kpi-value");
+    countUpNodes(els.drawerScoreboard, ".sb-score");
   }
 
   function bindEvents() {
@@ -1341,6 +1456,10 @@
       els.statusCard.classList.add("hidden");
       updateCountsAndTelemetry();
       renderMain();
+      renderTicker();
+      countUpNodes(els.content, ".gc-score");
+      setInterval(refreshCountdowns, 30000);
+      watchForNewBuild();
     } catch (err) {
       els.statusCard.querySelector(".spinner").style.display = "none";
       const fileHint = window.location.protocol === "file:"
