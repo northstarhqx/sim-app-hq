@@ -1339,3 +1339,147 @@ body[data-view]:not([data-view="all"]) .ticker { margin-bottom: 22px; }
   .hero-stat b { font-size: 10px; }
   .hero-stat b, .hero-stat-k { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
 }
+
+/* ==========================================================================
+   14. One type system, one mascot
+   The page had drifted into a dozen text sizes between 8 and 20px. From here
+   there are six, and every element is pinned to one of them. Families are
+   fixed too: Outfit speaks (headlines), Inter explains (body), JetBrains Mono
+   counts (every number, label and eyebrow).
+   ========================================================================== */
+:root {
+  --t-micro: 9.5px;    /* eyebrows, badge text, footnotes */
+  --t-label: 10.5px;   /* field labels, meta rows */
+  --t-data: 12px;      /* numbers in tables and cards */
+  --t-body: 13px;      /* the only paragraph size */
+  --t-sub: 15px;       /* card and row titles */
+  --t-h2: 16px;        /* section headings */
+  --t-h1: clamp(46px, 8.2vw, 104px);
+  --t-hero-sm: clamp(30px, 4vw, 50px);
+}
+
+/* --- families --- */
+.hero-title, .hero-kicker, .section-title, .league-title, .panel-title,
+.pk-label, .prop-player, .gc-id b, .kpi-value, .news-title, .rec-num {
+  font-family: var(--display);
+}
+.gc-score, .gc-pcts, .pk-stat b, .pk-why, .line-pill, .hero-stat b,
+.telemetry-pill, .chip, .tk, .picks-summary, .picks-foot, .rec-title {
+  font-family: var(--mono);
+}
+body, .hero-sub, .picks-lede, .picks-foot, .rec-body, .pk-sub, .prop-meta, .news-body {
+  font-family: var(--sans);
+}
+
+/* --- sizes: one of six, nothing in between --- */
+.hero-title { font-size: var(--t-h1); }
+body[data-view]:not([data-view="all"]) .hero-title { font-size: var(--t-hero-sm); }
+.hero-kicker, .tk-sport, .rec-title, .pk-grade, .sport-badge,
+.chip-pick, .pill, .grade-badge, .tag-pill { font-size: var(--t-micro); }
+.hero-stat-k, .hero-stat b, .telemetry-pill, .chip, .gc-id span, .pk-sub,
+.pk-why, .picks-foot, .pct-label { font-size: var(--t-label); }
+.gc-pcts, .gc-score, .line-pill, .pk-stat b, .tk, .hero-stat b { font-size: var(--t-data); }
+.hero-sub, .picks-lede, .rec-body, .news-body, .prop-meta, .picks-foot { font-size: var(--t-body); }
+.gc-id b, .pick-team, .drawer-team, .sb-team-name { font-size: var(--t-sub); }
+.section-title { font-size: var(--t-h2); }
+.league-title { font-size: var(--t-label); letter-spacing: .18em; }
+
+/* weights: three, not six */
+.hero-title, .section-title, .league-title, .panel-title, .gc-score, .kpi-value { letter-spacing: -.02em; }
+.gc-id b, .gc-score, .kpi-value { font-weight: 500; }
+.section-title, .league-title, .panel-title { font-weight: 500; }
+.hero-title { font-weight: 400; }
+.gc-id b { font-weight: 500; }
+
+/* section head gains a quiet right-hand note, like fomo's eyebrow rows */
+.head-note {
+  font-family: var(--mono); font-size: var(--t-micro); letter-spacing: .1em;
+  text-transform: uppercase; color: var(--ink-3);
+}
+
+/* ---- select controls, so "All Stat Categories" is not taller than the chips ---- */
+.toolbar-select, .search input, .filter-chip { font-size: var(--t-label); letter-spacing: .02em; }
+.filter-chip b { font-family: var(--mono); font-weight: 400; opacity: .6; margin-left: 3px; }
+
+/* ---- picks page: the prose is gone, the numbers stay ---- */
+.picks-head { align-items: baseline; }
+.picks-summary { display: none; }
+.pk-label { font-size: 26px; font-weight: 500; letter-spacing: -.03em; line-height: 1.1; margin: 12px 0 0; }
+.pk-sub { color: var(--ink-3); margin-top: 7px; text-transform: uppercase; letter-spacing: .06em; }
+.pk-why {
+  display: flex; gap: 14px; margin-top: 14px; padding-top: 12px;
+  border-top: 1px solid rgba(170, 162, 255, .07);
+  color: var(--ink-3); letter-spacing: .04em;
+}
+.pk-why span:first-child { color: var(--ink-2); }
+.picks-foot { color: var(--ink-3); line-height: 1.6; margin-top: 22px; max-width: 92ch; }
+
+/* ==========================================================================
+   The eye — the site's one living mark. It blinks on its own schedule.
+   ========================================================================== */
+.eye-wrap {
+  position: relative; display: flex; justify-content: center; margin: 0 auto 20px;
+  width: 68px; height: 46px;
+}
+.eye {
+  width: 68px; height: 44px; display: block; overflow: visible;
+  filter: drop-shadow(0 0 18px rgba(123, 116, 240, .75));
+}
+.eye-wrap::after {
+  content: ""; position: absolute; inset: -40px -60px; z-index: -1; pointer-events: none;
+  background: radial-gradient(closest-side, rgba(123, 116, 240, .38), transparent 72%);
+  filter: blur(6px); border-radius: 50%;
+}
+.eye-blink { transform-origin: 50% 50%; animation: eye-blink 7.2s infinite; }
+.eye-iris { animation: eye-look 11s ease-in-out infinite; transform-origin: 34px 22px; }
+@keyframes eye-blink {
+  0%, 91%, 97%, 100% { transform: scaleY(1); }
+  93.5% { transform: scaleY(.06); }
+  94.5% { transform: scaleY(.06); }
+}
+@keyframes eye-look {
+  0%, 40% { transform: translateX(0); }
+  50%, 62% { transform: translateX(2.6px); }
+  72%, 100% { transform: translateX(-0.8px); }
+}
+body[data-view]:not([data-view="all"]) .eye-wrap { width: 46px; height: 30px; margin-bottom: 12px; }
+body[data-view]:not([data-view="all"]) .eye { width: 46px; height: 30px; }
+body[data-view]:not([data-view="all"]) .eye-wrap::after { inset: -26px -40px; }
+
+/* the tiny one in the top bar */
+.eye-mini {
+  width: 17px; height: 11px; margin-right: 7px; color: var(--accent);
+  filter: drop-shadow(0 0 6px rgba(123, 116, 240, .9));
+}
+.live { display: inline-flex; align-items: center; }
+.live .eye-blink { animation-duration: 5.4s; }
+.live i { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .eye-blink, .eye-iris { animation: none; }
+}
+
+/* inside a workspace the masthead is just a title bar: the eye and the stat
+   pills belong to the board, so they step aside and the data comes up */
+body[data-view]:not([data-view="all"]) .eye-wrap,
+body[data-view]:not([data-view="all"]) .hero-stats { display: none; }
+body[data-view]:not([data-view="all"]) .hero { padding: 22px 0 12px; }
+.pk-foot { display: flex; gap: 22px; margin-top: 16px; padding-top: 14px; }
+.pk-stat { display: flex; flex-direction: column; gap: 3px; }
+.pk-stat em { font-family: var(--mono); font-size: var(--t-micro); letter-spacing: .14em; color: var(--ink-3); font-style: normal; text-transform: uppercase; }
+.pk-stat b { font-size: var(--t-data); color: var(--ink-hi); font-weight: 500; }
+
+/* the two sizes the scale was missing: a big number and a medium one.
+   Scores and KPIs are the loudest data on the page - they keep a size of their own. */
+:root { --t-num-lg: 26px; --t-num: 12px; }
+.gc-score, .kpi-value { font-family: var(--mono); font-size: var(--t-num-lg); font-weight: 500; letter-spacing: -.02em; }
+.gc-pcts, .pk-stat b, .line-pill, .tk, .hero-stat b { font-size: var(--t-num); }
+.gc-id b { font-size: var(--t-sub); font-weight: 500; }
+.league-title em { margin-left: 6px; }
+.sb-score { font-family: var(--mono); font-size: 22px; font-weight: 500; }
+.prop-player { font-size: var(--t-sub); font-weight: 500; }
+.pm-prop, .prop-stat-name { font-size: var(--t-label); letter-spacing: .12em; }
+.prop-val, .pm-val { font-family: var(--mono); font-size: 22px; }
+.rec-num { font-size: 22px; }
+.rec-body { max-width: none; }
+.record-strip.empty .rec-body { font-size: var(--t-label); color: var(--ink-3); }

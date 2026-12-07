@@ -58,7 +58,14 @@
       </nav>
 
       <div class="topbar-right">
-        <span class="live"><i></i>LIVE MODEL</span>
+        <span class="live"><svg class="eye eye-mini" viewBox="0 0 68 44" fill="none" aria-hidden="true">
+          <g class="eye-blink">
+            <path d="M3 22C13 8.5 23 2 34 2s21 6.5 31 20c-10 13.5-20 20-31 20S13 35.5 3 22Z"
+                  fill="#0b0816" stroke="currentColor" stroke-width="4"/>
+            <circle class="eye-iris" cx="34" cy="22" r="9.5" fill="currentColor"/>
+            <circle class="eye-pupil" cx="34" cy="22" r="4" fill="#0a0714"/>
+          </g>
+        </svg>LIVE MODEL</span>
         <span class="topbar-clock" id="athens-clock">ATHENS --:--</span>
       </div>
     </div>
@@ -68,6 +75,28 @@
 
     <!-- ── Masthead ──────────────────────────────────────────────────────── -->
     <section class="hero">
+      <div class="eye-wrap" aria-hidden="true">
+        <svg class="eye" viewBox="0 0 68 44" fill="none">
+          <defs>
+            <radialGradient id="irisG" cx="50%" cy="45%" r="60%">
+              <stop offset="0%" stop-color="#c9c4ff"/>
+              <stop offset="55%" stop-color="#7b74f0"/>
+              <stop offset="100%" stop-color="#3a2f9e"/>
+            </radialGradient>
+            <linearGradient id="lidG" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#efeaff"/>
+              <stop offset="100%" stop-color="#8f89ff"/>
+            </linearGradient>
+          </defs>
+          <g class="eye-blink">
+            <path d="M3 22C13 8.5 23 2 34 2s21 6.5 31 20c-10 13.5-20 20-31 20S13 35.5 3 22Z"
+                  fill="#0b0816" stroke="url(#lidG)" stroke-width="2.4"/>
+            <circle class="eye-iris" cx="34" cy="22" r="9.5" fill="url(#irisG)"/>
+            <circle class="eye-pupil" cx="34" cy="22" r="4" fill="#0a0714"/>
+            <circle class="eye-spark" cx="30.5" cy="18.5" r="1.9" fill="#fff" opacity=".85"/>
+          </g>
+        </svg>
+      </div>
       <div class="hero-kicker">Monte Carlo desk · five leagues · Athens</div>
       <h1 class="hero-title">model vs. <em>market</em></h1>
       <p class="hero-sub">Fifty thousand simulations per game, run on live rosters, confirmed starters, goalie assignments and kickoff weather — then priced against the market.</p>

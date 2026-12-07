@@ -679,8 +679,8 @@
           <span class="pk-stat"><em>Edge</em><b>${fmtSignedEdge(b.edge)}</b></span>
           <span class="pk-stat"><em>EV</em><b>${typeof b.ev_pct === "number" ? `${b.ev_pct >= 0 ? "+" : ""}${b.ev_pct.toFixed(1)}%` : "--"}</b></span>
           <span class="pk-stat"><em>Price</em><b>${priceTag}</b></span>
+          <span class="pk-stat"><em>Blend</em><b>${fmtPct(b.blended_prob, 1)}</b></span>
         </div>
-        <div class="pk-why">Blended ${fmtPct(b.blended_prob, 1)} vs market ${fmtPct(b.market_prob, 1)} (model pulled 70% toward the line)</div>
       </article>
     `;
   }
@@ -728,51 +728,37 @@
     const all = state.data.picks || [];
     const candidates = pickCandidates();
 
+    const grades = meta.grades || {};
     els.subToolbar.classList.remove("hidden");
     els.subToolbar.innerHTML = `
       <div class="toolbar-group">
         ${["ALL", ...GRADE_ORDER].map(g => `
-          <button class="filter-chip ${state.picksGrade === g ? "active" : ""}" data-pgrade="${g}">${g === "ALL" ? "All Grades" : g}</button>
+          <button class="filter-chip ${state.picksGrade === g ? "active" : ""}" data-pgrade="${g}">${g === "ALL" ? "All grades" : g}${g !== "ALL" && grades[g] != null ? ` <b>${grades[g]}</b>` : ""}</button>
         `).join("")}
       </div>
       <div class="toolbar-group">
         ${pickSportList().map(sp => `
-          <button class="filter-chip ${state.picksSport === sp ? "active" : ""}" data-pksport="${sp}">${sp === "ALL" ? "All Leagues" : sp}</button>
+          <button class="filter-chip ${state.picksSport === sp ? "active" : ""}" data-pksport="${sp}">${sp === "ALL" ? "All leagues" : sp}</button>
         `).join("")}
       </div>
-      <button class="filter-chip ${state.picksCardOnly ? "active" : ""}" id="picks-cardonly-btn">Card Only</button>
+      <button class="filter-chip ${state.picksCardOnly ? "active" : ""}" id="picks-cardonly-btn">Card only</button>
     `;
 
-    const grades = meta.grades || {};
     const header = `
       <section class="section-block">
         <div class="section-head picks-head">
-          <div>
-            <h2 class="section-title">Today's card</h2>
-            <p class="picks-lede">
-              Model probabilities against the posted line, from
-              <b>${esc((state.data.odds_meta?.NBA?.provider) || "the ESPN feed")}</b>.
-              Every pick is pulled 70% of the way toward the market before it is graded — the market
-              forecasts better than this simulation, so a raw model edge is not the number shown.
-            </p>
-          </div>
-          <div class="picks-summary">
-            <span class="pk-pill play">${grades.PLAY ?? 0} PLAY</span>
-            <span class="pk-pill lean">${grades.LEAN ?? 0} LEAN</span>
-            <span class="pk-pill watch">${grades.WATCH ?? 0} WATCH</span>
-            <span class="pk-pill">${meta.games_scanned ?? 0} lined games</span>
-          </div>
+          <h2 class="section-title">Today's card</h2>
+          <span class="head-note">model pulled ${Math.round((meta.market_weight ?? 0.7) * 100)}% to ${esc((state.data.odds_meta?.NBA?.provider) || "the market")} · ${esc(String(meta.games_scanned ?? 0))} lined games</span>
         </div>
         ${renderRecordStrip()}
         ${candidates.length
           ? `<div class="picks-grid">${candidates.map(renderPickCard).join("")}</div>`
           : `<div class="status-card"><p>No pick meets the bar with this filter. On a thin slate that is the correct answer — the model does not force a play every day.</p></div>`}
         <p class="picks-foot">
-          Grading thresholds: edge ≥ ${((meta.thresholds?.PLAY ?? 0.05) * 100).toFixed(1)} pts = PLAY,
-          ≥ ${((meta.thresholds?.LEAN ?? 0.025) * 100).toFixed(1)} = LEAN,
-          ≥ ${((meta.thresholds?.WATCH ?? 0.01) * 100).toFixed(1)} = WATCH.
-          Spreads and totals are priced at the standard −110 where the feed posts no price (${esc(String(all.length))} games evaluated).
-          Nothing here is a guarantee, and nothing here is advice.
+          Edge = blended − market. ≥ ${((meta.thresholds?.PLAY ?? 0.05) * 100).toFixed(1)} PLAY ·
+          ≥ ${((meta.thresholds?.LEAN ?? 0.025) * 100).toFixed(1)} LEAN ·
+          ≥ ${((meta.thresholds?.WATCH ?? 0.01) * 100).toFixed(1)} WATCH.
+          Unpriced spreads and totals use −110. Nothing here is advice.
         </p>
       </section>
     `;
