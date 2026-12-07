@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-07T05:09:46+00:00",
+  "updated_at": "2026-12-07T22:20:14+00:00",
   "graded": 3249,
-  "pending": 1881,
+  "pending": 1710,
   "pending_live": 0,
-  "pending_not_started": 1881,
+  "pending_not_started": 1710,
   "pending_games_live": 0,
-  "pending_games_not_started": 9,
-  "unmatched_player": 234,
+  "pending_games_not_started": 8,
+  "unmatched_player": 405,
   "unmatched_stat": 6,
   "status_unknown": 0,
   "overall": {
@@ -331,6 +331,17 @@
       "roi": 0.3636,
       "brier": 0.1863
     }
+  },
+  "picks": {
+    "n": 0,
+    "wins": 0,
+    "losses": 0,
+    "pushes": 0,
+    "staked": 0.0,
+    "profit": 0.0,
+    "hit_rate": null,
+    "roi": null,
+    "brier": null
   },
   "calibration": [
     {
