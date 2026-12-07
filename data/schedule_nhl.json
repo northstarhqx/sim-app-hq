@@ -1,159 +1,129 @@
 {
   "meta": {
     "league": "NHL",
-    "date_et": "20261206",
+    "date_et": "20261207",
     "source": "ESPN public scoreboard feed (unofficial)",
-    "fetched_at": "2026-12-06T23:44:05+00:00",
-    "game_count": 5
+    "fetched_at": "2026-12-07T05:07:33+00:00",
+    "game_count": 4
   },
   "games": [
     {
-      "id": "nhl-401892872",
+      "id": "nhl-401892877",
       "sport": "NHL",
-      "start_time": "2026-12-06T22:00Z",
-      "status": "in",
-      "status_detail": "In Progress",
-      "neutral": false,
-      "venue": {
-        "name": "Enterprise Center",
-        "city": "St. Louis",
-        "state": "MO",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "27",
-          "name": "Nashville Predators",
-          "abbr": "NSH",
-          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png",
-          "record": "15-8-6"
-        },
-        "home": {
-          "espn_id": "19",
-          "name": "St. Louis Blues",
-          "abbr": "STL",
-          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png",
-          "record": "15-11-3"
-        }
-      }
-    },
-    {
-      "id": "nhl-401892873",
-      "sport": "NHL",
-      "start_time": "2026-12-07T00:00Z",
+      "start_time": "2026-12-07T18:00Z",
       "status": "pre",
       "status_detail": "Scheduled",
       "neutral": false,
       "venue": {
-        "name": "Bell Centre",
-        "city": "Montreal",
-        "state": "QC",
+        "name": "UBS Arena",
+        "city": "Elmont",
+        "state": "NY",
         "indoor": true
       },
       "teams": {
         "away": {
-          "espn_id": "14",
-          "name": "Ottawa Senators",
-          "abbr": "OTT",
-          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png",
-          "record": "19-9-3"
+          "espn_id": "17",
+          "name": "Colorado Avalanche",
+          "abbr": "COL",
+          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png",
+          "record": "19-7-3"
         },
         "home": {
-          "espn_id": "10",
-          "name": "Montreal Canadiens",
-          "abbr": "MTL",
-          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png",
-          "record": "15-10-5"
+          "espn_id": "12",
+          "name": "New York Islanders",
+          "abbr": "NYI",
+          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
+          "record": "14-10-5"
         }
       }
     },
     {
-      "id": "nhl-401892874",
+      "id": "nhl-401892878",
       "sport": "NHL",
-      "start_time": "2026-12-07T00:00Z",
+      "start_time": "2026-12-08T00:00Z",
       "status": "pre",
       "status_detail": "Scheduled",
       "neutral": false,
       "venue": {
-        "name": "United Center",
-        "city": "Chicago",
-        "state": "IL",
+        "name": "Benchmark International Arena",
+        "city": "Tampa",
+        "state": "FL",
         "indoor": true
       },
       "teams": {
         "away": {
-          "espn_id": "6",
-          "name": "Edmonton Oilers",
-          "abbr": "EDM",
-          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png",
-          "record": "20-7-4"
+          "espn_id": "29",
+          "name": "Columbus Blue Jackets",
+          "abbr": "CBJ",
+          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png",
+          "record": "12-14-1"
         },
         "home": {
-          "espn_id": "4",
-          "name": "Chicago Blackhawks",
-          "abbr": "CHI",
-          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png",
-          "record": "12-16-2"
+          "espn_id": "20",
+          "name": "Tampa Bay Lightning",
+          "abbr": "TB",
+          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png",
+          "record": "17-9-2"
         }
       }
     },
     {
-      "id": "nhl-401892875",
+      "id": "nhl-401892879",
       "sport": "NHL",
-      "start_time": "2026-12-07T01:00Z",
+      "start_time": "2026-12-08T00:00Z",
       "status": "pre",
       "status_detail": "Scheduled",
       "neutral": false,
       "venue": {
-        "name": "Honda Center",
-        "city": "Anaheim",
-        "state": "CA",
+        "name": "Madison Square Garden",
+        "city": "New York",
+        "state": "NY",
         "indoor": true
       },
       "teams": {
         "away": {
-          "espn_id": "28",
-          "name": "Winnipeg Jets",
-          "abbr": "WPG",
-          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png",
-          "record": "14-12-5"
+          "espn_id": "11",
+          "name": "New Jersey Devils",
+          "abbr": "NJ",
+          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png",
+          "record": "22-8-0"
         },
         "home": {
-          "espn_id": "25",
-          "name": "Anaheim Ducks",
-          "abbr": "ANA",
-          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png",
-          "record": "13-15-2"
+          "espn_id": "13",
+          "name": "New York Rangers",
+          "abbr": "NYR",
+          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png",
+          "record": "15-12-2"
         }
       }
     },
     {
-      "id": "nhl-401892876",
+      "id": "nhl-401892880",
       "sport": "NHL",
-      "start_time": "2026-12-07T01:00Z",
+      "start_time": "2026-12-08T02:00Z",
       "status": "pre",
       "status_detail": "Scheduled",
       "neutral": false,
       "venue": {
-        "name": "Climate Pledge Arena",
-        "city": "Seattle",
-        "state": "WA",
+        "name": "Rogers Arena",
+        "city": "Vancouver",
+        "state": "BC",
         "indoor": true
       },
       "teams": {
         "away": {
-          "espn_id": "2",
-          "name": "Buffalo Sabres",
-          "abbr": "BUF",
-          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png",
-          "record": "13-11-5"
+          "espn_id": "23",
+          "name": "Washington Capitals",
+          "abbr": "WSH",
+          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
+          "record": "14-13-0"
         },
         "home": {
-          "espn_id": "124292",
-          "name": "Seattle Kraken",
-          "abbr": "SEA",
-          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png",
-          "record": "13-12-2"
+          "espn_id": "22",
+          "name": "Vancouver Canucks",
+          "abbr": "VAN",
+          "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png",
+          "record": "6-24-2"
         }
       }
     }

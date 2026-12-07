@@ -2,104 +2,24 @@
   "meta": {
     "league": "NCAAB",
     "source": "Open-Meteo (free, no key)",
-    "fetched_at": "2026-12-06T23:44:44+00:00"
+    "fetched_at": "2026-12-07T05:09:14+00:00"
   },
   "games": {
-    "ncaab-401909791": {
-      "game_id": "ncaab-401909791",
-      "venue": "T-Mobile Center",
-      "city": "Kansas City",
-      "state": "MO",
-      "roof": "indoor",
-      "indoor": true,
-      "source": "Open-Meteo",
-      "available": true,
-      "affects_model": false,
-      "forecast_hour_utc": "2026-12-06T22:00",
-      "location_match": {
-        "lat": 39.09973,
-        "lon": -94.57857,
-        "state_match": true,
-        "matched": "Kansas City, Missouri, US"
-      },
-      "temp_f": 43.1,
-      "feels_like_f": 34.0,
-      "wind_mph": 16.0,
-      "gust_mph": 32.7,
-      "wind_dir_deg": 340,
-      "wind_dir": "NNW",
-      "precip_prob_pct": 37,
-      "precip_in": 0.0,
-      "snow_in": 0.0,
-      "condition": "Overcast",
+    "ncaab-401921882": {
+      "game_id": "ncaab-401921882",
+      "available": false,
+      "roof": "unknown",
       "notes": [
-        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
-      ],
-      "fetched_at": "2026-12-06T23:44:43+00:00"
+        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
+      ]
     },
-    "ncaab-401906855": {
-      "game_id": "ncaab-401906855",
-      "venue": "Bridgestone Arena",
-      "city": "Nashville",
-      "state": "TN",
-      "roof": "indoor",
-      "indoor": true,
-      "source": "Open-Meteo",
-      "available": true,
-      "affects_model": false,
-      "forecast_hour_utc": "2026-12-07T00:00",
-      "location_match": {
-        "lat": 36.16589,
-        "lon": -86.78444,
-        "state_match": true,
-        "matched": "Nashville, Tennessee, US"
-      },
-      "temp_f": 63.4,
-      "feels_like_f": 62.6,
-      "wind_mph": 10.1,
-      "gust_mph": 24.4,
-      "wind_dir_deg": 190,
-      "wind_dir": "S",
-      "precip_prob_pct": 19,
-      "precip_in": 0.0,
-      "snow_in": 0.0,
-      "condition": "Partly cloudy",
+    "ncaab-401918458": {
+      "game_id": "ncaab-401918458",
+      "available": false,
+      "roof": "unknown",
       "notes": [
-        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
-      ],
-      "fetched_at": "2026-12-06T23:44:43+00:00"
-    },
-    "ncaab-401918059": {
-      "game_id": "ncaab-401918059",
-      "venue": "Haas Pavilion",
-      "city": "Berkeley",
-      "state": "CA",
-      "roof": "indoor",
-      "indoor": true,
-      "source": "Open-Meteo",
-      "available": true,
-      "affects_model": false,
-      "forecast_hour_utc": "2026-12-07T01:00",
-      "location_match": {
-        "lat": 37.87159,
-        "lon": -122.27275,
-        "state_match": true,
-        "matched": "Berkeley, California, US"
-      },
-      "temp_f": 48.0,
-      "feels_like_f": 40.7,
-      "wind_mph": 12.9,
-      "gust_mph": 19.7,
-      "wind_dir_deg": 56,
-      "wind_dir": "NE",
-      "precip_prob_pct": 0,
-      "precip_in": 0.0,
-      "snow_in": 0.0,
-      "condition": "Overcast",
-      "notes": [
-        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
-      ],
-      "fetched_at": "2026-12-06T23:44:44+00:00"
+        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
+      ]
     }
   }
 }

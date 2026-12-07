@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T23:47:13+00:00",
+  "updated_at": "2026-12-07T05:12:21+00:00",
   "min_sample": 40,
   "weight_range": [
     0.4,
@@ -9,26 +9,26 @@
     "NBA": {
       "source": "default",
       "market_weight": 0.7,
-      "n": 0,
-      "note": "needs 40 settled picks, has 0"
-    },
-    "NHL": {
-      "source": "default",
-      "market_weight": 0.7,
-      "n": 0,
-      "note": "needs 40 settled picks, has 0"
-    },
-    "NFL": {
-      "source": "default",
-      "market_weight": 0.7,
-      "n": 0,
-      "note": "needs 40 settled picks, has 0"
+      "n": 5,
+      "note": "needs 40 settled picks, has 5"
     },
     "NCAAB": {
       "source": "default",
       "market_weight": 0.85,
-      "n": 0,
-      "note": "needs 40 settled picks, has 0"
+      "n": 2,
+      "note": "needs 40 settled picks, has 2"
+    },
+    "NFL": {
+      "source": "default",
+      "market_weight": 0.7,
+      "n": 2,
+      "note": "needs 40 settled picks, has 2"
+    },
+    "NHL": {
+      "source": "default",
+      "market_weight": 0.7,
+      "n": 5,
+      "note": "needs 40 settled picks, has 5"
     },
     "NCAAF": {
       "source": "default",

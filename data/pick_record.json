@@ -1,20 +1,231 @@
 {
-  "updated_at": "2026-12-06T23:47:13+00:00",
-  "settled": 0,
+  "updated_at": "2026-12-07T05:12:21+00:00",
+  "settled": 14,
   "overall": {
-    "n": 0,
-    "wins": 0,
-    "losses": 0,
+    "n": 14,
+    "wins": 10,
+    "losses": 4,
     "pushes": 0,
-    "staked": 0.0,
-    "profit": 0.0,
-    "hit_rate": null,
-    "roi": null
+    "staked": 14.0,
+    "profit": 6.68,
+    "hit_rate": 0.7143,
+    "roi": 0.4775
   },
-  "by_grade": {},
-  "by_league": {},
-  "by_market": {},
-  "by_card": {},
-  "recent": [],
-  "pending": 14
+  "by_grade": {
+    "LEAN": {
+      "n": 8,
+      "wins": 5,
+      "losses": 3,
+      "pushes": 0,
+      "staked": 8.0,
+      "profit": 2.54,
+      "hit_rate": 0.625,
+      "roi": 0.3172
+    },
+    "WATCH": {
+      "n": 6,
+      "wins": 5,
+      "losses": 1,
+      "pushes": 0,
+      "staked": 6.0,
+      "profit": 4.15,
+      "hit_rate": 0.8333,
+      "roi": 0.6912
+    }
+  },
+  "by_league": {
+    "NBA": {
+      "n": 5,
+      "wins": 4,
+      "losses": 1,
+      "pushes": 0,
+      "staked": 5.0,
+      "profit": 2.64,
+      "hit_rate": 0.8,
+      "roi": 0.5273
+    },
+    "NCAAB": {
+      "n": 2,
+      "wins": 1,
+      "losses": 1,
+      "pushes": 0,
+      "staked": 2.0,
+      "profit": 0.7,
+      "hit_rate": 0.5,
+      "roi": 0.35
+    },
+    "NFL": {
+      "n": 2,
+      "wins": 1,
+      "losses": 1,
+      "pushes": 0,
+      "staked": 2.0,
+      "profit": 0.11,
+      "hit_rate": 0.5,
+      "roi": 0.055
+    },
+    "NHL": {
+      "n": 5,
+      "wins": 4,
+      "losses": 1,
+      "pushes": 0,
+      "staked": 5.0,
+      "profit": 3.24,
+      "hit_rate": 0.8,
+      "roi": 0.6476
+    }
+  },
+  "by_market": {
+    "total": {
+      "n": 6,
+      "wins": 5,
+      "losses": 1,
+      "pushes": 0,
+      "staked": 6.0,
+      "profit": 3.55,
+      "hit_rate": 0.8333,
+      "roi": 0.5909
+    },
+    "spread": {
+      "n": 3,
+      "wins": 1,
+      "losses": 2,
+      "pushes": 0,
+      "staked": 3.0,
+      "profit": -1.09,
+      "hit_rate": 0.3333,
+      "roi": -0.3636
+    },
+    "moneyline": {
+      "n": 5,
+      "wins": 4,
+      "losses": 1,
+      "pushes": 0,
+      "staked": 5.0,
+      "profit": 4.23,
+      "hit_rate": 0.8,
+      "roi": 0.846
+    }
+  },
+  "by_card": {
+    "on_card": {
+      "n": 10,
+      "wins": 7,
+      "losses": 3,
+      "pushes": 0,
+      "staked": 10.0,
+      "profit": 4.36,
+      "hit_rate": 0.7,
+      "roi": 0.4355
+    },
+    "off_card": {
+      "n": 4,
+      "wins": 3,
+      "losses": 1,
+      "pushes": 0,
+      "staked": 4.0,
+      "profit": 2.33,
+      "hit_rate": 0.75,
+      "roi": 0.5823
+    }
+  },
+  "recent": [
+    {
+      "game_id": "nfl-401873107",
+      "sport": "NFL",
+      "label": "OVER 36.5",
+      "result": "lost",
+      "grade": "LEAN",
+      "settled_at": "2026-12-07T05:09:44+00:00"
+    },
+    {
+      "game_id": "nfl-401873107",
+      "sport": "NFL",
+      "label": "PIT moneyline +111",
+      "result": "won",
+      "grade": "LEAN",
+      "settled_at": "2026-12-07T05:09:44+00:00"
+    },
+    {
+      "game_id": "nhl-401892874",
+      "sport": "NHL",
+      "label": "OVER 5.5",
+      "result": "won",
+      "grade": "LEAN",
+      "settled_at": "2026-12-07T05:09:44+00:00"
+    },
+    {
+      "game_id": "nhl-401892875",
+      "sport": "NHL",
+      "label": "OVER 6.5",
+      "result": "won",
+      "grade": "LEAN",
+      "settled_at": "2026-12-07T05:09:44+00:00"
+    },
+    {
+      "game_id": "nhl-401892876",
+      "sport": "NHL",
+      "label": "SEA moneyline +140",
+      "result": "won",
+      "grade": "WATCH",
+      "settled_at": "2026-12-07T05:09:44+00:00"
+    },
+    {
+      "game_id": "nhl-401892873",
+      "sport": "NHL",
+      "label": "OTT moneyline +102",
+      "result": "won",
+      "grade": "WATCH",
+      "settled_at": "2026-12-07T05:09:44+00:00"
+    },
+    {
+      "game_id": "nhl-401892874",
+      "sport": "NHL",
+      "label": "CHI moneyline +180",
+      "result": "lost",
+      "grade": "LEAN",
+      "settled_at": "2026-12-07T05:09:44+00:00"
+    },
+    {
+      "game_id": "nba-401937098",
+      "sport": "NBA",
+      "label": "OVER 220.5",
+      "result": "won",
+      "grade": "LEAN",
+      "settled_at": "2026-12-07T05:09:43+00:00"
+    },
+    {
+      "game_id": "nba-401937100",
+      "sport": "NBA",
+      "label": "MIN -6.5",
+      "result": "lost",
+      "grade": "LEAN",
+      "settled_at": "2026-12-07T05:09:43+00:00"
+    },
+    {
+      "game_id": "nba-401937102",
+      "sport": "NBA",
+      "label": "SAC +14.5",
+      "result": "won",
+      "grade": "WATCH",
+      "settled_at": "2026-12-07T05:09:43+00:00"
+    },
+    {
+      "game_id": "nba-401937101",
+      "sport": "NBA",
+      "label": "OVER 224.5",
+      "result": "won",
+      "grade": "WATCH",
+      "settled_at": "2026-12-07T05:09:43+00:00"
+    },
+    {
+      "game_id": "nba-401937099",
+      "sport": "NBA",
+      "label": "OVER 216.5",
+      "result": "won",
+      "grade": "WATCH",
+      "settled_at": "2026-12-07T05:09:43+00:00"
+    }
+  ],
+  "pending": 10
 }

@@ -2,19 +2,42 @@
   "meta": {
     "league": "NFL",
     "source": "ESPN public standings feed (unofficial)",
-    "fetched_at": "2026-12-06T23:44:06+00:00",
+    "fetched_at": "2026-12-07T05:07:35+00:00",
     "team_count": 32
   },
   "teams": {
+    "TEN": {
+      "espn_id": "10",
+      "name": "Tennessee Titans",
+      "stats": {
+        "clincher": 0.0,
+        "differential": -103.0,
+        "gamesBehind": 8.0,
+        "losses": 10.0,
+        "playoffSeed": 14.0,
+        "pointDifferential": -103.0,
+        "pointsAgainst": 347.0,
+        "pointsFor": 244.0,
+        "streak": 1.0,
+        "ties": 0.0,
+        "winPercent": 0.16666667,
+        "wins": 2.0,
+        "divisionLosses": 3.0,
+        "divisionRecord": 0.0,
+        "divisionTies": 0.0,
+        "divisionWins": 1.0,
+        "lockedDivRank": 0.0
+      }
+    },
     "LAC": {
       "espn_id": "24",
       "name": "Los Angeles Chargers",
       "stats": {
         "clincher": 0.0,
         "differential": -131.0,
-        "gamesBehind": 9.5,
+        "gamesBehind": 9.0,
         "losses": 11.0,
-        "playoffSeed": 16.0,
+        "playoffSeed": 15.0,
         "pointDifferential": -131.0,
         "pointsAgainst": 321.0,
         "pointsFor": 190.0,
@@ -29,25 +52,70 @@
         "lockedDivRank": 0.0
       }
     },
+    "MIA": {
+      "espn_id": "15",
+      "name": "Miami Dolphins",
+      "stats": {
+        "clincher": 0.0,
+        "differential": -135.0,
+        "gamesBehind": 9.0,
+        "losses": 11.0,
+        "playoffSeed": 16.0,
+        "pointDifferential": -135.0,
+        "pointsAgainst": 314.0,
+        "pointsFor": 179.0,
+        "streak": -6.0,
+        "ties": 0.0,
+        "winPercent": 0.083333336,
+        "wins": 1.0,
+        "divisionLosses": 3.0,
+        "divisionRecord": 0.0,
+        "divisionTies": 0.0,
+        "divisionWins": 1.0,
+        "lockedDivRank": 0.0
+      }
+    },
     "BUF": {
       "espn_id": "2",
       "name": "Buffalo Bills",
       "stats": {
-        "differential": 108.0,
+        "differential": 106.0,
         "gamesBehind": 0.0,
-        "losses": 1.0,
+        "losses": 2.0,
         "playoffSeed": 1.0,
-        "pointDifferential": 108.0,
-        "pointsAgainst": 218.0,
-        "pointsFor": 326.0,
-        "streak": 7.0,
+        "pointDifferential": 106.0,
+        "pointsAgainst": 244.0,
+        "pointsFor": 350.0,
+        "streak": -1.0,
         "ties": 0.0,
-        "winPercent": 0.90909094,
+        "winPercent": 0.8333333,
         "wins": 10.0,
-        "divisionLosses": 1.0,
+        "divisionLosses": 2.0,
         "divisionRecord": 0.0,
         "divisionTies": 0.0,
         "divisionWins": 2.0,
+        "lockedDivRank": 0.0
+      }
+    },
+    "DEN": {
+      "espn_id": "7",
+      "name": "Denver Broncos",
+      "stats": {
+        "differential": 35.0,
+        "gamesBehind": 1.0,
+        "losses": 3.0,
+        "playoffSeed": 2.0,
+        "pointDifferential": 35.0,
+        "pointsAgainst": 247.0,
+        "pointsFor": 282.0,
+        "streak": 1.0,
+        "ties": 0.0,
+        "winPercent": 0.75,
+        "wins": 9.0,
+        "divisionLosses": 1.0,
+        "divisionRecord": 0.0,
+        "divisionTies": 0.0,
+        "divisionWins": 3.0,
         "lockedDivRank": 0.0
       }
     },
@@ -56,9 +124,9 @@
       "name": "Kansas City Chiefs",
       "stats": {
         "differential": 112.0,
-        "gamesBehind": 1.5,
+        "gamesBehind": 1.0,
         "losses": 3.0,
-        "playoffSeed": 2.0,
+        "playoffSeed": 5.0,
         "pointDifferential": 112.0,
         "pointsAgainst": 186.0,
         "pointsFor": 298.0,
@@ -73,34 +141,12 @@
         "lockedDivRank": 0.0
       }
     },
-    "DEN": {
-      "espn_id": "7",
-      "name": "Denver Broncos",
-      "stats": {
-        "differential": 4.0,
-        "gamesBehind": 2.0,
-        "losses": 3.0,
-        "playoffSeed": 5.0,
-        "pointDifferential": 4.0,
-        "pointsAgainst": 237.0,
-        "pointsFor": 241.0,
-        "streak": -1.0,
-        "ties": 0.0,
-        "winPercent": 0.72727275,
-        "wins": 8.0,
-        "divisionLosses": 1.0,
-        "divisionRecord": 0.0,
-        "divisionTies": 0.0,
-        "divisionWins": 3.0,
-        "lockedDivRank": 0.0
-      }
-    },
     "JAX": {
       "espn_id": "30",
       "name": "Jacksonville Jaguars",
       "stats": {
         "differential": 119.0,
-        "gamesBehind": 2.5,
+        "gamesBehind": 2.0,
         "losses": 4.0,
         "playoffSeed": 3.0,
         "pointDifferential": 119.0,
@@ -117,14 +163,36 @@
         "lockedDivRank": 0.0
       }
     },
+    "PIT": {
+      "espn_id": "23",
+      "name": "Pittsburgh Steelers",
+      "stats": {
+        "differential": 38.0,
+        "gamesBehind": 2.0,
+        "losses": 4.0,
+        "playoffSeed": 4.0,
+        "pointDifferential": 38.0,
+        "pointsAgainst": 216.0,
+        "pointsFor": 254.0,
+        "streak": 2.0,
+        "ties": 0.0,
+        "winPercent": 0.6666667,
+        "wins": 8.0,
+        "divisionLosses": 2.0,
+        "divisionRecord": 0.0,
+        "divisionTies": 0.0,
+        "divisionWins": 2.0,
+        "lockedDivRank": 0.0
+      }
+    },
     "CIN": {
       "espn_id": "4",
       "name": "Cincinnati Bengals",
       "stats": {
         "differential": 76.0,
-        "gamesBehind": 2.5,
+        "gamesBehind": 2.0,
         "losses": 4.0,
-        "playoffSeed": 4.0,
+        "playoffSeed": 6.0,
         "pointDifferential": 76.0,
         "pointsAgainst": 251.0,
         "pointsFor": 327.0,
@@ -139,25 +207,25 @@
         "lockedDivRank": 0.0
       }
     },
-    "PIT": {
-      "espn_id": "23",
-      "name": "Pittsburgh Steelers",
+    "NE": {
+      "espn_id": "17",
+      "name": "New England Patriots",
       "stats": {
-        "differential": 35.0,
+        "differential": 6.0,
         "gamesBehind": 3.0,
-        "losses": 4.0,
-        "playoffSeed": 6.0,
-        "pointDifferential": 35.0,
-        "pointsAgainst": 206.0,
-        "pointsFor": 241.0,
-        "streak": 1.0,
+        "losses": 5.0,
+        "playoffSeed": 7.0,
+        "pointDifferential": 6.0,
+        "pointsAgainst": 276.0,
+        "pointsFor": 282.0,
+        "streak": 2.0,
         "ties": 0.0,
-        "winPercent": 0.6363636,
+        "winPercent": 0.5833333,
         "wins": 7.0,
-        "divisionLosses": 2.0,
+        "divisionLosses": 0.0,
         "divisionRecord": 0.0,
         "divisionTies": 0.0,
-        "divisionWins": 2.0,
+        "divisionWins": 4.0,
         "lockedDivRank": 0.0
       }
     },
@@ -166,9 +234,9 @@
       "name": "Cleveland Browns",
       "stats": {
         "differential": -18.0,
-        "gamesBehind": 3.5,
+        "gamesBehind": 3.0,
         "losses": 5.0,
-        "playoffSeed": 7.0,
+        "playoffSeed": 8.0,
         "pointDifferential": -18.0,
         "pointsAgainst": 246.0,
         "pointsFor": 228.0,
@@ -183,42 +251,20 @@
         "lockedDivRank": 0.0
       }
     },
-    "NE": {
-      "espn_id": "17",
-      "name": "New England Patriots",
-      "stats": {
-        "differential": 4.0,
-        "gamesBehind": 4.0,
-        "losses": 5.0,
-        "playoffSeed": 8.0,
-        "pointDifferential": 4.0,
-        "pointsAgainst": 252.0,
-        "pointsFor": 256.0,
-        "streak": 1.0,
-        "ties": 0.0,
-        "winPercent": 0.54545456,
-        "wins": 6.0,
-        "divisionLosses": 0.0,
-        "divisionRecord": 0.0,
-        "divisionTies": 0.0,
-        "divisionWins": 3.0,
-        "lockedDivRank": 0.0
-      }
-    },
     "HOU": {
       "espn_id": "34",
       "name": "Houston Texans",
       "stats": {
-        "differential": 40.0,
+        "differential": 37.0,
         "gamesBehind": 5.0,
-        "losses": 6.0,
+        "losses": 7.0,
         "playoffSeed": 9.0,
-        "pointDifferential": 40.0,
-        "pointsAgainst": 245.0,
-        "pointsFor": 285.0,
-        "streak": 2.0,
+        "pointDifferential": 37.0,
+        "pointsAgainst": 258.0,
+        "pointsFor": 295.0,
+        "streak": -1.0,
         "ties": 0.0,
-        "winPercent": 0.45454547,
+        "winPercent": 0.41666666,
         "wins": 5.0,
         "divisionLosses": 1.0,
         "divisionRecord": 0.0,
@@ -232,7 +278,7 @@
       "name": "Las Vegas Raiders",
       "stats": {
         "differential": -49.0,
-        "gamesBehind": 5.5,
+        "gamesBehind": 5.0,
         "losses": 7.0,
         "playoffSeed": 10.0,
         "pointDifferential": -49.0,
@@ -254,7 +300,7 @@
       "name": "New York Jets",
       "stats": {
         "differential": -46.0,
-        "gamesBehind": 6.5,
+        "gamesBehind": 6.0,
         "losses": 8.0,
         "playoffSeed": 11.0,
         "pointDifferential": -46.0,
@@ -276,7 +322,7 @@
       "name": "Baltimore Ravens",
       "stats": {
         "differential": -55.0,
-        "gamesBehind": 6.5,
+        "gamesBehind": 6.0,
         "losses": 8.0,
         "playoffSeed": 12.0,
         "pointDifferential": -55.0,
@@ -298,7 +344,7 @@
       "name": "Indianapolis Colts",
       "stats": {
         "differential": -90.0,
-        "gamesBehind": 7.5,
+        "gamesBehind": 7.0,
         "losses": 9.0,
         "playoffSeed": 13.0,
         "pointDifferential": -90.0,
@@ -308,50 +354,6 @@
         "ties": 0.0,
         "winPercent": 0.25,
         "wins": 3.0,
-        "divisionLosses": 3.0,
-        "divisionRecord": 0.0,
-        "divisionTies": 0.0,
-        "divisionWins": 1.0,
-        "lockedDivRank": 0.0
-      }
-    },
-    "TEN": {
-      "espn_id": "10",
-      "name": "Tennessee Titans",
-      "stats": {
-        "differential": -103.0,
-        "gamesBehind": 8.5,
-        "losses": 10.0,
-        "playoffSeed": 14.0,
-        "pointDifferential": -103.0,
-        "pointsAgainst": 347.0,
-        "pointsFor": 244.0,
-        "streak": 1.0,
-        "ties": 0.0,
-        "winPercent": 0.16666667,
-        "wins": 2.0,
-        "divisionLosses": 3.0,
-        "divisionRecord": 0.0,
-        "divisionTies": 0.0,
-        "divisionWins": 1.0,
-        "lockedDivRank": 0.0
-      }
-    },
-    "MIA": {
-      "espn_id": "15",
-      "name": "Miami Dolphins",
-      "stats": {
-        "differential": -104.0,
-        "gamesBehind": 9.0,
-        "losses": 10.0,
-        "playoffSeed": 15.0,
-        "pointDifferential": -104.0,
-        "pointsAgainst": 273.0,
-        "pointsFor": 169.0,
-        "streak": -5.0,
-        "ties": 0.0,
-        "winPercent": 0.09090909,
-        "wins": 1.0,
         "divisionLosses": 3.0,
         "divisionRecord": 0.0,
         "divisionTies": 0.0,
@@ -429,17 +431,17 @@
       "espn_id": "16",
       "name": "Minnesota Vikings",
       "stats": {
-        "differential": 39.0,
-        "gamesBehind": 2.5,
+        "differential": 52.0,
+        "gamesBehind": 2.0,
         "losses": 3.0,
         "playoffSeed": 6.0,
-        "pointDifferential": 39.0,
-        "pointsAgainst": 175.0,
-        "pointsFor": 214.0,
-        "streak": 1.0,
+        "pointDifferential": 52.0,
+        "pointsAgainst": 192.0,
+        "pointsFor": 244.0,
+        "streak": 2.0,
         "ties": 0.0,
-        "winPercent": 0.72727275,
-        "wins": 8.0,
+        "winPercent": 0.75,
+        "wins": 9.0,
         "divisionLosses": 1.0,
         "divisionRecord": 0.0,
         "divisionTies": 0.0,
@@ -513,28 +515,6 @@
         "lockedDivRank": 0.0
       }
     },
-    "CAR": {
-      "espn_id": "29",
-      "name": "Carolina Panthers",
-      "stats": {
-        "differential": 3.0,
-        "gamesBehind": 4.5,
-        "losses": 5.0,
-        "playoffSeed": 4.0,
-        "pointDifferential": 3.0,
-        "pointsAgainst": 289.0,
-        "pointsFor": 292.0,
-        "streak": 3.0,
-        "ties": 0.0,
-        "winPercent": 0.54545456,
-        "wins": 6.0,
-        "divisionLosses": 1.0,
-        "divisionRecord": 0.0,
-        "divisionTies": 0.0,
-        "divisionWins": 3.0,
-        "lockedDivRank": 0.0
-      }
-    },
     "SEA": {
       "espn_id": "26",
       "name": "Seattle Seahawks",
@@ -554,6 +534,28 @@
         "divisionRecord": 0.0,
         "divisionTies": 0.0,
         "divisionWins": 2.0,
+        "lockedDivRank": 0.0
+      }
+    },
+    "CAR": {
+      "espn_id": "29",
+      "name": "Carolina Panthers",
+      "stats": {
+        "differential": -10.0,
+        "gamesBehind": 5.0,
+        "losses": 6.0,
+        "playoffSeed": 4.0,
+        "pointDifferential": -10.0,
+        "pointsAgainst": 319.0,
+        "pointsFor": 309.0,
+        "streak": -1.0,
+        "ties": 0.0,
+        "winPercent": 0.5,
+        "wins": 6.0,
+        "divisionLosses": 1.0,
+        "divisionRecord": 0.0,
+        "divisionTies": 0.0,
+        "divisionWins": 3.0,
         "lockedDivRank": 0.0
       }
     },
@@ -601,28 +603,6 @@
         "lockedDivRank": 0.0
       }
     },
-    "PHI": {
-      "espn_id": "21",
-      "name": "Philadelphia Eagles",
-      "stats": {
-        "differential": -69.0,
-        "gamesBehind": 6.5,
-        "losses": 7.0,
-        "playoffSeed": 12.0,
-        "pointDifferential": -69.0,
-        "pointsAgainst": 275.0,
-        "pointsFor": 206.0,
-        "streak": 2.0,
-        "ties": 0.0,
-        "winPercent": 0.36363637,
-        "wins": 4.0,
-        "divisionLosses": 3.0,
-        "divisionRecord": 0.0,
-        "divisionTies": 0.0,
-        "divisionWins": 2.0,
-        "lockedDivRank": 0.0
-      }
-    },
     "TB": {
       "espn_id": "27",
       "name": "Tampa Bay Buccaneers",
@@ -630,7 +610,7 @@
         "differential": 4.0,
         "gamesBehind": 7.0,
         "losses": 8.0,
-        "playoffSeed": 13.0,
+        "playoffSeed": 12.0,
         "pointDifferential": 4.0,
         "pointsAgainst": 259.0,
         "pointsFor": 263.0,
@@ -645,6 +625,50 @@
         "lockedDivRank": 0.0
       }
     },
+    "PHI": {
+      "espn_id": "21",
+      "name": "Philadelphia Eagles",
+      "stats": {
+        "differential": -70.0,
+        "gamesBehind": 7.0,
+        "losses": 8.0,
+        "playoffSeed": 13.0,
+        "pointDifferential": -70.0,
+        "pointsAgainst": 314.0,
+        "pointsFor": 244.0,
+        "streak": -1.0,
+        "ties": 0.0,
+        "winPercent": 0.33333334,
+        "wins": 4.0,
+        "divisionLosses": 3.0,
+        "divisionRecord": 0.0,
+        "divisionTies": 0.0,
+        "divisionWins": 2.0,
+        "lockedDivRank": 0.0
+      }
+    },
+    "ARI": {
+      "espn_id": "22",
+      "name": "Arizona Cardinals",
+      "stats": {
+        "differential": -141.0,
+        "gamesBehind": 7.5,
+        "losses": 9.0,
+        "playoffSeed": 14.0,
+        "pointDifferential": -141.0,
+        "pointsAgainst": 388.0,
+        "pointsFor": 247.0,
+        "streak": 1.0,
+        "ties": 0.0,
+        "winPercent": 0.30769232,
+        "wins": 4.0,
+        "divisionLosses": 4.0,
+        "divisionRecord": 0.0,
+        "divisionTies": 0.0,
+        "divisionWins": 1.0,
+        "lockedDivRank": 0.0
+      }
+    },
     "ATL": {
       "espn_id": "1",
       "name": "Atlanta Falcons",
@@ -652,7 +676,7 @@
         "differential": -79.0,
         "gamesBehind": 8.0,
         "losses": 9.0,
-        "playoffSeed": 14.0,
+        "playoffSeed": 15.0,
         "pointDifferential": -79.0,
         "pointsAgainst": 306.0,
         "pointsFor": 227.0,
@@ -661,28 +685,6 @@
         "winPercent": 0.25,
         "wins": 3.0,
         "divisionLosses": 2.0,
-        "divisionRecord": 0.0,
-        "divisionTies": 0.0,
-        "divisionWins": 1.0,
-        "lockedDivRank": 0.0
-      }
-    },
-    "ARI": {
-      "espn_id": "22",
-      "name": "Arizona Cardinals",
-      "stats": {
-        "differential": -142.0,
-        "gamesBehind": 8.0,
-        "losses": 9.0,
-        "playoffSeed": 15.0,
-        "pointDifferential": -142.0,
-        "pointsAgainst": 350.0,
-        "pointsFor": 208.0,
-        "streak": -4.0,
-        "ties": 0.0,
-        "winPercent": 0.25,
-        "wins": 3.0,
-        "divisionLosses": 4.0,
         "divisionRecord": 0.0,
         "divisionTies": 0.0,
         "divisionWins": 1.0,

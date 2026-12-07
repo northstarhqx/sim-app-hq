@@ -1,99 +1,69 @@
 {
   "meta": {
     "league": "NCAAB",
-    "date_et": "20261206",
+    "date_et": "20261207",
     "source": "ESPN public scoreboard feed (unofficial)",
-    "fetched_at": "2026-12-06T23:44:05+00:00",
-    "game_count": 3
+    "fetched_at": "2026-12-07T05:07:33+00:00",
+    "game_count": 2
   },
   "games": [
     {
-      "id": "ncaab-401909791",
+      "id": "ncaab-401921882",
       "sport": "NCAAB",
-      "start_time": "2026-12-06T22:00Z",
-      "status": "in",
-      "status_detail": "In Progress",
-      "neutral": true,
-      "venue": {
-        "name": "T-Mobile Center",
-        "city": "Kansas City",
-        "state": "MO",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "2305",
-          "name": "Kansas Jayhawks",
-          "abbr": "KU",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2305.png",
-          "record": "8-1"
-        },
-        "home": {
-          "espn_id": "142",
-          "name": "Missouri Tigers",
-          "abbr": "MIZ",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
-          "record": "7-2"
-        }
-      }
-    },
-    {
-      "id": "ncaab-401906855",
-      "sport": "NCAAB",
-      "start_time": "2026-12-07T00:00Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
-      "neutral": true,
-      "venue": {
-        "name": "Bridgestone Arena",
-        "city": "Nashville",
-        "state": "TN",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "152",
-          "name": "NC State Wolfpack",
-          "abbr": "NCSU",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/152.png",
-          "record": "7-2"
-        },
-        "home": {
-          "espn_id": "2633",
-          "name": "Tennessee Volunteers",
-          "abbr": "TENN",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png",
-          "record": "8-1"
-        }
-      }
-    },
-    {
-      "id": "ncaab-401918059",
-      "sport": "NCAAB",
-      "start_time": "2026-12-07T01:00Z",
+      "start_time": "2026-12-08T00:00Z",
       "status": "pre",
       "status_detail": "Scheduled",
       "neutral": false,
       "venue": {
-        "name": "Haas Pavilion",
-        "city": "Berkeley",
-        "state": "CA",
+        "name": "Carver-Hawkeye Arena",
+        "city": "Iowa City",
+        "state": "IA",
         "indoor": true
       },
       "teams": {
         "away": {
-          "espn_id": "238",
-          "name": "Vanderbilt Commodores",
-          "abbr": "VAN",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/238.png",
-          "record": "9-0"
+          "espn_id": "84",
+          "name": "Indiana Hoosiers",
+          "abbr": "IU",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
+          "record": "10-0"
         },
         "home": {
-          "espn_id": "25",
-          "name": "California Golden Bears",
-          "abbr": "CAL",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/25.png",
-          "record": "7-2"
+          "espn_id": "2294",
+          "name": "Iowa Hawkeyes",
+          "abbr": "IOWA",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
+          "record": "6-2"
+        }
+      }
+    },
+    {
+      "id": "ncaab-401918458",
+      "sport": "NCAAB",
+      "start_time": "2026-12-08T01:00Z",
+      "status": "pre",
+      "status_detail": "Scheduled",
+      "neutral": false,
+      "venue": {
+        "name": "The Sandy and John Black Pavilion at Ole Miss",
+        "city": "Oxford",
+        "state": "MS",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "2729",
+          "name": "William & Mary Tribe",
+          "abbr": "W&M",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2729.png",
+          "record": "7-3"
+        },
+        "home": {
+          "espn_id": "145",
+          "name": "Ole Miss Rebels",
+          "abbr": "MISS",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
+          "record": "7-1"
         }
       }
     }

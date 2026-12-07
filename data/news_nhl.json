@@ -2,11 +2,129 @@
   "meta": {
     "league": "NHL",
     "source": "ESPN public news feed",
-    "fetched_at": "2026-12-06T23:44:56+00:00",
+    "fetched_at": "2026-12-07T05:09:29+00:00",
     "count": 35,
-    "matched_to_schedule": 8
+    "matched_to_schedule": 15
   },
   "articles": [
+    {
+      "id": "nhl-50709547",
+      "sport": "NHL",
+      "headline": "Justin Barron scores in overtime to lift the Blues past the Predators, 5-4",
+      "summary": "\u2014 Justin Barron scored at 1:46 of overtime and the St. Louis Blues outlasted the Nashville Predators 5-4 on Sunday night after losing a late lead.",
+      "published": "2026-12-07T01:08:42Z",
+      "byline": null,
+      "url": "http://www.espn.com/nhl/recap?gameId=401892872",
+      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892872.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "19",
+          "abbr": "STL",
+          "name": "St. Louis Blues"
+        },
+        {
+          "espn_id": "27",
+          "abbr": "NSH",
+          "name": "Nashville Predators"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nhl-50709523",
+      "sport": "NHL",
+      "headline": "Nashville Predators vs. St. Louis Blues: Game Highlights",
+      "summary": "Nashville Predators vs. St. Louis Blues: Game Highlights",
+      "published": "2026-12-07T01:02:36Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50709523/game-highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/4bdb722e-cb2c-47f9-b162-7f76f2fae310/4bdb722e-cb2c-47f9-b162-7f76f2fae310.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "19",
+          "abbr": "STL",
+          "name": "St. Louis Blues"
+        },
+        {
+          "espn_id": "27",
+          "abbr": "NSH",
+          "name": "Nashville Predators"
+        }
+      ],
+      "players": [
+        "Justin Barron",
+        "Colton Parayko",
+        "Steven Stamkos",
+        "Roman Josi"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nhl-41589293",
+      "sport": "NHL",
+      "headline": "Who has scored the most goals in NHL history?",
+      "summary": "Alex Ovechkin holds the record for the most individual career goals in NHL history. Which other players are at the top of the list?",
+      "published": "2026-12-07T01:02:26Z",
+      "byline": "Keith Jenkins",
+      "url": "https://www.espn.com/nhl/story/_/id/41589293/who-scored-most-goals-nhl-history",
+      "image": "https://a.espncdn.com/photo/2025/0406/r1474583_608x342_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [
+        "Alex Ovechkin",
+        "Sidney Crosby"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nhl-47539505",
+      "sport": "NHL",
+      "headline": "Most consecutive games played in MLB, NFL, NBA, NHL",
+      "summary": "Brent Burns has 1,000+ consecutive games played. Find out who else has played the most games in a row across other major leagues.",
+      "published": "2026-12-07T00:03:22Z",
+      "byline": "ESPN",
+      "url": "https://www.espn.com/mlb/story/_/id/47539505/most-consecutive-games-played-mlb-nfl-nba-nhl",
+      "image": "https://a.espncdn.com/photo/2026/0107/r1597642_608x342_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "17",
+          "abbr": "COL",
+          "name": "Colorado Avalanche"
+        }
+      ],
+      "players": [
+        "Brent Burns"
+      ],
+      "game_ids": [
+        "nhl-401892877"
+      ]
+    },
+    {
+      "id": "nhl-41679163",
+      "sport": "NHL",
+      "headline": "Which player has the most career points in NHL history?",
+      "summary": "Wayne Gretzky leads the list of NHL players with the most career points. Check out other top performers now.",
+      "published": "2026-12-06T23:54:40Z",
+      "byline": "Keith Jenkins",
+      "url": "https://www.espn.com/nhl/story/_/id/41679163/which-player-most-career-points-nhl-history",
+      "image": "https://a.espncdn.com/photo/2024/0419/r1321382_608x342_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [
+        "Alex Ovechkin",
+        "Sidney Crosby"
+      ],
+      "game_ids": []
+    },
     {
       "id": "nhl-50708498",
       "sport": "NHL",
@@ -85,7 +203,9 @@
       "players": [
         "Alex Ovechkin"
       ],
-      "game_ids": []
+      "game_ids": [
+        "nhl-401892880"
+      ]
     },
     {
       "id": "nhl-50699525",
@@ -136,7 +256,9 @@
       "players": [
         "Vladimir Tarasenko"
       ],
-      "game_ids": []
+      "game_ids": [
+        "nhl-401892879"
+      ]
     },
     {
       "id": "nhl-50692561",
@@ -313,11 +435,10 @@
       ],
       "players": [],
       "game_ids": [
-        "nhl-401892875",
-        "nhl-401892876",
-        "nhl-401892874",
-        "nhl-401892873",
-        "nhl-401892872"
+        "nhl-401892877",
+        "nhl-401892878",
+        "nhl-401892879",
+        "nhl-401892880"
       ]
     },
     {
@@ -344,7 +465,9 @@
         }
       ],
       "players": [],
-      "game_ids": []
+      "game_ids": [
+        "nhl-401892877"
+      ]
     },
     {
       "id": "nhl-50700889",
@@ -370,9 +493,7 @@
         }
       ],
       "players": [],
-      "game_ids": [
-        "nhl-401892875"
-      ]
+      "game_ids": []
     },
     {
       "id": "nhl-50700888",
@@ -424,7 +545,9 @@
         }
       ],
       "players": [],
-      "game_ids": []
+      "game_ids": [
+        "nhl-401892878"
+      ]
     },
     {
       "id": "nhl-50700886",
@@ -450,9 +573,7 @@
         }
       ],
       "players": [],
-      "game_ids": [
-        "nhl-401892873"
-      ]
+      "game_ids": []
     },
     {
       "id": "nhl-50700885",
@@ -478,9 +599,7 @@
         }
       ],
       "players": [],
-      "game_ids": [
-        "nhl-401892872"
-      ]
+      "game_ids": []
     },
     {
       "id": "nhl-50700884",
@@ -506,7 +625,9 @@
         }
       ],
       "players": [],
-      "game_ids": []
+      "game_ids": [
+        "nhl-401892879"
+      ]
     },
     {
       "id": "nhl-50700883",
@@ -532,7 +653,9 @@
         }
       ],
       "players": [],
-      "game_ids": []
+      "game_ids": [
+        "nhl-401892880"
+      ]
     },
     {
       "id": "nhl-50700286",
@@ -558,7 +681,9 @@
         }
       ],
       "players": [],
-      "game_ids": []
+      "game_ids": [
+        "nhl-401892880"
+      ]
     },
     {
       "id": "nhl-50700209",
@@ -651,7 +776,9 @@
         "Filip Hronek",
         "Jonathan Lekkerimaki"
       ],
-      "game_ids": []
+      "game_ids": [
+        "nhl-401892880"
+      ]
     },
     {
       "id": "nhl-48431082",
@@ -692,7 +819,10 @@
         }
       ],
       "players": [],
-      "game_ids": []
+      "game_ids": [
+        "nhl-401892879",
+        "nhl-401892877"
+      ]
     },
     {
       "id": "nhl-50699358",
@@ -803,7 +933,7 @@
       ],
       "players": [],
       "game_ids": [
-        "nhl-401892873"
+        "nhl-401892878"
       ]
     },
     {
@@ -863,9 +993,7 @@
         }
       ],
       "players": [],
-      "game_ids": [
-        "nhl-401892875"
-      ]
+      "game_ids": []
     },
     {
       "id": "nhl-50698985",
@@ -897,9 +1025,7 @@
         "Mitch Marner",
         "Tomas Hertl"
       ],
-      "game_ids": [
-        "nhl-401892875"
-      ]
+      "game_ids": []
     },
     {
       "id": "nhl-50698932",
@@ -932,7 +1058,10 @@
         "TJ Hughes",
         "Will Cuylle"
       ],
-      "game_ids": []
+      "game_ids": [
+        "nhl-401892877",
+        "nhl-401892879"
+      ]
     },
     {
       "id": "nhl-50698876",
@@ -967,31 +1096,8 @@
         "Dylan Cozens"
       ],
       "game_ids": [
-        "nhl-401892873"
+        "nhl-401892878"
       ]
-    },
-    {
-      "id": "nhl-47539505",
-      "sport": "NHL",
-      "headline": "Most consecutive games played in MLB, NFL, NBA, NHL",
-      "summary": "Brent Burns has 1,000+ consecutive games played. Find out who else has played the most games in a row across other major leagues.",
-      "published": "2026-12-06T00:13:02Z",
-      "byline": "ESPN",
-      "url": "https://www.espn.com/mlb/story/_/id/47539505/most-consecutive-games-played-mlb-nfl-nba-nhl",
-      "image": "https://a.espncdn.com/photo/2026/0107/r1597642_608x342_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "17",
-          "abbr": "COL",
-          "name": "Colorado Avalanche"
-        }
-      ],
-      "players": [
-        "Brent Burns"
-      ],
-      "game_ids": []
     },
     {
       "id": "nhl-50697063",
@@ -1017,104 +1123,9 @@
         }
       ],
       "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nhl-50696657",
-      "sport": "NHL",
-      "headline": "Washington Capitals vs. Calgary Flames: Game Highlights",
-      "summary": "Washington Capitals vs. Calgary Flames: Game Highlights",
-      "published": "2026-12-05T23:16:38Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50696657/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1205/5dcfb24a-8b00-4b60-9446-0ab99f2fbeb2/5dcfb24a-8b00-4b60-9446-0ab99f2fbeb2.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "3",
-          "abbr": "CGY",
-          "name": "Calgary Flames"
-        },
-        {
-          "espn_id": "23",
-          "abbr": "WSH",
-          "name": "Washington Capitals"
-        }
-      ],
-      "players": [
-        "Tom Wilson",
-        "Martin Pospisil",
-        "Ryan Leonard",
-        "Pierre-Luc Dubois",
-        "Ilya Protas",
-        "Dylan Strome",
-        "Boone Jenner",
-        "Maxim Tsyplakov"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nhl-41589293",
-      "sport": "NHL",
-      "headline": "Who has scored the most goals in NHL history?",
-      "summary": "Alex Ovechkin holds the record for the most individual career goals in NHL history. Which other players are at the top of the list?",
-      "published": "2026-12-05T23:15:46Z",
-      "byline": "Keith Jenkins",
-      "url": "https://www.espn.com/nhl/story/_/id/41589293/who-scored-most-goals-nhl-history",
-      "image": "https://a.espncdn.com/photo/2025/0406/r1474583_608x342_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [
-        "Alex Ovechkin",
-        "Sidney Crosby"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nhl-41679163",
-      "sport": "NHL",
-      "headline": "Which player has the most career points in NHL history?",
-      "summary": "Wayne Gretzky leads the list of NHL players with the most career points. Check out other top performers now.",
-      "published": "2026-12-05T23:11:18Z",
-      "byline": "Keith Jenkins",
-      "url": "https://www.espn.com/nhl/story/_/id/41679163/which-player-most-career-points-nhl-history",
-      "image": "https://a.espncdn.com/photo/2024/0419/r1321382_608x342_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [
-        "Alex Ovechkin",
-        "Sidney Crosby"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nhl-50696497",
-      "sport": "NHL",
-      "headline": "Jack Hughes scores twice, streaking Devils beat Penguins, 7-4",
-      "summary": "\u2014 Jack Hughes scored two goals, including the deciding one on the power play and the New Jersey Devils beat the Pittsburgh Penguins 7-4 on Saturday.",
-      "published": "2026-12-05T23:01:33Z",
-      "byline": null,
-      "url": "http://www.espn.com/nhl/recap?gameId=401892862",
-      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892862.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "16",
-          "abbr": "PIT",
-          "name": "Pittsburgh Penguins"
-        },
-        {
-          "espn_id": "11",
-          "abbr": "NJ",
-          "name": "New Jersey Devils"
-        }
-      ],
-      "players": [],
-      "game_ids": []
+      "game_ids": [
+        "nhl-401892880"
+      ]
     }
   ]
 }
