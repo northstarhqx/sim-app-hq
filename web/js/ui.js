@@ -1,5 +1,5 @@
 /* ==========================================================================
-   VELO PICKS — ARENA UI
+   AMPHIBIAN — ARENA UI
    Presentation only: Athens clock, card reveals, header state, keyboard.
    app.js owns the data, filters and the matchup drawer.
    ========================================================================== */

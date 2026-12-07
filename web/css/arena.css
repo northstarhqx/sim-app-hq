@@ -1,12 +1,12 @@
 /* ==========================================================================
-   VELO PICKS — ARENA BOARD
+   AMPHIBIAN — ARENA BOARD
    Dark broadcast system: team-tinted matchup cards, split probability bars,
    condensed numerals, segmented league control. Data + drawer owned by app.js.
    ========================================================================== */
 
 /* ── 1. Tokens ─────────────────────────────────────────────────────────── */
 :root {
-  /* Velo Picks: deep-green glass. Chrome is emerald; the leagues keep their own hue so a
+  /* Amphibian: violet glass. Chrome is periwinkle; the leagues keep their own hue so a
      card is still readable as NBA or NHL at a glance. */
   --bg: #05050a;
   --bg-2: #0a0a14;
@@ -769,7 +769,7 @@ details[open] summary::before { content: "▾ "; }
 }
 
 /* ==========================================================================
-   11. Velo glass — the finish pass
+   11. Glass — the finish pass
    Surfaces become translucent green glass: heavy backdrop blur, a hairline
    border that catches light at the top, and generous radii. Every rule here is
    a surface treatment only; layout, contract ids and data are untouched.
@@ -1483,3 +1483,37 @@ body[data-view]:not([data-view="all"]) .hero { padding: 22px 0 12px; }
 .rec-num { font-size: 22px; }
 .rec-body { max-width: none; }
 .record-strip.empty .rec-body { font-size: var(--t-label); color: var(--ink-3); }
+
+/* ==========================================================================
+   15. Amphibian — the wordmark is the animal
+   The floating mascot is gone: a 70px eye above a data headline was decoration
+   competing with the one thing the page is for. What is left is the mark in the
+   corner, an amphibian eye with a horizontal slit pupil, which blinks every so
+   often and does nothing else.
+   ========================================================================== */
+.brand-mark {
+  width: 22px; height: 22px; display: inline-flex; align-items: center; justify-content: center;
+  color: var(--accent);
+}
+.eye-logo {
+  width: 22px; height: 22px; display: block; overflow: visible;
+  filter: drop-shadow(0 0 8px rgba(123, 116, 240, .55));
+}
+.brand-word {
+  font-family: var(--display); font-weight: 500; font-size: 17px;
+  letter-spacing: -.02em; text-transform: lowercase; color: var(--ink-hi);
+}
+.brand-word em { display: none; }
+
+/* the mark blinks rarely - it is a logo, not a pet */
+.eye-logo .eye-blink { animation: eye-blink 9.5s infinite; }
+.eye-logo:hover .eye-blink { animation-duration: 3.2s; }
+
+/* the live indicator is a dot again */
+.live i { display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); margin-right: 7px; }
+.eye-mini { display: none; }
+.eye-wrap { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .eye-logo .eye-blink { animation: none; }
+}
