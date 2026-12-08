@@ -947,62 +947,6 @@
     `;
   }
 
-  // ---- the stage: a starfield that drifts, twinkles, and stops when hidden ----
-  (function starfield() {
-    const cv = document.getElementById("starsCv");
-    if (!cv) return;
-    const cx = cv.getContext("2d");
-    if (!cx) return;
-    const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-    let W = 0, H = 0, stars = [], last = 0, raf = 0;
-    function build() {
-      const dpr = Math.min(2, devicePixelRatio || 1);
-      W = innerWidth; H = innerHeight;
-      cv.width = W * dpr; cv.height = H * dpr;
-      cx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      const n = Math.round(Math.min(240, (W * H) / 7000));
-      stars = Array.from({ length: n }, () => {
-        const z = Math.random();
-        return { x: Math.random() * W, y: Math.random() * H, r: .5 + z * 1.1,
-                 a: .32 + z * .5, tw: .4 + Math.random() * 1.6, ph: Math.random() * 6.283,
-                 vx: -(3 + z * z * 18), vy: -(0.6 + z * z * 5) };
-      });
-    }
-    function draw(t) {
-      const dt = Math.min(64, t - (last || t)) / 1000;
-      last = t;
-      cx.clearRect(0, 0, W, H);
-      for (const s of stars) {
-        if (!reduce) { s.x += s.vx * dt; s.y += s.vy * dt; if (s.x < -4) s.x = W + 4; if (s.y < -4) s.y = H + 4; }
-        const tw = reduce ? 1 : .55 + .45 * Math.sin((t / 1000) * s.tw + s.ph);
-        cx.globalAlpha = s.a * tw;
-        cx.beginPath(); cx.arc(s.x, s.y, s.r, 0, 6.283); cx.fillStyle = "#fff"; cx.fill();
-        if (s.r > 1.15) { cx.globalAlpha = s.a * tw * .18; cx.beginPath(); cx.arc(s.x, s.y, s.r * 3.2, 0, 6.283); cx.fill(); }
-      }
-      cx.globalAlpha = 1;
-      raf = reduce ? 0 : requestAnimationFrame(draw);
-    }
-    build();
-    raf = requestAnimationFrame(draw);
-    addEventListener("resize", () => { build(); if (reduce) requestAnimationFrame(draw); });
-    document.addEventListener("visibilitychange", () => {
-      if (document.hidden) { cancelAnimationFrame(raf); raf = 0; }
-      else if (!raf && !reduce) { last = 0; raf = requestAnimationFrame(draw); }
-    });
-  })();
-
-  // ---- pointer spotlight on every glass sheet ----
-  (function spotlight() {
-    const sel = ".game-card,.pick-card,.prop-card,.news-card,.status-card,.panel-card";
-    document.addEventListener("pointermove", e => {
-      const card = e.target.closest && e.target.closest(sel);
-      if (!card) return;
-      const r = card.getBoundingClientRect();
-      card.style.setProperty("--mx", (e.clientX - r.left) + "px");
-      card.style.setProperty("--my", (e.clientY - r.top) + "px");
-    }, { passive: true });
-  })();
-
   // ---- data motion -------------------------------------------------------
   // The board is the only thing that moves: a ticker of the slate, numbers that
   // roll to their value once, countdowns that keep ticking, and a background
