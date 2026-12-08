@@ -1,29 +1,11 @@
 {
   "meta": {
     "league": "NFL",
-    "date_et": "20261207",
+    "date_et": "20261208",
     "source": "ESPN scoreboard odds feed (unofficial)",
-    "provider": "Draft Kings",
-    "fetched_at": "2026-12-07T05:09:31+00:00",
-    "game_count": 1
+    "provider": null,
+    "fetched_at": "2026-12-08T05:01:18+00:00",
+    "game_count": 0
   },
-  "games": {
-    "nfl-401873108": {
-      "id": "nfl-401873108",
-      "provider": "Draft Kings",
-      "details": "SEA -6.5",
-      "home_spread": -6.5,
-      "spread_price": -110.0,
-      "total": 51.5,
-      "total_price": -110.0,
-      "over_price": -110.0,
-      "under_price": -110.0,
-      "ml_home": -308.0,
-      "ml_away": 250.0,
-      "favourite": "home",
-      "home_abbr": "SEA",
-      "away_abbr": "DAL",
-      "start_time": "2026-12-08T01:15Z"
-    }
-  }
+  "games": {}
 }

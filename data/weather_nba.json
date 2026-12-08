@@ -2,128 +2,32 @@
   "meta": {
     "league": "NBA",
     "source": "Open-Meteo (free, no key)",
-    "fetched_at": "2026-12-07T05:08:10+00:00"
+    "fetched_at": "2026-12-08T04:58:08+00:00"
   },
   "games": {
-    "nba-401937103": {
-      "game_id": "nba-401937103",
-      "venue": "Gainbridge Fieldhouse",
-      "city": "Indianapolis",
-      "state": "IN",
+    "nba-401937079": {
+      "game_id": "nba-401937079",
+      "venue": "State Farm Arena",
+      "city": "Atlanta",
+      "state": "GA",
       "roof": "indoor",
       "indoor": true,
       "source": "Open-Meteo",
       "available": true,
       "affects_model": false,
-      "forecast_hour_utc": "2026-12-08T00:00",
+      "forecast_hour_utc": "2026-12-09T00:00",
       "location_match": {
-        "lat": 39.76838,
-        "lon": -86.15804,
+        "lat": 33.749,
+        "lon": -84.38798,
         "state_match": true,
-        "matched": "Indianapolis, Indiana, US"
+        "matched": "Atlanta, Georgia, US"
       },
-      "temp_f": 34.0,
-      "feels_like_f": 28.8,
-      "wind_mph": 2.9,
+      "temp_f": 47.7,
+      "feels_like_f": 43.8,
+      "wind_mph": 4.5,
       "gust_mph": 11.2,
-      "wind_dir_deg": 238,
-      "wind_dir": "WSW",
-      "precip_prob_pct": 0,
-      "precip_in": 0.0,
-      "snow_in": 0.0,
-      "condition": "Partly cloudy",
-      "notes": [
-        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
-      ],
-      "fetched_at": "2026-12-07T05:08:07+00:00"
-    },
-    "nba-401937104": {
-      "game_id": "nba-401937104",
-      "venue": "Scotiabank Arena",
-      "city": "Toronto",
-      "state": "ON",
-      "roof": "indoor",
-      "indoor": true,
-      "source": "Open-Meteo",
-      "available": true,
-      "affects_model": false,
-      "forecast_hour_utc": "2026-12-08T00:00",
-      "location_match": {
-        "lat": 43.70643,
-        "lon": -79.39864,
-        "state_match": true,
-        "matched": "Toronto, Ontario, CA"
-      },
-      "temp_f": 33.7,
-      "feels_like_f": 23.9,
-      "wind_mph": 12.3,
-      "gust_mph": 32.2,
-      "wind_dir_deg": 279,
-      "wind_dir": "W",
-      "precip_prob_pct": 5,
-      "precip_in": 0.0,
-      "snow_in": 0.0,
-      "condition": "Clear",
-      "notes": [
-        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
-      ],
-      "fetched_at": "2026-12-07T05:08:08+00:00"
-    },
-    "nba-401937105": {
-      "game_id": "nba-401937105",
-      "venue": "United Center",
-      "city": "Chicago",
-      "state": "IL",
-      "roof": "indoor",
-      "indoor": true,
-      "source": "Open-Meteo",
-      "available": true,
-      "affects_model": false,
-      "forecast_hour_utc": "2026-12-08T01:00",
-      "location_match": {
-        "lat": 41.85003,
-        "lon": -87.65005,
-        "state_match": true,
-        "matched": "Chicago, Illinois, US"
-      },
-      "temp_f": 33.5,
-      "feels_like_f": 25.9,
-      "wind_mph": 8.5,
-      "gust_mph": 23.7,
-      "wind_dir_deg": 239,
-      "wind_dir": "WSW",
-      "precip_prob_pct": 0,
-      "precip_in": 0.0,
-      "snow_in": 0.0,
-      "condition": "Clear",
-      "notes": [
-        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
-      ],
-      "fetched_at": "2026-12-07T05:08:09+00:00"
-    },
-    "nba-401937106": {
-      "game_id": "nba-401937106",
-      "venue": "Smoothie King Center",
-      "city": "New Orleans",
-      "state": "LA",
-      "roof": "indoor",
-      "indoor": true,
-      "source": "Open-Meteo",
-      "available": true,
-      "affects_model": false,
-      "forecast_hour_utc": "2026-12-08T01:00",
-      "location_match": {
-        "lat": 29.95465,
-        "lon": -90.07507,
-        "state_match": true,
-        "matched": "New Orleans, Louisiana, US"
-      },
-      "temp_f": 54.6,
-      "feels_like_f": 51.3,
-      "wind_mph": 7.8,
-      "gust_mph": 20.4,
-      "wind_dir_deg": 5,
-      "wind_dir": "N",
+      "wind_dir_deg": 78,
+      "wind_dir": "ENE",
       "precip_prob_pct": 0,
       "precip_in": 0.0,
       "snow_in": 0.0,
@@ -131,7 +35,39 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-07T05:08:09+00:00"
+      "fetched_at": "2026-12-08T04:58:07+00:00"
+    },
+    "nba-401937080": {
+      "game_id": "nba-401937080",
+      "venue": "FedExForum",
+      "city": "Memphis",
+      "state": "TN",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-09T02:00",
+      "location_match": {
+        "lat": 35.14953,
+        "lon": -90.04898,
+        "state_match": true,
+        "matched": "Memphis, Tennessee, US"
+      },
+      "temp_f": 41.8,
+      "feels_like_f": 37.3,
+      "wind_mph": 3.7,
+      "gust_mph": 6.5,
+      "wind_dir_deg": 70,
+      "wind_dir": "ENE",
+      "precip_prob_pct": 0,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-08T04:58:08+00:00"
     }
   }
 }

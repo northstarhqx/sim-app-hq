@@ -1,129 +1,69 @@
 {
   "meta": {
     "league": "NBA",
-    "date_et": "20261207",
+    "date_et": "20261208",
     "source": "ESPN public scoreboard feed (unofficial)",
-    "fetched_at": "2026-12-07T05:07:32+00:00",
-    "game_count": 4
+    "fetched_at": "2026-12-08T04:57:44+00:00",
+    "game_count": 2
   },
   "games": [
     {
-      "id": "nba-401937103",
+      "id": "nba-401937079",
       "sport": "NBA",
-      "start_time": "2026-12-08T00:00Z",
+      "start_time": "2026-12-09T00:00Z",
       "status": "pre",
       "status_detail": "Scheduled",
       "neutral": false,
       "venue": {
-        "name": "Gainbridge Fieldhouse",
-        "city": "Indianapolis",
-        "state": "IN",
+        "name": "State Farm Arena",
+        "city": "Atlanta",
+        "state": "GA",
         "indoor": true
       },
       "teams": {
         "away": {
-          "espn_id": "14",
-          "name": "Miami Heat",
-          "abbr": "MIA",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-          "record": "14-7"
+          "espn_id": "2",
+          "name": "Boston Celtics",
+          "abbr": "BOS",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+          "record": "15-8"
         },
         "home": {
-          "espn_id": "11",
-          "name": "Indiana Pacers",
-          "abbr": "IND",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
-          "record": "8-14"
+          "espn_id": "1",
+          "name": "Atlanta Hawks",
+          "abbr": "ATL",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+          "record": "14-8"
         }
       }
     },
     {
-      "id": "nba-401937104",
+      "id": "nba-401937080",
       "sport": "NBA",
-      "start_time": "2026-12-08T00:30Z",
+      "start_time": "2026-12-09T02:30Z",
       "status": "pre",
       "status_detail": "Scheduled",
       "neutral": false,
       "venue": {
-        "name": "Scotiabank Arena",
-        "city": "Toronto",
-        "state": "ON",
+        "name": "FedExForum",
+        "city": "Memphis",
+        "state": "TN",
         "indoor": true
       },
       "teams": {
         "away": {
-          "espn_id": "30",
-          "name": "Charlotte Hornets",
-          "abbr": "CHA",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-          "record": "5-15"
+          "espn_id": "24",
+          "name": "San Antonio Spurs",
+          "abbr": "SA",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+          "record": "19-5"
         },
         "home": {
-          "espn_id": "28",
-          "name": "Toronto Raptors",
-          "abbr": "TOR",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-          "record": "8-13"
-        }
-      }
-    },
-    {
-      "id": "nba-401937105",
-      "sport": "NBA",
-      "start_time": "2026-12-08T01:00Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
-      "neutral": false,
-      "venue": {
-        "name": "United Center",
-        "city": "Chicago",
-        "state": "IL",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "17",
-          "name": "Brooklyn Nets",
-          "abbr": "BKN",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-          "record": "6-15"
-        },
-        "home": {
-          "espn_id": "4",
-          "name": "Chicago Bulls",
-          "abbr": "CHI",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
-          "record": "8-13"
-        }
-      }
-    },
-    {
-      "id": "nba-401937106",
-      "sport": "NBA",
-      "start_time": "2026-12-08T01:00Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
-      "neutral": false,
-      "venue": {
-        "name": "Smoothie King Center",
-        "city": "New Orleans",
-        "state": "LA",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "9",
-          "name": "Golden State Warriors",
-          "abbr": "GS",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-          "record": "11-10"
-        },
-        "home": {
-          "espn_id": "3",
-          "name": "New Orleans Pelicans",
-          "abbr": "NO",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-          "record": "7-16"
+          "espn_id": "29",
+          "name": "Memphis Grizzlies",
+          "abbr": "MEM",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+          "record": "16-8"
         }
       }
     }

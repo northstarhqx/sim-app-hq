@@ -2,7 +2,7 @@
   "meta": {
     "league": "NFL",
     "source": "ESPN public standings feed (unofficial)",
-    "fetched_at": "2026-12-07T05:07:35+00:00",
+    "fetched_at": "2026-12-08T04:57:46+00:00",
     "team_count": 32
   },
   "teams": {
@@ -361,6 +361,29 @@
         "lockedDivRank": 0.0
       }
     },
+    "ARI": {
+      "espn_id": "22",
+      "name": "Arizona Cardinals",
+      "stats": {
+        "clincher": 0.0,
+        "differential": -141.0,
+        "gamesBehind": 7.5,
+        "losses": 9.0,
+        "playoffSeed": 14.0,
+        "pointDifferential": -141.0,
+        "pointsAgainst": 388.0,
+        "pointsFor": 247.0,
+        "streak": 1.0,
+        "ties": 0.0,
+        "winPercent": 0.30769232,
+        "wins": 4.0,
+        "divisionLosses": 4.0,
+        "divisionRecord": 0.0,
+        "divisionTies": 0.0,
+        "divisionWins": 1.0,
+        "lockedDivRank": 0.0
+      }
+    },
     "SF": {
       "espn_id": "25",
       "name": "San Francisco 49ers",
@@ -471,28 +494,6 @@
         "lockedDivRank": 0.0
       }
     },
-    "LAR": {
-      "espn_id": "14",
-      "name": "Los Angeles Rams",
-      "stats": {
-        "differential": 67.0,
-        "gamesBehind": 4.0,
-        "losses": 5.0,
-        "playoffSeed": 7.0,
-        "pointDifferential": 67.0,
-        "pointsAgainst": 217.0,
-        "pointsFor": 284.0,
-        "streak": -1.0,
-        "ties": 0.0,
-        "winPercent": 0.5833333,
-        "wins": 7.0,
-        "divisionLosses": 2.0,
-        "divisionRecord": 0.0,
-        "divisionTies": 0.0,
-        "divisionWins": 1.0,
-        "lockedDivRank": 0.0
-      }
-    },
     "GB": {
       "espn_id": "9",
       "name": "Green Bay Packers",
@@ -500,7 +501,7 @@
         "differential": 5.0,
         "gamesBehind": 4.0,
         "losses": 5.0,
-        "playoffSeed": 8.0,
+        "playoffSeed": 7.0,
         "pointDifferential": 5.0,
         "pointsAgainst": 267.0,
         "pointsFor": 272.0,
@@ -519,21 +520,43 @@
       "espn_id": "26",
       "name": "Seattle Seahawks",
       "stats": {
-        "differential": 45.0,
-        "gamesBehind": 4.5,
+        "differential": 71.0,
+        "gamesBehind": 4.0,
         "losses": 5.0,
-        "playoffSeed": 9.0,
-        "pointDifferential": 45.0,
-        "pointsAgainst": 195.0,
-        "pointsFor": 240.0,
-        "streak": -1.0,
+        "playoffSeed": 8.0,
+        "pointDifferential": 71.0,
+        "pointsAgainst": 205.0,
+        "pointsFor": 276.0,
+        "streak": 1.0,
         "ties": 0.0,
-        "winPercent": 0.54545456,
-        "wins": 6.0,
+        "winPercent": 0.5833333,
+        "wins": 7.0,
         "divisionLosses": 2.0,
         "divisionRecord": 0.0,
         "divisionTies": 0.0,
         "divisionWins": 2.0,
+        "lockedDivRank": 0.0
+      }
+    },
+    "LAR": {
+      "espn_id": "14",
+      "name": "Los Angeles Rams",
+      "stats": {
+        "differential": 67.0,
+        "gamesBehind": 4.0,
+        "losses": 5.0,
+        "playoffSeed": 9.0,
+        "pointDifferential": 67.0,
+        "pointsAgainst": 217.0,
+        "pointsFor": 284.0,
+        "streak": -1.0,
+        "ties": 0.0,
+        "winPercent": 0.5833333,
+        "wins": 7.0,
+        "divisionLosses": 2.0,
+        "divisionRecord": 0.0,
+        "divisionTies": 0.0,
+        "divisionWins": 1.0,
         "lockedDivRank": 0.0
       }
     },
@@ -585,16 +608,16 @@
       "espn_id": "6",
       "name": "Dallas Cowboys",
       "stats": {
-        "differential": 24.0,
-        "gamesBehind": 6.0,
-        "losses": 7.0,
+        "differential": -2.0,
+        "gamesBehind": 6.5,
+        "losses": 8.0,
         "playoffSeed": 11.0,
-        "pointDifferential": 24.0,
-        "pointsAgainst": 351.0,
-        "pointsFor": 375.0,
-        "streak": -1.0,
+        "pointDifferential": -2.0,
+        "pointsAgainst": 387.0,
+        "pointsFor": 385.0,
+        "streak": -2.0,
         "ties": 0.0,
-        "winPercent": 0.41666666,
+        "winPercent": 0.3846154,
         "wins": 5.0,
         "divisionLosses": 2.0,
         "divisionRecord": 0.0,
@@ -644,28 +667,6 @@
         "divisionRecord": 0.0,
         "divisionTies": 0.0,
         "divisionWins": 2.0,
-        "lockedDivRank": 0.0
-      }
-    },
-    "ARI": {
-      "espn_id": "22",
-      "name": "Arizona Cardinals",
-      "stats": {
-        "differential": -141.0,
-        "gamesBehind": 7.5,
-        "losses": 9.0,
-        "playoffSeed": 14.0,
-        "pointDifferential": -141.0,
-        "pointsAgainst": 388.0,
-        "pointsFor": 247.0,
-        "streak": 1.0,
-        "ties": 0.0,
-        "winPercent": 0.30769232,
-        "wins": 4.0,
-        "divisionLosses": 4.0,
-        "divisionRecord": 0.0,
-        "divisionTies": 0.0,
-        "divisionWins": 1.0,
         "lockedDivRank": 0.0
       }
     },

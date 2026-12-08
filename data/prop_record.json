@@ -1,216 +1,315 @@
 {
-  "updated_at": "2026-12-07T22:20:14+00:00",
-  "graded": 3249,
-  "pending": 1710,
+  "updated_at": "2026-12-08T05:01:32+00:00",
+  "graded": 5001,
+  "pending": 2142,
   "pending_live": 0,
-  "pending_not_started": 1710,
+  "pending_not_started": 2142,
   "pending_games_live": 0,
-  "pending_games_not_started": 8,
-  "unmatched_player": 405,
+  "pending_games_not_started": 12,
+  "unmatched_player": 363,
   "unmatched_stat": 6,
   "status_unknown": 0,
   "overall": {
-    "n": 3249,
-    "wins": 2170,
-    "losses": 1079,
+    "n": 5001,
+    "wins": 3341,
+    "losses": 1660,
     "pushes": 0,
-    "staked": 3249.0,
-    "profit": 893.73,
-    "hit_rate": 0.6679,
-    "roi": 0.2751,
-    "brier": 0.203
+    "staked": 5001.0,
+    "profit": 1377.27,
+    "hit_rate": 0.6681,
+    "roi": 0.2754,
+    "brier": 0.2032
   },
   "by_league": {
     "NBA": {
-      "n": 1717,
-      "wins": 1048,
-      "losses": 669,
+      "n": 2713,
+      "wins": 1651,
+      "losses": 1062,
       "pushes": 0,
-      "staked": 1717.0,
-      "profit": 283.73,
-      "hit_rate": 0.6104,
-      "roi": 0.1652,
-      "brier": 0.233
+      "staked": 2713.0,
+      "profit": 438.91,
+      "hit_rate": 0.6086,
+      "roi": 0.1618,
+      "brier": 0.2345
     },
     "NFL": {
-      "n": 765,
-      "wins": 512,
-      "losses": 253,
+      "n": 927,
+      "wins": 617,
+      "losses": 310,
       "pushes": 0,
-      "staked": 765.0,
-      "profit": 212.45,
-      "hit_rate": 0.6693,
-      "roi": 0.2777,
-      "brier": 0.1983
+      "staked": 927.0,
+      "profit": 250.91,
+      "hit_rate": 0.6656,
+      "roi": 0.2707,
+      "brier": 0.2011
     },
     "NHL": {
-      "n": 767,
-      "wins": 610,
-      "losses": 157,
+      "n": 1361,
+      "wins": 1073,
+      "losses": 288,
       "pushes": 0,
-      "staked": 767.0,
-      "profit": 397.55,
-      "hit_rate": 0.7953,
-      "roi": 0.5183,
-      "brier": 0.1404
+      "staked": 1361.0,
+      "profit": 687.45,
+      "hit_rate": 0.7884,
+      "roi": 0.5051,
+      "brier": 0.1422
     }
   },
   "by_stat": {
     "anytime_td": {
-      "n": 138,
-      "wins": 111,
-      "losses": 27,
+      "n": 165,
+      "wins": 130,
+      "losses": 35,
       "pushes": 0,
-      "staked": 138.0,
-      "profit": 73.91,
-      "hit_rate": 0.8043,
-      "roi": 0.5356,
-      "brier": 0.0901
+      "staked": 165.0,
+      "profit": 83.18,
+      "hit_rate": 0.7879,
+      "roi": 0.5041,
+      "brier": 0.1093
     },
     "assists": {
-      "n": 298,
-      "wins": 223,
-      "losses": 75,
+      "n": 502,
+      "wins": 381,
+      "losses": 121,
       "pushes": 0,
-      "staked": 298.0,
-      "profit": 127.73,
-      "hit_rate": 0.7483,
-      "roi": 0.4286,
-      "brier": 0.1595
+      "staked": 502.0,
+      "profit": 225.36,
+      "hit_rate": 0.759,
+      "roi": 0.4489,
+      "brier": 0.1583
     },
     "completions": {
-      "n": 21,
-      "wins": 9,
-      "losses": 12,
+      "n": 27,
+      "wins": 13,
+      "losses": 14,
       "pushes": 0,
-      "staked": 21.0,
-      "profit": -3.82,
-      "hit_rate": 0.4286,
-      "roi": -0.1818,
-      "brier": 0.2813
+      "staked": 27.0,
+      "profit": -2.18,
+      "hit_rate": 0.4815,
+      "roi": -0.0808,
+      "brier": 0.2686
     },
     "fg_made": {
-      "n": 28,
-      "wins": 21,
-      "losses": 7,
+      "n": 34,
+      "wins": 26,
+      "losses": 8,
       "pushes": 0,
-      "staked": 28.0,
-      "profit": 12.09,
-      "hit_rate": 0.75,
-      "roi": 0.4318,
-      "brier": 0.1931
+      "staked": 34.0,
+      "profit": 15.64,
+      "hit_rate": 0.7647,
+      "roi": 0.4599,
+      "brier": 0.1895
     },
     "goals": {
-      "n": 141,
-      "wins": 128,
-      "losses": 13,
+      "n": 267,
+      "wins": 241,
+      "losses": 26,
       "pushes": 0,
-      "staked": 141.0,
-      "profit": 103.36,
-      "hit_rate": 0.9078,
-      "roi": 0.7331,
-      "brier": 0.0772
+      "staked": 267.0,
+      "profit": 193.09,
+      "hit_rate": 0.9026,
+      "roi": 0.7232,
+      "brier": 0.0778
     },
     "goals_allowed": {
-      "n": 15,
-      "wins": 13,
-      "losses": 2,
+      "n": 33,
+      "wins": 29,
+      "losses": 4,
       "pushes": 0,
-      "staked": 15.0,
-      "profit": 9.82,
-      "hit_rate": 0.8667,
-      "roi": 0.6545,
-      "brier": 0.1592
+      "staked": 33.0,
+      "profit": 22.36,
+      "hit_rate": 0.8788,
+      "roi": 0.6777,
+      "brier": 0.1522
     },
     "interceptions": {
-      "n": 21,
-      "wins": 19,
-      "losses": 2,
+      "n": 27,
+      "wins": 22,
+      "losses": 5,
       "pushes": 0,
-      "staked": 21.0,
-      "profit": 15.27,
-      "hit_rate": 0.9048,
-      "roi": 0.7273,
-      "brier": 0.0957
+      "staked": 27.0,
+      "profit": 15.0,
+      "hit_rate": 0.8148,
+      "roi": 0.5556,
+      "brier": 0.1419
     },
     "kicking_points": {
-      "n": 28,
-      "wins": 15,
-      "losses": 13,
+      "n": 34,
+      "wins": 18,
+      "losses": 16,
       "pushes": 0,
-      "staked": 28.0,
-      "profit": 0.64,
-      "hit_rate": 0.5357,
-      "roi": 0.0227,
-      "brier": 0.2391
+      "staked": 34.0,
+      "profit": 0.36,
+      "hit_rate": 0.5294,
+      "roi": 0.0107,
+      "brier": 0.2421
     },
     "pa": {
-      "n": 270,
-      "wins": 155,
-      "losses": 115,
+      "n": 429,
+      "wins": 252,
+      "losses": 177,
       "pushes": 0,
-      "staked": 270.0,
-      "profit": 25.91,
-      "hit_rate": 0.5741,
-      "roi": 0.096,
-      "brier": 0.2446
+      "staked": 429.0,
+      "profit": 52.09,
+      "hit_rate": 0.5874,
+      "roi": 0.1214,
+      "brier": 0.2428
     },
     "passing_tds": {
-      "n": 22,
-      "wins": 13,
-      "losses": 9,
+      "n": 28,
+      "wins": 17,
+      "losses": 11,
       "pushes": 0,
-      "staked": 22.0,
-      "profit": 2.82,
-      "hit_rate": 0.5909,
-      "roi": 0.1281,
-      "brier": 0.2217
+      "staked": 28.0,
+      "profit": 4.45,
+      "hit_rate": 0.6071,
+      "roi": 0.1591,
+      "brier": 0.2002
     },
     "passing_yards": {
-      "n": 22,
-      "wins": 12,
-      "losses": 10,
+      "n": 28,
+      "wins": 14,
+      "losses": 14,
       "pushes": 0,
-      "staked": 22.0,
-      "profit": 0.91,
-      "hit_rate": 0.5455,
-      "roi": 0.0413,
-      "brier": 0.242
+      "staked": 28.0,
+      "profit": -1.27,
+      "hit_rate": 0.5,
+      "roi": -0.0455,
+      "brier": 0.2499
     },
     "points": {
-      "n": 492,
-      "wins": 340,
-      "losses": 152,
+      "n": 807,
+      "wins": 552,
+      "losses": 255,
       "pushes": 0,
-      "staked": 492.0,
-      "profit": 157.09,
-      "hit_rate": 0.6911,
-      "roi": 0.3193,
-      "brier": 0.1938
+      "staked": 807.0,
+      "profit": 246.82,
+      "hit_rate": 0.684,
+      "roi": 0.3058,
+      "brier": 0.1929
     },
     "pr": {
-      "n": 285,
-      "wins": 168,
-      "losses": 117,
+      "n": 444,
+      "wins": 260,
+      "losses": 184,
       "pushes": 0,
-      "staked": 285.0,
-      "profit": 35.73,
-      "hit_rate": 0.5895,
-      "roi": 0.1254,
-      "brier": 0.2413
+      "staked": 444.0,
+      "profit": 52.36,
+      "hit_rate": 0.5856,
+      "roi": 0.1179,
+      "brier": 0.2424
     },
     "pra": {
-      "n": 270,
-      "wins": 156,
-      "losses": 114,
+      "n": 429,
+      "wins": 248,
+      "losses": 181,
       "pushes": 0,
-      "staked": 270.0,
-      "profit": 27.82,
-      "hit_rate": 0.5778,
-      "roi": 0.103,
-      "brier": 0.2456
+      "staked": 429.0,
+      "profit": 44.45,
+      "hit_rate": 0.5781,
+      "roi": 0.1036,
+      "brier": 0.2468
     },
     "ra": {
+      "n": 167,
+      "wins": 104,
+      "losses": 63,
+      "pushes": 0,
+      "staked": 167.0,
+      "profit": 31.55,
+      "hit_rate": 0.6228,
+      "roi": 0.1889,
+      "brier": 0.2339
+    },
+    "rebounds": {
+      "n": 335,
+      "wins": 209,
+      "losses": 126,
+      "pushes": 0,
+      "staked": 335.0,
+      "profit": 64.0,
+      "hit_rate": 0.6239,
+      "roi": 0.191,
+      "brier": 0.2302
+    },
+    "receiving_yards": {
+      "n": 146,
+      "wins": 98,
+      "losses": 48,
+      "pushes": 0,
+      "staked": 146.0,
+      "profit": 41.09,
+      "hit_rate": 0.6712,
+      "roi": 0.2814,
+      "brier": 0.2183
+    },
+    "receptions": {
+      "n": 142,
+      "wins": 94,
+      "losses": 48,
+      "pushes": 0,
+      "staked": 142.0,
+      "profit": 37.45,
+      "hit_rate": 0.662,
+      "roi": 0.2638,
+      "brier": 0.2163
+    },
+    "rush_attempts": {
+      "n": 57,
+      "wins": 35,
+      "losses": 22,
+      "pushes": 0,
+      "staked": 57.0,
+      "profit": 9.82,
+      "hit_rate": 0.614,
+      "roi": 0.1722,
+      "brier": 0.239
+    },
+    "rush_rec_yards": {
+      "n": 57,
+      "wins": 36,
+      "losses": 21,
+      "pushes": 0,
+      "staked": 57.0,
+      "profit": 11.73,
+      "hit_rate": 0.6316,
+      "roi": 0.2057,
+      "brier": 0.2239
+    },
+    "rushing_yards": {
+      "n": 72,
+      "wins": 43,
+      "losses": 29,
+      "pushes": 0,
+      "staked": 72.0,
+      "profit": 10.09,
+      "hit_rate": 0.5972,
+      "roi": 0.1402,
+      "brier": 0.2352
+    },
+    "saves": {
+      "n": 33,
+      "wins": 20,
+      "losses": 13,
+      "pushes": 0,
+      "staked": 33.0,
+      "profit": 5.18,
+      "hit_rate": 0.6061,
+      "roi": 0.157,
+      "brier": 0.2437
+    },
+    "sog": {
+      "n": 368,
+      "wins": 245,
+      "losses": 123,
+      "pushes": 0,
+      "staked": 368.0,
+      "profit": 99.73,
+      "hit_rate": 0.6658,
+      "roi": 0.271,
+      "brier": 0.2072
+    },
+    "targets": {
       "n": 110,
       "wins": 71,
       "losses": 39,
@@ -219,117 +318,18 @@
       "profit": 25.55,
       "hit_rate": 0.6455,
       "roi": 0.2322,
-      "brier": 0.2315
-    },
-    "rebounds": {
-      "n": 215,
-      "wins": 139,
-      "losses": 76,
-      "pushes": 0,
-      "staked": 215.0,
-      "profit": 50.36,
-      "hit_rate": 0.6465,
-      "roi": 0.2342,
-      "brier": 0.2197
-    },
-    "receiving_yards": {
-      "n": 122,
-      "wins": 82,
-      "losses": 40,
-      "pushes": 0,
-      "staked": 122.0,
-      "profit": 34.55,
-      "hit_rate": 0.6721,
-      "roi": 0.2832,
-      "brier": 0.2196
-    },
-    "receptions": {
-      "n": 118,
-      "wins": 78,
-      "losses": 40,
-      "pushes": 0,
-      "staked": 118.0,
-      "profit": 30.91,
-      "hit_rate": 0.661,
-      "roi": 0.2619,
-      "brier": 0.222
-    },
-    "rush_attempts": {
-      "n": 48,
-      "wins": 29,
-      "losses": 19,
-      "pushes": 0,
-      "staked": 48.0,
-      "profit": 7.36,
-      "hit_rate": 0.6042,
-      "roi": 0.1534,
-      "brier": 0.2421
-    },
-    "rush_rec_yards": {
-      "n": 48,
-      "wins": 30,
-      "losses": 18,
-      "pushes": 0,
-      "staked": 48.0,
-      "profit": 9.27,
-      "hit_rate": 0.625,
-      "roi": 0.1932,
-      "brier": 0.2207
-    },
-    "rushing_yards": {
-      "n": 57,
-      "wins": 34,
-      "losses": 23,
-      "pushes": 0,
-      "staked": 57.0,
-      "profit": 7.91,
-      "hit_rate": 0.5965,
-      "roi": 0.1388,
-      "brier": 0.237
-    },
-    "saves": {
-      "n": 15,
-      "wins": 9,
-      "losses": 6,
-      "pushes": 0,
-      "staked": 15.0,
-      "profit": 2.18,
-      "hit_rate": 0.6,
-      "roi": 0.1455,
-      "brier": 0.2455
-    },
-    "sog": {
-      "n": 212,
-      "wins": 141,
-      "losses": 71,
-      "pushes": 0,
-      "staked": 212.0,
-      "profit": 57.18,
-      "hit_rate": 0.6651,
-      "roi": 0.2697,
-      "brier": 0.2077
-    },
-    "targets": {
-      "n": 92,
-      "wins": 59,
-      "losses": 33,
-      "pushes": 0,
-      "staked": 92.0,
-      "profit": 20.64,
-      "hit_rate": 0.6413,
-      "roi": 0.2243,
-      "brier": 0.2213
+      "brier": 0.219
     },
     "threes": {
-      "n": 161,
-      "wins": 115,
-      "losses": 46,
+      "n": 260,
+      "wins": 183,
+      "losses": 77,
       "pushes": 0,
-      "staked": 161.0,
-      "profit": 58.55,
-      "hit_rate": 0.7143,
-      "roi": 0.3636,
-      "brier": 0.1863
+      "staked": 260.0,
+      "profit": 89.36,
+      "hit_rate": 0.7038,
+      "roi": 0.3437,
+      "brier": 0.1947
     }
   },
   "picks": {
@@ -346,131 +346,131 @@
   "calibration": [
     {
       "bucket": "0.0-0.4",
-      "n": 1548,
-      "predicted": 0.2235,
-      "realised": 0.2171
+      "n": 2426,
+      "predicted": 0.2231,
+      "realised": 0.2077
     },
     {
       "bucket": "0.4-0.5",
-      "n": 732,
-      "predicted": 0.4552,
-      "realised": 0.4344
+      "n": 1114,
+      "predicted": 0.4551,
+      "realised": 0.4228
     },
     {
       "bucket": "0.5-0.6",
-      "n": 422,
-      "predicted": 0.5563,
-      "realised": 0.5332
+      "n": 655,
+      "predicted": 0.5577,
+      "realised": 0.5023
     },
     {
       "bucket": "0.6-0.7",
-      "n": 413,
-      "predicted": 0.6416,
-      "realised": 0.6053
+      "n": 619,
+      "predicted": 0.6419,
+      "realised": 0.567
     },
     {
       "bucket": "0.7-1.0",
-      "n": 131,
-      "predicted": 0.7603,
-      "realised": 0.5802
+      "n": 184,
+      "predicted": 0.7563,
+      "realised": 0.5652
     }
   ],
   "recent": [
     {
-      "player": "Noah Dobson",
-      "stat": "assists",
-      "line": 1.5,
-      "actual": 0.0,
-      "result": "won",
-      "over_prob": 0.0397
-    },
-    {
-      "player": "Noah Dobson",
-      "stat": "assists",
-      "line": 2.5,
-      "actual": 0.0,
-      "result": "won",
-      "over_prob": 0.0051
-    },
-    {
-      "player": "Josh Doan",
+      "player": "Linus Karlsson",
       "stat": "sog",
       "line": 0.5,
       "actual": 0.0,
       "result": "lost",
-      "over_prob": 0.7927
+      "over_prob": 0.7471
     },
     {
-      "player": "Matthew Wood",
-      "stat": "sog",
-      "line": 0.5,
-      "actual": 0.0,
-      "result": "lost",
-      "over_prob": 0.6673
-    },
-    {
-      "player": "Matthew Wood",
+      "player": "Linus Karlsson",
       "stat": "sog",
       "line": 1.5,
       "actual": 0.0,
       "result": "won",
-      "over_prob": 0.3289
+      "over_prob": 0.4333
     },
     {
-      "player": "Matthew Wood",
+      "player": "Linus Karlsson",
       "stat": "sog",
       "line": 2.5,
       "actual": 0.0,
       "result": "won",
-      "over_prob": 0.1288
+      "over_prob": 0.2056
     },
     {
-      "player": "Matthew Wood",
+      "player": "Linus Karlsson",
       "stat": "points",
       "line": 0.5,
-      "actual": 2.0,
-      "result": "lost",
-      "over_prob": 0.4077
+      "actual": 0.0,
+      "result": "won",
+      "over_prob": 0.3103
     },
     {
-      "player": "Matthew Wood",
+      "player": "Linus Karlsson",
       "stat": "points",
       "line": 1.5,
-      "actual": 2.0,
-      "result": "lost",
-      "over_prob": 0.1068
+      "actual": 0.0,
+      "result": "won",
+      "over_prob": 0.0577
     },
     {
-      "player": "Matthew Wood",
+      "player": "Linus Karlsson",
       "stat": "points",
       "line": 2.5,
-      "actual": 2.0,
+      "actual": 0.0,
       "result": "won",
-      "over_prob": 0.021
+      "over_prob": 0.0078
     },
     {
-      "player": "Matthew Wood",
-      "stat": "assists",
-      "line": 0.5,
-      "actual": 2.0,
+      "player": "Leevi Meril\u00e4inen",
+      "stat": "saves",
+      "line": 25.5,
+      "actual": 18.0,
       "result": "lost",
-      "over_prob": 0.3124
+      "over_prob": 0.5554
     },
     {
-      "player": "Matthew Wood",
-      "stat": "assists",
-      "line": 1.5,
-      "actual": 2.0,
-      "result": "lost",
-      "over_prob": 0.0629
+      "player": "Leevi Meril\u00e4inen",
+      "stat": "saves",
+      "line": 27.5,
+      "actual": 18.0,
+      "result": "won",
+      "over_prob": 0.452
     },
     {
-      "player": "Matthew Wood",
-      "stat": "assists",
+      "player": "Leevi Meril\u00e4inen",
+      "stat": "saves",
+      "line": 29.5,
+      "actual": 18.0,
+      "result": "won",
+      "over_prob": 0.3525
+    },
+    {
+      "player": "Leevi Meril\u00e4inen",
+      "stat": "goals_allowed",
       "line": 2.5,
-      "actual": 2.0,
+      "actual": 3.0,
       "result": "won",
-      "over_prob": 0.0101
+      "over_prob": 0.6498
+    },
+    {
+      "player": "Leevi Meril\u00e4inen",
+      "stat": "goals_allowed",
+      "line": 3.5,
+      "actual": 3.0,
+      "result": "won",
+      "over_prob": 0.4434
+    },
+    {
+      "player": "Leevi Meril\u00e4inen",
+      "stat": "goals_allowed",
+      "line": 4.5,
+      "actual": 3.0,
+      "result": "won",
+      "over_prob": 0.2685
     }
   ]
 }

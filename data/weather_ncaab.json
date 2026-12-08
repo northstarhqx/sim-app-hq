@@ -2,19 +2,251 @@
   "meta": {
     "league": "NCAAB",
     "source": "Open-Meteo (free, no key)",
-    "fetched_at": "2026-12-07T05:09:14+00:00"
+    "fetched_at": "2026-12-08T05:01:02+00:00"
   },
   "games": {
-    "ncaab-401921882": {
-      "game_id": "ncaab-401921882",
+    "ncaab-401906764": {
+      "game_id": "ncaab-401906764",
       "available": false,
       "roof": "unknown",
       "notes": [
         "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
       ]
     },
-    "ncaab-401918458": {
-      "game_id": "ncaab-401918458",
+    "ncaab-401920684": {
+      "game_id": "ncaab-401920684",
+      "venue": "Carnesecca Arena",
+      "city": "Queens",
+      "state": "NY",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-08T23:00",
+      "location_match": {
+        "lat": 40.68149,
+        "lon": -73.83652,
+        "state_match": true,
+        "matched": "Borough of Queens, New York, US"
+      },
+      "temp_f": 39.5,
+      "feels_like_f": 33.5,
+      "wind_mph": 5.7,
+      "gust_mph": 20.1,
+      "wind_dir_deg": 243,
+      "wind_dir": "WSW",
+      "precip_prob_pct": 0,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Clear",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-08T05:00:15+00:00"
+    },
+    "ncaab-401921883": {
+      "game_id": "ncaab-401921883",
+      "venue": "The Barn by Blue Cross and Blue Shield of Minnesota",
+      "city": "Minneapolis",
+      "state": "MN",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-09T00:00",
+      "location_match": {
+        "lat": 44.97997,
+        "lon": -93.26384,
+        "state_match": true,
+        "matched": "Minneapolis, Minnesota, US"
+      },
+      "temp_f": 35.5,
+      "feels_like_f": 29.7,
+      "wind_mph": 4.6,
+      "gust_mph": 12.8,
+      "wind_dir_deg": 194,
+      "wind_dir": "SSW",
+      "precip_prob_pct": 0,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Clear",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-08T05:00:16+00:00"
+    },
+    "ncaab-401920431": {
+      "game_id": "ncaab-401920431",
+      "venue": "John Paul Jones Arena",
+      "city": "Charlottesville",
+      "state": "VA",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-09T00:00",
+      "location_match": {
+        "lat": 38.02931,
+        "lon": -78.47668,
+        "state_match": true,
+        "matched": "Charlottesville, Virginia, US"
+      },
+      "temp_f": 43.3,
+      "feels_like_f": 37.7,
+      "wind_mph": 5.1,
+      "gust_mph": 8.7,
+      "wind_dir_deg": 143,
+      "wind_dir": "SE",
+      "precip_prob_pct": 0,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-08T05:00:17+00:00"
+    },
+    "ncaab-401920688": {
+      "game_id": "ncaab-401920688",
+      "venue": "M&T Bank Center at Gampel Pavilion",
+      "city": "Storrs",
+      "state": "CT",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-09T00:00",
+      "location_match": {
+        "lat": 41.80843,
+        "lon": -72.24952,
+        "state_match": true,
+        "matched": "Storrs, Connecticut, US"
+      },
+      "temp_f": 35.6,
+      "feels_like_f": 28.6,
+      "wind_mph": 6.5,
+      "gust_mph": 12.5,
+      "wind_dir_deg": 227,
+      "wind_dir": "SW",
+      "precip_prob_pct": 0,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Clear",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-08T05:00:18+00:00"
+    },
+    "ncaab-401921135": {
+      "game_id": "ncaab-401921135",
+      "venue": "United Supermarkets Arena",
+      "city": "Lubbock",
+      "state": "TX",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-09T00:00",
+      "location_match": {
+        "lat": 33.57786,
+        "lon": -101.85517,
+        "state_match": true,
+        "matched": "Lubbock, Texas, US"
+      },
+      "temp_f": 46.1,
+      "feels_like_f": 40.5,
+      "wind_mph": 6.2,
+      "gust_mph": 9.8,
+      "wind_dir_deg": 196,
+      "wind_dir": "SSW",
+      "precip_prob_pct": 1,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-08T05:00:19+00:00"
+    },
+    "ncaab-401906871": {
+      "game_id": "ncaab-401906871",
+      "venue": "Moody Center",
+      "city": "Austin",
+      "state": "TX",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-09T01:00",
+      "location_match": {
+        "lat": 30.26715,
+        "lon": -97.74306,
+        "state_match": true,
+        "matched": "Austin, Texas, US"
+      },
+      "temp_f": 53.8,
+      "feels_like_f": 51.1,
+      "wind_mph": 3.2,
+      "gust_mph": 5.6,
+      "wind_dir_deg": 102,
+      "wind_dir": "ESE",
+      "precip_prob_pct": 2,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-08T05:00:20+00:00"
+    },
+    "ncaab-401921884": {
+      "game_id": "ncaab-401921884",
+      "venue": "Bryce Jordan Center",
+      "city": "University Park",
+      "state": "PA",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-09T01:00",
+      "location_match": {
+        "lat": 40.80201,
+        "lon": -77.85639,
+        "state_match": true,
+        "matched": "University Park, Pennsylvania, US"
+      },
+      "temp_f": 34.1,
+      "feels_like_f": 27.8,
+      "wind_mph": 4.0,
+      "gust_mph": 8.7,
+      "wind_dir_deg": 192,
+      "wind_dir": "SSW",
+      "precip_prob_pct": 0,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Partly cloudy",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-08T05:00:21+00:00"
+    },
+    "ncaab-401906786": {
+      "game_id": "ncaab-401906786",
+      "available": false,
+      "roof": "unknown",
+      "notes": [
+        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
+      ]
+    },
+    "ncaab-401917563": {
+      "game_id": "ncaab-401917563",
       "available": false,
       "roof": "unknown",
       "notes": [

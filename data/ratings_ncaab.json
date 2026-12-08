@@ -2,7 +2,7 @@
   "meta": {
     "league": "NCAAB",
     "source": "ESPN public standings feed (unofficial)",
-    "fetched_at": "2026-12-07T05:07:35+00:00",
+    "fetched_at": "2026-12-08T04:57:46+00:00",
     "team_count": 365
   },
   "teams": {
@@ -162,17 +162,17 @@
       "espn_id": "2885",
       "name": "NJIT Highlanders",
       "stats": {
-        "avgPointsAgainst": 78.90909,
-        "avgPointsFor": 64.181816,
-        "gamesBehind": 5.0,
+        "avgPointsAgainst": 78.166664,
+        "avgPointsFor": 61.583332,
+        "gamesBehind": 5.5,
         "leagueWinPercent": 0.0,
-        "losses": 9.0,
+        "losses": 10.0,
         "playoffSeed": 9.0,
-        "pointDifferential": -162.0,
-        "pointsAgainst": 868.0,
-        "pointsFor": 706.0,
-        "streak": 1.0,
-        "winPercent": 0.18181819,
+        "pointDifferential": -199.0,
+        "pointsAgainst": 938.0,
+        "pointsFor": 739.0,
+        "streak": -1.0,
+        "winPercent": 0.16666667,
         "wins": 2.0,
         "gamesAhead": 0.0
       }
@@ -466,18 +466,18 @@
       "espn_id": "2230",
       "name": "Fordham Rams",
       "stats": {
-        "avgPointsAgainst": 64.72727,
-        "avgPointsFor": 77.72727,
-        "gamesBehind": 0.5,
+        "avgPointsAgainst": 66.666664,
+        "avgPointsFor": 78.666664,
+        "gamesBehind": 0.0,
         "leagueWinPercent": 0.0,
         "losses": 2.0,
         "playoffSeed": 3.0,
-        "pointDifferential": 143.0,
-        "pointsAgainst": 712.0,
-        "pointsFor": 855.0,
-        "streak": 4.0,
-        "winPercent": 0.8181818,
-        "wins": 9.0,
+        "pointDifferential": 144.0,
+        "pointsAgainst": 800.0,
+        "pointsFor": 944.0,
+        "streak": 5.0,
+        "winPercent": 0.8333333,
+        "wins": 10.0,
         "gamesAhead": 0.0
       }
     },
@@ -561,18 +561,18 @@
       "espn_id": "2670",
       "name": "VCU Rams",
       "stats": {
-        "avgPointsAgainst": 71.625,
-        "avgPointsFor": 82.875,
-        "gamesBehind": 2.0,
+        "avgPointsAgainst": 70.666664,
+        "avgPointsFor": 84.0,
+        "gamesBehind": 1.5,
         "leagueWinPercent": 0.0,
         "losses": 2.0,
         "playoffSeed": 8.0,
-        "pointDifferential": 90.0,
-        "pointsAgainst": 573.0,
-        "pointsFor": 663.0,
-        "streak": 3.0,
-        "winPercent": 0.75,
-        "wins": 6.0,
+        "pointDifferential": 120.0,
+        "pointsAgainst": 636.0,
+        "pointsFor": 756.0,
+        "streak": 4.0,
+        "winPercent": 0.7777778,
+        "wins": 7.0,
         "gamesAhead": 0.0
       }
     },
@@ -1112,17 +1112,17 @@
       "espn_id": "526",
       "name": "Florida Gulf Coast Eagles",
       "stats": {
-        "avgPointsAgainst": 75.3,
-        "avgPointsFor": 80.8,
-        "gamesBehind": 1.5,
+        "avgPointsAgainst": 75.09091,
+        "avgPointsFor": 79.72727,
+        "gamesBehind": 2.0,
         "leagueWinPercent": 0.0,
-        "losses": 6.0,
+        "losses": 7.0,
         "playoffSeed": 5.0,
-        "pointDifferential": 55.0,
-        "pointsAgainst": 753.0,
-        "pointsFor": 808.0,
-        "streak": -1.0,
-        "winPercent": 0.4,
+        "pointDifferential": 51.0,
+        "pointsAgainst": 826.0,
+        "pointsFor": 877.0,
+        "streak": -2.0,
+        "winPercent": 0.36363637,
         "wins": 4.0,
         "gamesAhead": 0.0
       }
@@ -1488,6 +1488,25 @@
         "gamesAhead": 0.0
       }
     },
+    "HALL": {
+      "espn_id": "2550",
+      "name": "Seton Hall Pirates",
+      "stats": {
+        "avgPointsAgainst": 60.2,
+        "avgPointsFor": 74.5,
+        "gamesBehind": 0.0,
+        "leagueWinPercent": 0.0,
+        "losses": 1.0,
+        "playoffSeed": 1.0,
+        "pointDifferential": 143.0,
+        "pointsAgainst": 602.0,
+        "pointsFor": 745.0,
+        "streak": 6.0,
+        "winPercent": 0.9,
+        "wins": 9.0,
+        "gamesAhead": 0.0
+      }
+    },
     "SJU": {
       "espn_id": "2599",
       "name": "St. John's Red Storm",
@@ -1497,32 +1516,13 @@
         "gamesBehind": 0.0,
         "leagueWinPercent": 0.0,
         "losses": 1.0,
-        "playoffSeed": 1.0,
+        "playoffSeed": 2.0,
         "pointDifferential": 199.0,
         "pointsAgainst": 687.0,
         "pointsFor": 886.0,
         "streak": 3.0,
         "winPercent": 0.9,
         "wins": 9.0,
-        "gamesAhead": 0.0
-      }
-    },
-    "HALL": {
-      "espn_id": "2550",
-      "name": "Seton Hall Pirates",
-      "stats": {
-        "avgPointsAgainst": 63.22222,
-        "avgPointsFor": 75.0,
-        "gamesBehind": 0.5,
-        "leagueWinPercent": 0.0,
-        "losses": 1.0,
-        "playoffSeed": 2.0,
-        "pointDifferential": 106.0,
-        "pointsAgainst": 569.0,
-        "pointsFor": 675.0,
-        "streak": 5.0,
-        "winPercent": 0.8888889,
-        "wins": 8.0,
         "gamesAhead": 0.0
       }
     },
@@ -1758,18 +1758,18 @@
       "espn_id": "147",
       "name": "Montana State Bobcats",
       "stats": {
-        "avgPointsAgainst": 71.77778,
-        "avgPointsFor": 77.333336,
-        "gamesBehind": 2.0,
+        "avgPointsAgainst": 69.5,
+        "avgPointsFor": 81.7,
+        "gamesBehind": 1.5,
         "leagueWinPercent": 0.0,
         "losses": 5.0,
         "playoffSeed": 8.0,
-        "pointDifferential": 50.0,
-        "pointsAgainst": 646.0,
-        "pointsFor": 696.0,
-        "streak": -1.0,
-        "winPercent": 0.44444445,
-        "wins": 4.0,
+        "pointDifferential": 122.0,
+        "pointsAgainst": 695.0,
+        "pointsFor": 817.0,
+        "streak": 1.0,
+        "winPercent": 0.5,
+        "wins": 5.0,
         "gamesAhead": 0.0
       }
     },
@@ -1948,18 +1948,18 @@
       "espn_id": "2127",
       "name": "Charleston Southern Buccaneers",
       "stats": {
-        "avgPointsAgainst": 74.0,
-        "avgPointsFor": 73.90909,
-        "gamesBehind": 6.0,
+        "avgPointsAgainst": 74.166664,
+        "avgPointsFor": 77.083336,
+        "gamesBehind": 5.5,
         "leagueWinPercent": 0.0,
         "losses": 6.0,
         "playoffSeed": 3.0,
-        "pointDifferential": -1.0,
-        "pointsAgainst": 814.0,
-        "pointsFor": 813.0,
-        "streak": -1.0,
-        "winPercent": 0.45454547,
-        "wins": 5.0,
+        "pointDifferential": 35.0,
+        "pointsAgainst": 890.0,
+        "pointsFor": 925.0,
+        "streak": 1.0,
+        "winPercent": 0.5,
+        "wins": 6.0,
         "gamesAhead": 0.0
       }
     },
@@ -2083,7 +2083,7 @@
       "stats": {
         "avgPointsAgainst": 75.77778,
         "avgPointsFor": 81.111115,
-        "gamesBehind": 5.5,
+        "gamesBehind": 6.0,
         "leagueWinPercent": 0.0,
         "losses": 5.0,
         "playoffSeed": 18.0,
@@ -2102,7 +2102,7 @@
       "stats": {
         "avgPointsAgainst": 67.55556,
         "avgPointsFor": 85.77778,
-        "gamesBehind": 1.5,
+        "gamesBehind": 2.0,
         "leagueWinPercent": 0.0,
         "losses": 1.0,
         "playoffSeed": 12.0,
@@ -2121,7 +2121,7 @@
       "stats": {
         "avgPointsAgainst": 64.0,
         "avgPointsFor": 77.44444,
-        "gamesBehind": 2.5,
+        "gamesBehind": 3.0,
         "leagueWinPercent": 0.0,
         "losses": 2.0,
         "playoffSeed": 13.0,
@@ -2140,7 +2140,7 @@
       "stats": {
         "avgPointsAgainst": 73.0,
         "avgPointsFor": 85.375,
-        "gamesBehind": 4.0,
+        "gamesBehind": 4.5,
         "leagueWinPercent": 0.0,
         "losses": 3.0,
         "playoffSeed": 14.0,
@@ -2159,7 +2159,7 @@
       "stats": {
         "avgPointsAgainst": 70.6,
         "avgPointsFor": 77.1,
-        "gamesBehind": 4.0,
+        "gamesBehind": 4.5,
         "leagueWinPercent": 0.0,
         "losses": 4.0,
         "playoffSeed": 15.0,
@@ -2178,7 +2178,7 @@
       "stats": {
         "avgPointsAgainst": 69.8,
         "avgPointsFor": 68.0,
-        "gamesBehind": 5.0,
+        "gamesBehind": 5.5,
         "leagueWinPercent": 0.0,
         "losses": 5.0,
         "playoffSeed": 16.0,
@@ -2197,7 +2197,7 @@
       "stats": {
         "avgPointsAgainst": 68.0,
         "avgPointsFor": 72.6,
-        "gamesBehind": 6.0,
+        "gamesBehind": 6.5,
         "leagueWinPercent": 0.0,
         "losses": 6.0,
         "playoffSeed": 17.0,
@@ -2216,7 +2216,7 @@
       "stats": {
         "avgPointsAgainst": 71.333336,
         "avgPointsFor": 107.77778,
-        "gamesBehind": 1.5,
+        "gamesBehind": 2.0,
         "leagueWinPercent": 0.0,
         "losses": 1.0,
         "playoffSeed": 9.0,
@@ -2235,7 +2235,7 @@
       "stats": {
         "avgPointsAgainst": 69.44444,
         "avgPointsFor": 82.666664,
-        "gamesBehind": 2.5,
+        "gamesBehind": 3.0,
         "leagueWinPercent": 0.0,
         "losses": 2.0,
         "playoffSeed": 10.0,
@@ -2248,13 +2248,32 @@
         "gamesAhead": 0.0
       }
     },
+    "IOWA": {
+      "espn_id": "2294",
+      "name": "Iowa Hawkeyes",
+      "stats": {
+        "avgPointsAgainst": 64.55556,
+        "avgPointsFor": 80.0,
+        "gamesBehind": 4.0,
+        "leagueWinPercent": 0.5,
+        "losses": 3.0,
+        "playoffSeed": 7.0,
+        "pointDifferential": 139.0,
+        "pointsAgainst": 581.0,
+        "pointsFor": 720.0,
+        "streak": -1.0,
+        "winPercent": 0.6666667,
+        "wins": 6.0,
+        "gamesAhead": 0.0
+      }
+    },
     "OSU": {
       "espn_id": "194",
       "name": "Ohio State Buckeyes",
       "stats": {
         "avgPointsAgainst": 72.2,
         "avgPointsFor": 82.0,
-        "gamesBehind": 4.0,
+        "gamesBehind": 4.5,
         "leagueWinPercent": 0.5,
         "losses": 4.0,
         "playoffSeed": 8.0,
@@ -2273,7 +2292,7 @@
       "stats": {
         "avgPointsAgainst": 78.7,
         "avgPointsFor": 86.3,
-        "gamesBehind": 4.0,
+        "gamesBehind": 4.5,
         "leagueWinPercent": 0.0,
         "losses": 4.0,
         "playoffSeed": 11.0,
@@ -2286,32 +2305,13 @@
         "gamesAhead": 0.0
       }
     },
-    "IU": {
-      "espn_id": "84",
-      "name": "Indiana Hoosiers",
-      "stats": {
-        "avgPointsAgainst": 66.3,
-        "avgPointsFor": 86.7,
-        "gamesBehind": 0.0,
-        "leagueWinPercent": 1.0,
-        "losses": 0.0,
-        "playoffSeed": 2.0,
-        "pointDifferential": 204.0,
-        "pointsAgainst": 663.0,
-        "pointsFor": 867.0,
-        "streak": 10.0,
-        "winPercent": 1.0,
-        "wins": 10.0,
-        "gamesAhead": 0.0
-      }
-    },
     "UCLA": {
       "espn_id": "26",
       "name": "UCLA Bruins",
       "stats": {
         "avgPointsAgainst": 66.2,
         "avgPointsFor": 89.1,
-        "gamesBehind": 1.0,
+        "gamesBehind": 1.5,
         "leagueWinPercent": 1.0,
         "losses": 1.0,
         "playoffSeed": 3.0,
@@ -2330,7 +2330,7 @@
       "stats": {
         "avgPointsAgainst": 66.333336,
         "avgPointsFor": 81.888885,
-        "gamesBehind": 1.5,
+        "gamesBehind": 2.0,
         "leagueWinPercent": 1.0,
         "losses": 1.0,
         "playoffSeed": 4.0,
@@ -2343,35 +2343,16 @@
         "gamesAhead": 0.0
       }
     },
-    "IOWA": {
-      "espn_id": "2294",
-      "name": "Iowa Hawkeyes",
-      "stats": {
-        "avgPointsAgainst": 61.25,
-        "avgPointsFor": 81.125,
-        "gamesBehind": 3.0,
-        "leagueWinPercent": 1.0,
-        "losses": 2.0,
-        "playoffSeed": 5.0,
-        "pointDifferential": 159.0,
-        "pointsAgainst": 490.0,
-        "pointsFor": 649.0,
-        "streak": 4.0,
-        "winPercent": 0.75,
-        "wins": 6.0,
-        "gamesAhead": 0.0
-      }
-    },
     "WIS": {
       "espn_id": "275",
       "name": "Wisconsin Badgers",
       "stats": {
         "avgPointsAgainst": 67.888885,
         "avgPointsFor": 74.77778,
-        "gamesBehind": 3.5,
+        "gamesBehind": 4.0,
         "leagueWinPercent": 1.0,
         "losses": 3.0,
-        "playoffSeed": 6.0,
+        "playoffSeed": 5.0,
         "pointDifferential": 62.0,
         "pointsAgainst": 611.0,
         "pointsFor": 673.0,
@@ -2387,10 +2368,10 @@
       "stats": {
         "avgPointsAgainst": 72.3,
         "avgPointsFor": 79.5,
-        "gamesBehind": 5.0,
+        "gamesBehind": 5.5,
         "leagueWinPercent": 1.0,
         "losses": 5.0,
-        "playoffSeed": 7.0,
+        "playoffSeed": 6.0,
         "pointDifferential": 72.0,
         "pointsAgainst": 723.0,
         "pointsFor": 795.0,
@@ -2400,16 +2381,35 @@
         "gamesAhead": 0.0
       }
     },
+    "IU": {
+      "espn_id": "84",
+      "name": "Indiana Hoosiers",
+      "stats": {
+        "avgPointsAgainst": 66.72727,
+        "avgPointsFor": 87.09091,
+        "gamesBehind": 0.0,
+        "leagueWinPercent": 1.0,
+        "losses": 0.0,
+        "playoffSeed": 1.0,
+        "pointDifferential": 224.0,
+        "pointsAgainst": 734.0,
+        "pointsFor": 958.0,
+        "streak": 11.0,
+        "winPercent": 1.0,
+        "wins": 11.0,
+        "gamesAhead": 0.0
+      }
+    },
     "USC": {
       "espn_id": "30",
       "name": "USC Trojans",
       "stats": {
         "avgPointsAgainst": 66.1,
         "avgPointsFor": 86.8,
-        "gamesBehind": 1.0,
+        "gamesBehind": 1.5,
         "leagueWinPercent": 1.0,
         "losses": 1.0,
-        "playoffSeed": 1.0,
+        "playoffSeed": 2.0,
         "pointDifferential": 207.0,
         "pointsAgainst": 661.0,
         "pointsFor": 868.0,
@@ -2708,17 +2708,17 @@
       "espn_id": "2729",
       "name": "William & Mary Tribe",
       "stats": {
-        "avgPointsAgainst": 77.3,
-        "avgPointsFor": 85.4,
-        "gamesBehind": 2.5,
+        "avgPointsAgainst": 78.72727,
+        "avgPointsFor": 84.181816,
+        "gamesBehind": 3.0,
         "leagueWinPercent": 0.0,
-        "losses": 3.0,
+        "losses": 4.0,
         "playoffSeed": 4.0,
-        "pointDifferential": 81.0,
-        "pointsAgainst": 773.0,
-        "pointsFor": 854.0,
-        "streak": 1.0,
-        "winPercent": 0.7,
+        "pointDifferential": 60.0,
+        "pointsAgainst": 866.0,
+        "pointsFor": 926.0,
+        "streak": -1.0,
+        "winPercent": 0.6363636,
         "wins": 7.0,
         "gamesAhead": 0.0
       }
@@ -3335,18 +3335,18 @@
       "espn_id": "219",
       "name": "Pennsylvania Quakers",
       "stats": {
-        "avgPointsAgainst": 76.0,
-        "avgPointsFor": 81.181816,
-        "gamesBehind": 0.5,
+        "avgPointsAgainst": 75.916664,
+        "avgPointsFor": 81.25,
+        "gamesBehind": 0.0,
         "leagueWinPercent": 0.0,
         "losses": 4.0,
         "playoffSeed": 2.0,
-        "pointDifferential": 57.0,
-        "pointsAgainst": 836.0,
-        "pointsFor": 893.0,
-        "streak": 3.0,
-        "winPercent": 0.6363636,
-        "wins": 7.0,
+        "pointDifferential": 64.0,
+        "pointsAgainst": 911.0,
+        "pointsFor": 975.0,
+        "streak": 4.0,
+        "winPercent": 0.6666667,
+        "wins": 8.0,
         "gamesAhead": 0.0
       }
     },
@@ -4019,17 +4019,17 @@
       "espn_id": "2428",
       "name": "North Carolina Central Eagles",
       "stats": {
-        "avgPointsAgainst": 67.4,
-        "avgPointsFor": 74.3,
-        "gamesBehind": 3.0,
+        "avgPointsAgainst": 69.72727,
+        "avgPointsFor": 73.27273,
+        "gamesBehind": 3.5,
         "leagueWinPercent": 0.0,
-        "losses": 7.0,
+        "losses": 8.0,
         "playoffSeed": 5.0,
-        "pointDifferential": 69.0,
-        "pointsAgainst": 674.0,
-        "pointsFor": 743.0,
-        "streak": -1.0,
-        "winPercent": 0.3,
+        "pointDifferential": 39.0,
+        "pointsAgainst": 767.0,
+        "pointsFor": 806.0,
+        "streak": -2.0,
+        "winPercent": 0.27272728,
         "wins": 3.0,
         "gamesAhead": 0.0
       }
@@ -4057,17 +4057,17 @@
       "espn_id": "2154",
       "name": "Coppin State Eagles",
       "stats": {
-        "avgPointsAgainst": 70.0,
-        "avgPointsFor": 64.6,
-        "gamesBehind": 4.0,
+        "avgPointsAgainst": 71.72727,
+        "avgPointsFor": 66.63636,
+        "gamesBehind": 4.5,
         "leagueWinPercent": 0.0,
-        "losses": 8.0,
+        "losses": 9.0,
         "playoffSeed": 7.0,
-        "pointDifferential": -54.0,
-        "pointsAgainst": 700.0,
-        "pointsFor": 646.0,
-        "streak": -1.0,
-        "winPercent": 0.2,
+        "pointDifferential": -56.0,
+        "pointsAgainst": 789.0,
+        "pointsFor": 733.0,
+        "streak": -2.0,
+        "winPercent": 0.18181819,
         "wins": 2.0,
         "gamesAhead": 0.0
       }
@@ -4494,17 +4494,17 @@
       "espn_id": "161",
       "name": "Fairleigh Dickinson Knights",
       "stats": {
-        "avgPointsAgainst": 72.9,
-        "avgPointsFor": 74.5,
+        "avgPointsAgainst": 74.36364,
+        "avgPointsFor": 75.72727,
         "gamesBehind": 0.0,
         "leagueWinPercent": 0.0,
-        "losses": 3.0,
+        "losses": 4.0,
         "playoffSeed": 1.0,
-        "pointDifferential": 16.0,
-        "pointsAgainst": 729.0,
-        "pointsFor": 745.0,
-        "streak": 5.0,
-        "winPercent": 0.7,
+        "pointDifferential": 15.0,
+        "pointsAgainst": 818.0,
+        "pointsFor": 833.0,
+        "streak": -1.0,
+        "winPercent": 0.6363636,
         "wins": 7.0,
         "gamesAhead": 0.0
       }
@@ -4515,7 +4515,7 @@
       "stats": {
         "avgPointsAgainst": 67.1,
         "avgPointsFor": 69.4,
-        "gamesBehind": 1.0,
+        "gamesBehind": 0.5,
         "leagueWinPercent": 0.0,
         "losses": 4.0,
         "playoffSeed": 2.0,
@@ -4534,7 +4534,7 @@
       "stats": {
         "avgPointsAgainst": 63.454544,
         "avgPointsFor": 67.27273,
-        "gamesBehind": 1.5,
+        "gamesBehind": 1.0,
         "leagueWinPercent": 0.0,
         "losses": 5.0,
         "playoffSeed": 3.0,
@@ -4551,18 +4551,18 @@
       "espn_id": "2385",
       "name": "Mercyhurst Lakers",
       "stats": {
-        "avgPointsAgainst": 70.72727,
-        "avgPointsFor": 66.36364,
-        "gamesBehind": 2.5,
+        "avgPointsAgainst": 72.083336,
+        "avgPointsFor": 68.25,
+        "gamesBehind": 1.5,
         "leagueWinPercent": 0.0,
         "losses": 6.0,
         "playoffSeed": 4.0,
-        "pointDifferential": -48.0,
-        "pointsAgainst": 778.0,
-        "pointsFor": 730.0,
-        "streak": 1.0,
-        "winPercent": 0.45454547,
-        "wins": 5.0,
+        "pointDifferential": -46.0,
+        "pointsAgainst": 865.0,
+        "pointsFor": 819.0,
+        "streak": 2.0,
+        "winPercent": 0.5,
+        "wins": 6.0,
         "gamesAhead": 0.0
       }
     },
@@ -4572,7 +4572,7 @@
       "stats": {
         "avgPointsAgainst": 73.7,
         "avgPointsFor": 68.9,
-        "gamesBehind": 3.0,
+        "gamesBehind": 2.5,
         "leagueWinPercent": 0.0,
         "losses": 6.0,
         "playoffSeed": 5.0,
@@ -4591,7 +4591,7 @@
       "stats": {
         "avgPointsAgainst": 76.916664,
         "avgPointsFor": 63.083332,
-        "gamesBehind": 4.0,
+        "gamesBehind": 3.5,
         "leagueWinPercent": 0.0,
         "losses": 8.0,
         "playoffSeed": 6.0,
@@ -4610,7 +4610,7 @@
       "stats": {
         "avgPointsAgainst": 73.5,
         "avgPointsFor": 69.416664,
-        "gamesBehind": 4.0,
+        "gamesBehind": 3.5,
         "leagueWinPercent": 0.0,
         "losses": 8.0,
         "playoffSeed": 7.0,
@@ -4629,7 +4629,7 @@
       "stats": {
         "avgPointsAgainst": 70.55556,
         "avgPointsFor": 62.666668,
-        "gamesBehind": 4.5,
+        "gamesBehind": 4.0,
         "leagueWinPercent": 0.0,
         "losses": 7.0,
         "playoffSeed": 8.0,
@@ -4648,7 +4648,7 @@
       "stats": {
         "avgPointsAgainst": 82.2,
         "avgPointsFor": 69.8,
-        "gamesBehind": 6.0,
+        "gamesBehind": 5.5,
         "leagueWinPercent": 0.0,
         "losses": 9.0,
         "playoffSeed": 9.0,
@@ -5079,6 +5079,25 @@
         "gamesAhead": 0.0
       }
     },
+    "ARMY": {
+      "espn_id": "349",
+      "name": "Army Black Knights",
+      "stats": {
+        "avgPointsAgainst": 67.666664,
+        "avgPointsFor": 73.166664,
+        "gamesBehind": 2.0,
+        "leagueWinPercent": 0.0,
+        "losses": 6.0,
+        "playoffSeed": 5.0,
+        "pointDifferential": 66.0,
+        "pointsAgainst": 812.0,
+        "pointsFor": 878.0,
+        "streak": 2.0,
+        "winPercent": 0.5,
+        "wins": 6.0,
+        "gamesAhead": 0.0
+      }
+    },
     "NAVY": {
       "espn_id": "2426",
       "name": "Navy Midshipmen",
@@ -5088,7 +5107,7 @@
         "gamesBehind": 2.0,
         "leagueWinPercent": 0.0,
         "losses": 6.0,
-        "playoffSeed": 5.0,
+        "playoffSeed": 6.0,
         "pointDifferential": -11.0,
         "pointsAgainst": 814.0,
         "pointsFor": 803.0,
@@ -5098,40 +5117,21 @@
         "gamesAhead": 0.0
       }
     },
-    "ARMY": {
-      "espn_id": "349",
-      "name": "Army Black Knights",
-      "stats": {
-        "avgPointsAgainst": 70.545456,
-        "avgPointsFor": 71.818184,
-        "gamesBehind": 2.5,
-        "leagueWinPercent": 0.0,
-        "losses": 6.0,
-        "playoffSeed": 6.0,
-        "pointDifferential": 14.0,
-        "pointsAgainst": 776.0,
-        "pointsFor": 790.0,
-        "streak": 1.0,
-        "winPercent": 0.45454547,
-        "wins": 5.0,
-        "gamesAhead": 0.0
-      }
-    },
     "LAF": {
       "espn_id": "322",
       "name": "Lafayette Leopards",
       "stats": {
-        "avgPointsAgainst": 71.27273,
-        "avgPointsFor": 75.72727,
-        "gamesBehind": 2.5,
+        "avgPointsAgainst": 72.166664,
+        "avgPointsFor": 75.666664,
+        "gamesBehind": 3.0,
         "leagueWinPercent": 0.0,
-        "losses": 6.0,
+        "losses": 7.0,
         "playoffSeed": 7.0,
-        "pointDifferential": 49.0,
-        "pointsAgainst": 784.0,
-        "pointsFor": 833.0,
-        "streak": -1.0,
-        "winPercent": 0.45454547,
+        "pointDifferential": 42.0,
+        "pointsAgainst": 866.0,
+        "pointsFor": 908.0,
+        "streak": -2.0,
+        "winPercent": 0.41666666,
         "wins": 5.0,
         "gamesAhead": 0.0
       }
@@ -5269,6 +5269,25 @@
         "gamesAhead": 0.0
       }
     },
+    "MISS": {
+      "espn_id": "145",
+      "name": "Ole Miss Rebels",
+      "stats": {
+        "avgPointsAgainst": 61.88889,
+        "avgPointsFor": 83.44444,
+        "gamesBehind": 1.5,
+        "leagueWinPercent": 0.0,
+        "losses": 1.0,
+        "playoffSeed": 5.0,
+        "pointDifferential": 194.0,
+        "pointsAgainst": 557.0,
+        "pointsFor": 751.0,
+        "streak": 2.0,
+        "winPercent": 0.8888889,
+        "wins": 8.0,
+        "gamesAhead": 0.0
+      }
+    },
     "SC": {
       "espn_id": "2579",
       "name": "South Carolina Gamecocks",
@@ -5278,32 +5297,13 @@
         "gamesBehind": 1.5,
         "leagueWinPercent": 0.0,
         "losses": 1.0,
-        "playoffSeed": 5.0,
+        "playoffSeed": 6.0,
         "pointDifferential": 113.0,
         "pointsAgainst": 567.0,
         "pointsFor": 680.0,
         "streak": 3.0,
         "winPercent": 0.8888889,
         "wins": 8.0,
-        "gamesAhead": 0.0
-      }
-    },
-    "MISS": {
-      "espn_id": "145",
-      "name": "Ole Miss Rebels",
-      "stats": {
-        "avgPointsAgainst": 60.625,
-        "avgPointsFor": 82.25,
-        "gamesBehind": 2.0,
-        "leagueWinPercent": 0.0,
-        "losses": 1.0,
-        "playoffSeed": 6.0,
-        "pointDifferential": 173.0,
-        "pointsAgainst": 485.0,
-        "pointsFor": 658.0,
-        "streak": 1.0,
-        "winPercent": 0.875,
-        "wins": 7.0,
         "gamesAhead": 0.0
       }
     },
@@ -5364,6 +5364,25 @@
         "gamesAhead": 0.0
       }
     },
+    "MSST": {
+      "espn_id": "344",
+      "name": "Mississippi State Bulldogs",
+      "stats": {
+        "avgPointsAgainst": 69.7,
+        "avgPointsFor": 82.0,
+        "gamesBehind": 3.0,
+        "leagueWinPercent": 0.0,
+        "losses": 3.0,
+        "playoffSeed": 10.0,
+        "pointDifferential": 123.0,
+        "pointsAgainst": 697.0,
+        "pointsFor": 820.0,
+        "streak": 2.0,
+        "winPercent": 0.7,
+        "wins": 7.0,
+        "gamesAhead": 0.0
+      }
+    },
     "MIZ": {
       "espn_id": "142",
       "name": "Missouri Tigers",
@@ -5373,7 +5392,7 @@
         "gamesBehind": 3.0,
         "leagueWinPercent": 0.0,
         "losses": 3.0,
-        "playoffSeed": 10.0,
+        "playoffSeed": 11.0,
         "pointDifferential": 187.0,
         "pointsAgainst": 666.0,
         "pointsFor": 853.0,
@@ -5392,7 +5411,7 @@
         "gamesBehind": 3.5,
         "leagueWinPercent": 0.0,
         "losses": 3.0,
-        "playoffSeed": 11.0,
+        "playoffSeed": 12.0,
         "pointDifferential": 71.0,
         "pointsAgainst": 742.0,
         "pointsFor": 813.0,
@@ -5411,7 +5430,7 @@
         "gamesBehind": 3.5,
         "leagueWinPercent": 0.0,
         "losses": 3.0,
-        "playoffSeed": 12.0,
+        "playoffSeed": 13.0,
         "pointDifferential": 110.0,
         "pointsAgainst": 621.0,
         "pointsFor": 731.0,
@@ -5430,7 +5449,7 @@
         "gamesBehind": 3.5,
         "leagueWinPercent": 0.0,
         "losses": 3.0,
-        "playoffSeed": 13.0,
+        "playoffSeed": 14.0,
         "pointDifferential": 143.0,
         "pointsAgainst": 594.0,
         "pointsFor": 737.0,
@@ -5449,7 +5468,7 @@
         "gamesBehind": 3.5,
         "leagueWinPercent": 0.0,
         "losses": 3.0,
-        "playoffSeed": 14.0,
+        "playoffSeed": 15.0,
         "pointDifferential": 45.0,
         "pointsAgainst": 663.0,
         "pointsFor": 708.0,
@@ -5459,41 +5478,22 @@
         "gamesAhead": 0.0
       }
     },
-    "MSST": {
-      "espn_id": "344",
-      "name": "Mississippi State Bulldogs",
-      "stats": {
-        "avgPointsAgainst": 71.111115,
-        "avgPointsFor": 81.22222,
-        "gamesBehind": 3.5,
-        "leagueWinPercent": 0.0,
-        "losses": 3.0,
-        "playoffSeed": 15.0,
-        "pointDifferential": 91.0,
-        "pointsAgainst": 640.0,
-        "pointsFor": 731.0,
-        "streak": 1.0,
-        "winPercent": 0.6666667,
-        "wins": 6.0,
-        "gamesAhead": 0.0
-      }
-    },
     "OU": {
       "espn_id": "201",
       "name": "Oklahoma Sooners",
       "stats": {
-        "avgPointsAgainst": 66.666664,
-        "avgPointsFor": 71.55556,
-        "gamesBehind": 4.5,
+        "avgPointsAgainst": 64.5,
+        "avgPointsFor": 73.0,
+        "gamesBehind": 4.0,
         "leagueWinPercent": 0.0,
         "losses": 4.0,
         "playoffSeed": 16.0,
-        "pointDifferential": 44.0,
-        "pointsAgainst": 600.0,
-        "pointsFor": 644.0,
-        "streak": -2.0,
-        "winPercent": 0.5555556,
-        "wins": 5.0,
+        "pointDifferential": 85.0,
+        "pointsAgainst": 645.0,
+        "pointsFor": 730.0,
+        "streak": 1.0,
+        "winPercent": 0.6,
+        "wins": 6.0,
         "gamesAhead": 0.0
       }
     },
@@ -5503,7 +5503,7 @@
       "stats": {
         "avgPointsAgainst": 75.6,
         "avgPointsFor": 76.7,
-        "gamesBehind": 4.5,
+        "gamesBehind": 5.0,
         "leagueWinPercent": 0.0,
         "losses": 6.0,
         "playoffSeed": 11.0,
@@ -5522,7 +5522,7 @@
       "stats": {
         "avgPointsAgainst": 79.111115,
         "avgPointsFor": 85.77778,
-        "gamesBehind": 2.0,
+        "gamesBehind": 2.5,
         "leagueWinPercent": 0.0,
         "losses": 3.0,
         "playoffSeed": 8.0,
@@ -5541,7 +5541,7 @@
       "stats": {
         "avgPointsAgainst": 70.9,
         "avgPointsFor": 77.4,
-        "gamesBehind": 3.5,
+        "gamesBehind": 4.0,
         "leagueWinPercent": 0.0,
         "losses": 5.0,
         "playoffSeed": 9.0,
@@ -5560,7 +5560,7 @@
       "stats": {
         "avgPointsAgainst": 82.63636,
         "avgPointsFor": 82.818184,
-        "gamesBehind": 4.0,
+        "gamesBehind": 4.5,
         "leagueWinPercent": 0.0,
         "losses": 6.0,
         "playoffSeed": 10.0,
@@ -5579,7 +5579,7 @@
       "stats": {
         "avgPointsAgainst": 72.2,
         "avgPointsFor": 82.3,
-        "gamesBehind": 2.5,
+        "gamesBehind": 3.0,
         "leagueWinPercent": 0.0,
         "losses": 4.0,
         "playoffSeed": 7.0,
@@ -5596,18 +5596,37 @@
       "espn_id": "2678",
       "name": "VMI Keydets",
       "stats": {
-        "avgPointsAgainst": 74.90909,
-        "avgPointsFor": 78.27273,
+        "avgPointsAgainst": 72.083336,
+        "avgPointsFor": 79.25,
         "gamesBehind": 3.0,
         "leagueWinPercent": 0.5,
         "losses": 5.0,
         "playoffSeed": 6.0,
-        "pointDifferential": 37.0,
-        "pointsAgainst": 824.0,
-        "pointsFor": 861.0,
-        "streak": -1.0,
-        "winPercent": 0.54545456,
-        "wins": 6.0,
+        "pointDifferential": 86.0,
+        "pointsAgainst": 865.0,
+        "pointsFor": 951.0,
+        "streak": 1.0,
+        "winPercent": 0.5833333,
+        "wins": 7.0,
+        "gamesAhead": 0.0
+      }
+    },
+    "TNTC": {
+      "espn_id": "2635",
+      "name": "Tennessee Tech Golden Eagles",
+      "stats": {
+        "avgPointsAgainst": 77.833336,
+        "avgPointsFor": 99.333336,
+        "gamesBehind": 0.0,
+        "leagueWinPercent": 1.0,
+        "losses": 2.0,
+        "playoffSeed": 1.0,
+        "pointDifferential": 258.0,
+        "pointsAgainst": 934.0,
+        "pointsFor": 1192.0,
+        "streak": 8.0,
+        "winPercent": 0.8333333,
+        "wins": 10.0,
         "gamesAhead": 0.0
       }
     },
@@ -5617,33 +5636,14 @@
       "stats": {
         "avgPointsAgainst": 70.818184,
         "avgPointsFor": 86.0,
-        "gamesBehind": 0.0,
+        "gamesBehind": 0.5,
         "leagueWinPercent": 1.0,
         "losses": 2.0,
-        "playoffSeed": 1.0,
+        "playoffSeed": 2.0,
         "pointDifferential": 167.0,
         "pointsAgainst": 779.0,
         "pointsFor": 946.0,
         "streak": 1.0,
-        "winPercent": 0.8181818,
-        "wins": 9.0,
-        "gamesAhead": 0.0
-      }
-    },
-    "TNTC": {
-      "espn_id": "2635",
-      "name": "Tennessee Tech Golden Eagles",
-      "stats": {
-        "avgPointsAgainst": 79.0,
-        "avgPointsFor": 97.454544,
-        "gamesBehind": 0.0,
-        "leagueWinPercent": 1.0,
-        "losses": 2.0,
-        "playoffSeed": 2.0,
-        "pointDifferential": 203.0,
-        "pointsAgainst": 869.0,
-        "pointsFor": 1072.0,
-        "streak": 7.0,
         "winPercent": 0.8181818,
         "wins": 9.0,
         "gamesAhead": 0.0
@@ -5655,7 +5655,7 @@
       "stats": {
         "avgPointsAgainst": 68.3,
         "avgPointsFor": 75.9,
-        "gamesBehind": 2.5,
+        "gamesBehind": 3.0,
         "leagueWinPercent": 1.0,
         "losses": 4.0,
         "playoffSeed": 3.0,
@@ -5674,7 +5674,7 @@
       "stats": {
         "avgPointsAgainst": 78.36364,
         "avgPointsFor": 80.36364,
-        "gamesBehind": 3.0,
+        "gamesBehind": 3.5,
         "leagueWinPercent": 1.0,
         "losses": 5.0,
         "playoffSeed": 4.0,
@@ -5691,18 +5691,75 @@
       "espn_id": "2717",
       "name": "Western Carolina Catamounts",
       "stats": {
-        "avgPointsAgainst": 70.0,
-        "avgPointsFor": 84.9,
+        "avgPointsAgainst": 67.72727,
+        "avgPointsFor": 85.09091,
         "gamesBehind": 3.5,
         "leagueWinPercent": 1.0,
         "losses": 5.0,
         "playoffSeed": 5.0,
-        "pointDifferential": 149.0,
-        "pointsAgainst": 700.0,
-        "pointsFor": 849.0,
-        "streak": 2.0,
-        "winPercent": 0.5,
-        "wins": 5.0,
+        "pointDifferential": 191.0,
+        "pointsAgainst": 745.0,
+        "pointsFor": 936.0,
+        "streak": 3.0,
+        "winPercent": 0.54545456,
+        "wins": 6.0,
+        "gamesAhead": 0.0
+      }
+    },
+    "HCU": {
+      "espn_id": "2277",
+      "name": "Houston Christian Huskies",
+      "stats": {
+        "avgPointsAgainst": 70.9,
+        "avgPointsFor": 83.7,
+        "gamesBehind": 0.5,
+        "leagueWinPercent": 0.0,
+        "losses": 3.0,
+        "playoffSeed": 8.0,
+        "pointDifferential": 128.0,
+        "pointsAgainst": 709.0,
+        "pointsFor": 837.0,
+        "streak": -2.0,
+        "winPercent": 0.7,
+        "wins": 7.0,
+        "gamesAhead": 0.0
+      }
+    },
+    "ETAM": {
+      "espn_id": "2837",
+      "name": "East Texas A&M Lions",
+      "stats": {
+        "avgPointsAgainst": 80.0,
+        "avgPointsFor": 71.3,
+        "gamesBehind": 3.5,
+        "leagueWinPercent": 0.0,
+        "losses": 6.0,
+        "playoffSeed": 9.0,
+        "pointDifferential": -87.0,
+        "pointsAgainst": 800.0,
+        "pointsFor": 713.0,
+        "streak": -3.0,
+        "winPercent": 0.4,
+        "wins": 4.0,
+        "gamesAhead": 0.0
+      }
+    },
+    "NOLA": {
+      "espn_id": "2443",
+      "name": "LSU New Orleans Privateers",
+      "stats": {
+        "avgPointsAgainst": 84.0,
+        "avgPointsFor": 74.0,
+        "gamesBehind": 4.5,
+        "leagueWinPercent": 0.0,
+        "losses": 7.0,
+        "playoffSeed": 10.0,
+        "pointDifferential": -100.0,
+        "pointsAgainst": 840.0,
+        "pointsFor": 740.0,
+        "streak": -5.0,
+        "winPercent": 0.3,
+        "wins": 3.0,
         "gamesAhead": 0.0
       }
     },
@@ -5715,7 +5772,7 @@
         "gamesBehind": 5.5,
         "leagueWinPercent": 0.0,
         "losses": 8.0,
-        "playoffSeed": 12.0,
+        "playoffSeed": 11.0,
         "pointDifferential": -57.0,
         "pointsAgainst": 750.0,
         "pointsFor": 693.0,
@@ -5725,22 +5782,22 @@
         "gamesAhead": 0.0
       }
     },
-    "HCU": {
-      "espn_id": "2277",
-      "name": "Houston Christian Huskies",
+    "UIW": {
+      "espn_id": "2916",
+      "name": "Incarnate Word Cardinals",
       "stats": {
-        "avgPointsAgainst": 69.44444,
-        "avgPointsFor": 84.44444,
-        "gamesBehind": 0.0,
+        "avgPointsAgainst": 78.4,
+        "avgPointsFor": 69.3,
+        "gamesBehind": 6.5,
         "leagueWinPercent": 0.0,
-        "losses": 2.0,
-        "playoffSeed": 7.0,
-        "pointDifferential": 135.0,
-        "pointsAgainst": 625.0,
-        "pointsFor": 760.0,
-        "streak": -1.0,
-        "winPercent": 0.7777778,
-        "wins": 7.0,
+        "losses": 9.0,
+        "playoffSeed": 12.0,
+        "pointDifferential": -91.0,
+        "pointsAgainst": 784.0,
+        "pointsFor": 693.0,
+        "streak": -4.0,
+        "winPercent": 0.1,
+        "wins": 1.0,
         "gamesAhead": 0.0
       }
     },
@@ -5748,75 +5805,18 @@
       "espn_id": "2320",
       "name": "Lamar Cardinals",
       "stats": {
-        "avgPointsAgainst": 71.375,
-        "avgPointsFor": 95.375,
-        "gamesBehind": 1.5,
-        "leagueWinPercent": 0.0,
+        "avgPointsAgainst": 71.666664,
+        "avgPointsFor": 94.77778,
+        "gamesBehind": 1.0,
+        "leagueWinPercent": 0.5,
         "losses": 3.0,
-        "playoffSeed": 8.0,
-        "pointDifferential": 192.0,
-        "pointsAgainst": 571.0,
-        "pointsFor": 763.0,
-        "streak": -1.0,
-        "winPercent": 0.625,
-        "wins": 5.0,
-        "gamesAhead": 0.0
-      }
-    },
-    "ETAM": {
-      "espn_id": "2837",
-      "name": "East Texas A&M Lions",
-      "stats": {
-        "avgPointsAgainst": 78.888885,
-        "avgPointsFor": 71.0,
-        "gamesBehind": 3.0,
-        "leagueWinPercent": 0.0,
-        "losses": 5.0,
-        "playoffSeed": 9.0,
-        "pointDifferential": -71.0,
-        "pointsAgainst": 710.0,
-        "pointsFor": 639.0,
-        "streak": -2.0,
-        "winPercent": 0.44444445,
-        "wins": 4.0,
-        "gamesAhead": 0.0
-      }
-    },
-    "NOLA": {
-      "espn_id": "2443",
-      "name": "LSU New Orleans Privateers",
-      "stats": {
-        "avgPointsAgainst": 83.77778,
-        "avgPointsFor": 73.666664,
-        "gamesBehind": 4.0,
-        "leagueWinPercent": 0.0,
-        "losses": 6.0,
-        "playoffSeed": 10.0,
-        "pointDifferential": -91.0,
-        "pointsAgainst": 754.0,
-        "pointsFor": 663.0,
-        "streak": -4.0,
-        "winPercent": 0.33333334,
-        "wins": 3.0,
-        "gamesAhead": 0.0
-      }
-    },
-    "UIW": {
-      "espn_id": "2916",
-      "name": "Incarnate Word Cardinals",
-      "stats": {
-        "avgPointsAgainst": 79.333336,
-        "avgPointsFor": 69.888885,
-        "gamesBehind": 6.0,
-        "leagueWinPercent": 0.0,
-        "losses": 8.0,
-        "playoffSeed": 11.0,
-        "pointDifferential": -85.0,
-        "pointsAgainst": 714.0,
-        "pointsFor": 629.0,
-        "streak": -3.0,
-        "winPercent": 0.11111111,
-        "wins": 1.0,
+        "playoffSeed": 7.0,
+        "pointDifferential": 208.0,
+        "pointsAgainst": 645.0,
+        "pointsFor": 853.0,
+        "streak": 1.0,
+        "winPercent": 0.6666667,
+        "wins": 6.0,
         "gamesAhead": 0.0
       }
     },
@@ -5829,32 +5829,13 @@
         "gamesBehind": 0.0,
         "leagueWinPercent": 1.0,
         "losses": 2.0,
-        "playoffSeed": 2.0,
+        "playoffSeed": 5.0,
         "pointDifferential": 136.0,
         "pointsAgainst": 627.0,
         "pointsFor": 763.0,
         "streak": 1.0,
         "winPercent": 0.7777778,
         "wins": 7.0,
-        "gamesAhead": 0.0
-      }
-    },
-    "MCN": {
-      "espn_id": "2377",
-      "name": "McNeese Cowboys",
-      "stats": {
-        "avgPointsAgainst": 74.57143,
-        "avgPointsFor": 86.0,
-        "gamesBehind": 1.0,
-        "leagueWinPercent": 1.0,
-        "losses": 2.0,
-        "playoffSeed": 3.0,
-        "pointDifferential": 80.0,
-        "pointsAgainst": 522.0,
-        "pointsFor": 602.0,
-        "streak": 3.0,
-        "winPercent": 0.71428573,
-        "wins": 5.0,
         "gamesAhead": 0.0
       }
     },
@@ -5867,7 +5848,7 @@
         "gamesBehind": 3.0,
         "leagueWinPercent": 1.0,
         "losses": 5.0,
-        "playoffSeed": 4.0,
+        "playoffSeed": 6.0,
         "pointDifferential": 26.0,
         "pointsAgainst": 560.0,
         "pointsFor": 586.0,
@@ -5877,41 +5858,22 @@
         "gamesAhead": 0.0
       }
     },
-    "SELA": {
-      "espn_id": "2545",
-      "name": "SE Louisiana Lions",
+    "MCN": {
+      "espn_id": "2377",
+      "name": "McNeese Cowboys",
       "stats": {
-        "avgPointsAgainst": 81.333336,
-        "avgPointsFor": 65.888885,
-        "gamesBehind": 3.0,
+        "avgPointsAgainst": 73.25,
+        "avgPointsFor": 84.0,
+        "gamesBehind": 0.5,
         "leagueWinPercent": 1.0,
-        "losses": 5.0,
-        "playoffSeed": 5.0,
-        "pointDifferential": -139.0,
-        "pointsAgainst": 732.0,
-        "pointsFor": 593.0,
-        "streak": 1.0,
-        "winPercent": 0.44444445,
-        "wins": 4.0,
-        "gamesAhead": 0.0
-      }
-    },
-    "AMCC": {
-      "espn_id": "357",
-      "name": "Texas A&M-Corpus Christi Islanders",
-      "stats": {
-        "avgPointsAgainst": 69.0,
-        "avgPointsFor": 74.44444,
-        "gamesBehind": 3.0,
-        "leagueWinPercent": 1.0,
-        "losses": 5.0,
-        "playoffSeed": 6.0,
-        "pointDifferential": 49.0,
-        "pointsAgainst": 621.0,
-        "pointsFor": 670.0,
-        "streak": 2.0,
-        "winPercent": 0.44444445,
-        "wins": 4.0,
+        "losses": 2.0,
+        "playoffSeed": 1.0,
+        "pointDifferential": 86.0,
+        "pointsAgainst": 586.0,
+        "pointsFor": 672.0,
+        "streak": 4.0,
+        "winPercent": 0.75,
+        "wins": 6.0,
         "gamesAhead": 0.0
       }
     },
@@ -5924,7 +5886,7 @@
         "gamesBehind": 1.0,
         "leagueWinPercent": 1.0,
         "losses": 3.0,
-        "playoffSeed": 1.0,
+        "playoffSeed": 2.0,
         "pointDifferential": 71.0,
         "pointsAgainst": 628.0,
         "pointsFor": 699.0,
@@ -5934,21 +5896,59 @@
         "gamesAhead": 0.0
       }
     },
+    "SELA": {
+      "espn_id": "2545",
+      "name": "SE Louisiana Lions",
+      "stats": {
+        "avgPointsAgainst": 80.9,
+        "avgPointsFor": 67.7,
+        "gamesBehind": 2.5,
+        "leagueWinPercent": 1.0,
+        "losses": 5.0,
+        "playoffSeed": 3.0,
+        "pointDifferential": -132.0,
+        "pointsAgainst": 809.0,
+        "pointsFor": 677.0,
+        "streak": 2.0,
+        "winPercent": 0.5,
+        "wins": 5.0,
+        "gamesAhead": 0.0
+      }
+    },
+    "AMCC": {
+      "espn_id": "357",
+      "name": "Texas A&M-Corpus Christi Islanders",
+      "stats": {
+        "avgPointsAgainst": 69.8,
+        "avgPointsFor": 75.6,
+        "gamesBehind": 2.5,
+        "leagueWinPercent": 1.0,
+        "losses": 5.0,
+        "playoffSeed": 4.0,
+        "pointDifferential": 58.0,
+        "pointsAgainst": 698.0,
+        "pointsFor": 756.0,
+        "streak": 3.0,
+        "winPercent": 0.5,
+        "wins": 5.0,
+        "gamesAhead": 0.0
+      }
+    },
     "AAMU": {
       "espn_id": "2010",
       "name": "Alabama A&M Bulldogs",
       "stats": {
-        "avgPointsAgainst": 70.625,
-        "avgPointsFor": 80.25,
+        "avgPointsAgainst": 72.666664,
+        "avgPointsFor": 77.666664,
         "gamesBehind": 0.0,
         "leagueWinPercent": 0.0,
-        "losses": 3.0,
+        "losses": 4.0,
         "playoffSeed": 1.0,
-        "pointDifferential": 77.0,
-        "pointsAgainst": 565.0,
-        "pointsFor": 642.0,
-        "streak": 1.0,
-        "winPercent": 0.625,
+        "pointDifferential": 45.0,
+        "pointsAgainst": 654.0,
+        "pointsFor": 699.0,
+        "streak": -1.0,
+        "winPercent": 0.5555556,
         "wins": 5.0,
         "gamesAhead": 0.0
       }
@@ -5959,7 +5959,7 @@
       "stats": {
         "avgPointsAgainst": 77.77778,
         "avgPointsFor": 79.333336,
-        "gamesBehind": 1.5,
+        "gamesBehind": 1.0,
         "leagueWinPercent": 0.0,
         "losses": 5.0,
         "playoffSeed": 2.0,
@@ -5976,17 +5976,17 @@
       "espn_id": "2011",
       "name": "Alabama State Hornets",
       "stats": {
-        "avgPointsAgainst": 77.5,
-        "avgPointsFor": 68.25,
+        "avgPointsAgainst": 78.44444,
+        "avgPointsFor": 65.666664,
         "gamesBehind": 2.0,
         "leagueWinPercent": 0.0,
-        "losses": 5.0,
+        "losses": 6.0,
         "playoffSeed": 3.0,
-        "pointDifferential": -74.0,
-        "pointsAgainst": 620.0,
-        "pointsFor": 546.0,
-        "streak": 1.0,
-        "winPercent": 0.375,
+        "pointDifferential": -115.0,
+        "pointsAgainst": 706.0,
+        "pointsFor": 591.0,
+        "streak": -1.0,
+        "winPercent": 0.33333334,
         "wins": 3.0,
         "gamesAhead": 0.0
       }
@@ -5997,7 +5997,7 @@
       "stats": {
         "avgPointsAgainst": 76.22222,
         "avgPointsFor": 69.77778,
-        "gamesBehind": 2.5,
+        "gamesBehind": 2.0,
         "leagueWinPercent": 0.0,
         "losses": 6.0,
         "playoffSeed": 4.0,
@@ -6016,7 +6016,7 @@
       "stats": {
         "avgPointsAgainst": 86.875,
         "avgPointsFor": 64.0,
-        "gamesBehind": 3.0,
+        "gamesBehind": 2.5,
         "leagueWinPercent": 0.0,
         "losses": 6.0,
         "playoffSeed": 5.0,
@@ -6035,7 +6035,7 @@
       "stats": {
         "avgPointsAgainst": 85.5,
         "avgPointsFor": 70.8,
-        "gamesBehind": 4.0,
+        "gamesBehind": 3.5,
         "leagueWinPercent": 0.0,
         "losses": 8.0,
         "playoffSeed": 6.0,
@@ -6054,7 +6054,7 @@
       "stats": {
         "avgPointsAgainst": 82.333336,
         "avgPointsFor": 73.77778,
-        "gamesBehind": 4.5,
+        "gamesBehind": 4.0,
         "leagueWinPercent": 0.0,
         "losses": 8.0,
         "playoffSeed": 7.0,
@@ -6073,7 +6073,7 @@
       "stats": {
         "avgPointsAgainst": 90.333336,
         "avgPointsFor": 71.333336,
-        "gamesBehind": 4.5,
+        "gamesBehind": 4.0,
         "leagueWinPercent": 0.0,
         "losses": 8.0,
         "playoffSeed": 8.0,
@@ -6092,7 +6092,7 @@
       "stats": {
         "avgPointsAgainst": 86.375,
         "avgPointsFor": 63.0,
-        "gamesBehind": 5.0,
+        "gamesBehind": 4.5,
         "leagueWinPercent": 0.0,
         "losses": 8.0,
         "playoffSeed": 9.0,
@@ -6111,7 +6111,7 @@
       "stats": {
         "avgPointsAgainst": 95.2,
         "avgPointsFor": 60.3,
-        "gamesBehind": 6.0,
+        "gamesBehind": 5.5,
         "leagueWinPercent": 0.0,
         "losses": 10.0,
         "playoffSeed": 10.0,
@@ -6130,7 +6130,7 @@
       "stats": {
         "avgPointsAgainst": 103.0,
         "avgPointsFor": 54.4,
-        "gamesBehind": 6.0,
+        "gamesBehind": 5.5,
         "leagueWinPercent": 0.0,
         "losses": 10.0,
         "playoffSeed": 11.0,
@@ -6149,7 +6149,7 @@
       "stats": {
         "avgPointsAgainst": 85.1,
         "avgPointsFor": 61.0,
-        "gamesBehind": 6.0,
+        "gamesBehind": 5.5,
         "leagueWinPercent": 0.0,
         "losses": 10.0,
         "playoffSeed": 12.0,
@@ -6888,18 +6888,18 @@
       "espn_id": "2351",
       "name": "Loyola Marymount Lions",
       "stats": {
-        "avgPointsAgainst": 70.6,
-        "avgPointsFor": 79.0,
-        "gamesBehind": 3.0,
+        "avgPointsAgainst": 70.454544,
+        "avgPointsFor": 78.454544,
+        "gamesBehind": 2.5,
         "leagueWinPercent": 0.0,
         "losses": 5.0,
         "playoffSeed": 8.0,
-        "pointDifferential": 84.0,
-        "pointsAgainst": 706.0,
-        "pointsFor": 790.0,
-        "streak": -2.0,
-        "winPercent": 0.5,
-        "wins": 5.0,
+        "pointDifferential": 88.0,
+        "pointsAgainst": 775.0,
+        "pointsFor": 863.0,
+        "streak": 1.0,
+        "winPercent": 0.54545456,
+        "wins": 6.0,
         "gamesAhead": 0.0
       }
     },

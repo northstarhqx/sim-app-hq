@@ -2,16 +2,7 @@
   "meta": {
     "league": "NFL",
     "source": "Open-Meteo (free, no key)",
-    "fetched_at": "2026-12-07T05:08:33+00:00"
+    "fetched_at": "2026-12-08T04:59:54+00:00"
   },
-  "games": {
-    "nfl-401873108": {
-      "game_id": "nfl-401873108",
-      "available": false,
-      "roof": "unknown",
-      "notes": [
-        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
-      ]
-    }
-  }
+  "games": {}
 }
