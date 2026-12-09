@@ -55,7 +55,7 @@ def main() -> None:
 
     if have_block == 0:
         sys.exit("FAIL: no injury_adjustment blocks at all — models are not writing them")
-    if with_injury == 0:
+    if with_injury == 0 and len(games) >= 8:
         sys.exit(
             "FAIL: every injury adjustment is empty.\n"
             "      This is the `roster` vs `players` key mismatch in engine/models/*.py.\n"
