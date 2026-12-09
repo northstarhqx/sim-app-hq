@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-12-08T05:03:22+00:00",
+  "updated_at": "2026-12-09T16:48:06+00:00",
   "method": "walk-forward margin residuals; sigma minimising Brier on win probabilities",
   "min_sample": 150,
   "leagues": {
     "NBA": {
       "league": "NBA",
-      "n": 1895,
+      "n": 1897,
       "variant": "A",
       "sigma_current": 13.0,
       "source": "default",
       "residual_sd": 14.28,
-      "margin_bias": -0.51,
+      "margin_bias": -0.52,
       "brier_current": 0.2192,
       "sigma_fitted": 14.75,
       "brier_fitted": 0.2189,
       "delta": 0.0003,
       "significance": {
-        "n": 1895,
+        "n": 1897,
         "mean_gain_per_game": 0.00033,
         "ci90": [
-          -0.0003,
-          0.00098
+          -0.00029,
+          0.00096
         ],
-        "p_new_better": 0.799
+        "p_new_better": 0.804
       },
       "rejected": "improvement is within noise (P(better)=0.80 < 0.9)",
       "temperature_fit": {
         "temperature": 0.95,
         "offset": -0.04,
-        "brier_holdout_before": 0.229,
-        "brier_holdout_after": 0.2282
+        "brier_holdout_before": 0.2291,
+        "brier_holdout_after": 0.2283
       }
     },
     "NFL": {
@@ -63,40 +63,40 @@
     },
     "NHL": {
       "league": "NHL",
-      "n": 2131,
+      "n": 2141,
       "variant": "A",
       "sigma_current": 2.5,
       "source": "default",
-      "residual_sd": 2.6,
-      "margin_bias": 0.05,
+      "residual_sd": 2.61,
+      "margin_bias": 0.06,
       "brier_current": 0.2509,
       "sigma_fitted": 5.0,
       "brier_fitted": 0.2464,
       "delta": 0.0045,
       "significance": {
-        "n": 2131,
-        "mean_gain_per_game": 0.00454,
+        "n": 2141,
+        "mean_gain_per_game": 0.00452,
         "ci90": [
-          0.00226,
-          0.00657
+          0.00222,
+          0.00652
         ],
-        "p_new_better": 1.0
+        "p_new_better": 0.999
       },
       "rejected": "fit ran to the edge of the grid - unstable, keeping the model constant",
       "temperature_fit": {
         "temperature": 1.3,
-        "offset": 0.12,
+        "offset": 0.16,
         "brier_holdout_before": 0.2463,
-        "brier_holdout_after": 0.2454
+        "brier_holdout_after": 0.2456
       }
     },
     "NCAAB": {
       "league": "NCAAB",
-      "n": 25,
+      "n": 26,
       "variant": "A",
       "sigma_current": 13.0,
       "source": "default",
-      "note": "needs 150 scored games, has 25"
+      "note": "needs 150 scored games, has 26"
     },
     "NCAAF": {
       "league": "NCAAF",

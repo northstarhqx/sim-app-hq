@@ -1,309 +1,99 @@
 {
   "meta": {
     "league": "NCAAB",
-    "date_et": "20261208",
+    "date_et": "20261209",
     "source": "ESPN public scoreboard feed (unofficial)",
-    "fetched_at": "2026-12-08T04:57:45+00:00",
-    "game_count": 10
+    "fetched_at": "2026-12-09T16:46:11+00:00",
+    "game_count": 3
   },
   "games": [
     {
-      "id": "ncaab-401906764",
+      "id": "ncaab-401909712",
       "sport": "NCAAB",
-      "start_time": "2026-12-08T23:30Z",
+      "start_time": "2026-12-09T23:00Z",
       "status": "pre",
       "status_detail": "Scheduled",
       "neutral": true,
       "venue": {
-        "name": "Madison Square Garden",
-        "city": "New York",
-        "state": "NY",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "333",
-          "name": "Alabama Crimson Tide",
-          "abbr": "ALA",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
-          "record": "6-3"
-        },
-        "home": {
-          "espn_id": "248",
-          "name": "Houston Cougars",
-          "abbr": "HOU",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
-          "record": "10-0"
-        }
-      }
-    },
-    {
-      "id": "ncaab-401920684",
-      "sport": "NCAAB",
-      "start_time": "2026-12-08T23:30Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
-      "neutral": false,
-      "venue": {
-        "name": "Carnesecca Arena",
-        "city": "Queens",
-        "state": "NY",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "2681",
-          "name": "Wagner Seahawks",
-          "abbr": "WAG",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2681.png",
-          "record": "2-7"
-        },
-        "home": {
-          "espn_id": "2599",
-          "name": "St. John's Red Storm",
-          "abbr": "SJU",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2599.png",
-          "record": "9-1"
-        }
-      }
-    },
-    {
-      "id": "ncaab-401921883",
-      "sport": "NCAAB",
-      "start_time": "2026-12-09T00:00Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
-      "neutral": false,
-      "venue": {
-        "name": "The Barn by Blue Cross and Blue Shield of Minnesota",
-        "city": "Minneapolis",
-        "state": "MN",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "356",
-          "name": "Illinois Fighting Illini",
-          "abbr": "ILL",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
-          "record": "8-1"
-        },
-        "home": {
-          "espn_id": "135",
-          "name": "Minnesota Golden Gophers",
-          "abbr": "MINN",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
-          "record": "7-2"
-        }
-      }
-    },
-    {
-      "id": "ncaab-401920431",
-      "sport": "NCAAB",
-      "start_time": "2026-12-09T00:00Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
-      "neutral": false,
-      "venue": {
-        "name": "John Paul Jones Arena",
-        "city": "Charlottesville",
-        "state": "VA",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "2065",
-          "name": "Bethune-Cookman Wildcats",
-          "abbr": "BCU",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2065.png",
-          "record": "1-8"
-        },
-        "home": {
-          "espn_id": "258",
-          "name": "Virginia Cavaliers",
-          "abbr": "UVA",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
-          "record": "9-1"
-        }
-      }
-    },
-    {
-      "id": "ncaab-401920688",
-      "sport": "NCAAB",
-      "start_time": "2026-12-09T00:00Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
-      "neutral": false,
-      "venue": {
-        "name": "M&T Bank Center at Gampel Pavilion",
-        "city": "Storrs",
-        "state": "CT",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "2400",
-          "name": "Mississippi Valley State Delta Devils",
-          "abbr": "MVSU",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2400.png",
-          "record": "0-8"
-        },
-        "home": {
-          "espn_id": "41",
-          "name": "UConn Huskies",
-          "abbr": "CONN",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
-          "record": "5-3"
-        }
-      }
-    },
-    {
-      "id": "ncaab-401921135",
-      "sport": "NCAAB",
-      "start_time": "2026-12-09T00:30Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
-      "neutral": false,
-      "venue": {
-        "name": "United Supermarkets Arena",
-        "city": "Lubbock",
-        "state": "TX",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "2437",
-          "name": "Omaha Mavericks",
-          "abbr": "OMA",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2437.png",
-          "record": "6-5"
-        },
-        "home": {
-          "espn_id": "2641",
-          "name": "Texas Tech Red Raiders",
-          "abbr": "TTU",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
-          "record": "7-1"
-        }
-      }
-    },
-    {
-      "id": "ncaab-401906871",
-      "sport": "NCAAB",
-      "start_time": "2026-12-09T01:00Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
-      "neutral": false,
-      "venue": {
-        "name": "Moody Center",
-        "city": "Austin",
-        "state": "TX",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "2296",
-          "name": "Jackson State Tigers",
-          "abbr": "JKST",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2296.png",
-          "record": "2-6"
-        },
-        "home": {
-          "espn_id": "251",
-          "name": "Texas Longhorns",
-          "abbr": "TEX",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
-          "record": "9-0"
-        }
-      }
-    },
-    {
-      "id": "ncaab-401921884",
-      "sport": "NCAAB",
-      "start_time": "2026-12-09T01:00Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
-      "neutral": false,
-      "venue": {
-        "name": "Bryce Jordan Center",
-        "city": "University Park",
+        "name": "PPG Paints Arena",
+        "city": "Pittsburgh",
         "state": "PA",
         "indoor": true
       },
       "teams": {
         "away": {
-          "espn_id": "158",
-          "name": "Nebraska Cornhuskers",
-          "abbr": "NEB",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
-          "record": "8-1"
+          "espn_id": "277",
+          "name": "West Virginia Mountaineers",
+          "abbr": "WVU",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
+          "record": "7-2"
         },
         "home": {
-          "espn_id": "213",
-          "name": "Penn State Nittany Lions",
-          "abbr": "PSU",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
-          "record": "7-2"
+          "espn_id": "221",
+          "name": "Pittsburgh Panthers",
+          "abbr": "PITT",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png",
+          "record": "10-0"
         }
       }
     },
     {
-      "id": "ncaab-401906786",
+      "id": "ncaab-401921886",
       "sport": "NCAAB",
-      "start_time": "2026-12-09T02:00Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
-      "neutral": true,
-      "venue": {
-        "name": "Madison Square Garden",
-        "city": "New York",
-        "state": "NY",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "61",
-          "name": "Georgia Bulldogs",
-          "abbr": "UGA",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
-          "record": "7-2"
-        },
-        "home": {
-          "espn_id": "150",
-          "name": "Duke Blue Devils",
-          "abbr": "DUKE",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
-          "record": "7-2"
-        }
-      }
-    },
-    {
-      "id": "ncaab-401917563",
-      "sport": "NCAAB",
-      "start_time": "2026-12-09T02:30Z",
+      "start_time": "2026-12-10T01:30Z",
       "status": "pre",
       "status_detail": "Scheduled",
       "neutral": false,
       "venue": {
-        "name": "Jenny Craig Pavilion",
-        "city": "San Diego",
-        "state": "CA",
+        "name": "XFINITY Center",
+        "city": "College Park",
+        "state": "MD",
         "indoor": true
       },
       "teams": {
         "away": {
-          "espn_id": "30",
-          "name": "USC Trojans",
-          "abbr": "USC",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
-          "record": "9-1"
+          "espn_id": "127",
+          "name": "Michigan State Spartans",
+          "abbr": "MSU",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
+          "record": "8-1"
         },
         "home": {
-          "espn_id": "301",
-          "name": "San Diego Toreros",
-          "abbr": "USD",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/301.png",
-          "record": "8-2"
+          "espn_id": "120",
+          "name": "Maryland Terrapins",
+          "abbr": "MD",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/120.png",
+          "record": "5-5"
+        }
+      }
+    },
+    {
+      "id": "ncaab-401921743",
+      "sport": "NCAAB",
+      "start_time": "2026-12-10T03:00Z",
+      "status": "pre",
+      "status_detail": "Scheduled",
+      "neutral": false,
+      "venue": {
+        "name": "Marriott Center",
+        "city": "Provo",
+        "state": "UT",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "328",
+          "name": "Utah State Aggies",
+          "abbr": "USU",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/328.png",
+          "record": "8-1"
+        },
+        "home": {
+          "espn_id": "252",
+          "name": "BYU Cougars",
+          "abbr": "BYU",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
+          "record": "8-1"
         }
       }
     }
