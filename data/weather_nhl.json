@@ -2,7 +2,7 @@
   "meta": {
     "league": "NHL",
     "source": "Open-Meteo (free, no key)",
-    "fetched_at": "2026-12-10T21:16:21+00:00"
+    "fetched_at": "2026-12-10T21:35:42+00:00"
   },
   "games": {
     "nhl-401892894": {
@@ -31,35 +31,11 @@
     },
     "nhl-401892897": {
       "game_id": "nhl-401892897",
-      "venue": "Benchmark International Arena",
-      "city": "Tampa",
-      "state": "FL",
-      "roof": "indoor",
-      "indoor": true,
-      "source": "Open-Meteo",
-      "available": true,
-      "affects_model": false,
-      "forecast_hour_utc": "2026-12-11T00:00",
-      "location_match": {
-        "lat": 27.94752,
-        "lon": -82.45843,
-        "state_match": true,
-        "matched": "Tampa, Florida, US"
-      },
-      "temp_f": 62.8,
-      "feels_like_f": 62.3,
-      "wind_mph": 7.7,
-      "gust_mph": 24.2,
-      "wind_dir_deg": 305,
-      "wind_dir": "NW",
-      "precip_prob_pct": 0,
-      "precip_in": 0.0,
-      "snow_in": 0.0,
-      "condition": "Clear",
+      "available": false,
+      "roof": "unknown",
       "notes": [
-        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
-      ],
-      "fetched_at": "2026-12-10T21:16:17+00:00"
+        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
+      ]
     },
     "nhl-401892898": {
       "game_id": "nhl-401892898",
@@ -91,7 +67,7 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-10T21:16:17+00:00"
+      "fetched_at": "2026-12-10T21:35:38+00:00"
     },
     "nhl-401892899": {
       "game_id": "nhl-401892899",
@@ -123,7 +99,7 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-10T21:16:18+00:00"
+      "fetched_at": "2026-12-10T21:35:39+00:00"
     },
     "nhl-401892900": {
       "game_id": "nhl-401892900",
@@ -155,7 +131,7 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-10T21:16:19+00:00"
+      "fetched_at": "2026-12-10T21:35:39+00:00"
     },
     "nhl-401892901": {
       "game_id": "nhl-401892901",
@@ -187,7 +163,7 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-10T21:16:19+00:00"
+      "fetched_at": "2026-12-10T21:35:40+00:00"
     },
     "nhl-401892902": {
       "game_id": "nhl-401892902",
@@ -219,7 +195,7 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-10T21:16:20+00:00"
+      "fetched_at": "2026-12-10T21:35:41+00:00"
     },
     "nhl-401892903": {
       "game_id": "nhl-401892903",
@@ -251,7 +227,7 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-10T21:16:21+00:00"
+      "fetched_at": "2026-12-10T21:35:41+00:00"
     },
     "nhl-401892904": {
       "game_id": "nhl-401892904",
@@ -283,7 +259,7 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-10T21:16:21+00:00"
+      "fetched_at": "2026-12-10T21:35:42+00:00"
     }
   }
 }

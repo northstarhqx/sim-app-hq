@@ -1,8 +1,8 @@
 {
   "meta": {
     "league": "NFL",
-    "run_id": "20261210T211957",
-    "generated_at": "2026-12-10T21:20:14+00:00",
+    "run_id": "20261210T213819",
+    "generated_at": "2026-12-10T21:38:37+00:00",
     "iterations": 50000,
     "games": 1,
     "total_props": 57
@@ -17,24 +17,24 @@
         "status": "Healthy",
         "stat": "passing_yards",
         "label": "Passing Yards",
-        "mean": 247.41,
-        "median": 247.0,
-        "p10": 164.0,
-        "p25": 204.0,
+        "mean": 246.49,
+        "median": 246.0,
+        "p10": 163.0,
+        "p25": 203.0,
         "p75": 291.0,
-        "p90": 331.0,
+        "p90": 329.0,
         "lines": [
           {
             "line": 224.5,
-            "over_prob": 0.6365
+            "over_prob": 0.6325
           },
           {
             "line": 239.5,
-            "over_prob": 0.5483
+            "over_prob": 0.5424
           },
           {
             "line": 254.5,
-            "over_prob": 0.4562
+            "over_prob": 0.4502
           }
         ]
       },
@@ -46,7 +46,7 @@
         "status": "Healthy",
         "stat": "passing_tds",
         "label": "Passing TDs",
-        "mean": 1.23,
+        "mean": 1.22,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -55,15 +55,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.7058
+            "over_prob": 0.7022
           },
           {
             "line": 1.5,
-            "over_prob": 0.3452
+            "over_prob": 0.3432
           },
           {
             "line": 2.5,
-            "over_prob": 0.1285
+            "over_prob": 0.126
           }
         ]
       },
@@ -75,7 +75,7 @@
         "status": "Healthy",
         "stat": "completions",
         "label": "Completions",
-        "mean": 23.0,
+        "mean": 23.02,
         "median": 23.0,
         "p10": 16.0,
         "p25": 19.0,
@@ -84,15 +84,15 @@
         "lines": [
           {
             "line": 21.5,
-            "over_prob": 0.5894
+            "over_prob": 0.592
           },
           {
             "line": 23.5,
-            "over_prob": 0.4445
+            "over_prob": 0.4473
           },
           {
             "line": 25.5,
-            "over_prob": 0.3127
+            "over_prob": 0.3141
           }
         ]
       },
@@ -113,15 +113,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.6244
+            "over_prob": 0.6278
           },
           {
             "line": 1.5,
-            "over_prob": 0.2635
+            "over_prob": 0.2647
           },
           {
             "line": 2.5,
-            "over_prob": 0.0821
+            "over_prob": 0.086
           }
         ]
       },
@@ -133,24 +133,24 @@
         "status": "Healthy",
         "stat": "rushing_yards",
         "label": "Rushing Yards",
-        "mean": 52.68,
+        "mean": 52.78,
         "median": 47.0,
         "p10": 20.0,
         "p25": 31.0,
-        "p75": 68.0,
+        "p75": 69.0,
         "p90": 93.0,
         "lines": [
           {
             "line": 39.5,
-            "over_prob": 0.6093
+            "over_prob": 0.6131
           },
           {
             "line": 49.5,
-            "over_prob": 0.4619
+            "over_prob": 0.4665
           },
           {
             "line": 59.5,
-            "over_prob": 0.3379
+            "over_prob": 0.34
           }
         ]
       },
@@ -162,7 +162,7 @@
         "status": "Healthy",
         "stat": "rush_attempts",
         "label": "Rush Attempts",
-        "mean": 12.8,
+        "mean": 12.84,
         "median": 13.0,
         "p10": 8.0,
         "p25": 10.0,
@@ -171,15 +171,15 @@
         "lines": [
           {
             "line": 11.5,
-            "over_prob": 0.6128
+            "over_prob": 0.6156
           },
           {
             "line": 13.5,
-            "over_prob": 0.4058
+            "over_prob": 0.4096
           },
           {
             "line": 15.5,
-            "over_prob": 0.2328
+            "over_prob": 0.237
           }
         ]
       },
@@ -200,15 +200,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.564
+            "over_prob": 0.5656
           },
           {
             "line": 2.5,
-            "over_prob": 0.2997
+            "over_prob": 0.3039
           },
           {
             "line": 3.5,
-            "over_prob": 0.1337
+            "over_prob": 0.1342
           }
         ]
       },
@@ -220,24 +220,24 @@
         "status": "Healthy",
         "stat": "receiving_yards",
         "label": "Receiving Yards",
-        "mean": 13.2,
+        "mean": 13.13,
         "median": 11.0,
-        "p10": 4.0,
+        "p10": 3.0,
         "p25": 6.0,
         "p75": 18.0,
         "p90": 26.0,
         "lines": [
           {
             "line": 4.5,
-            "over_prob": 0.851
+            "over_prob": 0.8486
           },
           {
             "line": 9.5,
-            "over_prob": 0.5763
+            "over_prob": 0.5739
           },
           {
             "line": 14.5,
-            "over_prob": 0.3555
+            "over_prob": 0.3527
           }
         ]
       },
@@ -249,7 +249,7 @@
         "status": "Healthy",
         "stat": "rush_rec_yards",
         "label": "Rush + Rec Yards",
-        "mean": 65.88,
+        "mean": 65.91,
         "median": 60.0,
         "p10": 31.0,
         "p25": 43.0,
@@ -258,15 +258,15 @@
         "lines": [
           {
             "line": 49.5,
-            "over_prob": 0.6546
+            "over_prob": 0.6585
           },
           {
             "line": 59.5,
-            "over_prob": 0.5124
+            "over_prob": 0.5134
           },
           {
             "line": 69.5,
-            "over_prob": 0.3841
+            "over_prob": 0.3877
           }
         ]
       },
@@ -278,7 +278,7 @@
         "status": "Healthy",
         "stat": "anytime_td",
         "label": "Anytime TD (Total TDs)",
-        "mean": 0.49,
+        "mean": 0.5,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -287,15 +287,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3845
+            "over_prob": 0.3921
           },
           {
             "line": 1.5,
-            "over_prob": 0.0861
+            "over_prob": 0.0883
           },
           {
             "line": 2.5,
-            "over_prob": 0.0139
+            "over_prob": 0.0148
           }
         ]
       },
@@ -307,24 +307,24 @@
         "status": "Healthy",
         "stat": "rushing_yards",
         "label": "Rushing Yards",
-        "mean": 48.04,
+        "mean": 47.79,
         "median": 43.0,
         "p10": 18.0,
         "p25": 28.0,
         "p75": 62.0,
-        "p90": 85.0,
+        "p90": 84.0,
         "lines": [
           {
             "line": 29.5,
-            "over_prob": 0.727
+            "over_prob": 0.7195
           },
           {
             "line": 39.5,
-            "over_prob": 0.556
+            "over_prob": 0.5484
           },
           {
             "line": 49.5,
-            "over_prob": 0.4032
+            "over_prob": 0.3992
           }
         ]
       },
@@ -336,7 +336,7 @@
         "status": "Healthy",
         "stat": "rush_attempts",
         "label": "Rush Attempts",
-        "mean": 12.12,
+        "mean": 12.11,
         "median": 12.0,
         "p10": 7.0,
         "p25": 9.0,
@@ -345,15 +345,15 @@
         "lines": [
           {
             "line": 10.5,
-            "over_prob": 0.6477
+            "over_prob": 0.6509
           },
           {
             "line": 12.5,
-            "over_prob": 0.4374
+            "over_prob": 0.4384
           },
           {
             "line": 14.5,
-            "over_prob": 0.252
+            "over_prob": 0.2503
           }
         ]
       },
@@ -365,24 +365,24 @@
         "status": "Healthy",
         "stat": "rush_rec_yards",
         "label": "Rush + Rec Yards",
-        "mean": 48.04,
+        "mean": 47.79,
         "median": 43.0,
         "p10": 18.0,
         "p25": 28.0,
         "p75": 62.0,
-        "p90": 85.0,
+        "p90": 84.0,
         "lines": [
           {
             "line": 29.5,
-            "over_prob": 0.727
+            "over_prob": 0.7195
           },
           {
             "line": 39.5,
-            "over_prob": 0.556
+            "over_prob": 0.5484
           },
           {
             "line": 49.5,
-            "over_prob": 0.4032
+            "over_prob": 0.3992
           }
         ]
       },
@@ -403,15 +403,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3059
+            "over_prob": 0.3072
           },
           {
             "line": 1.5,
-            "over_prob": 0.0541
+            "over_prob": 0.0545
           },
           {
             "line": 2.5,
-            "over_prob": 0.0071
+            "over_prob": 0.0067
           }
         ]
       },
@@ -423,24 +423,24 @@
         "status": "Healthy",
         "stat": "receiving_yards",
         "label": "Receiving Yards",
-        "mean": 74.75,
+        "mean": 75.34,
         "median": 66.0,
         "p10": 26.0,
         "p25": 42.0,
-        "p75": 98.0,
-        "p90": 135.0,
+        "p75": 99.0,
+        "p90": 137.0,
         "lines": [
           {
             "line": 59.5,
-            "over_prob": 0.5597
+            "over_prob": 0.5631
           },
           {
             "line": 69.5,
-            "over_prob": 0.4623
+            "over_prob": 0.4661
           },
           {
             "line": 79.5,
-            "over_prob": 0.3777
+            "over_prob": 0.3811
           }
         ]
       },
@@ -452,7 +452,7 @@
         "status": "Healthy",
         "stat": "receptions",
         "label": "Receptions",
-        "mean": 6.04,
+        "mean": 6.02,
         "median": 6.0,
         "p10": 3.0,
         "p25": 4.0,
@@ -461,15 +461,15 @@
         "lines": [
           {
             "line": 5.5,
-            "over_prob": 0.5454
+            "over_prob": 0.5442
           },
           {
             "line": 6.5,
-            "over_prob": 0.3983
+            "over_prob": 0.3979
           },
           {
             "line": 7.5,
-            "over_prob": 0.2708
+            "over_prob": 0.2706
           }
         ]
       },
@@ -490,15 +490,15 @@
         "lines": [
           {
             "line": 8.5,
-            "over_prob": 0.6068
+            "over_prob": 0.6051
           },
           {
             "line": 9.5,
-            "over_prob": 0.484
+            "over_prob": 0.4807
           },
           {
             "line": 10.5,
-            "over_prob": 0.3654
+            "over_prob": 0.3629
           }
         ]
       },
@@ -519,15 +519,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3594
+            "over_prob": 0.3593
           },
           {
             "line": 1.5,
-            "over_prob": 0.0753
+            "over_prob": 0.0768
           },
           {
             "line": 2.5,
-            "over_prob": 0.0116
+            "over_prob": 0.0113
           }
         ]
       },
@@ -539,24 +539,24 @@
         "status": "Healthy",
         "stat": "receiving_yards",
         "label": "Receiving Yards",
-        "mean": 46.56,
+        "mean": 46.6,
         "median": 41.0,
         "p10": 16.0,
         "p25": 26.0,
         "p75": 61.0,
-        "p90": 85.0,
+        "p90": 84.0,
         "lines": [
           {
             "line": 29.5,
-            "over_prob": 0.6846
+            "over_prob": 0.6895
           },
           {
             "line": 39.5,
-            "over_prob": 0.5203
+            "over_prob": 0.5226
           },
           {
             "line": 49.5,
-            "over_prob": 0.3773
+            "over_prob": 0.3783
           }
         ]
       },
@@ -568,7 +568,7 @@
         "status": "Healthy",
         "stat": "receptions",
         "label": "Receptions",
-        "mean": 4.45,
+        "mean": 4.43,
         "median": 4.0,
         "p10": 2.0,
         "p25": 3.0,
@@ -577,15 +577,15 @@
         "lines": [
           {
             "line": 3.5,
-            "over_prob": 0.6313
+            "over_prob": 0.6283
           },
           {
             "line": 4.5,
-            "over_prob": 0.4535
+            "over_prob": 0.4482
           },
           {
             "line": 5.5,
-            "over_prob": 0.2954
+            "over_prob": 0.2906
           }
         ]
       },
@@ -597,7 +597,7 @@
         "status": "Healthy",
         "stat": "targets",
         "label": "Targets",
-        "mean": 5.54,
+        "mean": 5.55,
         "median": 5.0,
         "p10": 3.0,
         "p25": 4.0,
@@ -606,15 +606,15 @@
         "lines": [
           {
             "line": 4.5,
-            "over_prob": 0.644
+            "over_prob": 0.6406
           },
           {
             "line": 5.5,
-            "over_prob": 0.4772
+            "over_prob": 0.4768
           },
           {
             "line": 6.5,
-            "over_prob": 0.3232
+            "over_prob": 0.3246
           }
         ]
       },
@@ -626,7 +626,7 @@
         "status": "Healthy",
         "stat": "anytime_td",
         "label": "Receiving TDs",
-        "mean": 0.35,
+        "mean": 0.36,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -635,15 +635,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2977
+            "over_prob": 0.3003
           },
           {
             "line": 1.5,
-            "over_prob": 0.0494
+            "over_prob": 0.0501
           },
           {
             "line": 2.5,
-            "over_prob": 0.0059
+            "over_prob": 0.0056
           }
         ]
       },
@@ -655,24 +655,24 @@
         "status": "Healthy",
         "stat": "receiving_yards",
         "label": "Receiving Yards",
-        "mean": 36.47,
+        "mean": 36.23,
         "median": 32.0,
-        "p10": 13.0,
+        "p10": 12.0,
         "p25": 20.0,
         "p75": 48.0,
         "p90": 66.0,
         "lines": [
           {
             "line": 19.5,
-            "over_prob": 0.766
+            "over_prob": 0.7608
           },
           {
             "line": 29.5,
-            "over_prob": 0.5505
+            "over_prob": 0.5459
           },
           {
             "line": 39.5,
-            "over_prob": 0.3675
+            "over_prob": 0.3631
           }
         ]
       },
@@ -684,7 +684,7 @@
         "status": "Healthy",
         "stat": "receptions",
         "label": "Receptions",
-        "mean": 2.69,
+        "mean": 2.68,
         "median": 2.0,
         "p10": 1.0,
         "p25": 1.0,
@@ -693,15 +693,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.7368
+            "over_prob": 0.7349
           },
           {
             "line": 2.5,
-            "over_prob": 0.4964
+            "over_prob": 0.4937
           },
           {
             "line": 3.5,
-            "over_prob": 0.2844
+            "over_prob": 0.2853
           }
         ]
       },
@@ -713,7 +713,7 @@
         "status": "Healthy",
         "stat": "targets",
         "label": "Targets",
-        "mean": 4.99,
+        "mean": 5.01,
         "median": 5.0,
         "p10": 2.0,
         "p25": 3.0,
@@ -722,15 +722,15 @@
         "lines": [
           {
             "line": 4.5,
-            "over_prob": 0.5555
+            "over_prob": 0.556
           },
           {
             "line": 5.5,
-            "over_prob": 0.3823
+            "over_prob": 0.3856
           },
           {
             "line": 6.5,
-            "over_prob": 0.2394
+            "over_prob": 0.2431
           }
         ]
       },
@@ -751,11 +751,11 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.1155
+            "over_prob": 0.1134
           },
           {
             "line": 1.5,
-            "over_prob": 0.0066
+            "over_prob": 0.0063
           },
           {
             "line": 2.5,
@@ -780,15 +780,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.6393
+            "over_prob": 0.6429
           },
           {
             "line": 2.5,
-            "over_prob": 0.3792
+            "over_prob": 0.3787
           },
           {
             "line": 3.5,
-            "over_prob": 0.1825
+            "over_prob": 0.1851
           }
         ]
       },
@@ -800,7 +800,7 @@
         "status": "Healthy",
         "stat": "kicking_points",
         "label": "Kicking Points",
-        "mean": 8.3,
+        "mean": 8.32,
         "median": 8.0,
         "p10": 3.0,
         "p25": 5.0,
@@ -809,7 +809,7 @@
         "lines": [
           {
             "line": 7.5,
-            "over_prob": 0.518
+            "over_prob": 0.5193
           },
           {
             "line": 8.5,
@@ -817,7 +817,7 @@
           },
           {
             "line": 9.5,
-            "over_prob": 0.3681
+            "over_prob": 0.3706
           }
         ]
       },
@@ -829,24 +829,24 @@
         "status": "Healthy",
         "stat": "passing_yards",
         "label": "Passing Yards",
-        "mean": 106.24,
+        "mean": 106.23,
         "median": 106.0,
         "p10": 47.0,
         "p25": 75.0,
-        "p75": 138.0,
+        "p75": 137.0,
         "p90": 166.0,
         "lines": [
           {
             "line": 89.5,
-            "over_prob": 0.6375
+            "over_prob": 0.6393
           },
           {
             "line": 104.5,
-            "over_prob": 0.512
+            "over_prob": 0.511
           },
           {
             "line": 119.5,
-            "over_prob": 0.3857
+            "over_prob": 0.3844
           }
         ]
       },
@@ -858,7 +858,7 @@
         "status": "Healthy",
         "stat": "passing_tds",
         "label": "Passing TDs",
-        "mean": 0.91,
+        "mean": 0.9,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -867,15 +867,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.5963
+            "over_prob": 0.5906
           },
           {
             "line": 1.5,
-            "over_prob": 0.2317
+            "over_prob": 0.2286
           },
           {
             "line": 2.5,
-            "over_prob": 0.0654
+            "over_prob": 0.0648
           }
         ]
       },
@@ -896,15 +896,15 @@
         "lines": [
           {
             "line": 7.5,
-            "over_prob": 0.7026
+            "over_prob": 0.703
           },
           {
             "line": 9.5,
-            "over_prob": 0.4562
+            "over_prob": 0.4554
           },
           {
             "line": 11.5,
-            "over_prob": 0.2428
+            "over_prob": 0.2455
           }
         ]
       },
@@ -925,15 +925,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3262
+            "over_prob": 0.3252
           },
           {
             "line": 1.5,
-            "over_prob": 0.0622
+            "over_prob": 0.0617
           },
           {
             "line": 2.5,
-            "over_prob": 0.0089
+            "over_prob": 0.0088
           }
         ]
       },
@@ -945,24 +945,24 @@
         "status": "Healthy",
         "stat": "rushing_yards",
         "label": "Rushing Yards",
-        "mean": 12.89,
+        "mean": 12.8,
         "median": 11.0,
         "p10": 4.0,
-        "p25": 7.0,
+        "p25": 6.0,
         "p75": 17.0,
         "p90": 24.0,
         "lines": [
           {
             "line": 4.5,
-            "over_prob": 0.8632
+            "over_prob": 0.8605
           },
           {
             "line": 9.5,
-            "over_prob": 0.5787
+            "over_prob": 0.5758
           },
           {
             "line": 14.5,
-            "over_prob": 0.3425
+            "over_prob": 0.3414
           }
         ]
       },
@@ -974,24 +974,24 @@
         "status": "Healthy",
         "stat": "rushing_yards",
         "label": "Rushing Yards",
-        "mean": 45.57,
+        "mean": 45.55,
         "median": 41.0,
         "p10": 17.0,
-        "p25": 27.0,
+        "p25": 26.0,
         "p75": 59.0,
         "p90": 80.0,
         "lines": [
           {
             "line": 29.5,
-            "over_prob": 0.6982
+            "over_prob": 0.696
           },
           {
             "line": 39.5,
-            "over_prob": 0.5225
+            "over_prob": 0.5183
           },
           {
             "line": 49.5,
-            "over_prob": 0.3671
+            "over_prob": 0.3644
           }
         ]
       },
@@ -1003,7 +1003,7 @@
         "status": "Healthy",
         "stat": "rush_attempts",
         "label": "Rush Attempts",
-        "mean": 11.94,
+        "mean": 11.92,
         "median": 12.0,
         "p10": 7.0,
         "p25": 9.0,
@@ -1012,15 +1012,15 @@
         "lines": [
           {
             "line": 10.5,
-            "over_prob": 0.6325
+            "over_prob": 0.6329
           },
           {
             "line": 12.5,
-            "over_prob": 0.4183
+            "over_prob": 0.4167
           },
           {
             "line": 14.5,
-            "over_prob": 0.2359
+            "over_prob": 0.2342
           }
         ]
       },
@@ -1032,7 +1032,7 @@
         "status": "Healthy",
         "stat": "receptions",
         "label": "Receptions",
-        "mean": 2.92,
+        "mean": 2.9,
         "median": 3.0,
         "p10": 1.0,
         "p25": 2.0,
@@ -1041,15 +1041,15 @@
         "lines": [
           {
             "line": 2.5,
-            "over_prob": 0.55
+            "over_prob": 0.5459
           },
           {
             "line": 3.5,
-            "over_prob": 0.3363
+            "over_prob": 0.3314
           },
           {
             "line": 4.5,
-            "over_prob": 0.1794
+            "over_prob": 0.1749
           }
         ]
       },
@@ -1061,24 +1061,24 @@
         "status": "Healthy",
         "stat": "receiving_yards",
         "label": "Receiving Yards",
-        "mean": 26.07,
+        "mean": 26.15,
         "median": 22.0,
         "p10": 7.0,
-        "p25": 12.0,
+        "p25": 13.0,
         "p75": 35.0,
         "p90": 51.0,
         "lines": [
           {
             "line": 14.5,
-            "over_prob": 0.6937
+            "over_prob": 0.6973
           },
           {
             "line": 19.5,
-            "over_prob": 0.5593
+            "over_prob": 0.5626
           },
           {
             "line": 24.5,
-            "over_prob": 0.4384
+            "over_prob": 0.441
           }
         ]
       },
@@ -1090,7 +1090,7 @@
         "status": "Healthy",
         "stat": "rush_rec_yards",
         "label": "Rush + Rec Yards",
-        "mean": 71.64,
+        "mean": 71.7,
         "median": 67.0,
         "p10": 35.0,
         "p25": 48.0,
@@ -1099,15 +1099,15 @@
         "lines": [
           {
             "line": 59.5,
-            "over_prob": 0.5988
+            "over_prob": 0.5984
           },
           {
             "line": 69.5,
-            "over_prob": 0.4658
+            "over_prob": 0.4674
           },
           {
             "line": 79.5,
-            "over_prob": 0.3492
+            "over_prob": 0.3504
           }
         ]
       },
@@ -1128,15 +1128,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.4633
+            "over_prob": 0.4664
           },
           {
             "line": 1.5,
-            "over_prob": 0.1326
+            "over_prob": 0.1325
           },
           {
             "line": 2.5,
-            "over_prob": 0.0265
+            "over_prob": 0.0261
           }
         ]
       },
@@ -1148,7 +1148,7 @@
         "status": "Healthy",
         "stat": "rushing_yards",
         "label": "Rushing Yards",
-        "mean": 23.68,
+        "mean": 23.67,
         "median": 21.0,
         "p10": 9.0,
         "p25": 14.0,
@@ -1157,15 +1157,15 @@
         "lines": [
           {
             "line": 9.5,
-            "over_prob": 0.8831
+            "over_prob": 0.8846
           },
           {
             "line": 19.5,
-            "over_prob": 0.553
+            "over_prob": 0.551
           },
           {
             "line": 29.5,
-            "over_prob": 0.2773
+            "over_prob": 0.2758
           }
         ]
       },
@@ -1177,7 +1177,7 @@
         "status": "Healthy",
         "stat": "rush_attempts",
         "label": "Rush Attempts",
-        "mean": 6.08,
+        "mean": 6.07,
         "median": 6.0,
         "p10": 3.0,
         "p25": 4.0,
@@ -1186,15 +1186,15 @@
         "lines": [
           {
             "line": 4.5,
-            "over_prob": 0.7115
+            "over_prob": 0.7149
           },
           {
             "line": 6.5,
-            "over_prob": 0.4063
+            "over_prob": 0.4045
           },
           {
             "line": 8.5,
-            "over_prob": 0.1697
+            "over_prob": 0.1659
           }
         ]
       },
@@ -1206,7 +1206,7 @@
         "status": "Healthy",
         "stat": "rush_rec_yards",
         "label": "Rush + Rec Yards",
-        "mean": 23.68,
+        "mean": 23.67,
         "median": 21.0,
         "p10": 9.0,
         "p25": 14.0,
@@ -1215,15 +1215,15 @@
         "lines": [
           {
             "line": 9.5,
-            "over_prob": 0.8831
+            "over_prob": 0.8846
           },
           {
             "line": 19.5,
-            "over_prob": 0.553
+            "over_prob": 0.551
           },
           {
             "line": 29.5,
-            "over_prob": 0.2773
+            "over_prob": 0.2758
           }
         ]
       },
@@ -1235,7 +1235,7 @@
         "status": "Healthy",
         "stat": "anytime_td",
         "label": "Anytime TD (Total TDs)",
-        "mean": 0.08,
+        "mean": 0.07,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -1244,11 +1244,11 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.0724
+            "over_prob": 0.0715
           },
           {
             "line": 1.5,
-            "over_prob": 0.0026
+            "over_prob": 0.0025
           },
           {
             "line": 2.5,
@@ -1264,24 +1264,24 @@
         "status": "Healthy",
         "stat": "receiving_yards",
         "label": "Receiving Yards",
-        "mean": 41.73,
+        "mean": 41.44,
         "median": 36.0,
         "p10": 14.0,
         "p25": 23.0,
-        "p75": 55.0,
+        "p75": 54.0,
         "p90": 76.0,
         "lines": [
           {
             "line": 29.5,
-            "over_prob": 0.626
+            "over_prob": 0.6243
           },
           {
             "line": 39.5,
-            "over_prob": 0.4497
+            "over_prob": 0.4451
           },
           {
             "line": 49.5,
-            "over_prob": 0.3102
+            "over_prob": 0.3041
           }
         ]
       },
@@ -1293,7 +1293,7 @@
         "status": "Healthy",
         "stat": "receptions",
         "label": "Receptions",
-        "mean": 3.5,
+        "mean": 3.49,
         "median": 3.0,
         "p10": 1.0,
         "p25": 2.0,
@@ -1302,15 +1302,15 @@
         "lines": [
           {
             "line": 2.5,
-            "over_prob": 0.6669
+            "over_prob": 0.6643
           },
           {
             "line": 3.5,
-            "over_prob": 0.4589
+            "over_prob": 0.4547
           },
           {
             "line": 4.5,
-            "over_prob": 0.2784
+            "over_prob": 0.2775
           }
         ]
       },
@@ -1322,7 +1322,7 @@
         "status": "Healthy",
         "stat": "targets",
         "label": "Targets",
-        "mean": 5.01,
+        "mean": 4.99,
         "median": 5.0,
         "p10": 2.0,
         "p25": 3.0,
@@ -1331,15 +1331,15 @@
         "lines": [
           {
             "line": 4.5,
-            "over_prob": 0.555
+            "over_prob": 0.5526
           },
           {
             "line": 5.5,
-            "over_prob": 0.3848
+            "over_prob": 0.3814
           },
           {
             "line": 6.5,
-            "over_prob": 0.2433
+            "over_prob": 0.2404
           }
         ]
       },
@@ -1360,15 +1360,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2002
+            "over_prob": 0.1993
           },
           {
             "line": 1.5,
-            "over_prob": 0.0212
+            "over_prob": 0.0221
           },
           {
             "line": 2.5,
-            "over_prob": 0.0016
+            "over_prob": 0.0019
           }
         ]
       },
@@ -1380,24 +1380,24 @@
         "status": "Healthy",
         "stat": "receiving_yards",
         "label": "Receiving Yards",
-        "mean": 40.05,
+        "mean": 39.97,
         "median": 35.0,
         "p10": 14.0,
         "p25": 22.0,
-        "p75": 52.0,
-        "p90": 73.0,
+        "p75": 53.0,
+        "p90": 72.0,
         "lines": [
           {
             "line": 29.5,
-            "over_prob": 0.604
+            "over_prob": 0.6034
           },
           {
             "line": 39.5,
-            "over_prob": 0.4246
+            "over_prob": 0.4241
           },
           {
             "line": 49.5,
-            "over_prob": 0.2831
+            "over_prob": 0.2839
           }
         ]
       },
@@ -1418,15 +1418,15 @@
         "lines": [
           {
             "line": 2.5,
-            "over_prob": 0.5545
+            "over_prob": 0.5547
           },
           {
             "line": 3.5,
-            "over_prob": 0.3395
+            "over_prob": 0.3374
           },
           {
             "line": 4.5,
-            "over_prob": 0.182
+            "over_prob": 0.181
           }
         ]
       },
@@ -1438,7 +1438,7 @@
         "status": "Healthy",
         "stat": "targets",
         "label": "Targets",
-        "mean": 4.93,
+        "mean": 4.92,
         "median": 5.0,
         "p10": 2.0,
         "p25": 3.0,
@@ -1447,15 +1447,15 @@
         "lines": [
           {
             "line": 4.5,
-            "over_prob": 0.5417
+            "over_prob": 0.5407
           },
           {
             "line": 5.5,
-            "over_prob": 0.3712
+            "over_prob": 0.3727
           },
           {
             "line": 6.5,
-            "over_prob": 0.2338
+            "over_prob": 0.2308
           }
         ]
       },
@@ -1467,7 +1467,7 @@
         "status": "Healthy",
         "stat": "anytime_td",
         "label": "Receiving TDs",
-        "mean": 0.3,
+        "mean": 0.31,
         "median": 0.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -1476,15 +1476,15 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.2632
+            "over_prob": 0.2639
           },
           {
             "line": 1.5,
-            "over_prob": 0.0374
+            "over_prob": 0.0378
           },
           {
             "line": 2.5,
-            "over_prob": 0.0036
+            "over_prob": 0.0039
           }
         ]
       },
@@ -1496,7 +1496,7 @@
         "status": "Healthy",
         "stat": "receiving_yards",
         "label": "Receiving Yards",
-        "mean": 37.55,
+        "mean": 37.48,
         "median": 33.0,
         "p10": 13.0,
         "p25": 21.0,
@@ -1505,15 +1505,15 @@
         "lines": [
           {
             "line": 19.5,
-            "over_prob": 0.7753
+            "over_prob": 0.7714
           },
           {
             "line": 29.5,
-            "over_prob": 0.5667
+            "over_prob": 0.5646
           },
           {
             "line": 39.5,
-            "over_prob": 0.3843
+            "over_prob": 0.3846
           }
         ]
       },
@@ -1525,7 +1525,7 @@
         "status": "Healthy",
         "stat": "receptions",
         "label": "Receptions",
-        "mean": 1.95,
+        "mean": 1.94,
         "median": 2.0,
         "p10": 0.0,
         "p25": 1.0,
@@ -1534,15 +1534,15 @@
         "lines": [
           {
             "line": 1.5,
-            "over_prob": 0.5708
+            "over_prob": 0.5693
           },
           {
             "line": 2.5,
-            "over_prob": 0.3083
+            "over_prob": 0.3094
           },
           {
             "line": 3.5,
-            "over_prob": 0.1379
+            "over_prob": 0.1368
           }
         ]
       },
@@ -1554,7 +1554,7 @@
         "status": "Healthy",
         "stat": "targets",
         "label": "Targets",
-        "mean": 3.72,
+        "mean": 3.71,
         "median": 4.0,
         "p10": 1.0,
         "p25": 2.0,
@@ -1563,15 +1563,15 @@
         "lines": [
           {
             "line": 3.5,
-            "over_prob": 0.5085
+            "over_prob": 0.5051
           },
           {
             "line": 4.5,
-            "over_prob": 0.3169
+            "over_prob": 0.3176
           },
           {
             "line": 5.5,
-            "over_prob": 0.1766
+            "over_prob": 0.1761
           }
         ]
       },
@@ -1592,11 +1592,11 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.3189
+            "over_prob": 0.3226
           },
           {
             "line": 1.5,
-            "over_prob": 0.0583
+            "over_prob": 0.0581
           },
           {
             "line": 2.5,
@@ -1612,7 +1612,7 @@
         "status": "Healthy",
         "stat": "fg_made",
         "label": "Field Goals Made",
-        "mean": 1.13,
+        "mean": 1.14,
         "median": 1.0,
         "p10": 0.0,
         "p25": 0.0,
@@ -1621,7 +1621,7 @@
         "lines": [
           {
             "line": 0.5,
-            "over_prob": 0.6748
+            "over_prob": 0.6763
           },
           {
             "line": 1.5,
@@ -1629,7 +1629,7 @@
           },
           {
             "line": 2.5,
-            "over_prob": 0.1078
+            "over_prob": 0.1087
           }
         ]
       },
@@ -1641,7 +1641,7 @@
         "status": "Healthy",
         "stat": "kicking_points",
         "label": "Kicking Points",
-        "mean": 5.74,
+        "mean": 5.73,
         "median": 5.0,
         "p10": 1.0,
         "p25": 3.0,
@@ -1650,15 +1650,15 @@
         "lines": [
           {
             "line": 4.5,
-            "over_prob": 0.5851
+            "over_prob": 0.5843
           },
           {
             "line": 5.5,
-            "over_prob": 0.4727
+            "over_prob": 0.4734
           },
           {
             "line": 6.5,
-            "over_prob": 0.3715
+            "over_prob": 0.3717
           }
         ]
       }

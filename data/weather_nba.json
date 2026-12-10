@@ -2,7 +2,7 @@
   "meta": {
     "league": "NBA",
     "source": "Open-Meteo (free, no key)",
-    "fetched_at": "2026-12-10T21:15:15+00:00"
+    "fetched_at": "2026-12-10T21:34:17+00:00"
   },
   "games": {
     "nba-401937107": {
@@ -35,7 +35,7 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-10T21:14:09+00:00"
+      "fetched_at": "2026-12-10T21:33:30+00:00"
     },
     "nba-401937108": {
       "game_id": "nba-401937108",
@@ -67,7 +67,7 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-10T21:14:10+00:00"
+      "fetched_at": "2026-12-10T21:33:30+00:00"
     },
     "nba-401937109": {
       "game_id": "nba-401937109",
@@ -99,7 +99,7 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-10T21:14:10+00:00"
+      "fetched_at": "2026-12-10T21:33:31+00:00"
     },
     "nba-401938680": {
       "game_id": "nba-401938680",
@@ -131,7 +131,7 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-10T21:14:11+00:00"
+      "fetched_at": "2026-12-10T21:33:31+00:00"
     },
     "nba-401937110": {
       "game_id": "nba-401937110",
@@ -163,7 +163,7 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-10T21:14:11+00:00"
+      "fetched_at": "2026-12-10T21:33:32+00:00"
     },
     "nba-401937111": {
       "game_id": "nba-401937111",
@@ -195,7 +195,7 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-10T21:14:12+00:00"
+      "fetched_at": "2026-12-10T21:33:33+00:00"
     },
     "nba-401937112": {
       "game_id": "nba-401937112",
@@ -227,7 +227,7 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-10T21:14:13+00:00"
+      "fetched_at": "2026-12-10T21:33:33+00:00"
     },
     "nba-401938765": {
       "game_id": "nba-401938765",
@@ -259,7 +259,7 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-10T21:14:13+00:00"
+      "fetched_at": "2026-12-10T21:33:34+00:00"
     },
     "nba-401937113": {
       "game_id": "nba-401937113",
@@ -291,7 +291,7 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-10T21:14:14+00:00"
+      "fetched_at": "2026-12-10T21:33:35+00:00"
     },
     "nba-401937114": {
       "game_id": "nba-401937114",
@@ -323,15 +323,39 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-10T21:14:15+00:00"
+      "fetched_at": "2026-12-10T21:33:35+00:00"
     },
     "nba-401937115": {
       "game_id": "nba-401937115",
-      "available": false,
-      "roof": "unknown",
+      "venue": "crypto.com Arena",
+      "city": "Los Angeles",
+      "state": "CA",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-11T03:00",
+      "location_match": {
+        "lat": 34.05223,
+        "lon": -118.24368,
+        "state_match": true,
+        "matched": "Los Angeles, California, US"
+      },
+      "temp_f": 63.2,
+      "feels_like_f": 58.2,
+      "wind_mph": 5.0,
+      "gust_mph": 5.4,
+      "wind_dir_deg": 334,
+      "wind_dir": "NNW",
+      "precip_prob_pct": 0,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Clear",
       "notes": [
-        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
-      ]
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-10T21:33:36+00:00"
     },
     "nba-401937116": {
       "game_id": "nba-401937116",
