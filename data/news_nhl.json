@@ -2,11 +2,266 @@
   "meta": {
     "league": "NHL",
     "source": "ESPN public news feed",
-    "fetched_at": "2026-12-10T20:37:07+00:00",
+    "fetched_at": "2026-12-10T21:19:54+00:00",
     "count": 35,
-    "matched_to_schedule": 24
+    "matched_to_schedule": 23
   },
   "articles": [
+    {
+      "id": "nhl-39908218",
+      "sport": "NHL",
+      "headline": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
+      "summary": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
+      "published": "2026-12-10T21:08:20Z",
+      "byline": "ESPN",
+      "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
+      "image": "https://a.espncdn.com/photo/2026/1102/sports_betting_scandal_v2_1296x729.png",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "23",
+          "abbr": "WSH",
+          "name": "Washington Capitals"
+        },
+        {
+          "espn_id": "14",
+          "abbr": "OTT",
+          "name": "Ottawa Senators"
+        }
+      ],
+      "players": [],
+      "game_ids": [
+        "nhl-401892904",
+        "nhl-401892896"
+      ]
+    },
+    {
+      "id": "nhl-44686270",
+      "sport": "NHL",
+      "headline": "Stanley Cup odds: Kraken among teams in busy Pacific Division playoff race",
+      "summary": "The Carolina Hurricanes lead Stanley Cup odds, while the Seattle Kraken are part of a busy Pacific race.",
+      "published": "2026-12-10T17:22:44Z",
+      "byline": "Doug Greenberg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/44686270/2026-nhl-stanley-cup-playoffs-championship-odds",
+      "image": "https://a.espncdn.com/photo/2026/1210/r1758201_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nhl-50734273",
+      "sport": "NHL",
+      "headline": "Wysh List: Preseason bold predictions heat check for all 32 NHL teams",
+      "summary": "Some of these are spot on. Others ... not so much. Here's how each is progressing.",
+      "published": "2026-12-10T15:34:43Z",
+      "byline": "Greg Wyshynski",
+      "url": "https://www.espn.com/nhl/story/_/id/50734273/nhl-2026-27-predictions-picks-playoffs-stats-awards-playoffs-stanley-cup-wysh-list",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757911_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "25",
+          "abbr": "ANA",
+          "name": "Anaheim Ducks"
+        },
+        {
+          "espn_id": "1",
+          "abbr": "BOS",
+          "name": "Boston Bruins"
+        },
+        {
+          "espn_id": "2",
+          "abbr": "BUF",
+          "name": "Buffalo Sabres"
+        },
+        {
+          "espn_id": "3",
+          "abbr": "CGY",
+          "name": "Calgary Flames"
+        },
+        {
+          "espn_id": "7",
+          "abbr": "CAR",
+          "name": "Carolina Hurricanes"
+        },
+        {
+          "espn_id": "4",
+          "abbr": "CHI",
+          "name": "Chicago Blackhawks"
+        },
+        {
+          "espn_id": "17",
+          "abbr": "COL",
+          "name": "Colorado Avalanche"
+        },
+        {
+          "espn_id": "29",
+          "abbr": "CBJ",
+          "name": "Columbus Blue Jackets"
+        },
+        {
+          "espn_id": "9",
+          "abbr": "DAL",
+          "name": "Dallas Stars"
+        },
+        {
+          "espn_id": "5",
+          "abbr": "DET",
+          "name": "Detroit Red Wings"
+        },
+        {
+          "espn_id": "6",
+          "abbr": "EDM",
+          "name": "Edmonton Oilers"
+        },
+        {
+          "espn_id": "26",
+          "abbr": "FLA",
+          "name": "Florida Panthers"
+        },
+        {
+          "espn_id": "8",
+          "abbr": "LA",
+          "name": "Los Angeles Kings"
+        },
+        {
+          "espn_id": "30",
+          "abbr": "MIN",
+          "name": "Minnesota Wild"
+        },
+        {
+          "espn_id": "10",
+          "abbr": "MTL",
+          "name": "Montreal Canadiens"
+        },
+        {
+          "espn_id": "27",
+          "abbr": "NSH",
+          "name": "Nashville Predators"
+        },
+        {
+          "espn_id": "11",
+          "abbr": "NJ",
+          "name": "New Jersey Devils"
+        },
+        {
+          "espn_id": "12",
+          "abbr": "NYI",
+          "name": "New York Islanders"
+        },
+        {
+          "espn_id": "13",
+          "abbr": "NYR",
+          "name": "New York Rangers"
+        },
+        {
+          "espn_id": "14",
+          "abbr": "OTT",
+          "name": "Ottawa Senators"
+        },
+        {
+          "espn_id": "15",
+          "abbr": "PHI",
+          "name": "Philadelphia Flyers"
+        },
+        {
+          "espn_id": "16",
+          "abbr": "PIT",
+          "name": "Pittsburgh Penguins"
+        },
+        {
+          "espn_id": "18",
+          "abbr": "SJ",
+          "name": "San Jose Sharks"
+        },
+        {
+          "espn_id": "124292",
+          "abbr": "SEA",
+          "name": "Seattle Kraken"
+        },
+        {
+          "espn_id": "19",
+          "abbr": "STL",
+          "name": "St. Louis Blues"
+        },
+        {
+          "espn_id": "20",
+          "abbr": "TB",
+          "name": "Tampa Bay Lightning"
+        },
+        {
+          "espn_id": "21",
+          "abbr": "TOR",
+          "name": "Toronto Maple Leafs"
+        },
+        {
+          "espn_id": "129764",
+          "abbr": "UTA",
+          "name": "Utah Mammoth"
+        },
+        {
+          "espn_id": "22",
+          "abbr": "VAN",
+          "name": "Vancouver Canucks"
+        },
+        {
+          "espn_id": "37",
+          "abbr": "VGK",
+          "name": "Vegas Golden Knights"
+        },
+        {
+          "espn_id": "23",
+          "abbr": "WSH",
+          "name": "Washington Capitals"
+        },
+        {
+          "espn_id": "28",
+          "abbr": "WPG",
+          "name": "Winnipeg Jets"
+        }
+      ],
+      "players": [],
+      "game_ids": [
+        "nhl-401892895",
+        "nhl-401892897",
+        "nhl-401892894",
+        "nhl-401892899",
+        "nhl-401892901",
+        "nhl-401892900",
+        "nhl-401892898",
+        "nhl-401892903",
+        "nhl-401892896",
+        "nhl-401892904",
+        "nhl-401892902"
+      ]
+    },
+    {
+      "id": "nhl-50737966",
+      "sport": "NHL",
+      "headline": "Red Wings' Simon Edvinsson impresses in season debut despite loss",
+      "summary": "Simon Edvinsson's season debut was a lone bright spots for the Red Wings in their 7-1 loss to the Devils on Wednesday night.",
+      "published": "2026-12-10T15:20:50Z",
+      "byline": null,
+      "url": "https://www.espn.com/nhl/story/_/id/50737966/red-wings-edvinsson-impresses-season-debut-loss",
+      "image": "https://a.espncdn.com/photo/2026/1210/r1758015_600x400_3-2.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "5",
+          "abbr": "DET",
+          "name": "Detroit Red Wings"
+        }
+      ],
+      "players": [
+        "Simon Edvinsson"
+      ],
+      "game_ids": []
+    },
     {
       "id": "nhl-50735491",
       "sport": "NHL",
@@ -347,29 +602,6 @@
       "game_ids": []
     },
     {
-      "id": "nhl-50737966",
-      "sport": "NHL",
-      "headline": "Red Wings' Simon Edvinsson impresses in season debut despite loss",
-      "summary": "Simon Edvinsson's season debut was a lone bright spots for the Red Wings in their 7-1 loss to the Devils on Wednesday night.",
-      "published": "2026-12-10T03:37:58Z",
-      "byline": null,
-      "url": "https://www.espn.com/nhl/story/_/id/50737966/red-wings-edvinsson-impresses-season-debut-loss",
-      "image": "https://a.espncdn.com/photo/2026/1210/r1758015_600x400_3-2.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "5",
-          "abbr": "DET",
-          "name": "Detroit Red Wings"
-        }
-      ],
-      "players": [
-        "Simon Edvinsson"
-      ],
-      "game_ids": []
-    },
-    {
       "id": "nhl-50737807",
       "sport": "NHL",
       "headline": "Jake Oettinger has NHL-best 6th shutout in Stars' 3-0 win over Maple Leafs",
@@ -484,35 +716,6 @@
       ],
       "players": [],
       "game_ids": []
-    },
-    {
-      "id": "nhl-39908218",
-      "sport": "NHL",
-      "headline": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
-      "summary": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
-      "published": "2026-12-09T21:47:55Z",
-      "byline": "ESPN",
-      "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
-      "image": "https://a.espncdn.com/photo/2026/1102/sports_betting_scandal_v2_1296x729.png",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "23",
-          "abbr": "WSH",
-          "name": "Washington Capitals"
-        },
-        {
-          "espn_id": "14",
-          "abbr": "OTT",
-          "name": "Ottawa Senators"
-        }
-      ],
-      "players": [],
-      "game_ids": [
-        "nhl-401892904",
-        "nhl-401892896"
-      ]
     },
     {
       "id": "nhl-50502384",
@@ -1245,71 +1448,6 @@
       ],
       "game_ids": [
         "nhl-401892902"
-      ]
-    },
-    {
-      "id": "nhl-50728381",
-      "sport": "NHL",
-      "headline": "Nashville Predators vs. Calgary Flames: Game Highlights",
-      "summary": "Nashville Predators vs. Calgary Flames: Game Highlights",
-      "published": "2026-12-09T03:51:51Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50728381/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1209/4375eb8c-7fad-4e5d-98c2-c55bbc4d23c5/4375eb8c-7fad-4e5d-98c2-c55bbc4d23c5.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "3",
-          "abbr": "CGY",
-          "name": "Calgary Flames"
-        },
-        {
-          "espn_id": "27",
-          "abbr": "NSH",
-          "name": "Nashville Predators"
-        }
-      ],
-      "players": [
-        "Matt Coronato",
-        "Mikael Backlund",
-        "Simon Nemec",
-        "Joel Farabee",
-        "Steven Stamkos",
-        "Ross Colton"
-      ],
-      "game_ids": [
-        "nhl-401892899",
-        "nhl-401892903"
-      ]
-    },
-    {
-      "id": "nhl-50728302",
-      "sport": "NHL",
-      "headline": "Calvert\u2019s first two NHL goals spark Penguins\u2019 5-3 win over Blackhawks",
-      "summary": "\u2014 Atley Calvert scored his first two NHL goals and had an assist, and the Pittsburgh Penguins beat the Chicago Blackhawks 5-3 on Tuesday night for their third win in a row.",
-      "published": "2026-12-09T03:47:32Z",
-      "byline": null,
-      "url": "http://www.espn.com/nhl/recap?gameId=401892884",
-      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892884.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "16",
-          "abbr": "PIT",
-          "name": "Pittsburgh Penguins"
-        },
-        {
-          "espn_id": "4",
-          "abbr": "CHI",
-          "name": "Chicago Blackhawks"
-        }
-      ],
-      "players": [],
-      "game_ids": [
-        "nhl-401892898",
-        "nhl-401892901"
       ]
     }
   ]

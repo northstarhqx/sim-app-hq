@@ -2,7 +2,7 @@
   "meta": {
     "league": "NBA",
     "source": "ESPN public roster, depthchart & injuries feeds",
-    "fetched_at": "2026-12-10T20:36:50+00:00",
+    "fetched_at": "2026-12-10T21:19:37+00:00",
     "teams": 26
   },
   "teams": {
@@ -3403,7 +3403,7 @@
       "counts": {
         "total": 18,
         "starters": 5,
-        "injured_or_flagged": 1
+        "injured_or_flagged": 2
       },
       "players": [
         {
@@ -3475,6 +3475,20 @@
           "pp_unit": null,
           "status": "Healthy",
           "note": null
+        },
+        {
+          "espn_id": "4277843",
+          "name": "Gary Trent Jr.",
+          "short_name": "G. Trent Jr.",
+          "jersey": "5",
+          "pos": "G",
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4277843.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Out",
+          "note": "Trent (adductor) is out for Thursday's game against Toronto."
         },
         {
           "espn_id": "3133628",
@@ -3553,20 +3567,6 @@
           "jersey": "30",
           "pos": "G",
           "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397114.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "4277843",
-          "name": "Gary Trent Jr.",
-          "short_name": "G. Trent Jr.",
-          "jersey": "5",
-          "pos": "G",
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4277843.png",
           "starter": false,
           "depth_slot": null,
           "depth_rank": null,
@@ -5294,7 +5294,7 @@
           "depth_rank": 2,
           "pp_unit": null,
           "status": "Day-To-Day",
-          "note": null
+          "note": "Kennard (back) is questionable for Thursday's game against the Thunder, according to Hayden Cilley of ClutchPoints.com."
         },
         {
           "espn_id": "4701232",

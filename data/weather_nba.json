@@ -2,7 +2,7 @@
   "meta": {
     "league": "NBA",
     "source": "Open-Meteo (free, no key)",
-    "fetched_at": "2026-12-10T20:32:04+00:00"
+    "fetched_at": "2026-12-10T21:15:15+00:00"
   },
   "games": {
     "nba-401937107": {
@@ -28,14 +28,14 @@
       "gust_mph": 10.1,
       "wind_dir_deg": 262,
       "wind_dir": "W",
-      "precip_prob_pct": 26,
+      "precip_prob_pct": 18,
       "precip_in": 0.0,
       "snow_in": 0.0,
       "condition": "Overcast",
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-10T20:30:16+00:00"
+      "fetched_at": "2026-12-10T21:14:09+00:00"
     },
     "nba-401937108": {
       "game_id": "nba-401937108",
@@ -67,7 +67,7 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-10T20:30:17+00:00"
+      "fetched_at": "2026-12-10T21:14:10+00:00"
     },
     "nba-401937109": {
       "game_id": "nba-401937109",
@@ -99,7 +99,7 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-10T20:30:18+00:00"
+      "fetched_at": "2026-12-10T21:14:10+00:00"
     },
     "nba-401938680": {
       "game_id": "nba-401938680",
@@ -131,7 +131,7 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-10T20:30:19+00:00"
+      "fetched_at": "2026-12-10T21:14:11+00:00"
     },
     "nba-401937110": {
       "game_id": "nba-401937110",
@@ -163,7 +163,7 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-10T20:30:19+00:00"
+      "fetched_at": "2026-12-10T21:14:11+00:00"
     },
     "nba-401937111": {
       "game_id": "nba-401937111",
@@ -195,7 +195,7 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-10T20:30:20+00:00"
+      "fetched_at": "2026-12-10T21:14:12+00:00"
     },
     "nba-401937112": {
       "game_id": "nba-401937112",
@@ -227,7 +227,7 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-10T20:30:21+00:00"
+      "fetched_at": "2026-12-10T21:14:13+00:00"
     },
     "nba-401938765": {
       "game_id": "nba-401938765",
@@ -259,23 +259,71 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-10T20:30:22+00:00"
+      "fetched_at": "2026-12-10T21:14:13+00:00"
     },
     "nba-401937113": {
       "game_id": "nba-401937113",
-      "available": false,
-      "roof": "unknown",
+      "venue": "Mortgage Matchup Center",
+      "city": "Phoenix",
+      "state": "AZ",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-11T02:00",
+      "location_match": {
+        "lat": 33.44838,
+        "lon": -112.07404,
+        "state_match": true,
+        "matched": "Phoenix, Arizona, US"
+      },
+      "temp_f": 60.2,
+      "feels_like_f": 53.5,
+      "wind_mph": 5.4,
+      "gust_mph": 9.6,
+      "wind_dir_deg": 36,
+      "wind_dir": "NE",
+      "precip_prob_pct": 0,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Clear",
       "notes": [
-        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
-      ]
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-10T21:14:14+00:00"
     },
     "nba-401937114": {
       "game_id": "nba-401937114",
-      "available": false,
-      "roof": "unknown",
+      "venue": "Chase Center",
+      "city": "San Francisco",
+      "state": "CA",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-11T03:00",
+      "location_match": {
+        "lat": 37.77493,
+        "lon": -122.41942,
+        "state_match": true,
+        "matched": "San Francisco, California, US"
+      },
+      "temp_f": 48.4,
+      "feels_like_f": 45.6,
+      "wind_mph": 2.2,
+      "gust_mph": 13.4,
+      "wind_dir_deg": 291,
+      "wind_dir": "WNW",
+      "precip_prob_pct": 0,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
       "notes": [
-        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
-      ]
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-10T21:14:15+00:00"
     },
     "nba-401937115": {
       "game_id": "nba-401937115",

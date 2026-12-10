@@ -2,7 +2,7 @@
   "meta": {
     "league": "NHL",
     "source": "ESPN public roster, depthchart & injuries feeds",
-    "fetched_at": "2026-12-10T20:36:56+00:00",
+    "fetched_at": "2026-12-10T21:19:43+00:00",
     "teams": 22
   },
   "teams": {
@@ -933,8 +933,8 @@
           "depth_slot": null,
           "depth_rank": null,
           "pp_unit": null,
-          "status": "12",
-          "note": null
+          "status": "Injured Reserve",
+          "note": "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday."
         },
         {
           "espn_id": "4378656",
@@ -2939,8 +2939,8 @@
           "depth_slot": null,
           "depth_rank": null,
           "pp_unit": null,
-          "status": "12",
-          "note": null
+          "status": "Injured Reserve",
+          "note": "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports."
         },
         {
           "espn_id": "3946",
@@ -3201,7 +3201,7 @@
       "abbr": "MIN",
       "name": "Minnesota Wild",
       "counts": {
-        "total": 25,
+        "total": 26,
         "starters": 6,
         "injured_or_flagged": 4
       },
@@ -3539,6 +3539,20 @@
           "depth_slot": "C",
           "depth_rank": 2,
           "pp_unit": "PP1",
+          "status": "Healthy",
+          "note": null
+        },
+        {
+          "espn_id": "5275403",
+          "name": "Viking Gustafsson Nyberg",
+          "short_name": "V. Gustafsson Nyberg",
+          "jersey": "6",
+          "pos": "D",
+          "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5275403.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
           "status": "Healthy",
           "note": null
         },
@@ -4387,8 +4401,8 @@
           "depth_slot": null,
           "depth_rank": null,
           "pp_unit": null,
-          "status": "12",
-          "note": null
+          "status": "Injured Reserve",
+          "note": "ir"
         },
         {
           "espn_id": "3042086",
@@ -5153,8 +5167,8 @@
           "depth_slot": null,
           "depth_rank": null,
           "pp_unit": null,
-          "status": "12",
-          "note": null
+          "status": "Injured Reserve",
+          "note": "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday."
         },
         {
           "espn_id": "5237802",
@@ -5415,7 +5429,7 @@
       "abbr": "SEA",
       "name": "Seattle Kraken",
       "counts": {
-        "total": 26,
+        "total": 27,
         "starters": 6,
         "injured_or_flagged": 4
       },
@@ -5529,8 +5543,8 @@
           "depth_slot": null,
           "depth_rank": null,
           "pp_unit": null,
-          "status": "12",
-          "note": null
+          "status": "Injured Reserve",
+          "note": "McCann (lower body) will be out for approximately 10 weeks, the team announced Sunday."
         },
         {
           "espn_id": "4874741",
@@ -5729,6 +5743,20 @@
           "note": null
         },
         {
+          "espn_id": "5149239",
+          "name": "Oscar Fisker Molgaard",
+          "short_name": "O. Fisker Molgaard",
+          "jersey": "78",
+          "pos": "C",
+          "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5149239.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": null
+        },
+        {
           "espn_id": "4271998",
           "name": "Ryan Lindgren",
           "short_name": "R. Lindgren",
@@ -5791,9 +5819,9 @@
       "abbr": "STL",
       "name": "St. Louis Blues",
       "counts": {
-        "total": 24,
+        "total": 25,
         "starters": 6,
-        "injured_or_flagged": 2
+        "injured_or_flagged": 3
       },
       "players": [
         {
@@ -5895,12 +5923,26 @@
           "note": "General manager Alex Steen said Monday that Dube (neck) will likely be unavailable until at least early January, Lou Korac of NHL.com reports."
         },
         {
+          "espn_id": "2952729",
+          "name": "Torey Krug",
+          "short_name": "Torey Krug",
+          "jersey": null,
+          "pos": "D",
+          "headshot": null,
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Injured Reserve",
+          "note": "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia."
+        },
+        {
           "espn_id": "4587904",
           "name": "Tyler Tucker",
-          "short_name": "T. Tucker",
-          "jersey": "75",
+          "short_name": "Tyler Tucker",
+          "jersey": null,
           "pos": "D",
-          "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4587904.png",
+          "headshot": null,
           "starter": false,
           "depth_slot": null,
           "depth_rank": null,
@@ -7117,8 +7159,8 @@
           "depth_slot": null,
           "depth_rank": null,
           "pp_unit": null,
-          "status": "12",
-          "note": null
+          "status": "Injured Reserve",
+          "note": "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports."
         },
         {
           "espn_id": "5206642",
@@ -7507,7 +7549,7 @@
           "depth_slot": null,
           "depth_rank": null,
           "pp_unit": null,
-          "status": "12",
+          "status": "Injured Reserve",
           "note": null
         },
         {
@@ -7981,8 +8023,8 @@
           "depth_slot": null,
           "depth_rank": null,
           "pp_unit": null,
-          "status": "12",
-          "note": null
+          "status": "Injured Reserve",
+          "note": "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Connor Hellebuyck."
         },
         {
           "espn_id": "2563066",

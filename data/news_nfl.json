@@ -2,17 +2,169 @@
   "meta": {
     "league": "NFL",
     "source": "ESPN public news feed",
-    "fetched_at": "2026-12-10T20:37:07+00:00",
+    "fetched_at": "2026-12-10T21:19:54+00:00",
     "count": 35,
     "matched_to_schedule": 7
   },
   "articles": [
     {
+      "id": "nfl-50744882",
+      "sport": "NFL",
+      "headline": "Falcons QB Michael Penix says he has Grade 2 AC joint sprain",
+      "summary": "Falcons quarterback Michael Penix Jr. said Thursday he has a Grade 2 AC joint sprain in his left, throwing shoulder and still expects to play in Week 18.",
+      "published": "2026-12-10T21:11:47Z",
+      "byline": "Marc Raimondi",
+      "url": "https://www.espn.com/nfl/story/_/id/50744882/falcons-michael-penix-says-grade-2-ac-joint-sprain",
+      "image": "https://a.espncdn.com/photo/2026/1210/r1758374_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "1",
+          "abbr": "ATL",
+          "name": "Atlanta Falcons"
+        }
+      ],
+      "players": [
+        "Michael Penix Jr"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50744877",
+      "sport": "NFL",
+      "headline": "The 49ers look to clinch the division, while the Rams are fighting to stay in playoff contention",
+      "summary": "\u2014 Plenty has changed in the NFC West hierarchy since the San Francisco 49ers opened the season in Australia with a lopsided win over the Los Angeles...",
+      "published": "2026-12-10T21:09:33Z",
+      "byline": null,
+      "url": "http://www.espn.com/nfl/preview?gameId=401873120",
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873120.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "25",
+          "abbr": "SF",
+          "name": "San Francisco 49ers"
+        },
+        {
+          "espn_id": "14",
+          "abbr": "LAR",
+          "name": "Los Angeles Rams"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-39908218",
+      "sport": "NFL",
+      "headline": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
+      "summary": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
+      "published": "2026-12-10T21:08:20Z",
+      "byline": "ESPN",
+      "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
+      "image": "https://a.espncdn.com/photo/2026/1102/sports_betting_scandal_v2_1296x729.png",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "1",
+          "abbr": "ATL",
+          "name": "Atlanta Falcons"
+        },
+        {
+          "espn_id": "22",
+          "abbr": "ARI",
+          "name": "Arizona Cardinals"
+        },
+        {
+          "espn_id": "20",
+          "abbr": "NYJ",
+          "name": "New York Jets"
+        },
+        {
+          "espn_id": "8",
+          "abbr": "DET",
+          "name": "Detroit Lions"
+        },
+        {
+          "espn_id": "28",
+          "abbr": "WSH",
+          "name": "Washington Commanders"
+        },
+        {
+          "espn_id": "11",
+          "abbr": "IND",
+          "name": "Indianapolis Colts"
+        },
+        {
+          "espn_id": "30",
+          "abbr": "JAX",
+          "name": "Jacksonville Jaguars"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50744510",
+      "sport": "NFL",
+      "headline": "Lions riding streak they last accomplished in the 1930s as they prepare to face struggling Titans",
+      "summary": "\u2014 The Detroit Lions have clinched a winning record for the fifth straight year, a feat the franchise had not accomplished since the Portsmouth Spartans started a nine-year run of success in Ohio...",
+      "published": "2026-12-10T20:37:33Z",
+      "byline": null,
+      "url": "http://www.espn.com/nfl/preview?gameId=401873117",
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873117.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "8",
+          "abbr": "DET",
+          "name": "Detroit Lions"
+        },
+        {
+          "espn_id": "10",
+          "abbr": "TEN",
+          "name": "Tennessee Titans"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50744507",
+      "sport": "NFL",
+      "headline": "Panthers look to get back to run game success in NFC South rematch against Saints",
+      "summary": "\u2014 The Carolina Panthers know the formula to winning the NFC South and it's pretty simple: establish the run game.",
+      "published": "2026-12-10T20:36:33Z",
+      "byline": null,
+      "url": "http://www.espn.com/nfl/preview?gameId=401873115",
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873115.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "29",
+          "abbr": "CAR",
+          "name": "Carolina Panthers"
+        },
+        {
+          "espn_id": "18",
+          "abbr": "NO",
+          "name": "New Orleans Saints"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
       "id": "nfl-50744032",
       "sport": "NFL",
-      "headline": "How Kansas City Chiefs QB Patrick Mahomes became the NFL's toughest QB to sack",
+      "headline": "How Kansas City Chiefs QB Patrick Mahomes became the NFL's toughest to sack",
       "summary": "Mahomes has been pressured on 35% of his dropbacks this season, yet has been sacked a league-low 14 times.",
-      "published": "2026-12-10T20:13:10Z",
+      "published": "2026-12-10T20:34:51Z",
       "byline": "Nate Taylor",
       "url": "https://www.espn.com/nfl/story/_/id/50744032/chiefs-qb-patrick-mahomes-sacks-pressure-legs-injury",
       "image": "https://a.espncdn.com/photo/2026/1210/r1758324_608x342_16-9.jpg",
@@ -27,6 +179,29 @@
       ],
       "players": [
         "Patrick Mahomes"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50743564",
+      "sport": "NFL",
+      "headline": "Russell Wilson, Ciara tour their 18,000-square-foot home",
+      "summary": "Wilson and Ciara worked with designer Ryan Saghian, who they met through a mutual acquaintance with singer Kelly Rowland.",
+      "published": "2026-12-10T20:26:42Z",
+      "byline": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50743564/russell-wilson-ciara-house-tour",
+      "image": "https://a.espncdn.com/photo/2026/1210/r1758280_1296x729_16-9.png",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "26",
+          "abbr": "SEA",
+          "name": "Seattle Seahawks"
+        }
+      ],
+      "players": [
+        "Russell Wilson"
       ],
       "game_ids": []
     },
@@ -621,29 +796,6 @@
       "game_ids": []
     },
     {
-      "id": "nfl-50737985",
-      "sport": "NFL",
-      "headline": "Joe Mixon, signed to Seahawks' practice squad, wants to show 'I've still got it'",
-      "summary": "Veteran running back Joe Mixon, signed to the Seahawks' practice squad, said not being able to play for almost two years because of a foot injury was \"the toughest thing I've ever been through.\"",
-      "published": "2026-12-10T16:24:36Z",
-      "byline": "Brady Henderson",
-      "url": "https://www.espn.com/nfl/story/_/id/50737985/rb-joe-mixon-signed-seahawks-practice-squad-wants-put-league-notice",
-      "image": "https://a.espncdn.com/photo/2026/1210/r1758013_600x400_3-2.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "26",
-          "abbr": "SEA",
-          "name": "Seattle Seahawks"
-        }
-      ],
-      "players": [
-        "Joe Mixon"
-      ],
-      "game_ids": []
-    },
-    {
       "id": "nfl-50742263",
       "sport": "NFL",
       "headline": "Why Dopp doesn't trust Marks even after Montgomery's injury",
@@ -682,30 +834,6 @@
       "game_ids": []
     },
     {
-      "id": "nfl-50733943",
-      "sport": "NFL",
-      "headline": "Is Cowboys' D worse with Pettine over Parker as playcaller?",
-      "summary": "Dallas is still searching for answers on defense despite the playcaller change.",
-      "published": "2026-12-10T15:50:53Z",
-      "byline": "Todd Archer",
-      "url": "https://www.espn.com/nfl/story/_/id/50733943/dallas-cowboys-pettine-christian-parker-playcaller",
-      "image": "https://a.espncdn.com/photo/2026/1209/r1757802_608x342_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "6",
-          "abbr": "DAL",
-          "name": "Dallas Cowboys"
-        }
-      ],
-      "players": [
-        "Jalen Thompson",
-        "Quinnen Williams"
-      ],
-      "game_ids": []
-    },
-    {
       "id": "nfl-50742376",
       "sport": "NFL",
       "headline": "Chicago looks to extend win streak Sunday in Miami, and the Bears might bring some fans with them",
@@ -728,21 +856,6 @@
           "name": "Chicago Bears"
         }
       ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50685612",
-      "sport": "NFL",
-      "headline": "Five strategies to win your Fantasy Football Playoff league",
-      "summary": "Five teams, four weeks, one winner: ESPN's newest game challenges you to survive four playoff eliminations.",
-      "published": "2026-12-10T15:36:35Z",
-      "byline": "Tristan H. Cockcroft",
-      "url": "https://www.espn.com/fantasy/football/story/_/id/50685612/nfl-playoffs-fantasy-lineup-picks-advice-how-play",
-      "image": "https://a.espncdn.com/photo/2026/1208/fan_football_knockout_new_16x9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
       "players": [],
       "game_ids": []
     },
@@ -882,27 +995,6 @@
       ]
     },
     {
-      "id": "nfl-50736417",
-      "sport": "NFL",
-      "headline": "Saints' Kellen Moore backs Jalen Kitna after workout, cites growth since arrest",
-      "summary": "Saints coach Kellen Moore addressed Jalen Kitna's past after he was among 15 players who worked out for the team, saying the former Florida and UAB quarterback has grown from his 2022 arrest.",
-      "published": "2026-12-10T14:08:41Z",
-      "byline": "Katherine Terrell",
-      "url": "https://www.espn.com/nfl/story/_/id/50736417/saints-kellen-moore-backs-jalen-kitna-workout-team",
-      "image": "https://a.espncdn.com/photo/2026/1210/r1757955_600x400_3-2.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "18",
-          "abbr": "NO",
-          "name": "New Orleans Saints"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
       "id": "nfl-50741509",
       "sport": "NFL",
       "headline": "Kellen Moore backs Jalen Kitna after Saints' workout",
@@ -921,29 +1013,6 @@
         }
       ],
       "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50736737",
-      "sport": "NFL",
-      "headline": "Giants' Kayvon Thibodeaux goes off after Boomer Esiason's critique",
-      "summary": "Kayvon Thibodeaux did not appreciate the criticism levied by former NFL quarterback and current WFAN radio morning show host Boomer Esiason.",
-      "published": "2026-12-10T14:03:40Z",
-      "byline": "Jordan Raanan",
-      "url": "https://www.espn.com/nfl/story/_/id/50736737/giants-kayvon-thibodeaux-rant-boomer-esiason-critique",
-      "image": "https://a.espncdn.com/photo/2025/1030/r1567293_2_600x400_3-2.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "19",
-          "abbr": "NYG",
-          "name": "New York Giants"
-        }
-      ],
-      "players": [
-        "Kayvon Thibodeaux"
-      ],
       "game_ids": []
     },
     {
@@ -1064,30 +1133,6 @@
       "game_ids": [
         "nfl-401873109"
       ]
-    },
-    {
-      "id": "nfl-50735695",
-      "sport": "NFL",
-      "headline": "Raiders' Brock Bowers (ankle) expected to play vs. Chargers, Klint Kubiak says",
-      "summary": "Raiders tight end Brock Bowers is expected to play Sunday against the Chargers despite being a limited participant in practice Wednesday because of an ankle injury.",
-      "published": "2026-12-09T23:54:57Z",
-      "byline": "Ryan McFadden",
-      "url": "https://www.espn.com/nfl/story/_/id/50735695/raiders-brock-bowers-expected-play-vs-chargers-missing-games-ankle-injury",
-      "image": "https://a.espncdn.com/photo/2026/1209/r1757924_600x400_3-2.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "13",
-          "abbr": "LV",
-          "name": "Las Vegas Raiders"
-        }
-      ],
-      "players": [
-        "Brock Bowers",
-        "Maxx Crosby"
-      ],
-      "game_ids": []
     }
   ]
 }

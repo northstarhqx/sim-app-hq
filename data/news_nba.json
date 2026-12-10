@@ -2,11 +2,57 @@
   "meta": {
     "league": "NBA",
     "source": "ESPN public news feed",
-    "fetched_at": "2026-12-10T20:37:06+00:00",
+    "fetched_at": "2026-12-10T21:19:54+00:00",
     "count": 35,
-    "matched_to_schedule": 22
+    "matched_to_schedule": 21
   },
   "articles": [
+    {
+      "id": "nba-50744588",
+      "sport": "NBA",
+      "headline": "Celtics' Brad Stevens happy to return to Butler for NBA Cup Final",
+      "summary": "Celtics president Brad Stevens said it was surreal to return to Butler's Hinkle Fieldhouse for the NBA Cup Final. \"This place continues to show up in a great way,\" he said.",
+      "published": "2026-12-10T21:00:47Z",
+      "byline": "Jamal Collier",
+      "url": "https://www.espn.com/nba/story/_/id/50744588/celtics-brad-stevens-happy-return-butler-nba-cup",
+      "image": "https://a.espncdn.com/photo/2026/0428/r1650510_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "2",
+          "abbr": "BOS",
+          "name": "Boston Celtics"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50744538",
+      "sport": "NBA",
+      "headline": "Sources: Cade Cunningham expected to miss two more weeks before knee reevaluated",
+      "summary": "Pistons guard Cade Cunningham is expected to miss two more weeks before his injured right knee is reevaluated, sources told ESPN.",
+      "published": "2026-12-10T20:59:50Z",
+      "byline": null,
+      "url": "https://www.espn.com/nba/story/_/id/50744538/sources-pistons-cade-cunningham-set-miss-another-2-weeks",
+      "image": "https://a.espncdn.com/photo/2025/1028/r1567087_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "8",
+          "abbr": "DET",
+          "name": "Detroit Pistons"
+        }
+      ],
+      "players": [
+        "Cade Cunningham"
+      ],
+      "game_ids": [
+        "nba-401938680"
+      ]
+    },
     {
       "id": "nba-49577473",
       "sport": "NBA",
@@ -1190,62 +1236,6 @@
       "players": [],
       "game_ids": [
         "nba-401937109"
-      ]
-    },
-    {
-      "id": "nba-50729584",
-      "sport": "NBA",
-      "headline": "Minnesota plays Sacramento, aims for 7th straight road win",
-      "summary": "Minnesota Timberwolves (18-6, fourth in the Western Conference) vs. Sacramento Kings (2-20, 15th in the Western Conference)",
-      "published": "2026-12-09T07:04:38Z",
-      "byline": null,
-      "url": "http://www.espn.com/nba/preview?gameId=401937116",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937116.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "23",
-          "abbr": "SAC",
-          "name": "Sacramento Kings"
-        },
-        {
-          "espn_id": "16",
-          "abbr": "MIN",
-          "name": "Minnesota Timberwolves"
-        }
-      ],
-      "players": [],
-      "game_ids": [
-        "nba-401937116"
-      ]
-    },
-    {
-      "id": "nba-50729583",
-      "sport": "NBA",
-      "headline": "Mavericks face the Trail Blazers on 3-game losing streak",
-      "summary": "Portland Trail Blazers (15-8, fifth in the Western Conference) vs. Dallas Mavericks (12-10, eighth in the Western Conference)",
-      "published": "2026-12-09T07:04:37Z",
-      "byline": null,
-      "url": "http://www.espn.com/nba/preview?gameId=401938765",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401938765.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "6",
-          "abbr": "DAL",
-          "name": "Dallas Mavericks"
-        },
-        {
-          "espn_id": "22",
-          "abbr": "POR",
-          "name": "Portland Trail Blazers"
-        }
-      ],
-      "players": [],
-      "game_ids": [
-        "nba-401938765"
       ]
     }
   ]
