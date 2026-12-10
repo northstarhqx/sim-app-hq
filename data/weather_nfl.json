@@ -2,7 +2,40 @@
   "meta": {
     "league": "NFL",
     "source": "Open-Meteo (free, no key)",
-    "fetched_at": "2026-12-09T16:46:32+00:00"
+    "fetched_at": "2026-12-10T05:37:01+00:00"
   },
-  "games": {}
+  "games": {
+    "nfl-401873109": {
+      "game_id": "nfl-401873109",
+      "venue": "Gillette Stadium",
+      "city": "Foxborough",
+      "state": "MA",
+      "roof": "outdoor",
+      "indoor": false,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": true,
+      "forecast_hour_utc": "2026-12-11T01:00",
+      "location_match": {
+        "lat": 42.06538,
+        "lon": -71.24783,
+        "state_match": true,
+        "matched": "Foxborough, Massachusetts, US"
+      },
+      "temp_f": 38.9,
+      "feels_like_f": 33.4,
+      "wind_mph": 4.7,
+      "gust_mph": 11.0,
+      "wind_dir_deg": 52,
+      "wind_dir": "NE",
+      "precip_prob_pct": 2,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
+      "notes": [
+        "Mild conditions: no meaningful weather penalty expected."
+      ],
+      "fetched_at": "2026-12-10T05:37:01+00:00"
+    }
+  }
 }

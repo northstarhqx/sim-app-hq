@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-09T16:46:44+00:00",
-  "graded": 6981,
-  "pending": 486,
+  "updated_at": "2026-12-10T05:40:21+00:00",
+  "graded": 7458,
+  "pending": 5382,
   "pending_live": 0,
-  "pending_not_started": 486,
+  "pending_not_started": 5382,
   "pending_games_live": 0,
-  "pending_games_not_started": 3,
-  "unmatched_player": 525,
+  "pending_games_not_started": 25,
+  "unmatched_player": 534,
   "unmatched_stat": 6,
   "status_unknown": 0,
   "overall": {
-    "n": 6981,
-    "wins": 4758,
-    "losses": 2223,
+    "n": 7458,
+    "wins": 5131,
+    "losses": 2327,
     "pushes": 0,
-    "staked": 6981.0,
-    "profit": 2102.45,
-    "hit_rate": 0.6816,
-    "roi": 0.3012,
-    "brier": 0.1954
+    "staked": 7458.0,
+    "profit": 2337.55,
+    "hit_rate": 0.688,
+    "roi": 0.3134,
+    "brier": 0.1921
   },
   "by_league": {
     "NBA": {
@@ -44,15 +44,15 @@
       "brier": 0.2011
     },
     "NHL": {
-      "n": 2819,
-      "wins": 2186,
-      "losses": 633,
+      "n": 3296,
+      "wins": 2559,
+      "losses": 737,
       "pushes": 0,
-      "staked": 2819.0,
-      "profit": 1354.27,
-      "hit_rate": 0.7755,
-      "roi": 0.4804,
-      "brier": 0.1482
+      "staked": 3296.0,
+      "profit": 1589.36,
+      "hit_rate": 0.7764,
+      "roi": 0.4822,
+      "brier": 0.1477
     }
   },
   "by_stat": {
@@ -68,15 +68,15 @@
       "brier": 0.1093
     },
     "assists": {
-      "n": 865,
-      "wins": 670,
-      "losses": 195,
+      "n": 964,
+      "wins": 757,
+      "losses": 207,
       "pushes": 0,
-      "staked": 865.0,
-      "profit": 414.09,
-      "hit_rate": 0.7746,
-      "roi": 0.4787,
-      "brier": 0.1505
+      "staked": 964.0,
+      "profit": 481.18,
+      "hit_rate": 0.7853,
+      "roi": 0.4992,
+      "brier": 0.1446
     },
     "completions": {
       "n": 27,
@@ -101,26 +101,26 @@
       "brier": 0.1895
     },
     "goals": {
-      "n": 540,
-      "wins": 480,
-      "losses": 60,
+      "n": 636,
+      "wins": 563,
+      "losses": 73,
       "pushes": 0,
-      "staked": 540.0,
-      "profit": 376.36,
-      "hit_rate": 0.8889,
-      "roi": 0.697,
-      "brier": 0.0808
+      "staked": 636.0,
+      "profit": 438.82,
+      "hit_rate": 0.8852,
+      "roi": 0.69,
+      "brier": 0.0853
     },
     "goals_allowed": {
-      "n": 75,
-      "wins": 54,
-      "losses": 21,
+      "n": 93,
+      "wins": 67,
+      "losses": 26,
       "pushes": 0,
-      "staked": 75.0,
-      "profit": 28.09,
-      "hit_rate": 0.72,
-      "roi": 0.3745,
-      "brier": 0.2085
+      "staked": 93.0,
+      "profit": 34.91,
+      "hit_rate": 0.7204,
+      "roi": 0.3754,
+      "brier": 0.2067
     },
     "interceptions": {
       "n": 27,
@@ -178,15 +178,15 @@
       "brier": 0.2499
     },
     "points": {
-      "n": 1278,
-      "wins": 894,
-      "losses": 384,
+      "n": 1401,
+      "wins": 992,
+      "losses": 409,
       "pushes": 0,
-      "staked": 1278.0,
-      "profit": 428.73,
-      "hit_rate": 0.6995,
-      "roi": 0.3355,
-      "brier": 0.1847
+      "staked": 1401.0,
+      "profit": 492.82,
+      "hit_rate": 0.7081,
+      "roi": 0.3518,
+      "brier": 0.1815
     },
     "pr": {
       "n": 522,
@@ -288,26 +288,26 @@
       "brier": 0.2352
     },
     "saves": {
-      "n": 75,
-      "wins": 47,
-      "losses": 28,
+      "n": 93,
+      "wins": 57,
+      "losses": 36,
       "pushes": 0,
-      "staked": 75.0,
-      "profit": 14.73,
-      "hit_rate": 0.6267,
-      "roi": 0.1964,
-      "brier": 0.2415
+      "staked": 93.0,
+      "profit": 15.82,
+      "hit_rate": 0.6129,
+      "roi": 0.1701,
+      "brier": 0.2413
     },
     "sog": {
-      "n": 761,
-      "wins": 508,
-      "losses": 253,
+      "n": 884,
+      "wins": 590,
+      "losses": 294,
       "pushes": 0,
-      "staked": 761.0,
-      "profit": 208.82,
-      "hit_rate": 0.6675,
-      "roi": 0.2744,
-      "brier": 0.2044
+      "staked": 884.0,
+      "profit": 242.36,
+      "hit_rate": 0.6674,
+      "roi": 0.2742,
+      "brier": 0.202
     },
     "targets": {
       "n": 110,
@@ -333,144 +333,144 @@
     }
   },
   "picks": {
-    "n": 292,
-    "wins": 172,
-    "losses": 120,
+    "n": 373,
+    "wins": 222,
+    "losses": 151,
     "pushes": 0,
-    "staked": 292.0,
-    "profit": 36.36,
-    "hit_rate": 0.589,
-    "roi": 0.1245,
-    "brier": 0.2414
+    "staked": 373.0,
+    "profit": 50.82,
+    "hit_rate": 0.5952,
+    "roi": 0.1362,
+    "brier": 0.2411
   },
   "calibration": [
     {
       "bucket": "0.0-0.4",
-      "n": 3665,
-      "predicted": 0.2093,
-      "realised": 0.1874
+      "n": 4009,
+      "predicted": 0.2051,
+      "realised": 0.1801
     },
     {
       "bucket": "0.4-0.5",
-      "n": 1417,
-      "predicted": 0.4544,
-      "realised": 0.4143
+      "n": 1467,
+      "predicted": 0.454,
+      "realised": 0.4083
     },
     {
       "bucket": "0.5-0.6",
-      "n": 881,
-      "predicted": 0.557,
-      "realised": 0.4892
+      "n": 928,
+      "predicted": 0.5564,
+      "realised": 0.4806
     },
     {
       "bucket": "0.6-0.7",
-      "n": 767,
-      "predicted": 0.6422,
-      "realised": 0.5332
+      "n": 792,
+      "predicted": 0.6421,
+      "realised": 0.524
     },
     {
       "bucket": "0.7-1.0",
-      "n": 248,
-      "predicted": 0.7524,
-      "realised": 0.4758
+      "n": 259,
+      "predicted": 0.7516,
+      "realised": 0.4749
     }
   ],
   "recent": [
     {
-      "player": "Dmitry Orlov",
+      "player": "Trevor Moore",
       "stat": "points",
       "line": 0.5,
       "actual": 0.0,
       "result": "won",
-      "over_prob": 0.4285
+      "over_prob": 0.3539
     },
     {
-      "player": "Dmitry Orlov",
+      "player": "Trevor Moore",
       "stat": "points",
       "line": 1.5,
       "actual": 0.0,
       "result": "won",
-      "over_prob": 0.1192
+      "over_prob": 0.0784
     },
     {
-      "player": "Dmitry Orlov",
+      "player": "Trevor Moore",
       "stat": "points",
       "line": 2.5,
       "actual": 0.0,
       "result": "won",
-      "over_prob": 0.0261
+      "over_prob": 0.0127
     },
     {
-      "player": "Dmitry Orlov",
-      "stat": "assists",
+      "player": "Trevor Moore",
+      "stat": "goals",
       "line": 0.5,
       "actual": 0.0,
       "result": "won",
-      "over_prob": 0.3748
+      "over_prob": 0.241
     },
     {
-      "player": "Dmitry Orlov",
-      "stat": "assists",
+      "player": "Trevor Moore",
+      "stat": "goals",
       "line": 1.5,
       "actual": 0.0,
       "result": "won",
-      "over_prob": 0.0915
+      "over_prob": 0.037
     },
     {
-      "player": "Dmitry Orlov",
-      "stat": "assists",
+      "player": "Trevor Moore",
+      "stat": "goals",
       "line": 2.5,
       "actual": 0.0,
       "result": "won",
-      "over_prob": 0.0182
+      "over_prob": 0.0045
     },
     {
-      "player": "Yaroslav Askarov",
+      "player": "Darcy Kuemper",
       "stat": "saves",
-      "line": 21.5,
-      "actual": 2.0,
+      "line": 22.5,
+      "actual": 27.0,
+      "result": "won",
+      "over_prob": 0.5777
+    },
+    {
+      "player": "Darcy Kuemper",
+      "stat": "saves",
+      "line": 24.5,
+      "actual": 27.0,
       "result": "lost",
-      "over_prob": 0.6155
+      "over_prob": 0.4618
     },
     {
-      "player": "Yaroslav Askarov",
+      "player": "Darcy Kuemper",
       "stat": "saves",
-      "line": 23.5,
-      "actual": 2.0,
-      "result": "won",
-      "over_prob": 0.4973
+      "line": 26.5,
+      "actual": 27.0,
+      "result": "lost",
+      "over_prob": 0.3545
     },
     {
-      "player": "Yaroslav Askarov",
-      "stat": "saves",
-      "line": 25.5,
-      "actual": 2.0,
-      "result": "won",
-      "over_prob": 0.3839
-    },
-    {
-      "player": "Yaroslav Askarov",
+      "player": "Darcy Kuemper",
       "stat": "goals_allowed",
       "line": 2.5,
       "actual": 3.0,
       "result": "won",
-      "over_prob": 0.5462
+      "over_prob": 0.5663
     },
     {
-      "player": "Yaroslav Askarov",
+      "player": "Darcy Kuemper",
       "stat": "goals_allowed",
       "line": 3.5,
       "actual": 3.0,
       "result": "won",
-      "over_prob": 0.3336
+      "over_prob": 0.3537
     },
     {
-      "player": "Yaroslav Askarov",
+      "player": "Darcy Kuemper",
       "stat": "goals_allowed",
       "line": 4.5,
       "actual": 3.0,
       "result": "won",
-      "over_prob": 0.1803
+      "over_prob": 0.1946
     }
   ]
 }

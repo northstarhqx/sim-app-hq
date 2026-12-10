@@ -1,11 +1,29 @@
 {
   "meta": {
     "league": "NFL",
-    "date_et": "20261209",
+    "date_et": "20261210",
     "source": "ESPN scoreboard odds feed (unofficial)",
-    "provider": null,
-    "fetched_at": "2026-12-09T16:46:39+00:00",
-    "game_count": 0
+    "provider": "DraftKings",
+    "fetched_at": "2026-12-10T05:39:58+00:00",
+    "game_count": 1
   },
-  "games": {}
+  "games": {
+    "nfl-401873109": {
+      "id": "nfl-401873109",
+      "provider": "DraftKings",
+      "details": "MIN -4.5",
+      "home_spread": 4.5,
+      "spread_price": -110.0,
+      "total": 39.5,
+      "total_price": -110.0,
+      "over_price": -110.0,
+      "under_price": -110.0,
+      "ml_home": 190.0,
+      "ml_away": -228.0,
+      "favourite": "away",
+      "home_abbr": "NE",
+      "away_abbr": "MIN",
+      "start_time": "2026-12-11T01:15Z"
+    }
+  }
 }

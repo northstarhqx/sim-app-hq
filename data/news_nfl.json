@@ -2,17 +2,638 @@
   "meta": {
     "league": "NFL",
     "source": "ESPN public news feed",
-    "fetched_at": "2026-12-09T16:46:39+00:00",
+    "fetched_at": "2026-12-10T05:39:57+00:00",
     "count": 35,
-    "matched_to_schedule": 0
+    "matched_to_schedule": 2
   },
   "articles": [
+    {
+      "id": "nfl-50737985",
+      "sport": "NFL",
+      "headline": "Joe Mixon, signed to Seahawks' practice squad, wants to show 'I've still got it'",
+      "summary": "Veteran running back Joe Mixon, signed to the Seahawks' practice squad Wednesday, said not being able to play for almost two years because of a foot injury was \"the toughest thing I've ever been through.\"",
+      "published": "2026-12-10T04:26:47Z",
+      "byline": "Brady Henderson",
+      "url": "https://www.espn.com/nfl/story/_/id/50737985/rb-joe-mixon-signed-seahawks-practice-squad-wants-put-league-notice",
+      "image": "https://a.espncdn.com/photo/2026/1210/r1758013_600x400_3-2.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "26",
+          "abbr": "SEA",
+          "name": "Seattle Seahawks"
+        }
+      ],
+      "players": [
+        "Joe Mixon"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50736737",
+      "sport": "NFL",
+      "headline": "Giants' Kayvon Thibodeaux goes off after Boomer Esiason's critique",
+      "summary": "Kayvon Thibodeaux did not appreciate the criticism levied by former NFL quarterback and current WFAN radio morning show host Boomer Esiason.",
+      "published": "2026-12-10T03:14:28Z",
+      "byline": "Jordan Raanan",
+      "url": "https://www.espn.com/nfl/story/_/id/50736737/giants-kayvon-thibodeaux-rant-boomer-esiason-critique",
+      "image": "https://a.espncdn.com/photo/2025/1030/r1567293_2_600x400_3-2.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "19",
+          "abbr": "NYG",
+          "name": "New York Giants"
+        }
+      ],
+      "players": [
+        "Kayvon Thibodeaux"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50736417",
+      "sport": "NFL",
+      "headline": "Saints' Kellen Moore backs Jalen Kitna after workout, cites growth since arrest",
+      "summary": "Saints coach Kellen Moore addressed Jalen Kitna's past after he was among 15 players who worked out for the team, saying the former Florida and UAB quarterback has grown from his 2022 arrest.",
+      "published": "2026-12-10T02:43:19Z",
+      "byline": "Katherine Terrell",
+      "url": "https://www.espn.com/nfl/story/_/id/50736417/saints-kellen-moore-backs-jalen-kitna-workout-team",
+      "image": "https://a.espncdn.com/photo/2026/1210/r1757955_600x400_3-2.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "18",
+          "abbr": "NO",
+          "name": "New Orleans Saints"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50735392",
+      "sport": "NFL",
+      "headline": "Sources: Jalen Hurts visits Eagles' facility again, takes part in some meetings",
+      "summary": "Jalen Hurts appeared at the Eagles' practice facility Wednesday, sources said, as he continues to recover after an October diagnosis of blood clots in his lungs.",
+      "published": "2026-12-10T01:20:20Z",
+      "byline": "Tim McManus",
+      "url": "https://www.espn.com/nfl/story/_/id/50735392/sources-jalen-hurts-visits-eagles-practice-facility",
+      "image": "https://a.espncdn.com/photo/2026/0913/r1716029_600x600_1-1.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "21",
+          "abbr": "PHI",
+          "name": "Philadelphia Eagles"
+        }
+      ],
+      "players": [
+        "Jalen Hurts"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50685612",
+      "sport": "NFL",
+      "headline": "Five strategies to win your Fantasy Football Playoff league",
+      "summary": "Five teams, four weeks, one winner: ESPN's newest game challenges you to survive four playoff eliminations.",
+      "published": "2026-12-10T00:08:33Z",
+      "byline": "Tristan H. Cockcroft",
+      "url": "https://www.espn.com/fantasy/football/story/_/id/50685612/nfl-playoffs-fantasy-lineup-picks-advice-how-play",
+      "image": "https://a.espncdn.com/photo/2026/1208/fan_football_knockout_new_16x9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50735695",
+      "sport": "NFL",
+      "headline": "Raiders' Brock Bowers (ankle) expected to play vs. Chargers, Klint Kubiak says",
+      "summary": "Raiders tight end Brock Bowers is expected to play Sunday against the Chargers despite being a limited participant in practice Wednesday because of an ankle injury.",
+      "published": "2026-12-09T23:54:57Z",
+      "byline": "Ryan McFadden",
+      "url": "https://www.espn.com/nfl/story/_/id/50735695/raiders-brock-bowers-expected-play-vs-chargers-missing-games-ankle-injury",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757924_600x400_3-2.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "13",
+          "abbr": "LV",
+          "name": "Las Vegas Raiders"
+        }
+      ],
+      "players": [
+        "Brock Bowers",
+        "Maxx Crosby"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50735552",
+      "sport": "NFL",
+      "headline": "With Penei Sewell sidelined, Lions put faith in Larry Borom to fill All-Pro void",
+      "summary": "After losing Penei Sewell, the Lions are confident veteran Larry Borom can be a capable replacement as the team prepares to face Tennessee on Sunday.",
+      "published": "2026-12-09T23:03:50Z",
+      "byline": "Eric Woodyard",
+      "url": "https://www.espn.com/nfl/story/_/id/50735552/with-penei-sewell-lions-turn-larry-borom-fill-void",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757913_2_600x400_3-2.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "8",
+          "abbr": "DET",
+          "name": "Detroit Lions"
+        }
+      ],
+      "players": [
+        "Penei Sewell",
+        "Larry Borom"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50735333",
+      "sport": "NFL",
+      "headline": "Commanders LT Laremy Tunsil won't return in regular season, says Dan Quinn",
+      "summary": "Commanders left tackle Laremy Tunsil, who suffered a torn left triceps back in August, will not return during the regular season, coach Dan Quinn said Wednesday.",
+      "published": "2026-12-09T22:49:47Z",
+      "byline": "John Keim",
+      "url": "https://www.espn.com/nfl/story/_/id/50735333/commanders-lt-laremy-tunsil-remainder-regular-season",
+      "image": "https://a.espncdn.com/photo/2026/0205/r1610877_600x400_3-2.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "28",
+          "abbr": "WSH",
+          "name": "Washington Commanders"
+        }
+      ],
+      "players": [
+        "Laremy Tunsil"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50735437",
+      "sport": "NFL",
+      "headline": "Back with Minnesota, Kirk Cousins hoping 2nd time is the charm as Vikings visit Patriots",
+      "summary": "\u2014 Kirk Cousins is about to experience d\u00e9j\u00e0 vu for the second time this season.",
+      "published": "2026-12-09T22:29:36Z",
+      "byline": null,
+      "url": "http://www.espn.com/nfl/preview?gameId=401873109",
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873109.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "17",
+          "abbr": "NE",
+          "name": "New England Patriots"
+        },
+        {
+          "espn_id": "16",
+          "abbr": "MIN",
+          "name": "Minnesota Vikings"
+        }
+      ],
+      "players": [],
+      "game_ids": [
+        "nfl-401873109"
+      ]
+    },
+    {
+      "id": "nfl-50734700",
+      "sport": "NFL",
+      "headline": "Free agent WR Tyreek Hill suspended by NFL for remainder of 2026 season",
+      "summary": "Tyreek Hill is suspended for the remainder of the season, including all regular-season and postseason games, for violating the league's personal conduct policy.",
+      "published": "2026-12-09T22:17:58Z",
+      "byline": null,
+      "url": "https://www.espn.com/nfl/story/_/id/50734700/tyreek-hill-suspended-nfl-remainder-2026-season",
+      "image": "https://a.espncdn.com/photo/2026/1014/r1730415_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [
+        "Tyreek Hill"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50733764",
+      "sport": "NFL",
+      "headline": "Bears coach Johnson says CB Stevenson's release in 'best interest of everybody'",
+      "summary": "Bears coach Ben Johnson characterized the release of veteran cornerback Tyrique Stevenson as mutually beneficial for the player and team.",
+      "published": "2026-12-09T21:51:25Z",
+      "byline": "Courtney Cronin",
+      "url": "https://www.espn.com/nfl/story/_/id/50733764/bears-johnson-cb-stevenson-release-mutually-beneficial",
+      "image": "https://a.espncdn.com/photo/2024/1104/r1410197_600x400_3-2.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "3",
+          "abbr": "CHI",
+          "name": "Chicago Bears"
+        }
+      ],
+      "players": [
+        "Tyrique Stevenson Sr"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-39908218",
+      "sport": "NFL",
+      "headline": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
+      "summary": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
+      "published": "2026-12-09T21:47:55Z",
+      "byline": "ESPN",
+      "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
+      "image": "https://a.espncdn.com/photo/2026/1102/sports_betting_scandal_v2_1296x729.png",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "1",
+          "abbr": "ATL",
+          "name": "Atlanta Falcons"
+        },
+        {
+          "espn_id": "22",
+          "abbr": "ARI",
+          "name": "Arizona Cardinals"
+        },
+        {
+          "espn_id": "20",
+          "abbr": "NYJ",
+          "name": "New York Jets"
+        },
+        {
+          "espn_id": "8",
+          "abbr": "DET",
+          "name": "Detroit Lions"
+        },
+        {
+          "espn_id": "28",
+          "abbr": "WSH",
+          "name": "Washington Commanders"
+        },
+        {
+          "espn_id": "11",
+          "abbr": "IND",
+          "name": "Indianapolis Colts"
+        },
+        {
+          "espn_id": "30",
+          "abbr": "JAX",
+          "name": "Jacksonville Jaguars"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50734998",
+      "sport": "NFL",
+      "headline": "Tyreek Hill suspended for remainder of 2026 season",
+      "summary": "Ian Rapaport explains why Tyreek Hill is suspended for the rest of the 2026 season.",
+      "published": "2026-12-09T21:47:10Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50734998/tyreek-hill-suspended-remainder-2026-season",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/dm_261209_Tyreek_Hill_suspended_SC_for_you/dm_261209_Tyreek_Hill_suspended_SC_for_you.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "12",
+          "abbr": "KC",
+          "name": "Kansas City Chiefs"
+        },
+        {
+          "espn_id": "15",
+          "abbr": "MIA",
+          "name": "Miami Dolphins"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50734062",
+      "sport": "NFL",
+      "headline": "Washington Commanders' offensive struggles becoming a concern as playoff hopes fade",
+      "summary": "If the Commanders don't find more consistency on offense, it could be one key reason they could miss the postseason.",
+      "published": "2026-12-09T21:34:15Z",
+      "byline": "John Keim",
+      "url": "https://www.espn.com/nfl/story/_/id/50734062/commanders-offense-jayden-daniels-concern-playoffs",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757857_608x342_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "28",
+          "abbr": "WSH",
+          "name": "Washington Commanders"
+        }
+      ],
+      "players": [
+        "Jayden Daniels",
+        "Stefon Diggs"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50734282",
+      "sport": "NFL",
+      "headline": "Geno Smith reflects on his cousin, Jeremiah Smith ahead of Heisman ceremony",
+      "summary": "The New York Jets quarterback is related to the star Ohio State wide receiver, who will be in the Big Apple this weekend for the Heisman Trophy presentation ceremony.",
+      "published": "2026-12-09T21:32:25Z",
+      "byline": "Rich Cimini",
+      "url": "https://www.espn.com/nfl/story/_/id/50734282/geno-smith-cousin-jeremiah-smith-heisman",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757814_608x342_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "20",
+          "abbr": "NYJ",
+          "name": "New York Jets"
+        }
+      ],
+      "players": [
+        "Geno Smith"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50734116",
+      "sport": "NFL",
+      "headline": "Kyle Hamilton says Ravens need 'animalistic' mindset to close out games",
+      "summary": "Kyle Hamilton says Ravens need 'animalistic' mindset to close out games",
+      "published": "2026-12-09T20:57:12Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50734116/kyle-hamilton-says-ravens-need-animalistic-mindset-close-games",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/ss_20261209_150140406_3783631/ss_20261209_150140406_3783631.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "33",
+          "abbr": "BAL",
+          "name": "Baltimore Ravens"
+        }
+      ],
+      "players": [
+        "Kyle Hamilton"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50734003",
+      "sport": "NFL",
+      "headline": "Browns' Shedeur Sanders, always confident, says Todd Monken's belief 'helpful'",
+      "summary": "Browns QB Shedeur Sanders, always confident, says coach Todd Monken's belief in him is \"definitely helpful.\"",
+      "published": "2026-12-09T20:46:29Z",
+      "byline": "Daniel Oyefusi",
+      "url": "https://www.espn.com/nfl/story/_/id/50734003/browns-sanders-always-confident-says-monken-belief-helpful",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756857_600x400_3-2.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "5",
+          "abbr": "CLE",
+          "name": "Cleveland Browns"
+        }
+      ],
+      "players": [
+        "Shedeur Sanders"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50734383",
+      "sport": "NFL",
+      "headline": "Shedeur shares how confidence has helped in his return to starting lineup",
+      "summary": "Shedeur shares how confidence has helped in his return to starting lineup",
+      "published": "2026-12-09T20:44:02Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50734383/shedeur-shares-how-confidence-helped-return-starting-lineup",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/ss_20261209_153543684_3783676/ss_20261209_153543684_3783676.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "5",
+          "abbr": "CLE",
+          "name": "Cleveland Browns"
+        }
+      ],
+      "players": [
+        "Shedeur Sanders"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50733737",
+      "sport": "NFL",
+      "headline": "NFL Week 14 playoff picture: Clinching scenarios, standings",
+      "summary": "No teams have clinched a playoff spot this NFL season. Here's how two of them could get into the postseason in Week 14.",
+      "published": "2026-12-09T20:41:51Z",
+      "byline": "ESPN staff",
+      "url": "https://www.espn.com/nfl/story/_/id/50733737/nfl-playoff-picture-2026-clinching-scenarios-week-14",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756574_608x342_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "25",
+          "abbr": "SF",
+          "name": "San Francisco 49ers"
+        },
+        {
+          "espn_id": "2",
+          "abbr": "BUF",
+          "name": "Buffalo Bills"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50733667",
+      "sport": "NFL",
+      "headline": "Ravens, facing blown lead record, need mentality change, Kyle Hamilton says",
+      "summary": "The Ravens have lost five games this season after leading by double digits, leading safety Kyle Hamilton to suggest that Baltimore \"disassociate and just become, I don't know, just animalistic of sorts.\"",
+      "published": "2026-12-09T20:08:36Z",
+      "byline": "Jamison Hensley",
+      "url": "https://www.espn.com/nfl/story/_/id/50733667/kyle-hamilton-suggests-animalistic-mindset-ravens",
+      "image": "https://a.espncdn.com/photo/2026/0325/r1633890_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "33",
+          "abbr": "BAL",
+          "name": "Baltimore Ravens"
+        }
+      ],
+      "players": [
+        "Kyle Hamilton"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50733756",
+      "sport": "NFL",
+      "headline": "Sorsby says he's 'grateful' to have chance to play again through NFL draft",
+      "summary": "Brendan Sorsby says his life is \"night and day different\" since seeking treatment for his gambling addiction and taking accountability for his mistakes.",
+      "published": "2026-12-09T19:49:47Z",
+      "byline": "Max Olson",
+      "url": "https://www.espn.com/nfl/story/_/id/50733756/sorsby-taken-accountability-gambling-sooner",
+      "image": "https://a.espncdn.com/photo/2026/0623/r1678324_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50732171",
+      "sport": "NFL",
+      "headline": "Fantasy football matchup ranks: Barner, Jeanty look to maintain momentum in Week 14",
+      "summary": "The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
+      "published": "2026-12-09T18:15:50Z",
+      "byline": "Tristan H. Cockcroft",
+      "url": "https://www.espn.com/fantasy/football/story/_/id/50732171/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te",
+      "image": "https://a.espncdn.com/photo/2026/1208/r1757488_2_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [
+        "Tyler Warren",
+        "AJ Barner",
+        "Malik Nabers",
+        "Chris Olave",
+        "Derrick Henry",
+        "Ashton Jeanty",
+        "Jordan Love",
+        "Jared Goff"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50732418",
+      "sport": "NFL",
+      "headline": "Falcons put QB Michael Penix (shoulder) on IR, possibly ending his season",
+      "summary": "Falcons quarterback Michael Penix Jr. was placed on injured reserve Wednesday because of the shoulder injury he suffered in Sunday's loss to the Lions.",
+      "published": "2026-12-09T18:12:05Z",
+      "byline": "Marc Raimondi",
+      "url": "https://www.espn.com/nfl/story/_/id/50732418/falcons-place-qb-michael-penix-shoulder-ir",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756917_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "1",
+          "abbr": "ATL",
+          "name": "Atlanta Falcons"
+        }
+      ],
+      "players": [
+        "Michael Penix Jr",
+        "Andy Dalton",
+        "Daniel Jones"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50733092",
+      "sport": "NFL",
+      "headline": "Kittle to McAfee: 49ers have a lot of real guys who just love to play football",
+      "summary": "Kittle to McAfee: 49ers have a lot of real guys who just love to play football",
+      "published": "2026-12-09T18:01:45Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50733092/49ers-lot-real-guys-just-love-play-football",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/ss_20261209_124826882_3783494776/ss_20261209_124826882_3783494776.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "25",
+          "abbr": "SF",
+          "name": "San Francisco 49ers"
+        }
+      ],
+      "players": [
+        "Brock Purdy",
+        "Keenan Allen",
+        "Deebo Samuel Sr",
+        "Christian McCaffrey",
+        "Mike Evans",
+        "Pat McAfee",
+        "George Kittle"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50733073",
+      "sport": "NFL",
+      "headline": "Texans place RB David Montgomery on injured reserve with foot injury",
+      "summary": "The Texans have placed running back David Montgomery on injured reserve, the team announced Wednesday.",
+      "published": "2026-12-09T17:53:28Z",
+      "byline": "DJ Bien-Aime",
+      "url": "https://www.espn.com/nfl/story/_/id/50733073/texans-place-rb-david-montgomery-ir-foot-injury",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756728_600x400_3-2.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "34",
+          "abbr": "HOU",
+          "name": "Houston Texans"
+        }
+      ],
+      "players": [
+        "David Montgomery",
+        "Woody Marks"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50732261",
+      "sport": "NFL",
+      "headline": "Nico Collins or Christian Watson: Who should be ranked higher in Week 14?",
+      "summary": "Nico Collins or Christian Watson: Who should be ranked higher in Week 14?",
+      "published": "2026-12-09T16:46:03Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50732261/ranked-higher-week-14",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/ss_20261209_111346330_3783380/ss_20261209_111346330_3783380.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [
+        "Christian Watson",
+        "Nico Collins"
+      ],
+      "game_ids": []
+    },
     {
       "id": "nfl-50732346",
       "sport": "NFL",
       "headline": "Stephen A.: Dak has everything to do with suffering of Cowboys Nation",
       "summary": "Stephen A.: Dak has everything to do with suffering of Cowboys Nation",
-      "published": "2026-12-09T16:42:12Z",
+      "published": "2026-12-09T16:44:39Z",
       "byline": null,
       "url": "https://www.espn.com/video/clip/_/id/50732346/dak-everything-do-suffering-cowboys-nation",
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/ss_20261209_112940517_3783396699/ss_20261209_112940517_3783396699.jpg",
@@ -27,29 +648,6 @@
       ],
       "players": [
         "Dak Prescott"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50732418",
-      "sport": "NFL",
-      "headline": "Falcons put QB Michael Penix (shoulder) on IR, possibly ending his season",
-      "summary": "After undergoing additional examinations on his shoulder, Falcons QB Michael Penix Jr. will not need surgery, but he is going to be placed on IR, per sources.",
-      "published": "2026-12-09T16:37:23Z",
-      "byline": null,
-      "url": "https://www.espn.com/nfl/story/_/id/50732418/falcons-place-qb-michael-penix-shoulder-ir",
-      "image": "https://a.espncdn.com/photo/2026/1207/r1756917_1296x729_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "1",
-          "abbr": "ATL",
-          "name": "Atlanta Falcons"
-        }
-      ],
-      "players": [
-        "Michael Penix Jr"
       ],
       "game_ids": []
     },
@@ -87,67 +685,6 @@
         "Bryce Young",
         "Fernando Mendoza"
       ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50722962",
-      "sport": "NFL",
-      "headline": "Ranking nine potential NFL head coach openings: What are the best, worst jobs?",
-      "summary": "Could coaching candidates get excited about the Eagles? Cowboys? Texans? Would the Jets be an attractive job? Let's sort out nine possible openings.",
-      "published": "2026-12-09T16:18:04Z",
-      "byline": "Bill Barnwell",
-      "url": "https://www.espn.com/nfl/story/_/id/50722962/ranking-nfl-head-coach-best-worst-potential-openings-2027",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757310_608x342_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "6",
-          "abbr": "DAL",
-          "name": "Dallas Cowboys"
-        },
-        {
-          "espn_id": "34",
-          "abbr": "HOU",
-          "name": "Houston Texans"
-        },
-        {
-          "espn_id": "11",
-          "abbr": "IND",
-          "name": "Indianapolis Colts"
-        },
-        {
-          "espn_id": "24",
-          "abbr": "LAC",
-          "name": "Los Angeles Chargers"
-        },
-        {
-          "espn_id": "18",
-          "abbr": "NO",
-          "name": "New Orleans Saints"
-        },
-        {
-          "espn_id": "20",
-          "abbr": "NYJ",
-          "name": "New York Jets"
-        },
-        {
-          "espn_id": "21",
-          "abbr": "PHI",
-          "name": "Philadelphia Eagles"
-        },
-        {
-          "espn_id": "27",
-          "abbr": "TB",
-          "name": "Tampa Bay Buccaneers"
-        },
-        {
-          "espn_id": "28",
-          "abbr": "WSH",
-          "name": "Washington Commanders"
-        }
-      ],
-      "players": [],
       "game_ids": []
     },
     {
@@ -244,7 +781,9 @@
         }
       ],
       "players": [],
-      "game_ids": []
+      "game_ids": [
+        "nfl-401873109"
+      ]
     },
     {
       "id": "nfl-50732033",
@@ -339,564 +878,6 @@
       "players": [
         "Trevor Lawrence"
       ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50731224",
-      "sport": "NFL",
-      "headline": "Facts vs. Feelings: Six players who can help you win this week and two that won't",
-      "summary": "Fernando Mendoza, Carnell Tate and Kyle Monangai are ascendent, Jonathan Taylor might be back, Bijan Robinson is a concern and nobody should be trusting Jaylen Waddle anymore.",
-      "published": "2026-12-09T14:29:11Z",
-      "byline": "Liz Loza",
-      "url": "https://www.espn.com/fantasy/football/story/_/id/50731224/facts-feelings-fantasy-advice-week-14",
-      "image": "https://a.espncdn.com/photo/2026/1209/r1757682_1296x729_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [
-        "Fernando Mendoza",
-        "Jaylen Waddle",
-        "Carnell Tate",
-        "Bijan Robinson",
-        "Jonathan Taylor",
-        "Kyle Monangai",
-        "AJ Barner",
-        "Mike Gesicki"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50731619",
-      "sport": "NFL",
-      "headline": "AJ Barner's Week 14 fantasy preview",
-      "summary": "AJ Barner's Week 14 fantasy preview",
-      "published": "2026-12-09T14:17:04Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50731619/aj-barner-week-14-fantasy-preview",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/ss_20261209_090912572_3783311/ss_20261209_090912572_3783311.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [
-        "AJ Barner"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50731560",
-      "sport": "NFL",
-      "headline": "Jordan Rodgers: Belichick the only way Dak should stay on Cowboys",
-      "summary": "Jordan Rodgers: Belichick the only way Dak should stay on Cowboys",
-      "published": "2026-12-09T14:05:20Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50731560/belichick-only-way-dak-stay-cowboys",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/ss_20261209_084833519_3783305537/ss_20261209_084833519_3783305537.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "6",
-          "abbr": "DAL",
-          "name": "Dallas Cowboys"
-        }
-      ],
-      "players": [
-        "Dak Prescott"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50726225",
-      "sport": "NFL",
-      "headline": "Carson Beck or Kedon Slovis? Cardinals' QB saga continues",
-      "summary": "Having to utilize 5 QBs has created chaos for Arizona, so what should coach Mike LaFleur do?",
-      "published": "2026-12-09T13:56:16Z",
-      "byline": "Josh Weinfuss",
-      "url": "https://www.espn.com/nfl/story/_/id/50726225/cardinals-carson-beck-kedon-slovis",
-      "image": "https://a.espncdn.com/photo/2026/1207/r1756673_608x342_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "22",
-          "abbr": "ARI",
-          "name": "Arizona Cardinals"
-        }
-      ],
-      "players": [
-        "Carson Beck",
-        "Kedon Slovis"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50731559",
-      "sport": "NFL",
-      "headline": "Jonathan Taylor's Week 14 fantasy preview",
-      "summary": "Jonathan Taylor's Week 14 fantasy preview",
-      "published": "2026-12-09T13:54:57Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50731559/jonathan-taylor-week-14-fantasy-preview",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/ss_20261209_084826910_3783304/ss_20261209_084826910_3783304.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [
-        "Jonathan Taylor"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50725097",
-      "sport": "NFL",
-      "headline": "Bears CB Jaylon Johnson finding his groove at perfect time",
-      "summary": "With no guaranteed money after this season, it's basically a contract year for Johnson, who's making his case.",
-      "published": "2026-12-09T13:48:30Z",
-      "byline": "Courtney Cronin",
-      "url": "https://www.espn.com/nfl/story/_/id/50725097/bears-jaylon-johnson-contract",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757451_1296x729_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "3",
-          "abbr": "CHI",
-          "name": "Chicago Bears"
-        }
-      ],
-      "players": [
-        "Jaylon Johnson"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50731341",
-      "sport": "NFL",
-      "headline": "Rodgers: Cousins absolutely makes Vikings a legit Super Bowl contender",
-      "summary": "Rodgers: Cousins absolutely makes Vikings a legit Super Bowl contender",
-      "published": "2026-12-09T13:40:19Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50731341/cousins-absolutely-makes-vikings-legit-super-bowl-contender",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/ss_20261209_082335673_3783301515/ss_20261209_082335673_3783301515.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "16",
-          "abbr": "MIN",
-          "name": "Minnesota Vikings"
-        }
-      ],
-      "players": [
-        "Kirk Cousins",
-        "Justin Jefferson"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50725312",
-      "sport": "NFL",
-      "headline": "Bears cut ex-starting CB Tyrique Stevenson after recent decrease in playing time",
-      "summary": "The Bears waived veteran cornerback Tyrique Stevenson on Tuesday.",
-      "published": "2026-12-09T13:28:38Z",
-      "byline": "Courtney Cronin",
-      "url": "https://www.espn.com/nfl/story/_/id/50725312/sources-bears-cutting-former-starting-cb-tyrique-stevenson",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757456_1296x729_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "3",
-          "abbr": "CHI",
-          "name": "Chicago Bears"
-        }
-      ],
-      "players": [
-        "Tyrique Stevenson Sr"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50731353",
-      "sport": "NFL",
-      "headline": "Tyrique Stevenson waived by Bears",
-      "summary": "Tyrique Stevenson waived by Bears",
-      "published": "2026-12-09T13:28:03Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50731353/tyrique-stevenson-waived-bears",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/ss_20261209_082502457_3783302/ss_20261209_082502457_3783302.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "3",
-          "abbr": "CHI",
-          "name": "Chicago Bears"
-        }
-      ],
-      "players": [
-        "Tyrique Stevenson Sr"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50726164",
-      "sport": "NFL",
-      "headline": "Cockcroft loves the Bears defense for fantasy managers in Week 14",
-      "summary": "Cockcroft loves the Bears defense for fantasy managers in Week 14",
-      "published": "2026-12-09T13:13:31Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50726164/cockcroft-loves-bears-defense-fantasy-managers-week-14",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1208/dm_261208_Bears_Defense/dm_261208_Bears_Defense.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50726223",
-      "sport": "NFL",
-      "headline": "Cockcroft's standout players to go for in IDP leagues in Week 14",
-      "summary": "Cockcroft's standout players to go for in IDP leagues in Week 14",
-      "published": "2026-12-09T13:13:00Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50726223/cockcroft-standout-players-go-idp-leagues-week-14",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1208/dm_261208_261208/dm_261208_261208.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50727080",
-      "sport": "NFL",
-      "headline": "Source: Seahawks adding Joe Mixon to practice squad to bolster backfield depth",
-      "summary": "With Jadarian Price out for the season, the Seahawks moved to reinforce their running back depth by signing veteran Joe Mixon to their practice squad, a source told ESPN on Tuesday.",
-      "published": "2026-12-09T11:35:21Z",
-      "byline": "Brady Henderson",
-      "url": "https://www.espn.com/nfl/story/_/id/50727080/seahawks-signing-veteran-joe-mixon-practice-squad",
-      "image": "https://a.espncdn.com/photo/2026/1005/r1726590_600x400_3-2.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "26",
-          "abbr": "SEA",
-          "name": "Seattle Seahawks"
-        }
-      ],
-      "players": [
-        "Joe Mixon"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50724796",
-      "sport": "NFL",
-      "headline": "How youngsters Pat Bryant, Jonah Coleman, RJ Harvey could boost Broncos' offense",
-      "summary": "Second-year players Pat Bryant and RJ Harvey and rookie Jonah Coleman will be key in the Broncos' push for the No. 1 seed.",
-      "published": "2026-12-09T11:00:01Z",
-      "byline": "Jeff Legwold",
-      "url": "https://www.espn.com/nfl/story/_/id/50724796/broncos-young-players-bryant-coleman-harvey-playoff-run",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757425_608x342_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "7",
-          "abbr": "DEN",
-          "name": "Denver Broncos"
-        }
-      ],
-      "players": [
-        "Pat Bryant",
-        "Jonah Coleman",
-        "RJ Harvey"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50708433",
-      "sport": "NFL",
-      "headline": "Why the debate for NY rookies Bailey, Reese is about preference, not production",
-      "summary": "The Jets' David Bailey and the Giants' Arvell Reese are the front-runners for Defensive Rookie of the Year honors.",
-      "published": "2026-12-09T11:00:00Z",
-      "byline": "Rich Cimini and Jordan Raanan",
-      "url": "https://www.espn.com/nfl/story/_/id/50708433/david-bailey-vs-arvell-reese-rookie-year",
-      "image": "https://a.espncdn.com/photo/2026/1204/nfl_giants-jets_16x9.JPG",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "20",
-          "abbr": "NYJ",
-          "name": "New York Jets"
-        },
-        {
-          "espn_id": "19",
-          "abbr": "NYG",
-          "name": "New York Giants"
-        }
-      ],
-      "players": [
-        "Arvell Reese",
-        "David Bailey"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50729575",
-      "sport": "NFL",
-      "headline": "Africans in NFL - Rome Odunze shines on offense and Boye Mafe on defense in week 13",
-      "summary": "Rome Odunze scored two touchdowns in a Chicago Bears win for the second game running in week 13 as they beat the Jacksonville Jaguars 27-9, while Boye Mafe became the league's sack leader for the 2026 season.",
-      "published": "2026-12-09T07:17:03Z",
-      "byline": "Leonard Solms",
-      "url": "https://www.espn.com/espn/story/_/id/50729575/africans-nfl-rome-odunze-boye-mafe-week-13",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756595_1296x729_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "3",
-          "abbr": "CHI",
-          "name": "Chicago Bears"
-        },
-        {
-          "espn_id": "4",
-          "abbr": "CIN",
-          "name": "Cincinnati Bengals"
-        }
-      ],
-      "players": [
-        "Rome Odunze",
-        "Boye Mafe"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50725879",
-      "sport": "NFL",
-      "headline": "Ex-Ravens star Haloti Ngata remembered as gentle giant at funeral service",
-      "summary": "Ray Lewis and Bo Jackson were among the hundreds of family, friends, former teammates and coaches who gathered to pay tribute to Haloti Ngata, who died Nov. 30 at age 42.",
-      "published": "2026-12-09T00:20:14Z",
-      "byline": null,
-      "url": "https://www.espn.com/nfl/story/_/id/50725879/ex-ravens-star-haloti-ngata-hailed-gentle-giant-funeral",
-      "image": "https://a.espncdn.com/photo/2014/0823/nfl_a_ngata_mb_600x400.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "33",
-          "abbr": "BAL",
-          "name": "Baltimore Ravens"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50726049",
-      "sport": "NFL",
-      "headline": "Why Jonah Coleman is a fantasy RB1 in Week 14",
-      "summary": "Why Jonah Coleman is a fantasy RB1 in Week 14",
-      "published": "2026-12-08T23:19:52Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50726049/why-jonah-coleman-fantasy-rb1-week-14",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1208/dm_261208_Jonah_Coleman_Fantasy/dm_261208_Jonah_Coleman_Fantasy.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [
-        "Jonah Coleman"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50664996",
-      "sport": "NFL",
-      "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
-      "summary": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
-      "published": "2026-12-08T22:33:38Z",
-      "byline": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
-      "image": "https://a.espncdn.com/photo/2026/1202/r1754515_944x531_16-9.png",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "17",
-          "abbr": "NE",
-          "name": "New England Patriots"
-        }
-      ],
-      "players": [
-        "Drake Maye"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50724368",
-      "sport": "NFL",
-      "headline": "Does Cam Heyward think Mike Tomlin would take the Cowboys job?",
-      "summary": "Does Cam Heyward think Mike Tomlin would take the Cowboys job?",
-      "published": "2026-12-08T21:28:07Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50724368/does-cam-heyward-think-mike-tomlin-take-cowboys-job",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1208/ss_20261208_151948148_3782394923/ss_20261208_151948148_3782394923.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "6",
-          "abbr": "DAL",
-          "name": "Dallas Cowboys"
-        },
-        {
-          "espn_id": "23",
-          "abbr": "PIT",
-          "name": "Pittsburgh Steelers"
-        }
-      ],
-      "players": [
-        "Cameron Heyward"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-48476156",
-      "sport": "NFL",
-      "headline": "2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more",
-      "summary": "Who are the favorites to win seasonlong honors? Here are the odds for MVP, Rookie of the Year and more.",
-      "published": "2026-12-08T19:33:36Z",
-      "byline": "Doug Greenberg",
-      "url": "https://www.espn.com/espn/betting/story/_/id/48476156/2026-nfl-awards-betting-odds-mvp-rookie-year-offensive-defensive-player-coach",
-      "image": "https://a.espncdn.com/photo/2026/1124/r1750666_2_608x342_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [
-        "Joe Burrow",
-        "Brock Purdy",
-        "Jahmyr Gibbs",
-        "Josh Allen",
-        "Will Anderson Jr",
-        "Jeffery Simmons",
-        "Fernando Mendoza",
-        "David Bailey"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50723950",
-      "sport": "NFL",
-      "headline": "Fantasy football flex and superflex rankings for Week 14",
-      "summary": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
-      "published": "2026-12-08T19:31:08Z",
-      "byline": "Eric Karabell",
-      "url": "https://www.espn.com/fantasy/football/story/_/id/50723950/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757355_1296x729_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-47809892",
-      "sport": "NFL",
-      "headline": "Super Bowl LXI odds: All 32 teams' odds to win the championship",
-      "summary": "Every NFL team's win total, as well as odds to win the division, the conference and Super Bowl LXI.",
-      "published": "2026-12-08T19:04:54Z",
-      "byline": "Doug Greenberg",
-      "url": "https://www.espn.com/espn/betting/story/_/id/47809892/2026-super-bowl-lxi-odds-nfl-sports-betting-season-win-totals-playoffs",
-      "image": "https://a.espncdn.com/photo/2026/0202/r1609489_608x342_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "14",
-          "abbr": "LAR",
-          "name": "Los Angeles Rams"
-        },
-        {
-          "espn_id": "25",
-          "abbr": "SF",
-          "name": "San Francisco 49ers"
-        },
-        {
-          "espn_id": "2",
-          "abbr": "BUF",
-          "name": "Buffalo Bills"
-        },
-        {
-          "espn_id": "3",
-          "abbr": "CHI",
-          "name": "Chicago Bears"
-        },
-        {
-          "espn_id": "30",
-          "abbr": "JAX",
-          "name": "Jacksonville Jaguars"
-        },
-        {
-          "espn_id": "12",
-          "abbr": "KC",
-          "name": "Kansas City Chiefs"
-        },
-        {
-          "espn_id": "4",
-          "abbr": "CIN",
-          "name": "Cincinnati Bengals"
-        },
-        {
-          "espn_id": "9",
-          "abbr": "GB",
-          "name": "Green Bay Packers"
-        },
-        {
-          "espn_id": "16",
-          "abbr": "MIN",
-          "name": "Minnesota Vikings"
-        },
-        {
-          "espn_id": "8",
-          "abbr": "DET",
-          "name": "Detroit Lions"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-49954186",
-      "sport": "NFL",
-      "headline": "Fantasy football consistency ratings: 2024 to 2026",
-      "summary": "The consistency ratings weigh both how consistent and how start-worthy players have been from 2024 to 2026.",
-      "published": "2026-12-08T18:56:46Z",
-      "byline": "Tristan H. Cockcroft",
-      "url": "https://www.espn.com/fantasy/football/story/_/id/49954186/fantasy-football-rankings-consistency-ratings-start-sit-value",
-      "image": "https://a.espncdn.com/photo/2026/0923/r1720966_1296x729_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50119375",
-      "sport": "NFL",
-      "headline": "Fantasy football consistency ratings for 2026",
-      "summary": "The consistency ratings weigh how consistent, as well as how start-worthy, players have been in ESPN fantasy football leagues in 2026.",
-      "published": "2026-12-08T18:56:04Z",
-      "byline": "Tristan H. Cockcroft",
-      "url": "https://www.espn.com/fantasy/football/story/_/id/50119375/2026-fantasy-football-rankings-start-sit",
-      "image": "https://a.espncdn.com/photo/2026/1117/r1746919_1296x729_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [],
       "game_ids": []
     }
   ]

@@ -2,32 +2,204 @@
   "meta": {
     "league": "NBA",
     "source": "ESPN public news feed",
-    "fetched_at": "2026-12-09T16:46:38+00:00",
+    "fetched_at": "2026-12-10T05:39:57+00:00",
     "count": 35,
-    "matched_to_schedule": 0
+    "matched_to_schedule": 27
   },
   "articles": [
     {
-      "id": "nba-50028196",
+      "id": "nba-50736875",
       "sport": "NBA",
-      "headline": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
-      "summary": "News, rumblings and analysis from ESPN's insiders on the latest happenings in the NBA.",
-      "published": "2026-12-09T15:58:57Z",
-      "byline": "ESPN staff",
-      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756603_608x342_16-9.jpg",
+      "headline": "Lakers rule out Luka Doncic vs. Jazz due to calf contusion",
+      "summary": "Lakers star Luka Doncic will sit out Thursday's home game against the Jazz because of a right calf contusion.",
+      "published": "2026-12-10T02:21:15Z",
+      "byline": "Dave McMenamin",
+      "url": "https://www.espn.com/nba/story/_/id/50736875/lakers-rule-luka-doncic-vs-jazz-due-calf-contusion",
+      "image": "https://a.espncdn.com/photo/2026/1118/r1747745_600x600_1-1.jpg",
       "premium": false,
       "source": "ESPN",
-      "teams": [],
-      "players": [],
-      "game_ids": []
+      "teams": [
+        {
+          "espn_id": "13",
+          "abbr": "LAL",
+          "name": "Los Angeles Lakers"
+        }
+      ],
+      "players": [
+        "Luka Doncic"
+      ],
+      "game_ids": [
+        "nba-401937115"
+      ]
+    },
+    {
+      "id": "nba-50735327",
+      "sport": "NBA",
+      "headline": "Dejounte Murray to make Suns debut Thursday vs. Thunder",
+      "summary": "Dejounte Murray is set to make his Phoenix Suns debut Thursday against the Oklahoma City Thunder.",
+      "published": "2026-12-09T23:07:38Z",
+      "byline": null,
+      "url": "https://www.espn.com/nba/story/_/id/50735327/dejounte-murray-make-suns-debut-thursday-vs-thunder",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757896_600x400_3-2.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "3",
+          "abbr": "NO",
+          "name": "New Orleans Pelicans"
+        },
+        {
+          "espn_id": "21",
+          "abbr": "PHX",
+          "name": "Phoenix Suns"
+        }
+      ],
+      "players": [
+        "Dejounte Murray",
+        "Devin Booker"
+      ],
+      "game_ids": [
+        "nba-401937110",
+        "nba-401937113"
+      ]
+    },
+    {
+      "id": "nba-50734635",
+      "sport": "NBA",
+      "headline": "Ex-NBA player Malik Beasley pleads guilty to altering play to aid gamblers",
+      "summary": "Former NBA player Malik Beasley admitted to manipulating his performance as part of a gambling scheme and pleaded guilty to conspiracy to commit wire fraud.",
+      "published": "2026-12-09T22:47:50Z",
+      "byline": "Michael Rothstein",
+      "url": "https://www.espn.com/nba/story/_/id/50734635/malik-beasley-pleads-guilty-altering-play-help-gamblers",
+      "image": "https://a.espncdn.com/photo/2026/1202/r1754612_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "15",
+          "abbr": "MIL",
+          "name": "Milwaukee Bucks"
+        }
+      ],
+      "players": [
+        "Malik Beasley"
+      ],
+      "game_ids": [
+        "nba-401937112"
+      ]
+    },
+    {
+      "id": "nba-50734990",
+      "sport": "NBA",
+      "headline": "Kawhi Leonard assigned to G League for practice amid knee rehab",
+      "summary": "Kawhi Leonard was assigned to the Raptors' G League affiliate on Wednesday and there's optimism he could return to the court in the coming weeks.",
+      "published": "2026-12-09T22:25:51Z",
+      "byline": null,
+      "url": "https://www.espn.com/nba/story/_/id/50734990/kawhi-leonard-assigned-g-league-latest-recovery-step",
+      "image": "https://a.espncdn.com/photo/2026/1022/r1734364_600x400_3-2.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "28",
+          "abbr": "TOR",
+          "name": "Toronto Raptors"
+        }
+      ],
+      "players": [
+        "Kawhi Leonard"
+      ],
+      "game_ids": [
+        "nba-401937112"
+      ]
+    },
+    {
+      "id": "nba-50735368",
+      "sport": "NBA",
+      "headline": "Shams: Kawhi Leonard is getting closer to getting back on the floor",
+      "summary": "Shams: Kawhi Leonard is getting closer to getting back on the floor",
+      "published": "2026-12-09T22:24:31Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50735368/kawhi-leonard-getting-closer-getting-back-floor",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/ss_20261209_171744153_37837941042/ss_20261209_171744153_37837941042.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "28",
+          "abbr": "TOR",
+          "name": "Toronto Raptors"
+        }
+      ],
+      "players": [
+        "Kawhi Leonard"
+      ],
+      "game_ids": [
+        "nba-401937112"
+      ]
+    },
+    {
+      "id": "nba-39908218",
+      "sport": "NBA",
+      "headline": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
+      "summary": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
+      "published": "2026-12-09T21:47:55Z",
+      "byline": "ESPN",
+      "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
+      "image": "https://a.espncdn.com/photo/2026/1102/sports_betting_scandal_v2_1296x729.png",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "28",
+          "abbr": "TOR",
+          "name": "Toronto Raptors"
+        },
+        {
+          "espn_id": "27",
+          "abbr": "WSH",
+          "name": "Washington Wizards"
+        },
+        {
+          "espn_id": "30",
+          "abbr": "CHA",
+          "name": "Charlotte Hornets"
+        },
+        {
+          "espn_id": "14",
+          "abbr": "MIA",
+          "name": "Miami Heat"
+        },
+        {
+          "espn_id": "22",
+          "abbr": "POR",
+          "name": "Portland Trail Blazers"
+        },
+        {
+          "espn_id": "5",
+          "abbr": "CLE",
+          "name": "Cleveland Cavaliers"
+        }
+      ],
+      "players": [
+        "Terry Rozier",
+        "Malik Beasley"
+      ],
+      "game_ids": [
+        "nba-401937112",
+        "nba-401937109",
+        "nba-401937107",
+        "nba-401937111",
+        "nba-401938765"
+      ]
     },
     {
       "id": "nba-50715077",
       "sport": "NBA",
       "headline": "NBA 25 under 25: Ranking Wemby, Flagg, more young stars by future potential",
       "summary": "ESPN's 25 under 25 rankings have gotten a significant overhaul. See which young stars headline our 2026 update, and who barely makes the cut.",
-      "published": "2026-12-09T15:42:54Z",
+      "published": "2026-12-09T21:24:21Z",
       "byline": "NBA Insiders",
       "url": "https://www.espn.com/nba/story/_/id/50715077/ranking-wembanyama-flagg-dybantsa-25-25",
       "image": "https://a.espncdn.com/photo/2026/1207/nba-25-under-25_16x9.jpg",
@@ -122,6 +294,210 @@
         "Chet Holmgren",
         "Darryn Peterson"
       ],
+      "game_ids": [
+        "nba-401938680",
+        "nba-401937116",
+        "nba-401937109",
+        "nba-401937107",
+        "nba-401937108",
+        "nba-401938765",
+        "nba-401937114",
+        "nba-401937117",
+        "nba-401937115"
+      ]
+    },
+    {
+      "id": "nba-50734557",
+      "sport": "NBA",
+      "headline": "Malik Beasley pleads guilty in New York federal court",
+      "summary": "Malik Beasley pleads guilty in New York federal court",
+      "published": "2026-12-09T21:19:23Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50734557/malik-beasley-pleads-guilty-new-york-federal-court",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/ss_20261209_160258571_3783707979/ss_20261209_160258571_3783707979.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [
+        "Malik Beasley"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50734546",
+      "sport": "NBA",
+      "headline": "King of New York: Knicks star Brunson named Time's 2026 Athlete of the Year",
+      "summary": "After a season that included an NBA title, the NBA Cup and spreading his influence as the \"King of New York,\" Knicks guard Jalen Brunson was named Time magazine's \"Athlete of the Year\" on Wednesday.",
+      "published": "2026-12-09T21:15:20Z",
+      "byline": "Kalan Hooks",
+      "url": "https://www.espn.com/nba/story/_/id/50734546/knicks-star-jalen-brunson-named-2026-athlete-year",
+      "image": "https://a.espncdn.com/photo/2026/0616/r1674413_600x400_3-2.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "18",
+          "abbr": "NY",
+          "name": "New York Knicks"
+        }
+      ],
+      "players": [
+        "Jalen Brunson"
+      ],
+      "game_ids": [
+        "nba-401937107"
+      ]
+    },
+    {
+      "id": "nba-50734414",
+      "sport": "NBA",
+      "headline": "Wemby headlines Big Perk's top players under 25",
+      "summary": "Wemby headlines Big Perk's top players under 25",
+      "published": "2026-12-09T21:06:19Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50734414/wemby-headlines-big-perk-top-players-25",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/ss_20261209_154233510_3783686957/ss_20261209_154233510_3783686957.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "24",
+          "abbr": "SA",
+          "name": "San Antonio Spurs"
+        },
+        {
+          "espn_id": "6",
+          "abbr": "DAL",
+          "name": "Dallas Mavericks"
+        },
+        {
+          "espn_id": "10",
+          "abbr": "HOU",
+          "name": "Houston Rockets"
+        },
+        {
+          "espn_id": "1",
+          "abbr": "ATL",
+          "name": "Atlanta Hawks"
+        },
+        {
+          "espn_id": "27",
+          "abbr": "WSH",
+          "name": "Washington Wizards"
+        }
+      ],
+      "players": [
+        "Dylan Harper",
+        "Jalen Johnson",
+        "Victor Wembanyama",
+        "Alperen Sengun",
+        "Cooper Flagg"
+      ],
+      "game_ids": [
+        "nba-401938765",
+        "nba-401937117",
+        "nba-401937109"
+      ]
+    },
+    {
+      "id": "nba-50727843",
+      "sport": "NBA",
+      "headline": "Raptors' Kawhi Leonard (knee) says not playing is 'frustrating'",
+      "summary": "Kawhi Leonard (knee) says it's frustrating not to be able to help Toronto win, but he's crediting his teammates for playing well without him.",
+      "published": "2026-12-09T19:52:47Z",
+      "byline": null,
+      "url": "https://www.espn.com/nba/story/_/id/50727843/raptors-kawhi-leonard-knee-says-not-playing-frustrating",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757574_600x400_3-2.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "28",
+          "abbr": "TOR",
+          "name": "Toronto Raptors"
+        }
+      ],
+      "players": [
+        "Kawhi Leonard"
+      ],
+      "game_ids": [
+        "nba-401937112"
+      ]
+    },
+    {
+      "id": "nba-44679680",
+      "sport": "NBA",
+      "headline": "Updated NBA championship and MVP odds: Spurs, Wemby in front with Celtics next",
+      "summary": "The NBA's top two favorites to win the NBA Finals this season will meet in Friday's NBA Cup championship.",
+      "published": "2026-12-09T18:25:07Z",
+      "byline": "Doug Greenberg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757751_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "24",
+          "abbr": "SA",
+          "name": "San Antonio Spurs"
+        },
+        {
+          "espn_id": "2",
+          "abbr": "BOS",
+          "name": "Boston Celtics"
+        },
+        {
+          "espn_id": "25",
+          "abbr": "OKC",
+          "name": "Oklahoma City Thunder"
+        },
+        {
+          "espn_id": "16",
+          "abbr": "MIN",
+          "name": "Minnesota Timberwolves"
+        },
+        {
+          "espn_id": "10",
+          "abbr": "HOU",
+          "name": "Houston Rockets"
+        },
+        {
+          "espn_id": "18",
+          "abbr": "NY",
+          "name": "New York Knicks"
+        },
+        {
+          "espn_id": "20",
+          "abbr": "PHI",
+          "name": "Philadelphia 76ers"
+        }
+      ],
+      "players": [
+        "Luka Doncic",
+        "Giannis Antetokounmpo",
+        "Victor Wembanyama"
+      ],
+      "game_ids": [
+        "nba-401937113",
+        "nba-401937116",
+        "nba-401937117",
+        "nba-401937107",
+        "nba-401938680"
+      ]
+    },
+    {
+      "id": "nba-50028196",
+      "sport": "NBA",
+      "headline": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
+      "summary": "News, rumblings and analysis from ESPN's insiders on the latest happenings in the NBA.",
+      "published": "2026-12-09T17:42:02Z",
+      "byline": "ESPN staff",
+      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756603_608x342_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [],
       "game_ids": []
     },
     {
@@ -158,29 +534,6 @@
         }
       ],
       "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nba-50727843",
-      "sport": "NBA",
-      "headline": "Raptors' Kawhi Leonard (knee) says not playing is 'frustrating'",
-      "summary": "Kawhi Leonard (knee) says it's frustrating not to be able to help Toronto win, but he's crediting his teammates for playing well without him.",
-      "published": "2026-12-09T12:32:45Z",
-      "byline": null,
-      "url": "https://www.espn.com/nba/story/_/id/50727843/raptors-kawhi-leonard-knee-says-not-playing-frustrating",
-      "image": "https://a.espncdn.com/photo/2026/1209/r1757574_600x400_3-2.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "28",
-          "abbr": "TOR",
-          "name": "Toronto Raptors"
-        }
-      ],
-      "players": [
-        "Kawhi Leonard"
-      ],
       "game_ids": []
     },
     {
@@ -244,7 +597,14 @@
         "Cason Wallace",
         "Thomas Sorber"
       ],
-      "game_ids": []
+      "game_ids": [
+        "nba-401937113",
+        "nba-401937116",
+        "nba-401937114",
+        "nba-401937112",
+        "nba-401938680",
+        "nba-401937109"
+      ]
     },
     {
       "id": "nba-50730962",
@@ -436,7 +796,21 @@
         }
       ],
       "players": [],
-      "game_ids": []
+      "game_ids": [
+        "nba-401938680",
+        "nba-401937107",
+        "nba-401937112",
+        "nba-401937111",
+        "nba-401937109",
+        "nba-401937108",
+        "nba-401937110",
+        "nba-401937115",
+        "nba-401937113",
+        "nba-401937114",
+        "nba-401937116",
+        "nba-401937117",
+        "nba-401938765"
+      ]
     },
     {
       "id": "nba-50728431",
@@ -544,7 +918,10 @@
         }
       ],
       "players": [],
-      "game_ids": []
+      "game_ids": [
+        "nba-401938765",
+        "nba-401938680"
+      ]
     },
     {
       "id": "nba-50729591",
@@ -570,7 +947,9 @@
         }
       ],
       "players": [],
-      "game_ids": []
+      "game_ids": [
+        "nba-401937112"
+      ]
     },
     {
       "id": "nba-50729590",
@@ -596,7 +975,9 @@
         }
       ],
       "players": [],
-      "game_ids": []
+      "game_ids": [
+        "nba-401937117"
+      ]
     },
     {
       "id": "nba-50729589",
@@ -622,7 +1003,9 @@
         }
       ],
       "players": [],
-      "game_ids": []
+      "game_ids": [
+        "nba-401937110"
+      ]
     },
     {
       "id": "nba-50729588",
@@ -648,7 +1031,9 @@
         }
       ],
       "players": [],
-      "game_ids": []
+      "game_ids": [
+        "nba-401937114"
+      ]
     },
     {
       "id": "nba-50729587",
@@ -674,7 +1059,9 @@
         }
       ],
       "players": [],
-      "game_ids": []
+      "game_ids": [
+        "nba-401937107"
+      ]
     },
     {
       "id": "nba-50729586",
@@ -700,7 +1087,9 @@
         }
       ],
       "players": [],
-      "game_ids": []
+      "game_ids": [
+        "nba-401937113"
+      ]
     },
     {
       "id": "nba-50729585",
@@ -726,7 +1115,9 @@
         }
       ],
       "players": [],
-      "game_ids": []
+      "game_ids": [
+        "nba-401937109"
+      ]
     },
     {
       "id": "nba-50729584",
@@ -752,7 +1143,9 @@
         }
       ],
       "players": [],
-      "game_ids": []
+      "game_ids": [
+        "nba-401937116"
+      ]
     },
     {
       "id": "nba-50729583",
@@ -778,7 +1171,9 @@
         }
       ],
       "players": [],
-      "game_ids": []
+      "game_ids": [
+        "nba-401938765"
+      ]
     },
     {
       "id": "nba-50729582",
@@ -804,7 +1199,9 @@
         }
       ],
       "players": [],
-      "game_ids": []
+      "game_ids": [
+        "nba-401937111"
+      ]
     },
     {
       "id": "nba-50729581",
@@ -830,7 +1227,9 @@
         }
       ],
       "players": [],
-      "game_ids": []
+      "game_ids": [
+        "nba-401937108"
+      ]
     },
     {
       "id": "nba-50729580",
@@ -856,7 +1255,9 @@
         }
       ],
       "players": [],
-      "game_ids": []
+      "game_ids": [
+        "nba-401938680"
+      ]
     },
     {
       "id": "nba-50729579",
@@ -882,7 +1283,9 @@
         }
       ],
       "players": [],
-      "game_ids": []
+      "game_ids": [
+        "nba-401937115"
+      ]
     },
     {
       "id": "nba-50729115",
@@ -908,34 +1311,6 @@
         }
       ],
       "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nba-50727809",
-      "sport": "NBA",
-      "headline": "Celtics beat Hawks behind Jayson Tatum to reach NBA Cup final",
-      "summary": "Jayson Tatum scored 33 points, making a season-high seven 3-pointers, and the Celtics beat the Hawks 111-97 on Tuesday night to advance to the NBA Cup final, where they will face the Spurs at Hinkle Fieldhouse.",
-      "published": "2026-12-09T06:31:55Z",
-      "byline": "David Dennis Jr.",
-      "url": "https://www.espn.com/nba/story/_/id/50727809/boston-celtics-beat-atlanta-hawks-reach-nba-cup-final",
-      "image": "https://a.espncdn.com/photo/2026/1209/r1757576_600x400_3-2.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "2",
-          "abbr": "BOS",
-          "name": "Boston Celtics"
-        },
-        {
-          "espn_id": "1",
-          "abbr": "ATL",
-          "name": "Atlanta Hawks"
-        }
-      ],
-      "players": [
-        "Jayson Tatum"
-      ],
       "game_ids": []
     },
     {
@@ -965,206 +1340,6 @@
         "Victor Wembanyama",
         "Scotty Pippen Jr",
         "Stephon Castle"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nba-50723633",
-      "sport": "NBA",
-      "headline": "Grizzlies without Ty Jerome, Jerami Grant in NBA Cup semifinal vs. Spurs",
-      "summary": "Memphis Grizzlies guard Ty Jerome and forward Jerami Grant will miss Tuesday's NBA Cup semifinal against the San Antonio Spurs, the team announced.",
-      "published": "2026-12-09T02:57:31Z",
-      "byline": "Anthony Gharib",
-      "url": "https://www.espn.com/nba/story/_/id/50723633/grizzlies-jerome-hamstring-miss-nba-cup-semi-vs-spurs",
-      "image": "https://a.espncdn.com/photo/2026/1104/r1741065_600x400_3-2.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "29",
-          "abbr": "MEM",
-          "name": "Memphis Grizzlies"
-        }
-      ],
-      "players": [
-        "Ty Jerome",
-        "Tobias Harris",
-        "Luke Kornet"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nba-50727608",
-      "sport": "NBA",
-      "headline": "Boston Celtics vs. Atlanta Hawks: Game Highlights",
-      "summary": "Boston Celtics vs. Atlanta Hawks: Game Highlights",
-      "published": "2026-12-09T02:48:13Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50727608/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1208/67b82589bda246cdaa112071147cba8f1307/67b82589bda246cdaa112071147cba8f1307.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "2",
-          "abbr": "BOS",
-          "name": "Boston Celtics"
-        },
-        {
-          "espn_id": "1",
-          "abbr": "ATL",
-          "name": "Atlanta Hawks"
-        }
-      ],
-      "players": [
-        "Nickeil Alexander-Walker",
-        "Jayson Tatum",
-        "Payton Pritchard"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nba-50724837",
-      "sport": "NBA",
-      "headline": "What is the current state of potential NBA franchises in Las Vegas and Seattle?",
-      "summary": "What is the current state of potential NBA franchises in Las Vegas and Seattle?",
-      "published": "2026-12-08T21:45:23Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50724837/what-current-state-potential-nba-franchises-las-vegas-seattle",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1208/ss_20261208_162006500_3782448992/ss_20261208_162006500_3782448992.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nba-50723732",
-      "sport": "NBA",
-      "headline": "Continuance in Jeanie Buss lawsuit against siblings in Lakers sale",
-      "summary": "On Tuesday morning, Judge Lynn Healey Scaduto of the Superior Court of Los Angeles County ordered a continuance of hearing for Jeanie Buss' lawsuit against her siblings for voting to sell the Buss family trust's interest in the team without her consent.",
-      "published": "2026-12-08T21:36:19Z",
-      "byline": "Dave McMenamin",
-      "url": "https://www.espn.com/nba/story/_/id/50723732/buss-siblings-agree-sell-lakers-stake-amid-suit",
-      "image": "https://a.espncdn.com/photo/2026/1016/r1731443_600x400_3-2.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "13",
-          "abbr": "LAL",
-          "name": "Los Angeles Lakers"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nba-50724665",
-      "sport": "NBA",
-      "headline": "Scottie Barnes on tying the Raptors ' single-game scoring record",
-      "summary": "Scottie Barnes on tying the Raptors ' single-game scoring record",
-      "published": "2026-12-08T21:35:17Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50724665/scottie-barnes-tying-raptors-single-game-scoring-record",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1208/ss_20261208_154830393_3782425956/ss_20261208_154830393_3782425956.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "28",
-          "abbr": "TOR",
-          "name": "Toronto Raptors"
-        }
-      ],
-      "players": [
-        "Scottie Barnes"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nba-50724853",
-      "sport": "NBA",
-      "headline": "What will Jeanie Buss' role be after the Lakers sale?",
-      "summary": "What will Jeanie Buss' role be after the Lakers sale?",
-      "published": "2026-12-08T21:32:16Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50724853/what-jeanie-buss-role-lakers-sale",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1208/ss_20261208_162428273_3782451/ss_20261208_162428273_3782451.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "13",
-          "abbr": "LAL",
-          "name": "Los Angeles Lakers"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nba-50724546",
-      "sport": "NBA",
-      "headline": "Shams expects Wizards will trade Anthony Davis before deadline",
-      "summary": "Shams expects Wizards will trade Anthony Davis before deadline",
-      "published": "2026-12-08T21:26:20Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50724546/shams-expects-wizards-trade-anthony-davis-deadline",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1208/ss_20261208_153823704_3782410/ss_20261208_153823704_3782410.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "27",
-          "abbr": "WSH",
-          "name": "Washington Wizards"
-        }
-      ],
-      "players": [
-        "Anthony Davis"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nba-50723871",
-      "sport": "NBA",
-      "headline": "Haliburton to McAfee: Hopefully by end of the month, I can play normal minutes",
-      "summary": "Haliburton to McAfee: Hopefully by end of the month, I can play normal minutes",
-      "published": "2026-12-08T19:42:47Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50723871/hopefully-end-month-play-normal-minutes",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1208/ss_20261208_141243312_3782339881/ss_20261208_141243312_3782339881.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "11",
-          "abbr": "IND",
-          "name": "Indiana Pacers"
-        }
-      ],
-      "players": [
-        "Tyrese Haliburton"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nba-50723149",
-      "sport": "NBA",
-      "headline": "Fantasy basketball adds and NBA bets: Will Hawks contain Tatum in NBA Cup semis?",
-      "summary": "Eric Moody breaks down Tuesday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-      "published": "2026-12-08T18:13:46Z",
-      "byline": "Eric Moody",
-      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50723149/fantasy-basketball-tips-nba-betting-picks-today",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757319_1296x729_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [
-        "Devin Vassell",
-        "Aaron Wiggins",
-        "Kris Murray"
       ],
       "game_ids": []
     }

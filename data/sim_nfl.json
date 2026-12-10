@@ -1,9 +1,523 @@
 {
   "meta": {
     "league": "NFL",
-    "generated_at": "2026-12-09T16:46:40+00:00",
-    "schedule_date_et": "20261209",
-    "games": 0
+    "run_id": "20261210T054000",
+    "generated_at": "2026-12-10T05:40:00+00:00",
+    "iterations": 50000,
+    "schedule_date_et": "20261210",
+    "model_basis": "drive_based_points_baseline",
+    "constants": {
+      "home_adv_net": 1.8,
+      "shrink": 0.4,
+      "drives_mean": 11.0,
+      "strength_sd": 2.0,
+      "weather": {
+        "wind_start_mph": 10.0,
+        "wind_per_mph": 0.0035,
+        "wind_cap": 0.06,
+        "rain_per_inch": 0.35,
+        "rain_cap": 0.04,
+        "snow_per_inch": 0.5,
+        "snow_cap": 0.03,
+        "cold_below_32": 0.01,
+        "cold_below_20": 0.02,
+        "total_cap": 0.1,
+        "calibrated": false
+      }
+    },
+    "league_avg_ppg": 22.65933120401088,
+    "is_sample": false
   },
-  "games": []
+  "games": [
+    {
+      "id": "nfl-401873109",
+      "sport": "NFL",
+      "start_time": "2026-12-11T01:15Z",
+      "status": "pre",
+      "venue": {
+        "name": "Gillette Stadium",
+        "city": "Foxborough",
+        "state": "MA",
+        "indoor": false
+      },
+      "teams": {
+        "away": {
+          "espn_id": "16",
+          "name": "Minnesota Vikings",
+          "abbr": "MIN",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
+          "record": "9-3"
+        },
+        "home": {
+          "espn_id": "17",
+          "name": "New England Patriots",
+          "abbr": "NE",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+          "record": "7-5"
+        }
+      },
+      "simulation": {
+        "iterations": 50000,
+        "model_basis": "drive_based_points_baseline",
+        "win_prob": {
+          "away": 0.44474,
+          "home": 0.55104,
+          "tie": 0.00422
+        },
+        "overtime_prob": 0.06014,
+        "score_mean": {
+          "away": 19.8346,
+          "home": 21.54216
+        },
+        "score_median": {
+          "away": 20.0,
+          "home": 21.0
+        },
+        "regulation_score_mean": {
+          "away": 19.69972,
+          "home": 21.39414
+        },
+        "total_mean": 41.37676,
+        "margin_mean": 1.70756,
+        "percentiles": {
+          "away_points": {
+            "p10": 9.0,
+            "p25": 13.0,
+            "p50": 20.0,
+            "p75": 26.0,
+            "p90": 32.0
+          },
+          "home_points": {
+            "p10": 10.0,
+            "p25": 14.0,
+            "p50": 21.0,
+            "p75": 28.0,
+            "p90": 35.0
+          },
+          "total_points": {
+            "p10": 24.0,
+            "p25": 32.0,
+            "p50": 41.0,
+            "p75": 50.0,
+            "p90": 60.0
+          },
+          "margin": {
+            "p10": -15.0,
+            "p25": -7.0,
+            "p50": 3.0,
+            "p75": 11.0,
+            "p90": 18.0
+          }
+        },
+        "dist": {
+          "margin": {
+            "step": 1.0,
+            "lo": -56.0,
+            "n": 114,
+            "cdf": [
+              0.0,
+              4e-05,
+              4e-05,
+              4e-05,
+              4e-05,
+              4e-05,
+              4e-05,
+              4e-05,
+              0.0001,
+              0.00012,
+              0.00018,
+              0.00022,
+              0.00034,
+              0.0004,
+              0.00054,
+              0.00074,
+              0.00094,
+              0.00106,
+              0.00152,
+              0.00202,
+              0.00238,
+              0.00284,
+              0.0038,
+              0.0047,
+              0.00524,
+              0.00666,
+              0.00834,
+              0.0097,
+              0.0117,
+              0.01568,
+              0.01794,
+              0.0205,
+              0.02604,
+              0.03214,
+              0.03562,
+              0.04196,
+              0.05392,
+              0.06112,
+              0.06782,
+              0.08276,
+              0.09822,
+              0.1061,
+              0.1214,
+              0.14484,
+              0.15882,
+              0.17198,
+              0.20248,
+              0.22776,
+              0.2401,
+              0.26726,
+              0.31632,
+              0.33314,
+              0.35494,
+              0.40668,
+              0.43138,
+              0.44474,
+              0.44896,
+              0.48352,
+              0.4978,
+              0.52876,
+              0.57402,
+              0.59816,
+              0.63396,
+              0.67182,
+              0.70562,
+              0.72008,
+              0.74316,
+              0.77988,
+              0.7966,
+              0.8105,
+              0.8377,
+              0.85832,
+              0.86652,
+              0.88192,
+              0.90272,
+              0.911,
+              0.91882,
+              0.93352,
+              0.94396,
+              0.9483,
+              0.95678,
+              0.96606,
+              0.96922,
+              0.973,
+              0.97926,
+              0.9825,
+              0.98432,
+              0.98756,
+              0.99074,
+              0.992,
+              0.9933,
+              0.99494,
+              0.996,
+              0.99648,
+              0.9975,
+              0.99824,
+              0.99846,
+              0.99876,
+              0.99926,
+              0.99936,
+              0.99948,
+              0.99964,
+              0.99974,
+              0.99976,
+              0.99976,
+              0.9998,
+              0.99984,
+              0.99984,
+              0.9999,
+              0.99992,
+              0.99994,
+              0.99998,
+              1.0,
+              1.0
+            ]
+          },
+          "total": {
+            "step": 1.0,
+            "lo": 2.0,
+            "n": 104,
+            "cdf": [
+              0.0,
+              0.00044,
+              0.00044,
+              0.00044,
+              0.00114,
+              0.00166,
+              0.00166,
+              0.00372,
+              0.0064,
+              0.0064,
+              0.00842,
+              0.01352,
+              0.01424,
+              0.01656,
+              0.0257,
+              0.03302,
+              0.0344,
+              0.0442,
+              0.05688,
+              0.06098,
+              0.06982,
+              0.09408,
+              0.10692,
+              0.11422,
+              0.13814,
+              0.16304,
+              0.16982,
+              0.19212,
+              0.22782,
+              0.2445,
+              0.26092,
+              0.29856,
+              0.32594,
+              0.34106,
+              0.3732,
+              0.41582,
+              0.43614,
+              0.4591,
+              0.49966,
+              0.52792,
+              0.54364,
+              0.57952,
+              0.6157,
+              0.63244,
+              0.65688,
+              0.6899,
+              0.7108,
+              0.72652,
+              0.75372,
+              0.77976,
+              0.79432,
+              0.81136,
+              0.8351,
+              0.84998,
+              0.85994,
+              0.87732,
+              0.8923,
+              0.89994,
+              0.91184,
+              0.9245,
+              0.9313,
+              0.9374,
+              0.94696,
+              0.95394,
+              0.95872,
+              0.96482,
+              0.97076,
+              0.97408,
+              0.97666,
+              0.98016,
+              0.98344,
+              0.98528,
+              0.98786,
+              0.98994,
+              0.9911,
+              0.99218,
+              0.99368,
+              0.99508,
+              0.99558,
+              0.99632,
+              0.9971,
+              0.9975,
+              0.9979,
+              0.99838,
+              0.99868,
+              0.99886,
+              0.99906,
+              0.99922,
+              0.99932,
+              0.99944,
+              0.99968,
+              0.99972,
+              0.99976,
+              0.99976,
+              0.9998,
+              0.99982,
+              0.99984,
+              0.9999,
+              0.9999,
+              0.99992,
+              0.99994,
+              0.99998,
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "game_script": {
+          "one_score_within_8": 0.47786,
+          "multi_score_9_plus": 0.52214,
+          "blowout_14_plus": 0.3109,
+          "blowout_17_plus": 0.21624,
+          "overtime": 0.06014
+        },
+        "top_scorelines": [
+          {
+            "away": 23,
+            "home": 17,
+            "prob": 0.00772
+          },
+          {
+            "away": 20,
+            "home": 17,
+            "prob": 0.00746
+          },
+          {
+            "away": 13,
+            "home": 17,
+            "prob": 0.00708
+          },
+          {
+            "away": 13,
+            "home": 24,
+            "prob": 0.00688
+          },
+          {
+            "away": 20,
+            "home": 24,
+            "prob": 0.00658
+          }
+        ],
+        "total_distribution": [
+          {
+            "range": "0-9",
+            "prob": 0.00372
+          },
+          {
+            "range": "10-19",
+            "prob": 0.04048
+          },
+          {
+            "range": "20-29",
+            "prob": 0.14792
+          },
+          {
+            "range": "30-39",
+            "prob": 0.26698
+          },
+          {
+            "range": "40-49",
+            "prob": 0.26742
+          },
+          {
+            "range": "50-59",
+            "prob": 0.17342
+          },
+          {
+            "range": "60-69",
+            "prob": 0.07414
+          },
+          {
+            "range": "70-79",
+            "prob": 0.021
+          },
+          {
+            "range": "80-89",
+            "prob": 0.00414
+          },
+          {
+            "range": "90-99",
+            "prob": 0.00068
+          },
+          {
+            "range": "100-109",
+            "prob": 0.0001
+          }
+        ],
+        "inputs": {
+          "expected_points_before_noise": {
+            "away": 19.736941840466308,
+            "home": 21.36263949747116
+          },
+          "season_ppg": {
+            "away": 19.736098980490006,
+            "home": 24.21242959462869
+          },
+          "season_papg": {
+            "away": 17.445079969160204,
+            "home": 23.961914488290795
+          },
+          "league_avg_ppg": 22.65933120401088,
+          "games_played": {
+            "away": 12.0,
+            "home": 12.0
+          },
+          "injury_adjustment": {
+            "away": {
+              "pts_delta": -1.05,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [
+                "Isaiah Rodgers",
+                "Myles Price"
+              ],
+              "q_starters": [
+                "Blake Cashman"
+              ]
+            },
+            "home": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            }
+          }
+        }
+      },
+      "lineups": null,
+      "weather": {
+        "game_id": "nfl-401873109",
+        "venue": "Gillette Stadium",
+        "city": "Foxborough",
+        "state": "MA",
+        "roof": "outdoor",
+        "indoor": false,
+        "source": "Open-Meteo",
+        "available": true,
+        "affects_model": true,
+        "forecast_hour_utc": "2026-12-11T01:00",
+        "location_match": {
+          "lat": 42.06538,
+          "lon": -71.24783,
+          "state_match": true,
+          "matched": "Foxborough, Massachusetts, US"
+        },
+        "temp_f": 38.9,
+        "feels_like_f": 33.4,
+        "wind_mph": 4.7,
+        "gust_mph": 11.0,
+        "wind_dir_deg": 52,
+        "wind_dir": "NE",
+        "precip_prob_pct": 2,
+        "precip_in": 0.0,
+        "snow_in": 0.0,
+        "condition": "Overcast",
+        "notes": [
+          "Mild conditions: no meaningful weather penalty expected."
+        ],
+        "fetched_at": "2026-12-10T05:37:01+00:00",
+        "model_adjustment": {
+          "applied": true,
+          "scoring_multiplier": 1.0,
+          "components": {
+            "effective_wind_mph": 6.590000000000001,
+            "wind": 0.0,
+            "rain": 0.0,
+            "snow": 0.0,
+            "cold": 0.0,
+            "total_reduction": 0.0
+          },
+          "assumptions": "General football rules of thumb, not yet calibrated against results"
+        }
+      },
+      "props": [],
+      "news_ids": [],
+      "data_gaps": [
+        "QB and starter injury adjustments use heuristic point weights rather than player-level EPA",
+        "Rest days / bye weeks / short weeks / travel not yet included",
+        "Pass vs. rush matchup and turnover effects not modeled: opponent yardage allowed is unavailable from this source, so defense is measured by points allowed",
+        "Possessions per team per game assumed at 11 (not in our data)"
+      ]
+    }
+  ]
 }

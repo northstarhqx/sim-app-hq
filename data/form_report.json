@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:49:14",
+  "generated_at": "2026-12-10T05:43:15",
   "reports": [
     {
       "league": "NBA",
@@ -151,13 +151,13 @@
     },
     {
       "league": "NHL",
-      "games": 2297,
+      "games": 2300,
       "variants": {
         "A": {
-          "n": 2141,
-          "brier": 0.2509,
-          "log_loss": 0.6968,
-          "accuracy": 0.5493,
+          "n": 2144,
+          "brier": 0.2507,
+          "log_loss": 0.6965,
+          "accuracy": 0.5499,
           "total_mae": 1.88,
           "total_bias": 0.0,
           "margin_mae": 2.17,
@@ -165,58 +165,58 @@
           "vs_A": null
         },
         "B": {
-          "n": 2141,
-          "brier": 0.2528,
-          "log_loss": 0.7013,
-          "accuracy": 0.5539,
+          "n": 2144,
+          "brier": 0.2526,
+          "log_loss": 0.7008,
+          "accuracy": 0.5546,
           "total_mae": 1.88,
-          "total_bias": -0.0,
+          "total_bias": -0.01,
           "margin_mae": 2.18,
-          "margin_bias": -0.07,
+          "margin_bias": -0.08,
           "vs_A": {
-            "n": 2141,
-            "mean_gain_per_game": -0.00193,
+            "n": 2144,
+            "mean_gain_per_game": -0.00185,
             "ci90": [
-              -0.00389,
-              -0.0001
+              -0.00378,
+              -5e-05
             ],
-            "p_new_better": 0.042
+            "p_new_better": 0.045
           }
         },
         "C": {
-          "n": 2141,
-          "brier": 0.2523,
-          "log_loss": 0.7002,
-          "accuracy": 0.5535,
+          "n": 2144,
+          "brier": 0.252,
+          "log_loss": 0.6997,
+          "accuracy": 0.5541,
           "total_mae": 1.89,
           "total_bias": -0.0,
           "margin_mae": 2.17,
           "margin_bias": -0.06,
           "vs_A": {
-            "n": 2141,
-            "mean_gain_per_game": -0.00138,
+            "n": 2144,
+            "mean_gain_per_game": -0.0013,
             "ci90": [
-              -0.00337,
-              0.00046
+              -0.00323,
+              0.00051
             ],
-            "p_new_better": 0.106
+            "p_new_better": 0.117
           }
         },
         "D": {
-          "n": 2093,
-          "brier": 0.2466,
-          "log_loss": 0.6863,
-          "accuracy": 0.5432,
+          "n": 2096,
+          "brier": 0.2465,
+          "log_loss": 0.686,
+          "accuracy": 0.5439,
           "total_mae": 1.87,
           "total_bias": -0.01,
           "margin_mae": 2.16,
-          "margin_bias": -0.05,
+          "margin_bias": -0.06,
           "vs_A": {
-            "n": 2093,
-            "mean_gain_per_game": 0.00434,
+            "n": 2096,
+            "mean_gain_per_game": 0.00432,
             "ci90": [
-              0.00272,
-              0.00592
+              0.00269,
+              0.00594
             ],
             "p_new_better": 1.0
           }
@@ -225,7 +225,7 @@
     },
     {
       "league": "NCAAB",
-      "games": 256,
+      "games": 259,
       "variants": {
         "A": {
           "n": 26,

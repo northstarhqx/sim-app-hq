@@ -2,64 +2,336 @@
   "meta": {
     "league": "NCAAB",
     "source": "Open-Meteo (free, no key)",
-    "fetched_at": "2026-12-09T16:46:34+00:00"
+    "fetched_at": "2026-12-10T05:39:31+00:00"
   },
   "games": {
-    "ncaab-401909712": {
-      "game_id": "ncaab-401909712",
-      "venue": "PPG Paints Arena",
-      "city": "Pittsburgh",
-      "state": "PA",
+    "ncaab-401917565": {
+      "game_id": "ncaab-401917565",
+      "venue": "Chiles Center",
+      "city": "Portland",
+      "state": "OR",
       "roof": "indoor",
       "indoor": true,
       "source": "Open-Meteo",
       "available": true,
       "affects_model": false,
-      "forecast_hour_utc": "2026-12-09T23:00",
+      "forecast_hour_utc": "2026-12-10T21:00",
       "location_match": {
-        "lat": 40.44062,
-        "lon": -79.99589,
+        "lat": 45.52345,
+        "lon": -122.67621,
         "state_match": true,
-        "matched": "Pittsburgh, Pennsylvania, US"
+        "matched": "Portland, Oregon, US"
       },
-      "temp_f": 39.0,
-      "feels_like_f": 34.0,
-      "wind_mph": 3.8,
-      "gust_mph": 5.6,
-      "wind_dir_deg": 98,
-      "wind_dir": "E",
-      "precip_prob_pct": 1,
+      "temp_f": 46.1,
+      "feels_like_f": 39.9,
+      "wind_mph": 10.3,
+      "gust_mph": 26.8,
+      "wind_dir_deg": 272,
+      "wind_dir": "W",
+      "precip_prob_pct": 92,
+      "precip_in": 0.169,
+      "snow_in": 0.0,
+      "condition": "Rain",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-10T05:37:02+00:00"
+    },
+    "ncaab-401926205": {
+      "game_id": "ncaab-401926205",
+      "available": false,
+      "roof": "unknown",
+      "notes": [
+        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
+      ]
+    },
+    "ncaab-401924269": {
+      "game_id": "ncaab-401924269",
+      "available": false,
+      "roof": "unknown",
+      "notes": [
+        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
+      ]
+    },
+    "ncaab-401921110": {
+      "game_id": "ncaab-401921110",
+      "available": false,
+      "roof": "unknown",
+      "notes": [
+        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
+      ]
+    },
+    "ncaab-401920926": {
+      "game_id": "ncaab-401920926",
+      "available": false,
+      "roof": "unknown",
+      "notes": [
+        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
+      ]
+    },
+    "ncaab-401920697": {
+      "game_id": "ncaab-401920697",
+      "available": false,
+      "roof": "unknown",
+      "notes": [
+        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
+      ]
+    },
+    "ncaab-401920385": {
+      "game_id": "ncaab-401920385",
+      "available": false,
+      "roof": "unknown",
+      "notes": [
+        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
+      ]
+    },
+    "ncaab-401918459": {
+      "game_id": "ncaab-401918459",
+      "venue": "Bob Carpenter Center",
+      "city": "Newark",
+      "state": "DE",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-11T00:00",
+      "location_match": {
+        "lat": 39.68372,
+        "lon": -75.74966,
+        "state_match": true,
+        "matched": "Newark, Delaware, US"
+      },
+      "temp_f": 47.0,
+      "feels_like_f": 43.2,
+      "wind_mph": 4.7,
+      "gust_mph": 8.5,
+      "wind_dir_deg": 14,
+      "wind_dir": "NNE",
+      "precip_prob_pct": 4,
       "precip_in": 0.0,
       "snow_in": 0.0,
       "condition": "Overcast",
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-09T16:46:32+00:00"
+      "fetched_at": "2026-12-10T05:39:04+00:00"
     },
-    "ncaab-401921886": {
-      "game_id": "ncaab-401921886",
-      "venue": "XFINITY Center",
-      "city": "College Park",
-      "state": "MD",
+    "ncaab-401911206": {
+      "game_id": "ncaab-401911206",
+      "venue": "Rose Hill Gym",
+      "city": "Bronx",
+      "state": "NY",
       "roof": "indoor",
       "indoor": true,
       "source": "Open-Meteo",
       "available": true,
       "affects_model": false,
-      "forecast_hour_utc": "2026-12-10T01:00",
+      "forecast_hour_utc": "2026-12-11T00:00",
       "location_match": {
-        "lat": 38.98067,
-        "lon": -76.93692,
+        "lat": 40.93815,
+        "lon": -73.83208,
         "state_match": true,
-        "matched": "College Park, Maryland, US"
+        "matched": "Bronxville, New York, US"
       },
-      "temp_f": 43.7,
-      "feels_like_f": 40.1,
-      "wind_mph": 0.8,
-      "gust_mph": 3.6,
-      "wind_dir_deg": 316,
+      "temp_f": 44.2,
+      "feels_like_f": 39.9,
+      "wind_mph": 4.7,
+      "gust_mph": 11.9,
+      "wind_dir_deg": 70,
+      "wind_dir": "ENE",
+      "precip_prob_pct": 4,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-10T05:39:04+00:00"
+    },
+    "ncaab-401909778": {
+      "game_id": "ncaab-401909778",
+      "venue": "Carver-Hawkeye Arena",
+      "city": "Iowa City",
+      "state": "IA",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-11T00:00",
+      "location_match": {
+        "lat": 41.66113,
+        "lon": -91.53017,
+        "state_match": true,
+        "matched": "Iowa City, Iowa, US"
+      },
+      "temp_f": 33.0,
+      "feels_like_f": 26.3,
+      "wind_mph": 5.8,
+      "gust_mph": 14.1,
+      "wind_dir_deg": 289,
+      "wind_dir": "WNW",
+      "precip_prob_pct": 0,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Clear",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-10T05:39:05+00:00"
+    },
+    "ncaab-401925034": {
+      "game_id": "ncaab-401925034",
+      "venue": "Townsley Law Arena",
+      "city": "Lake Charles",
+      "state": "LA",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-11T00:00",
+      "location_match": {
+        "lat": 30.21309,
+        "lon": -93.2044,
+        "state_match": true,
+        "matched": "Lake Charles, Louisiana, US"
+      },
+      "temp_f": 54.0,
+      "feels_like_f": 48.0,
+      "wind_mph": 6.8,
+      "gust_mph": 14.1,
+      "wind_dir_deg": 314,
       "wind_dir": "NW",
+      "precip_prob_pct": 0,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Clear",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-10T05:39:06+00:00"
+    },
+    "ncaab-401927868": {
+      "game_id": "ncaab-401927868",
+      "venue": "Rolle Activity Center",
+      "city": "Flagstaff",
+      "state": "AZ",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-11T01:00",
+      "location_match": {
+        "lat": 35.19807,
+        "lon": -111.65127,
+        "state_match": true,
+        "matched": "Flagstaff, Arizona, US"
+      },
+      "temp_f": 39.7,
+      "feels_like_f": 31.6,
+      "wind_mph": 5.6,
+      "gust_mph": 7.4,
+      "wind_dir_deg": 88,
+      "wind_dir": "E",
+      "precip_prob_pct": 0,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Clear",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-10T05:39:06+00:00"
+    },
+    "ncaab-401927394": {
+      "game_id": "ncaab-401927394",
+      "venue": "Burr Gymnasium",
+      "city": "Washington",
+      "state": "DC",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-11T01:00",
+      "location_match": {
+        "lat": 38.89511,
+        "lon": -77.03637,
+        "state_match": true,
+        "matched": "Washington D.C., District of Columbia, US"
+      },
+      "temp_f": 46.6,
+      "feels_like_f": 41.7,
+      "wind_mph": 4.5,
+      "gust_mph": 7.6,
+      "wind_dir_deg": 46,
+      "wind_dir": "NE",
+      "precip_prob_pct": 3,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-10T05:39:07+00:00"
+    },
+    "ncaab-401921100": {
+      "game_id": "ncaab-401921100",
+      "venue": "Tudor Fieldhouse",
+      "city": "Houston",
+      "state": "TX",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-11T01:00",
+      "location_match": {
+        "lat": 29.76328,
+        "lon": -95.36327,
+        "state_match": true,
+        "matched": "Houston, Texas, US"
+      },
+      "temp_f": 51.5,
+      "feels_like_f": 45.4,
+      "wind_mph": 5.5,
+      "gust_mph": 12.1,
+      "wind_dir_deg": 330,
+      "wind_dir": "NNW",
+      "precip_prob_pct": 0,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Clear",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-10T05:39:07+00:00"
+    },
+    "ncaab-401920852": {
+      "game_id": "ncaab-401920852",
+      "venue": "Lee & Penny Anderson Arena",
+      "city": "Saint Paul",
+      "state": "MN",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-11T01:00",
+      "location_match": {
+        "lat": 44.94441,
+        "lon": -93.09327,
+        "state_match": true,
+        "matched": "Saint Paul, Minnesota, US"
+      },
+      "temp_f": 31.5,
+      "feels_like_f": 25.8,
+      "wind_mph": 2.8,
+      "gust_mph": 2.9,
+      "wind_dir_deg": 244,
+      "wind_dir": "WSW",
       "precip_prob_pct": 0,
       "precip_in": 0.0,
       "snow_in": 0.0,
@@ -67,30 +339,94 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-09T16:46:33+00:00"
+      "fetched_at": "2026-12-10T05:39:08+00:00"
     },
-    "ncaab-401921743": {
-      "game_id": "ncaab-401921743",
-      "venue": "Marriott Center",
-      "city": "Provo",
+    "ncaab-401911341": {
+      "game_id": "ncaab-401911341",
+      "venue": "F&M Bank Arena",
+      "city": "Clarksville",
+      "state": "TN",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-11T01:00",
+      "location_match": {
+        "lat": 36.52977,
+        "lon": -87.35945,
+        "state_match": true,
+        "matched": "Clarksville, Tennessee, US"
+      },
+      "temp_f": 41.5,
+      "feels_like_f": 31.7,
+      "wind_mph": 16.5,
+      "gust_mph": 35.8,
+      "wind_dir_deg": 301,
+      "wind_dir": "WNW",
+      "precip_prob_pct": 34,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-10T05:39:09+00:00"
+    },
+    "ncaab-401925944": {
+      "game_id": "ncaab-401925944",
+      "venue": "Burns Arena",
+      "city": "St. George",
       "state": "UT",
       "roof": "indoor",
       "indoor": true,
       "source": "Open-Meteo",
       "available": true,
       "affects_model": false,
-      "forecast_hour_utc": "2026-12-10T03:00",
+      "forecast_hour_utc": "2026-12-11T02:00",
       "location_match": {
-        "lat": 40.23384,
-        "lon": -111.65853,
+        "lat": 37.10415,
+        "lon": -113.58412,
         "state_match": true,
-        "matched": "Provo, Utah, US"
+        "matched": "St. George, Utah, US"
       },
-      "temp_f": 35.5,
-      "feels_like_f": 28.3,
-      "wind_mph": 5.2,
-      "gust_mph": 5.4,
-      "wind_dir_deg": 112,
+      "temp_f": 51.9,
+      "feels_like_f": 45.8,
+      "wind_mph": 2.0,
+      "gust_mph": 2.0,
+      "wind_dir_deg": 53,
+      "wind_dir": "NE",
+      "precip_prob_pct": 0,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Clear",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-10T05:39:09+00:00"
+    },
+    "ncaab-401920161": {
+      "game_id": "ncaab-401920161",
+      "venue": "Reed Gym",
+      "city": "Pocatello",
+      "state": "ID",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-11T02:00",
+      "location_match": {
+        "lat": 42.8713,
+        "lon": -112.44553,
+        "state_match": true,
+        "matched": "Pocatello, Idaho, US"
+      },
+      "temp_f": 41.2,
+      "feels_like_f": 27.6,
+      "wind_mph": 20.6,
+      "gust_mph": 25.5,
+      "wind_dir_deg": 123,
       "wind_dir": "ESE",
       "precip_prob_pct": 1,
       "precip_in": 0.0,
@@ -99,7 +435,15 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-09T16:46:34+00:00"
+      "fetched_at": "2026-12-10T05:39:10+00:00"
+    },
+    "ncaab-401918060": {
+      "game_id": "ncaab-401918060",
+      "available": false,
+      "roof": "unknown",
+      "notes": [
+        "Weather fetch failed: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
+      ]
     }
   }
 }
