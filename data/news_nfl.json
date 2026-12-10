@@ -2,11 +2,238 @@
   "meta": {
     "league": "NFL",
     "source": "ESPN public news feed",
-    "fetched_at": "2026-12-10T20:16:42+00:00",
+    "fetched_at": "2026-12-10T20:37:07+00:00",
     "count": 35,
     "matched_to_schedule": 7
   },
   "articles": [
+    {
+      "id": "nfl-50744032",
+      "sport": "NFL",
+      "headline": "How Kansas City Chiefs QB Patrick Mahomes became the NFL's toughest QB to sack",
+      "summary": "Mahomes has been pressured on 35% of his dropbacks this season, yet has been sacked a league-low 14 times.",
+      "published": "2026-12-10T20:13:10Z",
+      "byline": "Nate Taylor",
+      "url": "https://www.espn.com/nfl/story/_/id/50744032/chiefs-qb-patrick-mahomes-sacks-pressure-legs-injury",
+      "image": "https://a.espncdn.com/photo/2026/1210/r1758324_608x342_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "12",
+          "abbr": "KC",
+          "name": "Kansas City Chiefs"
+        }
+      ],
+      "players": [
+        "Patrick Mahomes"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50718091",
+      "sport": "NFL",
+      "headline": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
+      "summary": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
+      "published": "2026-12-10T20:10:23Z",
+      "byline": "Anthony Gharib",
+      "url": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms",
+      "image": "https://a.espncdn.com/photo/2026/1208/wk14-uniforms-16x9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "22",
+          "abbr": "ARI",
+          "name": "Arizona Cardinals"
+        },
+        {
+          "espn_id": "1",
+          "abbr": "ATL",
+          "name": "Atlanta Falcons"
+        },
+        {
+          "espn_id": "33",
+          "abbr": "BAL",
+          "name": "Baltimore Ravens"
+        },
+        {
+          "espn_id": "2",
+          "abbr": "BUF",
+          "name": "Buffalo Bills"
+        },
+        {
+          "espn_id": "29",
+          "abbr": "CAR",
+          "name": "Carolina Panthers"
+        },
+        {
+          "espn_id": "3",
+          "abbr": "CHI",
+          "name": "Chicago Bears"
+        },
+        {
+          "espn_id": "4",
+          "abbr": "CIN",
+          "name": "Cincinnati Bengals"
+        },
+        {
+          "espn_id": "5",
+          "abbr": "CLE",
+          "name": "Cleveland Browns"
+        },
+        {
+          "espn_id": "6",
+          "abbr": "DAL",
+          "name": "Dallas Cowboys"
+        },
+        {
+          "espn_id": "7",
+          "abbr": "DEN",
+          "name": "Denver Broncos"
+        },
+        {
+          "espn_id": "8",
+          "abbr": "DET",
+          "name": "Detroit Lions"
+        },
+        {
+          "espn_id": "9",
+          "abbr": "GB",
+          "name": "Green Bay Packers"
+        },
+        {
+          "espn_id": "34",
+          "abbr": "HOU",
+          "name": "Houston Texans"
+        },
+        {
+          "espn_id": "11",
+          "abbr": "IND",
+          "name": "Indianapolis Colts"
+        },
+        {
+          "espn_id": "30",
+          "abbr": "JAX",
+          "name": "Jacksonville Jaguars"
+        },
+        {
+          "espn_id": "12",
+          "abbr": "KC",
+          "name": "Kansas City Chiefs"
+        },
+        {
+          "espn_id": "13",
+          "abbr": "LV",
+          "name": "Las Vegas Raiders"
+        },
+        {
+          "espn_id": "24",
+          "abbr": "LAC",
+          "name": "Los Angeles Chargers"
+        },
+        {
+          "espn_id": "14",
+          "abbr": "LAR",
+          "name": "Los Angeles Rams"
+        },
+        {
+          "espn_id": "15",
+          "abbr": "MIA",
+          "name": "Miami Dolphins"
+        },
+        {
+          "espn_id": "16",
+          "abbr": "MIN",
+          "name": "Minnesota Vikings"
+        },
+        {
+          "espn_id": "17",
+          "abbr": "NE",
+          "name": "New England Patriots"
+        },
+        {
+          "espn_id": "18",
+          "abbr": "NO",
+          "name": "New Orleans Saints"
+        },
+        {
+          "espn_id": "19",
+          "abbr": "NYG",
+          "name": "New York Giants"
+        },
+        {
+          "espn_id": "20",
+          "abbr": "NYJ",
+          "name": "New York Jets"
+        },
+        {
+          "espn_id": "21",
+          "abbr": "PHI",
+          "name": "Philadelphia Eagles"
+        },
+        {
+          "espn_id": "23",
+          "abbr": "PIT",
+          "name": "Pittsburgh Steelers"
+        },
+        {
+          "espn_id": "25",
+          "abbr": "SF",
+          "name": "San Francisco 49ers"
+        },
+        {
+          "espn_id": "26",
+          "abbr": "SEA",
+          "name": "Seattle Seahawks"
+        },
+        {
+          "espn_id": "27",
+          "abbr": "TB",
+          "name": "Tampa Bay Buccaneers"
+        },
+        {
+          "espn_id": "10",
+          "abbr": "TEN",
+          "name": "Tennessee Titans"
+        },
+        {
+          "espn_id": "28",
+          "abbr": "WSH",
+          "name": "Washington Commanders"
+        }
+      ],
+      "players": [],
+      "game_ids": [
+        "nfl-401873109"
+      ]
+    },
+    {
+      "id": "nfl-50744279",
+      "sport": "NFL",
+      "headline": "Josh Allen returns to Lambeau Field for the first time since his rookie year as Bills visit Packers",
+      "summary": "\u2014 Buffalo Bills quarterback Josh Allen\u2019s first game at Lambeau Field since his rookie season eight years ago gives him a chance to break out of his recent funk and hinder the Green Bay Packers\u2019 playoff drive.",
+      "published": "2026-12-10T20:01:33Z",
+      "byline": null,
+      "url": "http://www.espn.com/nfl/preview?gameId=401873122",
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873122.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "9",
+          "abbr": "GB",
+          "name": "Green Bay Packers"
+        },
+        {
+          "espn_id": "2",
+          "abbr": "BUF",
+          "name": "Buffalo Bills"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
     {
       "id": "nfl-50744069",
       "sport": "NFL",
@@ -839,29 +1066,6 @@
       ]
     },
     {
-      "id": "nfl-50735392",
-      "sport": "NFL",
-      "headline": "Sources: Jalen Hurts visits Eagles' facility again, takes part in some meetings",
-      "summary": "Jalen Hurts appeared at the Eagles' practice facility Wednesday, sources said, as he continues to recover after an October diagnosis of blood clots in his lungs.",
-      "published": "2026-12-10T01:20:20Z",
-      "byline": "Tim McManus",
-      "url": "https://www.espn.com/nfl/story/_/id/50735392/sources-jalen-hurts-visits-eagles-practice-facility",
-      "image": "https://a.espncdn.com/photo/2026/0913/r1716029_600x600_1-1.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "21",
-          "abbr": "PHI",
-          "name": "Philadelphia Eagles"
-        }
-      ],
-      "players": [
-        "Jalen Hurts"
-      ],
-      "game_ids": []
-    },
-    {
       "id": "nfl-50735695",
       "sport": "NFL",
       "headline": "Raiders' Brock Bowers (ankle) expected to play vs. Chargers, Klint Kubiak says",
@@ -884,58 +1088,6 @@
         "Maxx Crosby"
       ],
       "game_ids": []
-    },
-    {
-      "id": "nfl-50735552",
-      "sport": "NFL",
-      "headline": "With Penei Sewell sidelined, Lions put faith in Larry Borom to fill All-Pro void",
-      "summary": "After losing Penei Sewell, the Lions are confident veteran Larry Borom can be a capable replacement as the team prepares to face Tennessee on Sunday.",
-      "published": "2026-12-09T23:03:50Z",
-      "byline": "Eric Woodyard",
-      "url": "https://www.espn.com/nfl/story/_/id/50735552/with-penei-sewell-lions-turn-larry-borom-fill-void",
-      "image": "https://a.espncdn.com/photo/2026/1209/r1757913_2_600x400_3-2.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "8",
-          "abbr": "DET",
-          "name": "Detroit Lions"
-        }
-      ],
-      "players": [
-        "Penei Sewell",
-        "Larry Borom"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50735437",
-      "sport": "NFL",
-      "headline": "Back with Minnesota, Kirk Cousins hoping 2nd time is the charm as Vikings visit Patriots",
-      "summary": "\u2014 Kirk Cousins is about to experience d\u00e9j\u00e0 vu for the second time this season.",
-      "published": "2026-12-09T22:29:36Z",
-      "byline": null,
-      "url": "http://www.espn.com/nfl/preview?gameId=401873109",
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873109.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "17",
-          "abbr": "NE",
-          "name": "New England Patriots"
-        },
-        {
-          "espn_id": "16",
-          "abbr": "MIN",
-          "name": "Minnesota Vikings"
-        }
-      ],
-      "players": [],
-      "game_ids": [
-        "nfl-401873109"
-      ]
     }
   ]
 }

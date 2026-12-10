@@ -2,7 +2,7 @@
   "meta": {
     "league": "NBA",
     "source": "ESPN public roster, depthchart & injuries feeds",
-    "fetched_at": "2026-12-10T20:16:14+00:00",
+    "fetched_at": "2026-12-10T20:36:50+00:00",
     "teams": 26
   },
   "teams": {
@@ -1584,7 +1584,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Out",
-          "note": "Cunningham (knee) is out for Thursday's matchup against the 76ers, Hunter Patterson of The Athletic reports."
+          "note": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN."
         },
         {
           "espn_id": "4684742",
@@ -5209,7 +5209,7 @@
       "counts": {
         "total": 17,
         "starters": 5,
-        "injured_or_flagged": 1
+        "injured_or_flagged": 2
       },
       "players": [
         {
@@ -5280,6 +5280,20 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Healthy",
+          "note": null
+        },
+        {
+          "espn_id": "3913174",
+          "name": "Luke Kennard",
+          "short_name": "L. Kennard",
+          "jersey": "8",
+          "pos": "G",
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3913174.png",
+          "starter": false,
+          "depth_slot": "SG",
+          "depth_rank": 2,
+          "pp_unit": null,
+          "status": "Day-To-Day",
           "note": null
         },
         {
@@ -5376,20 +5390,6 @@
           "starter": false,
           "depth_slot": null,
           "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "3913174",
-          "name": "Luke Kennard",
-          "short_name": "L. Kennard",
-          "jersey": "8",
-          "pos": "G",
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3913174.png",
-          "starter": false,
-          "depth_slot": "SG",
-          "depth_rank": 2,
           "pp_unit": null,
           "status": "Healthy",
           "note": null

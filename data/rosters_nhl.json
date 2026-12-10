@@ -2,7 +2,7 @@
   "meta": {
     "league": "NHL",
     "source": "ESPN public roster, depthchart & injuries feeds",
-    "fetched_at": "2026-12-10T20:16:26+00:00",
+    "fetched_at": "2026-12-10T20:36:56+00:00",
     "teams": 22
   },
   "teams": {
@@ -4663,7 +4663,7 @@
       "abbr": "OTT",
       "name": "Ottawa Senators",
       "counts": {
-        "total": 26,
+        "total": 25,
         "starters": 6,
         "injured_or_flagged": 2
       },
@@ -4779,20 +4779,6 @@
           "pp_unit": null,
           "status": "Injured Reserve",
           "note": "Eklund (ankle) is unlikely to return before the NHL's Christmas break, with head coach Travis Green telling reporters Wednesday, \"Hopefully, some time after Christmas. If we're lucky, maybe before. But I haven't asked about it for a while,\" Andrew Wilimek of the Senators' official site reports."
-        },
-        {
-          "espn_id": "5216868",
-          "name": "Carter Yakemchuk",
-          "short_name": "C. Yakemchuk",
-          "jersey": "26",
-          "pos": "D",
-          "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5216868.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
         },
         {
           "espn_id": "3775",

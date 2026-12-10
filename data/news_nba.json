@@ -2,11 +2,37 @@
   "meta": {
     "league": "NBA",
     "source": "ESPN public news feed",
-    "fetched_at": "2026-12-10T20:16:41+00:00",
+    "fetched_at": "2026-12-10T20:37:06+00:00",
     "count": 35,
     "matched_to_schedule": 22
   },
   "articles": [
+    {
+      "id": "nba-49577473",
+      "sport": "NBA",
+      "headline": "2026 NBA Cup: Schedule, scores, semifinal takeaways and updates",
+      "summary": "Here's everything you need to know about the fourth annual in-season tournament, including which teams are headed to the NBA Cup final.",
+      "published": "2026-12-10T20:22:47Z",
+      "byline": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-final-highlights-updates",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757597_608x342_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "2",
+          "abbr": "BOS",
+          "name": "Boston Celtics"
+        },
+        {
+          "espn_id": "24",
+          "abbr": "SA",
+          "name": "San Antonio Spurs"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
     {
       "id": "nba-50744140",
       "sport": "NBA",
@@ -74,32 +100,6 @@
       "players": [
         "Keldon Johnson"
       ],
-      "game_ids": []
-    },
-    {
-      "id": "nba-49577473",
-      "sport": "NBA",
-      "headline": "2026 NBA Cup: Schedule, scores, semifinal takeaways and updates",
-      "summary": "Here's everything you need to know about the fourth annual in-season tournament, including which teams are headed to the NBA Cup final.",
-      "published": "2026-12-10T18:46:20Z",
-      "byline": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-final-highlights-updates",
-      "image": "https://a.espncdn.com/photo/2026/1209/r1757597_608x342_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "2",
-          "abbr": "BOS",
-          "name": "Boston Celtics"
-        },
-        {
-          "espn_id": "24",
-          "abbr": "SA",
-          "name": "San Antonio Spurs"
-        }
-      ],
-      "players": [],
       "game_ids": []
     },
     {
