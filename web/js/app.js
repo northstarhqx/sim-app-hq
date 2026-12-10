@@ -190,20 +190,50 @@
     return "none";
   }
 
-  // One row per market the feed posts a price for: the best side by edge, the price,
-  // and how far the blended model sits from the de-vigged market. Read on the card face
-  // so a game never needs opening to know what the model thinks.
+  // Best side in one market. Priority: a graded edge from the pick list, then the
+  // market block (both sides carry a posted price and an edge), then the raw feed
+  // prices, which exist even for a game the picker skipped. A moneyline is posted
+  // on every game in the feed, so the ML row is never missing from a card.
+  function marketBest(g, market) {
+    const edges = (g.pick?.edges || []).filter(e => e.market === market && e.edge != null);
+    if (edges.length) {
+      const e = edges.reduce((a, b) => (b.edge > a.edge ? b : a));
+      return { side: e.side, price: e.price, line: e.side_line, edge: e.edge, grade: e.grade };
+    }
+    const block = (g.pick?.markets || {})[market] || {};
+    const sides = ["home", "away"]
+      .map(side => Object.assign({ side }, block[side] || {}))
+      .filter(s => s.price != null && s.edge != null);
+    if (sides.length) {
+      const s = sides.reduce((a, b) => (b.edge > a.edge ? b : a));
+      let line = null;
+      if (market === "spread" && block.line != null) line = s.side === "home" ? block.line : -block.line;
+      return { side: s.side, price: s.price, line, edge: s.edge, grade: null };
+    }
+    const m = g.market || {};
+    if (market === "moneyline" && (m.ml_home != null || m.ml_away != null)) {
+      const side = m.favourite === "away" ? "away" : "home";
+      const price = side === "home" ? m.ml_home : m.ml_away;
+      if (price != null) return { side, price, line: null, edge: null, grade: null };
+    }
+    if (market === "spread" && m.home_spread != null && m.spread_price != null) {
+      return { side: "home", price: m.spread_price, line: m.home_spread, edge: null, grade: null };
+    }
+    return null;
+  }
+
   function edgeRow(g, market, tag) {
-    const rows = (g.pick?.edges || []).filter(e => e.market === market && e.edge != null);
-    if (!rows.length) return "";
-    const e = rows.reduce((a, b) => (b.edge > a.edge ? b : a));
-    const abbr = e.side === "home" ? (g.teams?.home?.abbr || "HOME") : (g.teams?.away?.abbr || "AWAY");
+    const e = marketBest(g, market);
+    if (!e) return "";
+    const side = e.side === "home" ? g.teams?.home : g.teams?.away;
+    const abbr = side?.abbr || (e.side === "home" ? "HOME" : "AWAY");
     const text = market === "moneyline"
       ? `${abbr} ${fmtOdds(e.price)}`
-      : `${abbr} ${e.side_line > 0 ? "+" : ""}${e.side_line}`;
-    const gcls = e.grade ? String(e.grade).toLowerCase() : gradeClassFor(e.edge);
-    return `<span class="gc-mkt-row"><em>${tag}</em><b>${esc(text)}</b>`
-      + `<i class="mkt-edge ${esc(gcls)}">${e.edge >= 0 ? "+" : ""}${(e.edge * 100).toFixed(1)}%</i></span>`;
+      : `${abbr} ${e.line > 0 ? "+" : ""}${e.line}`;
+    const edge = e.edge == null ? ""
+      : `<i class="mkt-edge ${esc(e.grade ? String(e.grade).toLowerCase() : gradeClassFor(e.edge))}">`
+        + `${e.edge >= 0 ? "+" : ""}${(e.edge * 100).toFixed(1)}%</i>`;
+    return `<span class="gc-mkt-row"><em>${tag}</em><b>${esc(text)}</b>${edge}</span>`;
   }
 
   function pickStrip(g) {
