@@ -303,6 +303,10 @@ def evaluate_game(sim_game: dict, line: dict) -> dict | None:
         return None
 
     graded.sort(key=lambda p: p["edge"], reverse=True)
+    for e in graded:
+        # every side carries the grade its own edge earns, so a card can print the
+        # best moneyline and the best spread without re-deriving the thresholds
+        e["grade"] = grade_for(e["edge"])
     top = dict(graded[0])
     top["grade"] = grade_for(top["edge"])
 

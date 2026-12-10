@@ -2090,3 +2090,11 @@ body::before, body::after { display: none !important; }
 .pk-grade.none   { background: none !important; color: var(--ink-3) !important; border-color: var(--line) !important; }
 .pick-card.grade-noedge, .pick-card.grade-none { border-color: var(--line) !important; }
 .pick-card.grade-noedge .pk-edge, .pick-card.grade-none .pk-edge { color: var(--ink-3); }
+
+.gc-mkt {
+.gc-mkt-row {
+.mkt-edge { font-family: var(--mono); font-size: 11px; font-variant-numeric: tabular-nums; color: var(--ink-3); }
+.mkt-edge.play  { color: var(--ok); }
+.mkt-edge.lean  { color: var(--warn); }
+.mkt-edge.watch { color: var(--ink-2); }
+.mkt-edge.none  { color: var(--ink-3); opacity: .75; }

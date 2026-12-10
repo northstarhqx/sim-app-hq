@@ -177,6 +177,37 @@
     return `<span class="${cls}">${Math.round(w.temp_f)}°F · ${esc(tag)}${mult}</span>`;
   }
 
+  function gradeClassFor(edge) {
+    const t = (state.data.picks_meta || {}).thresholds || {};
+    const play = t.PLAY ?? 0.05, lean = t.LEAN ?? 0.025, watch = t.WATCH ?? 0.01;
+    if (edge >= play) return "play";
+    if (edge >= lean) return "lean";
+    if (edge >= watch) return "watch";
+    return "none";
+  }
+
+  // One row per market the feed posts a price for: the best side by edge, the price,
+  // and how far the blended model sits from the de-vigged market. Read on the card face
+  // so a game never needs opening to know what the model thinks.
+  function edgeRow(g, market, tag) {
+    const rows = (g.pick?.edges || []).filter(e => e.market === market && e.edge != null);
+    if (!rows.length) return "";
+    const e = rows.reduce((a, b) => (b.edge > a.edge ? b : a));
+    const abbr = e.side === "home" ? (g.teams?.home?.abbr || "HOME") : (g.teams?.away?.abbr || "AWAY");
+    const text = market === "moneyline"
+      ? `${abbr} ${fmtOdds(e.price)}`
+      : `${abbr} ${e.side_line > 0 ? "+" : ""}${e.side_line}`;
+    const gcls = e.grade ? String(e.grade).toLowerCase() : gradeClassFor(e.edge);
+    return `<span class="gc-mkt-row"><em>${tag}</em><b>${esc(text)}</b>`
+      + `<i class="mkt-edge ${esc(gcls)}">${e.edge >= 0 ? "+" : ""}${(e.edge * 100).toFixed(1)}%</i></span>`;
+  }
+
+  function pickStrip(g) {
+    const rows = edgeRow(g, "moneyline", "ML") + edgeRow(g, "spread", "SPR");
+    if (!rows) return "";
+    return `<div class="gc-mkt" title="Best side in each market by edge: blended model minus the de-vigged price">${rows}</div>`;
+  }
+
   function renderGameCard(g, index) {
     const sim = g.simulation || {};
     const away = g.teams.away;
@@ -224,6 +255,8 @@
           <span class="dim">win %</span>
           <span>${fmtPct(wpH, 0)}</span>
         </div>
+
+        ${pickStrip(g)}
 
         <div class="gc-foot">
           <div class="gc-nums" title="Model total · model margin · overtime chance · prop markets · posted line, all from this build">
