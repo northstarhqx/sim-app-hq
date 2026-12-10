@@ -162,8 +162,11 @@ def main() -> None:
             game["market"] = odds_map.get(game["id"])
             game["pick"] = picks_by_game.get(game["id"])
             # every lane that mentions this game, so the drawer can show the ticket too
+            # every lane that mentions this game, so the drawer can show the ticket too.
+            # VALUE is the game's own pick; EVERY is the same side again, so both are skipped.
             game["lane_picks"] = [c for c in (picks_doc.get("card") or [])
-                                  if c.get("game_id") == game["id"] and c.get("lane") != "VALUE"][:4]
+                                  if c.get("game_id") == game["id"]
+                                  and c.get("lane") not in ("VALUE", "EVERY")][:4]
             game["news_ids"] = news_by_game.get(game["id"], [])
 
             issues = validate_game(game)

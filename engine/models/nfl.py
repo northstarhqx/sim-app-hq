@@ -413,6 +413,10 @@ def main() -> None:
         print(f"Recency: {refreshed} team ratings decay-weighted "
               f"(half-life {form.HALF_LIFE['NFL']:.0f} days, league {L:.1f} pts)")
 
+    if form.MOMENTUM.get("NFL"):
+        print(f"Momentum: last-{form.MOMENTUM_WINDOW} win% + streak on "
+              f"(walk-forward: +0.0036 sq-err/game, P(better) 1.00)")
+
     weather_lookup = load_weather()
     rosters = load_rosters()
     run_id = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S")
@@ -433,6 +437,13 @@ def main() -> None:
         inj_a, inj_h = nfl_injury_adj(rosters, a_abbr), nfl_injury_adj(rosters, h_abbr)
         exp_a = max(6.0, exp_a + inj_a["pts_delta"])
         exp_h = max(6.0, exp_h + inj_h["pts_delta"])
+        # Momentum: last-10 win% and the current streak, split half each way. On by default
+        # only for the NFL - engine/backtest_form.py is the reason, and the numbers are in
+        # engine/models/form.py next to the flag.
+        mom = form.momentum_delta("NFL", config.DATA_DIR, h_abbr, a_abbr)
+        if mom:
+            exp_a = max(6.0, exp_a - mom / 2)
+            exp_h = max(6.0, exp_h + mom / 2)
         wx = weather_lookup.get(g["id"])
         adj = weather_adjustment(wx)
         exp_a, exp_h = exp_a * adj["multiplier"], exp_h * adj["multiplier"]
@@ -440,6 +451,12 @@ def main() -> None:
         reg_a, reg_h, fin_a, fin_h, tie = simulate_game(rng, a, h, exp_a, exp_h, n)
         res = summarize(g, reg_a, reg_h, fin_a, fin_h, tie, exp_a, exp_h, n, a, h, L, gaps)
         res["simulation"]["inputs"]["injury_adjustment"] = {"away": inj_a, "home": inj_h}
+        if mom:
+            res["simulation"]["inputs"]["momentum"] = {
+                "home_points": round(mom / 2, 2), "away_points": round(-mom / 2, 2),
+                "rule": f"last {form.MOMENTUM_WINDOW} win% + streak, "
+                        f"{form.MOMENTUM_K:.2f} sigma per win%, cap 0.5 sigma",
+            }
         res["weather"] = weather_block(g["venue"], wx, adj)
         results.append(res)
 

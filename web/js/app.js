@@ -672,6 +672,7 @@
     CONFIDENCE: { title: "Likely to land", note: "confidence" },
     PROP: { title: "Player props", note: "props" },
     PARLAY: { title: "Tickets", note: "parlays" },
+    EVERY: { title: "Every game", note: "coverage" },
   };
 
   function laneItems(lane) {
@@ -753,15 +754,16 @@
     // VALUE and CONFIDENCE share a card; only what the foot reports changes
     const isConf = lane === "CONFIDENCE";
     const grade = String(b.grade || "").toLowerCase();
+    const gcls = grade.replace(/[^a-z]/g, "") || "none";
     return `
-      <article class="pick-card ${isConf ? "conf-pick" : `grade-${esc(grade)}`}" data-game-id="${esc(c.game_id)}" tabindex="0"
+      <article class="pick-card ${isConf ? "conf-pick" : `grade-${esc(gcls)}`}" data-game-id="${esc(c.game_id)}" tabindex="0"
                aria-label="${esc(c.away || "")} at ${esc(c.home || "")} — ${esc(b.label || "")}">
         <div class="pk-head">
           <span class="sport-badge" data-sport="${esc(c.sport)}">${esc(c.sport)}</span>
           <span class="pk-match">${esc(c.away || "")} @ ${esc(c.home || "")}</span>
           ${isConf
             ? `<span class="pk-grade conf">${fmtPct(b.model_prob, 0)}</span>`
-            : `<span class="pk-grade ${esc(grade)}">${esc(b.grade || "")}</span>`}
+            : `<span class="pk-grade ${esc(gcls)}">${esc(b.grade || "")}</span>`}
         </div>
         <div class="pk-label">${esc(b.label || "")}</div>
         <div class="pk-sub">${esc((b.market || "").toUpperCase())} · ${esc(fmtTime(c.start_time))}</div>
@@ -820,6 +822,7 @@
   }
 
   function renderLaneRecord(lane) {
+    if (lane === "EVERY") return "";   // coverage only: nothing here is logged or settled
     const b = laneRecord(lane);
     const label = lane === "PROP" ? "Prop picks" : lane === "CONFIDENCE" ? "Confidence" : lane === "PARLAY" ? "Tickets" : "Value card";
     if (!b) {
@@ -853,10 +856,18 @@
     if (lane === "PROP") {
       return "lines a market would deal · no prop prices in the feed, graded at −110";
     }
+    if (lane === "EVERY") {
+      return "the whole board · best side per game · sorted by start time";
+    }
     return "built from the most confident legs · the payout is the product of every leg";
   }
 
   function laneFoot(lane, meta) {
+    if (lane === "EVERY") {
+      return "One card per game with a posted line, best side only — the games where the model has no edge are in here too. " +
+        "NO EDGE means the model and the market agree to within "
+        + ((meta.thresholds?.WATCH ?? 0.01) * 100).toFixed(1) + " points. Nothing in this lane is logged or settled; the value lane is the record.";
+    }
     if (lane === "VALUE") {
       return `Edge = blended − market · PLAY ≥ ${((meta.thresholds?.PLAY ?? 0.05) * 100).toFixed(1)} ·
         LEAN ≥ ${((meta.thresholds?.LEAN ?? 0.025) * 100).toFixed(1)} ·
@@ -875,13 +886,13 @@
     const meta = state.data.picks_meta || {};
     const lane = state.picksLane || "VALUE";
     const card = state.data.picks_card || [];
-    const lanes = ["VALUE", "CONFIDENCE", "PROP", "PARLAY"].filter(l => card.some(c => c.lane === l));
+    const lanes = ["VALUE", "CONFIDENCE", "PROP", "PARLAY", "EVERY"].filter(l => card.some(c => c.lane === l));
     const items = laneItems(lane);
-    const counts = { VALUE: 0, CONFIDENCE: 0, PROP: 0, PARLAY: 0 };
+    const counts = { VALUE: 0, CONFIDENCE: 0, PROP: 0, PARLAY: 0, EVERY: 0 };
     card.forEach(c => { counts[c.lane] = (counts[c.lane] || 0) + 1; });
 
     const grades = meta.grades || {};
-    const laneLabel = { VALUE: "Value", CONFIDENCE: "Confidence", PROP: "Props", PARLAY: "Tickets" };
+    const laneLabel = { VALUE: "Value", CONFIDENCE: "Confidence", PROP: "Props", PARLAY: "Tickets", EVERY: "Every game" };
 
     els.subToolbar.classList.remove("hidden");
     els.subToolbar.innerHTML = `

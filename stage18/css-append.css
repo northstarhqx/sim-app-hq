@@ -1,0 +1,5 @@
+/* ── every-game lane: coverage, so the badge has to read as "no opinion" ── */
+.pk-grade.noedge { background: none !important; color: var(--ink-3) !important; border-color: var(--line) !important; font-weight: 500 !important; letter-spacing: .04em; }
+.pk-grade.none   { background: none !important; color: var(--ink-3) !important; border-color: var(--line) !important; }
+.pick-card.grade-noedge, .pick-card.grade-none { border-color: var(--line) !important; }
+.pick-card.grade-noedge .pk-edge, .pick-card.grade-none .pk-edge { color: var(--ink-3); }

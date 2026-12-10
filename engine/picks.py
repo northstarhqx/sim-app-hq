@@ -598,6 +598,21 @@ def main() -> None:
     for pr in props:
         pr["lane"] = "PROP"
 
+    # ---- EVERY GAME: one card for every matchup that has a posted line ----
+    # The value lane only shows sides that cleared a threshold, which on a quiet slate
+    # leaves the page looking like the model has no opinion on half the board. This lane
+    # is coverage, not recommendation: every game gets its best side, its edge and the
+    # grade that edge earns, even when that grade is NO EDGE. Nothing here is logged,
+    # settled or counted in any record - it is a view of the whole slate.
+    every = []
+    for p in picks:
+        item = dict(p)
+        item["lane"] = "EVERY"
+        item["best"] = dict(p["best"])
+        item["best"]["grade"] = p["best"].get("grade") or "NO EDGE"
+        every.append(item)
+    every.sort(key=lambda p: ((p.get("start_time") or ""), (p.get("sport") or "")))
+
     # ---- PARLAYS: built from the most confident legs, legs listed ----
     parlays = build_parlays([c for c in conf])
     for t in parlays:
@@ -633,6 +648,7 @@ def main() -> None:
     card += [card_item(c) for c in conf]
     card += [card_item(pr) for pr in props]
     card += [card_item(t) for t in parlays]
+    card += [card_item(e) for e in every]
 
     out = {
         "meta": {
@@ -646,13 +662,14 @@ def main() -> None:
             "max_picks": MAX_PICKS,
             "lanes": {
                 "VALUE": len(value), "CONFIDENCE": len(conf),
-                "PROP": len(props), "PARLAY": len(parlays),
+                "PROP": len(props), "PARLAY": len(parlays), "EVERY": len(every),
             },
             "lane_rules": {
                 "VALUE": f"edge >= {min(floor for _, floor in GRADES) * 100:.0f}%, two per game at most",
                 "CONFIDENCE": f"model probability >= {CONF_MIN * 100:.0f}%, one per game",
                 "PROP": f"nearest line, model side {prop_picks.PROB_MIN * 100:.0f}-{prop_picks.PROB_MAX * 100:.0f}% (what a -110 price looks like)",
                 "PARLAY": "3-leg and 2-leg tickets from the most confident legs, different games",
+                "EVERY": "one card per game with a posted line, best side only, NO EDGE included",
             },
             "note": ("Edge = blended probability minus the de-vigged market probability. "
                      "The model is pulled 70% of the way toward the market before grading, "
@@ -665,6 +682,7 @@ def main() -> None:
         "props": props,
         "parlays": parlays,
         "card": card,
+        "every": every,
     }
 
     config.DATA_DIR.mkdir(exist_ok=True)
@@ -675,7 +693,8 @@ def main() -> None:
     for name, _ in GRADES:
         print(f"  {name:<6}{counts[name]:>3}")
     print(f"  CARD  {counts['CARD']:>3}")
-    print(f"Confidence lane: {len(conf)} | props: {len(props)} | parlays: {len(parlays)}")
+    print(f"Confidence lane: {len(conf)} | props: {len(props)} | parlays: {len(parlays)}"
+          f" | every game: {len(every)}")
     print()
     if value:
         print(f"{'GRADE':<6}{'LEAGUE':<6}{'PICK':<26}{'EDGE':>7}{'RAW':>7}{'EV%':>7}  MARKET")

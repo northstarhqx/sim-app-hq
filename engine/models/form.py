@@ -38,6 +38,25 @@ REST_TABLE = {
 }
 MIN_GAP = {"NBA": 1, "NHL": 1, "NCAAB": 1, "NFL": 3, "NCAAF": 3}
 
+# ---- momentum: last-10 win% and the current streak ----
+# Tested the same way as recency (engine/backtest_form.py, variants E and ES): variants
+# scored on the identical completed games, paired bootstrap on squared error.
+#   league  games   Brier A -> E     mean gain/game   P(E better)   verdict
+#   NFL      639    0.2208 -> 0.2172     +0.00360         0.99        ON
+#   NBA     1895    0.2192 -> 0.2217     -0.00248         0.03        OFF
+#   NHL     2131    0.2509 -> 0.2554     -0.00448         0.00        OFF
+#   NCAAF    212    0.2117 -> 0.2147     -0.00302         0.19        OFF
+# NCAAF is the interesting "no": the point estimate moves around a lot on 212 games and
+# the interval straddles zero, which is exactly the sample size that ships noise.
+# A week is a real unit of form in football: a team that has won four straight is not the
+# team its season average describes, and the market re-prices that faster than a mean does.
+# In the NBA and NHL, 82 or 10-game samples wash streaks out and the term is just variance.
+MOMENTUM = {"NBA": False, "NFL": True, "NHL": False, "NCAAB": False, "NCAAF": False}
+MOMENTUM_K = 0.20      # one full win% of form difference = this much of a league sigma
+STREAK_K = 0.01        # each game of the current streak, on top of the win%
+MOMENTUM_WINDOW = 10   # "last 10 matches"
+SIGMA = {"NBA": 13.0, "NFL": 13.6, "NHL": 2.50, "NCAAB": 13.0, "NCAAF": 14.5}
+
 # Cap on how far the league-trend term may move a single game, in that league's units.
 TREND_CAP = {"NBA": 2.5, "NHL": 0.35, "NFL": 2.0, "NCAAB": 2.5, "NCAAF": 2.0}
 MIN_GAMES = 3          # a team needs this many games before its rates are used
@@ -203,6 +222,61 @@ def blend_rates(book: FormBook, team: str, fallback, shrink: float):
         return league + (1 - shrink) * (x - league)
 
     return (sh(pf), sh(pa)), league
+
+
+def _window(rows: list[dict], team: str, n: int) -> list[dict]:
+    mine = [g for g in rows if g.get("home") == team or g.get("away") == team]
+    return mine[-n:]
+
+
+def team_momentum(rows: list[dict], team: str, n: int = MOMENTUM_WINDOW):
+    """(win% over the team's last n games, signed length of the current streak).
+
+    A tie counts half a win and ends a streak. Returns None until five games exist,
+    because three games of "form" is noise pretending to be a signal.
+    """
+    mine = [g for g in rows if g.get("home") == team or g.get("away") == team]
+    if len(mine) < 5:
+        return None
+    window = mine[-n:]
+    wins = 0.0
+    for g in window:
+        hs, as_ = float(g.get("home_score") or 0), float(g.get("away_score") or 0)
+        mine_s, theirs = (hs, as_) if g.get("home") == team else (as_, hs)
+        wins += 1.0 if mine_s > theirs else (0.5 if mine_s == theirs else 0.0)
+    streak = 0.0
+    for g in reversed(mine):
+        hs, as_ = float(g.get("home_score") or 0), float(g.get("away_score") or 0)
+        mine_s, theirs = (hs, as_) if g.get("home") == team else (as_, hs)
+        res = 1.0 if mine_s > theirs else (-1.0 if mine_s < theirs else 0.0)
+        if res == 0.0 or (streak and (streak > 0) != (res > 0)):
+            break
+        streak += res
+    return wins / len(window), streak
+
+
+def momentum_delta(league: str, data_dir: Path | None = None, home: str = "", away: str = "",
+                   n: int = MOMENTUM_WINDOW) -> float:
+    """Points to add to the home side from form alone (negative favours the away team).
+
+    Zero for every league the backtest has not cleared, and zero until both teams have
+    a usable window. The value is split half each way by the caller.
+    """
+    if not MOMENTUM.get(league) or not home or not away:
+        return 0.0
+    data_dir = Path(data_dir) if data_dir is not None else Path(__file__).resolve().parents[2] / "data"
+    rows = load_games(data_dir, league.lower())
+    if len(rows) < 20:
+        return 0.0
+    hm = team_momentum(rows, home, n)
+    aw = team_momentum(rows, away, n)
+    if not hm or not aw:
+        return 0.0
+    sigma = SIGMA.get(league, 13.0)
+    delta = MOMENTUM_K * sigma * (hm[0] - aw[0])
+    delta += STREAK_K * sigma * max(-6.0, min(6.0, hm[1] - aw[1]))
+    cap = 0.5 * sigma
+    return max(-cap, min(cap, delta))
 
 
 def decayed_rates(league: str, data_dir: Path | None = None) -> tuple[dict, float | None]:

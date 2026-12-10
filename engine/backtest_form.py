@@ -29,7 +29,9 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(Path(__file__).resolve().parent / "models"))
 
-from form import FormBook, MIN_GAMES, load_games  # noqa: E402
+from form import FormBook, MIN_GAMES, load_games, team_momentum  # noqa: E402
+
+VARIANTS = ("A", "B", "C", "D", "E", "ES")
 import ratings_adj  # noqa: E402
 
 # Same shrinkage/home-edge/noise constants the shipping models use.
@@ -112,6 +114,17 @@ def predict(game: dict, prior_games: list[dict], league: str, variant: str, book
     h_off, h_def = sh(rates[hm][0]), sh(rates[hm][1])
     exp_a = a_off + h_def - lg - hfa / 2 + rest / 2
     exp_h = h_off + a_def - lg + hfa / 2 - rest / 2
+    if variant in ("E", "ES"):
+        # last-10 win% (E) and, for ES, the current streak on top of it
+        import form as _form
+        hm_f, aw_f = team_momentum(prior_games, hm), team_momentum(prior_games, aw)
+        if hm_f and aw_f:
+            delta = _form.MOMENTUM_K * sigma * (hm_f[0] - aw_f[0])
+            if variant == "ES":
+                delta += _form.STREAK_K * sigma * max(-6.0, min(6.0, hm_f[1] - aw_f[1]))
+            delta = max(-0.5 * sigma, min(0.5 * sigma, delta))
+            exp_h += delta / 2
+            exp_a -= delta / 2
     margin = exp_h - exp_a
     return {
         "p_home": phi(margin / sigma),
@@ -157,7 +170,7 @@ def score_league(league_key: str, games: list[dict]) -> dict:
         by_date[datetime.strptime(g["date_et"][:10], "%Y-%m-%d").date()].append(g)
 
     out = {v: {"preds": [], "ys": [], "tot_p": [], "tot_a": [], "mar_p": [], "mar_a": []}
-           for v in ("A", "B", "C", "D")}
+           for v in VARIANTS}
     all_games = list(games)
     seasons = {g["game_id"]: season_key(datetime.strptime(g["date_et"][:10], "%Y-%m-%d").date())
                for g in all_games}
@@ -168,7 +181,7 @@ def score_league(league_key: str, games: list[dict]) -> dict:
                  and datetime.strptime(g["date_et"][:10], "%Y-%m-%d").date() < d]
         adjusted = ratings_adj.fit(prior) if prior else None
         for g in by_date[d]:
-            for v in ("A", "B", "C", "D"):
+            for v in VARIANTS:
                 r = predict(g, prior, league, v, d, adjusted)
                 if not r:
                     continue
@@ -179,7 +192,7 @@ def score_league(league_key: str, games: list[dict]) -> dict:
                 b["mar_p"].append(r["margin"]); b["mar_a"].append(r["margin_act"])
 
     se_a = out["A"].get("se") or {}
-    for v in ("B", "C", "D"):
+    for v in VARIANTS[1:]:
         se_v = out[v].get("se") or {}
         common = sorted(set(se_a) & set(se_v))
         if len(common) >= 30:
@@ -233,23 +246,25 @@ def main() -> None:
         print(f"  {'variant':<34}{'n':>5}{'Brier':>8}{'acc':>7}{'tot MAE':>9}{'tot bias':>10}{'mar MAE':>9}")
         labels = {
             "A": "A  season average (before)",
+            "E": "E  + last-10 momentum",
+            "ES": "ES + momentum + streak",
             "B": "B  + recency",
             "C": "C  + rest + league trend",
             "D": "D  opponent-adjusted ratings",
         }
-        for v in ("A", "B", "C", "D"):
+        for v in VARIANTS:
             d = rep["variants"].get(v, {})
             if "brier" not in d:
                 continue
             print(f"  {labels[v]:<34}{d['n']:>5}{d['brier']:>8.4f}{d['accuracy']*100:>6.1f}%"
                   f"{d['total_mae']:>9.2f}{d['total_bias']:>+10.2f}{d['margin_mae']:>9.2f}")
-        for v in ("B", "C", "D"):
+        for v in VARIANTS[1:]:
             t = rep["variants"].get(v, {}).get("vs_A")
             if t and "ci90" in t:
                 print(f"  {v} vs A: {t['mean_gain_per_game']:+.5f} sq-err/game  "
                       f"90% CI [{t['ci90'][0]:+.5f}, {t['ci90'][1]:+.5f}]  "
                       f"P({v} better)={t['p_new_better']:.2f}")
-        best = min((v for v in ("A", "B", "C", "D") if "brier" in rep["variants"][v]),
+        best = min((v for v in VARIANTS if "brier" in rep["variants"][v]),
                    key=lambda v: rep["variants"][v]["brier"])
         d = rep["variants"]
         print(f"  -> best Brier: {best}   "
