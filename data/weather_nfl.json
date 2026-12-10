@@ -2,7 +2,7 @@
   "meta": {
     "league": "NFL",
     "source": "Open-Meteo (free, no key)",
-    "fetched_at": "2026-12-10T05:37:01+00:00"
+    "fetched_at": "2026-12-10T20:15:52+00:00"
   },
   "games": {
     "nfl-401873109": {
@@ -22,20 +22,20 @@
         "state_match": true,
         "matched": "Foxborough, Massachusetts, US"
       },
-      "temp_f": 38.9,
-      "feels_like_f": 33.4,
-      "wind_mph": 4.7,
-      "gust_mph": 11.0,
-      "wind_dir_deg": 52,
-      "wind_dir": "NE",
-      "precip_prob_pct": 2,
+      "temp_f": 34.8,
+      "feels_like_f": 28.3,
+      "wind_mph": 5.2,
+      "gust_mph": 11.9,
+      "wind_dir_deg": 67,
+      "wind_dir": "ENE",
+      "precip_prob_pct": 0,
       "precip_in": 0.0,
       "snow_in": 0.0,
-      "condition": "Overcast",
+      "condition": "Clear",
       "notes": [
         "Mild conditions: no meaningful weather penalty expected."
       ],
-      "fetched_at": "2026-12-10T05:37:01+00:00"
+      "fetched_at": "2026-12-10T20:15:52+00:00"
     }
   }
 }

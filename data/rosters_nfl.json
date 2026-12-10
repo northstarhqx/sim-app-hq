@@ -2,7 +2,7 @@
   "meta": {
     "league": "NFL",
     "source": "ESPN public roster, depthchart & injuries feeds",
-    "fetched_at": "2026-12-10T05:39:46+00:00",
+    "fetched_at": "2026-12-10T20:16:27+00:00",
     "teams": 2
   },
   "teams": {
@@ -28,7 +28,7 @@
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Questionable",
-          "note": "Cashman (back) is questionable for Thursday's game against the Patriots."
+          "note": "Cashman (back) is trending in the right direction ahead of Thursday night's game against the Patriots, Jeremy Fowler of ESPN reports."
         },
         {
           "espn_id": "4044540",
@@ -850,8 +850,8 @@
           "pos": "S",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5082397.png",
           "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
+          "depth_slot": "FS",
+          "depth_rank": 2,
           "pp_unit": null,
           "status": "Healthy",
           "note": null
@@ -1088,8 +1088,8 @@
           "pos": "S",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242436.png",
           "starter": false,
-          "depth_slot": "FS",
-          "depth_rank": 2,
+          "depth_slot": null,
+          "depth_rank": null,
           "pp_unit": null,
           "status": "Healthy",
           "note": null

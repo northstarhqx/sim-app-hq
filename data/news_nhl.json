@@ -2,11 +2,350 @@
   "meta": {
     "league": "NHL",
     "source": "ESPN public news feed",
-    "fetched_at": "2026-12-10T05:39:57+00:00",
+    "fetched_at": "2026-12-10T20:16:41+00:00",
     "count": 35,
-    "matched_to_schedule": 26
+    "matched_to_schedule": 24
   },
   "articles": [
+    {
+      "id": "nhl-50735491",
+      "sport": "NHL",
+      "headline": "Bruins' David Pastrnak back on IR two games after return",
+      "summary": "The Bruins placed forward David Pastrnak back on injured reserve just two games after he returned from the list.",
+      "published": "2026-12-10T12:24:56Z",
+      "byline": null,
+      "url": "https://www.espn.com/nhl/story/_/id/50735491/bruins-david-pastrnak-back-ir-two-games-return",
+      "image": "https://a.espncdn.com/photo/2026/1013/r1730116_600x400_3-2.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "1",
+          "abbr": "BOS",
+          "name": "Boston Bruins"
+        }
+      ],
+      "players": [
+        "David Pastrnak"
+      ],
+      "game_ids": [
+        "nhl-401892897"
+      ]
+    },
+    {
+      "id": "nhl-50733011",
+      "sport": "NHL",
+      "headline": "NHL Tonight: What to watch in Penguins-Panthers, Capitals-Kraken, nine other games",
+      "summary": "Find game previews, betting intel, broadcast information, stats and highlights here.",
+      "published": "2026-12-10T10:58:06Z",
+      "byline": "ESPN staff",
+      "url": "https://www.espn.com/nhl/story/_/id/50733011/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757799_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "25",
+          "abbr": "ANA",
+          "name": "Anaheim Ducks"
+        },
+        {
+          "espn_id": "1",
+          "abbr": "BOS",
+          "name": "Boston Bruins"
+        },
+        {
+          "espn_id": "2",
+          "abbr": "BUF",
+          "name": "Buffalo Sabres"
+        },
+        {
+          "espn_id": "3",
+          "abbr": "CGY",
+          "name": "Calgary Flames"
+        },
+        {
+          "espn_id": "7",
+          "abbr": "CAR",
+          "name": "Carolina Hurricanes"
+        },
+        {
+          "espn_id": "4",
+          "abbr": "CHI",
+          "name": "Chicago Blackhawks"
+        },
+        {
+          "espn_id": "17",
+          "abbr": "COL",
+          "name": "Colorado Avalanche"
+        },
+        {
+          "espn_id": "29",
+          "abbr": "CBJ",
+          "name": "Columbus Blue Jackets"
+        },
+        {
+          "espn_id": "9",
+          "abbr": "DAL",
+          "name": "Dallas Stars"
+        },
+        {
+          "espn_id": "5",
+          "abbr": "DET",
+          "name": "Detroit Red Wings"
+        },
+        {
+          "espn_id": "6",
+          "abbr": "EDM",
+          "name": "Edmonton Oilers"
+        },
+        {
+          "espn_id": "26",
+          "abbr": "FLA",
+          "name": "Florida Panthers"
+        },
+        {
+          "espn_id": "8",
+          "abbr": "LA",
+          "name": "Los Angeles Kings"
+        },
+        {
+          "espn_id": "30",
+          "abbr": "MIN",
+          "name": "Minnesota Wild"
+        },
+        {
+          "espn_id": "10",
+          "abbr": "MTL",
+          "name": "Montreal Canadiens"
+        },
+        {
+          "espn_id": "27",
+          "abbr": "NSH",
+          "name": "Nashville Predators"
+        },
+        {
+          "espn_id": "11",
+          "abbr": "NJ",
+          "name": "New Jersey Devils"
+        },
+        {
+          "espn_id": "12",
+          "abbr": "NYI",
+          "name": "New York Islanders"
+        },
+        {
+          "espn_id": "13",
+          "abbr": "NYR",
+          "name": "New York Rangers"
+        },
+        {
+          "espn_id": "14",
+          "abbr": "OTT",
+          "name": "Ottawa Senators"
+        },
+        {
+          "espn_id": "15",
+          "abbr": "PHI",
+          "name": "Philadelphia Flyers"
+        },
+        {
+          "espn_id": "16",
+          "abbr": "PIT",
+          "name": "Pittsburgh Penguins"
+        },
+        {
+          "espn_id": "18",
+          "abbr": "SJ",
+          "name": "San Jose Sharks"
+        },
+        {
+          "espn_id": "124292",
+          "abbr": "SEA",
+          "name": "Seattle Kraken"
+        },
+        {
+          "espn_id": "19",
+          "abbr": "STL",
+          "name": "St. Louis Blues"
+        },
+        {
+          "espn_id": "20",
+          "abbr": "TB",
+          "name": "Tampa Bay Lightning"
+        },
+        {
+          "espn_id": "21",
+          "abbr": "TOR",
+          "name": "Toronto Maple Leafs"
+        },
+        {
+          "espn_id": "129764",
+          "abbr": "UTA",
+          "name": "Utah Mammoth"
+        },
+        {
+          "espn_id": "22",
+          "abbr": "VAN",
+          "name": "Vancouver Canucks"
+        },
+        {
+          "espn_id": "37",
+          "abbr": "VGK",
+          "name": "Vegas Golden Knights"
+        },
+        {
+          "espn_id": "23",
+          "abbr": "WSH",
+          "name": "Washington Capitals"
+        },
+        {
+          "espn_id": "28",
+          "abbr": "WPG",
+          "name": "Winnipeg Jets"
+        }
+      ],
+      "players": [],
+      "game_ids": [
+        "nhl-401892895",
+        "nhl-401892897",
+        "nhl-401892894",
+        "nhl-401892899",
+        "nhl-401892901",
+        "nhl-401892900",
+        "nhl-401892898",
+        "nhl-401892903",
+        "nhl-401892896",
+        "nhl-401892904",
+        "nhl-401892902"
+      ]
+    },
+    {
+      "id": "nhl-50739707",
+      "sport": "NHL",
+      "headline": "Kings visit the Sharks following Byfield's 2-goal performance",
+      "summary": "Los Angeles Kings (13-13-2, in the Pacific Division) vs. San Jose Sharks (14-18-3, in the Pacific Division)",
+      "published": "2026-12-10T09:11:33Z",
+      "byline": null,
+      "url": "http://www.espn.com/nhl/preview?gameId=401892908",
+      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892908.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "18",
+          "abbr": "SJ",
+          "name": "San Jose Sharks"
+        },
+        {
+          "espn_id": "8",
+          "abbr": "LA",
+          "name": "Los Angeles Kings"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nhl-50739706",
+      "sport": "NHL",
+      "headline": "Red Wings play the Rangers on losing streak",
+      "summary": "New York Rangers (15-14-2, in the Metropolitan Division) vs. Detroit Red Wings (10-17-3, in the Atlantic Division)",
+      "published": "2026-12-10T09:11:32Z",
+      "byline": null,
+      "url": "http://www.espn.com/nhl/preview?gameId=401892905",
+      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892905.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "5",
+          "abbr": "DET",
+          "name": "Detroit Red Wings"
+        },
+        {
+          "espn_id": "13",
+          "abbr": "NYR",
+          "name": "New York Rangers"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nhl-50738661",
+      "sport": "NHL",
+      "headline": "San Jose Sharks vs. Los Angeles Kings: Game Highlights",
+      "summary": "San Jose Sharks vs. Los Angeles Kings: Game Highlights",
+      "published": "2026-12-10T05:49:38Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50738661/game-highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1210/6009dbc4-2c3b-4c7b-ab1f-57b1352d8b2b/6009dbc4-2c3b-4c7b-ab1f-57b1352d8b2b.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "18",
+          "abbr": "SJ",
+          "name": "San Jose Sharks"
+        },
+        {
+          "espn_id": "8",
+          "abbr": "LA",
+          "name": "Los Angeles Kings"
+        }
+      ],
+      "players": [
+        "Artemi Panarin",
+        "Alex Laferriere",
+        "Quinton Byfield",
+        "Barclay Goodrow",
+        "Ivar Stenberg",
+        "Brian Dumoulin"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nhl-50738619",
+      "sport": "NHL",
+      "headline": "Byfield, Laferriere each have 3-point games to power Kings to 6-3 win over Sharks",
+      "summary": "\u2014 Quinton Byfield and Alex Laferriere each had two goals and an assist and the Los Angeles Kings beat the San Jose Sharks 6-3 on Wednesday night to open a home-and-home set.",
+      "published": "2026-12-10T05:44:33Z",
+      "byline": null,
+      "url": "http://www.espn.com/nhl/recap?gameId=401892893",
+      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892893.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "8",
+          "abbr": "LA",
+          "name": "Los Angeles Kings"
+        },
+        {
+          "espn_id": "18",
+          "abbr": "SJ",
+          "name": "San Jose Sharks"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nhl-48431082",
+      "sport": "NHL",
+      "headline": "Which NHL coaches have the most wins in history?",
+      "summary": "Scotty Bowman leads all NHL coaches in wins all-time. Find out who else makes the list.",
+      "published": "2026-12-10T05:34:03Z",
+      "byline": "Keith Jenkins",
+      "url": "https://www.espn.com/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history",
+      "image": "https://a.espncdn.com/photo/2026/0408/r1640517_608x342_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [],
+      "game_ids": []
+    },
     {
       "id": "nhl-50737966",
       "sport": "NHL",
@@ -145,31 +484,6 @@
       ],
       "players": [],
       "game_ids": []
-    },
-    {
-      "id": "nhl-50735491",
-      "sport": "NHL",
-      "headline": "Bruins' David Pastrnak back on IR two games after return",
-      "summary": "The Bruins placed forward David Pastrnak back on injured reserve just two games after he returned from the list.",
-      "published": "2026-12-09T22:42:56Z",
-      "byline": null,
-      "url": "https://www.espn.com/nhl/story/_/id/50735491/bruins-david-pastrnak-back-ir-two-games-return",
-      "image": "https://a.espncdn.com/photo/2026/1013/r1730116_600x400_3-2.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "1",
-          "abbr": "BOS",
-          "name": "Boston Bruins"
-        }
-      ],
-      "players": [
-        "David Pastrnak"
-      ],
-      "game_ids": [
-        "nhl-401892897"
-      ]
     },
     {
       "id": "nhl-39908218",
@@ -996,160 +1310,6 @@
       "game_ids": [
         "nhl-401892898",
         "nhl-401892901"
-      ]
-    },
-    {
-      "id": "nhl-50728296",
-      "sport": "NHL",
-      "headline": "Edmonton Oilers vs. Minnesota Wild: Game Highlights",
-      "summary": "Edmonton Oilers vs. Minnesota Wild: Game Highlights",
-      "published": "2026-12-09T03:46:48Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50728296/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1209/a9983388-d722-47d8-b6e3-47ca13c0de76/a9983388-d722-47d8-b6e3-47ca13c0de76.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "30",
-          "abbr": "MIN",
-          "name": "Minnesota Wild"
-        },
-        {
-          "espn_id": "6",
-          "abbr": "EDM",
-          "name": "Edmonton Oilers"
-        }
-      ],
-      "players": [
-        "Ryan Shea",
-        "Mathieu Joseph",
-        "Bobby Brink",
-        "Colton Dach",
-        "Viljami Marjala",
-        "Connor McDavid",
-        "Alex Formenton"
-      ],
-      "game_ids": [
-        "nhl-401892900",
-        "nhl-401892894"
-      ]
-    },
-    {
-      "id": "nhl-41589293",
-      "sport": "NHL",
-      "headline": "Who has scored the most goals in NHL history?",
-      "summary": "Alex Ovechkin holds the record for the most individual career goals in NHL history. Which other players are at the top of the list?",
-      "published": "2026-12-09T03:43:32Z",
-      "byline": "Keith Jenkins",
-      "url": "https://www.espn.com/nhl/story/_/id/41589293/who-scored-most-goals-nhl-history",
-      "image": "https://a.espncdn.com/photo/2025/0406/r1474583_608x342_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [
-        "Alex Ovechkin",
-        "Sidney Crosby"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nhl-50728236",
-      "sport": "NHL",
-      "headline": "Connor McDavid leads balanced attack as Oilers cruise past Wild 5-1 in meeting of West's top 2 teams",
-      "summary": "\u2014 Connor McDavid scored and Mathieu Joseph and Colton Dach each had a goal and an assist on Tuesday night as the Edmonton Oilers beat the Minnesota Wild 5-1 in a meeting of the top teams in the Western Conference.",
-      "published": "2026-12-09T03:41:32Z",
-      "byline": null,
-      "url": "http://www.espn.com/nhl/recap?gameId=401892889",
-      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892889.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "30",
-          "abbr": "MIN",
-          "name": "Minnesota Wild"
-        },
-        {
-          "espn_id": "6",
-          "abbr": "EDM",
-          "name": "Edmonton Oilers"
-        }
-      ],
-      "players": [],
-      "game_ids": [
-        "nhl-401892900",
-        "nhl-401892894"
-      ]
-    },
-    {
-      "id": "nhl-50728232",
-      "sport": "NHL",
-      "headline": "Kochetkov records 3rd shutout of the season as Hurricanes beat Rangers 6-0",
-      "summary": "\u2014 Pyotr Kochetkov stopped 14 shots for his third shutout of the season and the Carolina Hurricanes got goals from six players in a 6-0 victory over the New York Rangers on Tuesday night.",
-      "published": "2026-12-09T03:40:33Z",
-      "byline": null,
-      "url": "http://www.espn.com/nhl/recap?gameId=401892885",
-      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892885.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "7",
-          "abbr": "CAR",
-          "name": "Carolina Hurricanes"
-        },
-        {
-          "espn_id": "13",
-          "abbr": "NYR",
-          "name": "New York Rangers"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nhl-48431082",
-      "sport": "NHL",
-      "headline": "Which NHL coaches have the most wins in history?",
-      "summary": "Scotty Bowman leads all NHL coaches in wins all-time. Find out who else makes the list.",
-      "published": "2026-12-09T03:39:02Z",
-      "byline": "Keith Jenkins",
-      "url": "https://www.espn.com/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history",
-      "image": "https://a.espncdn.com/photo/2026/0408/r1640517_608x342_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nhl-50728087",
-      "sport": "NHL",
-      "headline": "Stone has 3-point game in return to Vegas lineup in a 5-3 win over the Canadiens",
-      "summary": "\u2014 Mark Stone had a goal and two assists in his return from a four-game absence as the Vegas Golden Knights beat the slumping Montreal Canadiens 5-3 on Tuesday night.",
-      "published": "2026-12-09T03:23:36Z",
-      "byline": null,
-      "url": "http://www.espn.com/nhl/recap?gameId=401892881",
-      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892881.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "10",
-          "abbr": "MTL",
-          "name": "Montreal Canadiens"
-        },
-        {
-          "espn_id": "37",
-          "abbr": "VGK",
-          "name": "Vegas Golden Knights"
-        }
-      ],
-      "players": [],
-      "game_ids": [
-        "nhl-401892895",
-        "nhl-401892896"
       ]
     }
   ]

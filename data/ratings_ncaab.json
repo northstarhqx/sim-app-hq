@@ -2,7 +2,7 @@
   "meta": {
     "league": "NCAAB",
     "source": "ESPN public standings feed (unofficial)",
-    "fetched_at": "2026-12-10T05:34:30+00:00",
+    "fetched_at": "2026-12-10T20:15:09+00:00",
     "team_count": 365
   },
   "teams": {
@@ -4376,6 +4376,25 @@
         "gamesAhead": 0.0
       }
     },
+    "HAW": {
+      "espn_id": "62",
+      "name": "Hawai'i Rainbow Warriors",
+      "stats": {
+        "avgPointsAgainst": 67.44444,
+        "avgPointsFor": 77.111115,
+        "gamesBehind": 2.5,
+        "leagueWinPercent": 0.0,
+        "losses": 3.0,
+        "playoffSeed": 5.0,
+        "pointDifferential": 87.0,
+        "pointsAgainst": 607.0,
+        "pointsFor": 694.0,
+        "streak": 2.0,
+        "winPercent": 0.6666667,
+        "wins": 6.0,
+        "gamesAhead": 0.0
+      }
+    },
     "UTEP": {
       "espn_id": "2638",
       "name": "UTEP Miners",
@@ -4385,32 +4404,13 @@
         "gamesBehind": 2.5,
         "leagueWinPercent": 0.0,
         "losses": 3.0,
-        "playoffSeed": 5.0,
+        "playoffSeed": 6.0,
         "pointDifferential": 54.0,
         "pointsAgainst": 607.0,
         "pointsFor": 661.0,
         "streak": -2.0,
         "winPercent": 0.6666667,
         "wins": 6.0,
-        "gamesAhead": 0.0
-      }
-    },
-    "HAW": {
-      "espn_id": "62",
-      "name": "Hawai'i Rainbow Warriors",
-      "stats": {
-        "avgPointsAgainst": 67.125,
-        "avgPointsFor": 75.25,
-        "gamesBehind": 3.0,
-        "leagueWinPercent": 0.0,
-        "losses": 3.0,
-        "playoffSeed": 6.0,
-        "pointDifferential": 65.0,
-        "pointsAgainst": 537.0,
-        "pointsFor": 602.0,
-        "streak": 1.0,
-        "winPercent": 0.625,
-        "wins": 5.0,
         "gamesAhead": 0.0
       }
     },

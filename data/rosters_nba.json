@@ -2,7 +2,7 @@
   "meta": {
     "league": "NBA",
     "source": "ESPN public roster, depthchart & injuries feeds",
-    "fetched_at": "2026-12-10T05:39:38+00:00",
+    "fetched_at": "2026-12-10T20:16:14+00:00",
     "teams": 26
   },
   "teams": {
@@ -541,23 +541,9 @@
       "counts": {
         "total": 18,
         "starters": 5,
-        "injured_or_flagged": 2
+        "injured_or_flagged": 1
       },
       "players": [
-        {
-          "espn_id": "4871145",
-          "name": "Josh Giddey",
-          "short_name": "J. Giddey",
-          "jersey": "3",
-          "pos": "G",
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4871145.png",
-          "starter": true,
-          "depth_slot": "PG",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Day-To-Day",
-          "note": "Giddey (hamstring) is probable for Thursday's game against Orlando."
-        },
         {
           "espn_id": "4432822",
           "name": "Isaac Okoro",
@@ -581,6 +567,20 @@
           "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397189.png",
           "starter": true,
           "depth_slot": "C",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": null
+        },
+        {
+          "espn_id": "4871145",
+          "name": "Josh Giddey",
+          "short_name": "J. Giddey",
+          "jersey": "3",
+          "pos": "G",
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4871145.png",
+          "starter": true,
+          "depth_slot": "PG",
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Healthy",
@@ -626,7 +626,7 @@
           "depth_rank": null,
           "pp_unit": null,
           "status": "Out",
-          "note": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports."
+          "note": "Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports."
         },
         {
           "espn_id": "2990984",
@@ -904,7 +904,7 @@
           "depth_rank": 2,
           "pp_unit": null,
           "status": "Day-To-Day",
-          "note": "Thomas (illness) is questionable for Thursday's game in Miami."
+          "note": "Thomas (illness) is doubtful for Thursday's game in Miami."
         },
         {
           "espn_id": "5106268",
@@ -2875,7 +2875,7 @@
       "counts": {
         "total": 19,
         "starters": 5,
-        "injured_or_flagged": 2
+        "injured_or_flagged": 1
       },
       "players": [
         {
@@ -2949,26 +2949,26 @@
           "note": null
         },
         {
-          "espn_id": "5060631",
-          "name": "Adou Thiero",
-          "short_name": "A. Thiero",
-          "jersey": "1",
-          "pos": "F",
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5060631.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Day-To-Day",
-          "note": "Thiero (illness) is listed as questionable for Thursday's game against Utah."
-        },
-        {
           "espn_id": "5114350",
           "name": "AK Okereke",
           "short_name": "A. Okereke",
           "jersey": "31",
           "pos": "F",
           "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5114350.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": null
+        },
+        {
+          "espn_id": "5060631",
+          "name": "Adou Thiero",
+          "short_name": "A. Thiero",
+          "jersey": "1",
+          "pos": "F",
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5060631.png",
           "starter": false,
           "depth_slot": null,
           "depth_rank": null,
@@ -3153,7 +3153,7 @@
       "counts": {
         "total": 17,
         "starters": 5,
-        "injured_or_flagged": 2
+        "injured_or_flagged": 1
       },
       "players": [
         {
@@ -3169,20 +3169,6 @@
           "pp_unit": null,
           "status": "Day-To-Day",
           "note": "Antetokounmpo (toe) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports."
-        },
-        {
-          "espn_id": "6475",
-          "name": "Klay Thompson",
-          "short_name": "K. Thompson",
-          "jersey": "11",
-          "pos": "G",
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/6475.png",
-          "starter": true,
-          "depth_slot": "SG",
-          "depth_rank": 1,
-          "pp_unit": null,
-          "status": "Day-To-Day",
-          "note": "Thompson (ankle) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports."
         },
         {
           "espn_id": "4066261",
@@ -3207,6 +3193,20 @@
           "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278053.png",
           "starter": true,
           "depth_slot": "PG",
+          "depth_rank": 1,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": null
+        },
+        {
+          "espn_id": "6475",
+          "name": "Klay Thompson",
+          "short_name": "K. Thompson",
+          "jersey": "11",
+          "pos": "G",
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/6475.png",
+          "starter": true,
+          "depth_slot": "SG",
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Healthy",
@@ -3667,7 +3667,7 @@
       "counts": {
         "total": 17,
         "starters": 5,
-        "injured_or_flagged": 6
+        "injured_or_flagged": 5
       },
       "players": [
         {
@@ -3793,22 +3793,8 @@
           "depth_slot": "C",
           "depth_rank": 2,
           "pp_unit": null,
-          "status": "Day-To-Day",
-          "note": "Beringer (knee) is listed as questionable for Thursday's game against the Kings."
-        },
-        {
-          "espn_id": "4432847",
-          "name": "Terrence Shannon Jr.",
-          "short_name": "T. Shannon Jr.",
-          "jersey": "4",
-          "pos": "G",
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432847.png",
-          "starter": false,
-          "depth_slot": "PG",
-          "depth_rank": 2,
-          "pp_unit": null,
-          "status": "Day-To-Day",
-          "note": "Shannon (knee) is listed as questionable for Thursday's game against the Kings."
+          "status": "Out",
+          "note": "Beringer (knee) is listed as out for Thursday's game against the Kings."
         },
         {
           "espn_id": "4592492",
@@ -3881,6 +3867,20 @@
           "note": null
         },
         {
+          "espn_id": "4432847",
+          "name": "Terrence Shannon Jr.",
+          "short_name": "T. Shannon Jr.",
+          "jersey": "4",
+          "pos": "G",
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432847.png",
+          "starter": false,
+          "depth_slot": "PG",
+          "depth_rank": 2,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": null
+        },
+        {
           "espn_id": "3136196",
           "name": "Trey Lyles",
           "short_name": "T. Lyles",
@@ -3917,7 +3917,7 @@
       "counts": {
         "total": 18,
         "starters": 5,
-        "injured_or_flagged": 3
+        "injured_or_flagged": 4
       },
       "players": [
         {
@@ -4005,6 +4005,20 @@
           "note": "Mathurin (foot) is questionable for Thursday's game against the Nets."
         },
         {
+          "espn_id": "3442",
+          "name": "DeAndre Jordan",
+          "short_name": "D. Jordan",
+          "jersey": "6",
+          "pos": "C",
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3442.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
+          "pp_unit": null,
+          "status": "Day-To-Day",
+          "note": "Jordan (illness) has been downgraded to questionable for Thursday's game against the Nets."
+        },
+        {
           "espn_id": "4683742",
           "name": "Julian Reese",
           "short_name": "J. Reese",
@@ -4030,7 +4044,7 @@
           "depth_rank": null,
           "pp_unit": null,
           "status": "Day-To-Day",
-          "note": "Matkovic (Achilles) is probable for Thursday's game against the Nets."
+          "note": "Matkovic (Achilles) has been downgraded to questionable for Thursday's game against the Nets."
         },
         {
           "espn_id": "5170947",
@@ -4053,20 +4067,6 @@
           "jersey": "11",
           "pos": "G",
           "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4576086.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Healthy",
-          "note": null
-        },
-        {
-          "espn_id": "3442",
-          "name": "DeAndre Jordan",
-          "short_name": "D. Jordan",
-          "jersey": "6",
-          "pos": "C",
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3442.png",
           "starter": false,
           "depth_slot": null,
           "depth_rank": null,
@@ -5459,7 +5459,7 @@
       "counts": {
         "total": 17,
         "starters": 5,
-        "injured_or_flagged": 5
+        "injured_or_flagged": 4
       },
       "players": [
         {
@@ -5575,20 +5575,6 @@
           "note": "Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports."
         },
         {
-          "espn_id": "5217746",
-          "name": "Yang Hansen",
-          "short_name": "Y. Hansen",
-          "jersey": "16",
-          "pos": "C",
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5217746.png",
-          "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
-          "pp_unit": null,
-          "status": "Out",
-          "note": "Hansen (ankle) is out for Saturday's game against the Grizzlies."
-        },
-        {
           "espn_id": "4592435",
           "name": "Branden Carlson",
           "short_name": "B. Carlson",
@@ -5696,6 +5682,20 @@
           "starter": false,
           "depth_slot": "SG",
           "depth_rank": 2,
+          "pp_unit": null,
+          "status": "Healthy",
+          "note": null
+        },
+        {
+          "espn_id": "5217746",
+          "name": "Yang Hansen",
+          "short_name": "Y. Hansen",
+          "jersey": "16",
+          "pos": "C",
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5217746.png",
+          "starter": false,
+          "depth_slot": null,
+          "depth_rank": null,
           "pp_unit": null,
           "status": "Healthy",
           "note": null
@@ -6213,18 +6213,18 @@
       },
       "players": [
         {
-          "espn_id": "4432811",
-          "name": "Josh Green",
-          "short_name": "J. Green",
-          "jersey": "5",
-          "pos": "G",
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432811.png",
+          "espn_id": "4066336",
+          "name": "Lauri Markkanen",
+          "short_name": "L. Markkanen",
+          "jersey": "23",
+          "pos": "F",
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066336.png",
           "starter": true,
-          "depth_slot": "SF",
+          "depth_slot": "PF",
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Out",
-          "note": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports."
+          "note": "Markkanen (hand) is listed as questionable for Thursday's game against the Lakers."
         },
         {
           "espn_id": "4873138",
@@ -6234,7 +6234,7 @@
           "pos": "G",
           "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4873138.png",
           "starter": true,
-          "depth_slot": "PF",
+          "depth_slot": "SF",
           "depth_rank": 1,
           "pp_unit": null,
           "status": "Healthy",
@@ -6297,18 +6297,18 @@
           "note": "Jackson (knee) is now participating in portions of practice, according to Ben Anderson of KSL News Salt Lake City."
         },
         {
-          "espn_id": "4066336",
-          "name": "Lauri Markkanen",
-          "short_name": "L. Markkanen",
-          "jersey": "23",
-          "pos": "F",
-          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066336.png",
+          "espn_id": "4432811",
+          "name": "Josh Green",
+          "short_name": "J. Green",
+          "jersey": "5",
+          "pos": "G",
+          "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432811.png",
           "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
+          "depth_slot": "SF",
+          "depth_rank": 2,
           "pp_unit": null,
           "status": "Out",
-          "note": "Markkanen (hand) is listed as questionable for Thursday's game against the Lakers."
+          "note": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports."
         },
         {
           "espn_id": "3133602",
@@ -6332,8 +6332,8 @@
           "pos": "F",
           "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5105839.png",
           "starter": false,
-          "depth_slot": "SF",
-          "depth_rank": 2,
+          "depth_slot": null,
+          "depth_rank": null,
           "pp_unit": null,
           "status": "Healthy",
           "note": null
@@ -6416,8 +6416,8 @@
           "pos": "G",
           "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4065663.png",
           "starter": false,
-          "depth_slot": "PF",
-          "depth_rank": 2,
+          "depth_slot": null,
+          "depth_rank": null,
           "pp_unit": null,
           "status": "Healthy",
           "note": null
@@ -6444,8 +6444,8 @@
           "pos": "F",
           "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4684793.png",
           "starter": false,
-          "depth_slot": null,
-          "depth_rank": null,
+          "depth_slot": "PF",
+          "depth_rank": 2,
           "pp_unit": null,
           "status": "Healthy",
           "note": null
@@ -6473,7 +6473,7 @@
       "counts": {
         "total": 18,
         "starters": 5,
-        "injured_or_flagged": 4
+        "injured_or_flagged": 5
       },
       "players": [
         {
@@ -6487,8 +6487,8 @@
           "depth_slot": "SF",
           "depth_rank": 1,
           "pp_unit": null,
-          "status": "Healthy",
-          "note": null
+          "status": "Day-To-Day",
+          "note": "Dybantsa (illness) has been downgraded to questionable for Thursday's game against Indiana."
         },
         {
           "espn_id": "5160992",

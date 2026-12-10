@@ -2,7 +2,7 @@
   "meta": {
     "league": "NHL",
     "source": "ESPN public standings feed (unofficial)",
-    "fetched_at": "2026-12-10T05:34:30+00:00",
+    "fetched_at": "2026-12-10T20:15:08+00:00",
     "team_count": 32
   },
   "teams": {
@@ -715,21 +715,21 @@
         "otLosses": 3.0,
         "differential": -1.1999999999999997,
         "gamesBehind": 17.0,
-        "gamesPlayed": 34.0,
-        "losses": 17.0,
+        "gamesPlayed": 35.0,
+        "losses": 18.0,
         "playoffSeed": 11.0,
-        "pointDifferential": -39.0,
+        "pointDifferential": -42.0,
         "points": 31.0,
-        "pointsAgainst": 132.0,
-        "pointsFor": 93.0,
-        "streak": 1.0,
+        "pointsAgainst": 138.0,
+        "pointsFor": 96.0,
+        "streak": -1.0,
         "wins": 14.0,
         "overtimeLosses": 3.0,
         "overtimeWins": 8.0,
-        "pointsDiff": -39.0,
-        "regLosses": 14.0,
+        "pointsDiff": -42.0,
+        "regLosses": 15.0,
         "regWins": 6.0,
-        "rotLosses": 15.0,
+        "rotLosses": 16.0,
         "rotWins": 11.0,
         "shootoutLosses": 2.0,
         "shootoutWins": 3.0
@@ -762,6 +762,33 @@
         "shootoutWins": 0.0
       }
     },
+    "LA": {
+      "espn_id": "8",
+      "name": "Los Angeles Kings",
+      "stats": {
+        "otLosses": 2.0,
+        "differential": -0.10000000000000009,
+        "gamesBehind": 20.0,
+        "gamesPlayed": 28.0,
+        "losses": 13.0,
+        "playoffSeed": 13.0,
+        "pointDifferential": -3.0,
+        "points": 28.0,
+        "pointsAgainst": 90.0,
+        "pointsFor": 87.0,
+        "streak": 2.0,
+        "wins": 13.0,
+        "overtimeLosses": 2.0,
+        "overtimeWins": 4.0,
+        "pointsDiff": -3.0,
+        "regLosses": 11.0,
+        "regWins": 9.0,
+        "rotLosses": 13.0,
+        "rotWins": 11.0,
+        "shootoutLosses": 0.0,
+        "shootoutWins": 2.0
+      }
+    },
     "CGY": {
       "espn_id": "3",
       "name": "Calgary Flames",
@@ -771,7 +798,7 @@
         "gamesBehind": 20.0,
         "gamesPlayed": 32.0,
         "losses": 17.0,
-        "playoffSeed": 13.0,
+        "playoffSeed": 14.0,
         "pointDifferential": -33.0,
         "points": 28.0,
         "pointsAgainst": 115.0,
@@ -787,33 +814,6 @@
         "rotWins": 13.0,
         "shootoutLosses": 0.0,
         "shootoutWins": 0.0
-      }
-    },
-    "LA": {
-      "espn_id": "8",
-      "name": "Los Angeles Kings",
-      "stats": {
-        "otLosses": 2.0,
-        "differential": -0.20000000000000018,
-        "gamesBehind": 22.0,
-        "gamesPlayed": 27.0,
-        "losses": 13.0,
-        "playoffSeed": 14.0,
-        "pointDifferential": -6.0,
-        "points": 26.0,
-        "pointsAgainst": 87.0,
-        "pointsFor": 81.0,
-        "streak": 1.0,
-        "wins": 12.0,
-        "overtimeLosses": 2.0,
-        "overtimeWins": 4.0,
-        "pointsDiff": -6.0,
-        "regLosses": 11.0,
-        "regWins": 8.0,
-        "rotLosses": 13.0,
-        "rotWins": 10.0,
-        "shootoutLosses": 0.0,
-        "shootoutWins": 2.0
       }
     },
     "CHI": {
