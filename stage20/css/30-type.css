@@ -1,0 +1,66 @@
+/* stage20:30-type */
+   /* ==========================================================================
+   20. One face. One scale.
+   The slip this is aimed at uses a single geometric sans for titles, numbers
+   and information, and three sizes do almost all the work: a muted label, a
+   value in semibold, and a title one step above it. So the three font tokens
+   collapse onto Outfit, the scale gets four steps, and every number is set in
+   tabular figures so columns line up without a mono face doing it for us.
+   ========================================================================== */
+:root {
+  --sans: "Outfit", ui-sans-serif, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  --display: "Outfit", ui-sans-serif, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  --mono: "Outfit", ui-sans-serif, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+
+  --t-micro: 10px;     /* eyebrow, badge, footnote */
+  --t-label: 11px;     /* label above a value, meta row */
+  --t-data: 13px;      /* numbers in tables and rows */
+  --t-body: 13px;      /* the only paragraph size */
+  --t-sub: 16px;       /* card and row titles */
+  --t-h2: 17px;        /* section headings */
+  --t-num: 22px;       /* the one big number on a card */
+
+  --r: 22px;
+  --r-sm: 14px;
+}
+
+/* every number in the product, aligned the same way */
+.gc-score, .gc-pcts, .gc-nums, .gc-mkt-row b, .mkt-edge, .pk-stat b, .pk-stat em,
+.rec-num, .rec-item b, .line-pill, .hero-stat b, .kpi-value, .tk, .chip,
+.telemetry-pill, .picks-foot, .prop-line, .prop-stat b, .odds, .score {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+/* titles: one step above the values, semibold, tight */
+.gc-id b, .pk-label, .pick-team, .drawer-team, .sb-team-name, .prop-player, .news-title {
+  font-size: var(--t-sub); font-weight: 600; letter-spacing: -.012em; line-height: 1.25;
+}
+.section-title { font-size: var(--t-h2); font-weight: 600; letter-spacing: -.014em; }
+
+/* values: the number is the loudest thing on the card */
+.gc-score { font-size: var(--t-num); font-weight: 600; letter-spacing: -.02em; }
+.pk-stat b, .rec-item b, .rec-num, .hero-stat b, .kpi-value { font-size: var(--t-data); font-weight: 600; letter-spacing: -.005em; }
+.mkt-edge { font-weight: 600; }
+.gc-mkt-row b { font-size: 13px; font-weight: 500; }
+.gc-pcts span { font-size: var(--t-data); font-weight: 500; }
+
+/* information: muted, small, never competing with a value */
+.gc-id span, .pk-sub, .pk-match, .gc-time, .gc-venue, .head-note, .rec-title,
+.picks-foot, .league-title, .hero-stat-k, .pk-stat em, .rec-item em, .gc-mkt-row em {
+  font-size: var(--t-label); font-weight: 500; letter-spacing: .1em; color: var(--ink-3);
+  text-transform: uppercase;
+}
+.pk-sub, .pk-match, .gc-venue { letter-spacing: .02em; text-transform: none; font-size: 12px; }
+.gc-pcts .dim { font-size: var(--t-micro); letter-spacing: .2em; }
+
+/* the labels that sit above a value keep a little air, as on a slip */
+.pk-stat, .rec-item { display: inline-flex; flex-direction: column; gap: 3px; }
+.pk-stat em, .rec-item em { font-style: normal; }
+
+/* cards: same radius, same padding, same hairline */
+.game-card, .pick-card { border-radius: var(--r); }
+.game-card { padding: 17px 18px 15px; }
+.pick-card { padding: 17px 18px 15px; }
+.gc-mkt, .gc-foot, .picks-foot, .pk-foot { border-color: rgba(255, 255, 255, .055); }
+

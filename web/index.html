@@ -59,17 +59,25 @@
         <span class="brand-word">amphibian</span>
       </div>
 
-      <nav class="seg" id="league-seg" aria-label="Leagues and surfaces">
-        <button class="nav-pill active" data-view="all" type="button">ALL <b id="count-all">--</b></button>
-        <button class="nav-pill" data-view="NBA" type="button">NBA <b id="count-nba">--</b></button>
-        <button class="nav-pill" data-view="NHL" type="button">NHL <b id="count-nhl">--</b></button>
-        <button class="nav-pill" data-view="NFL" type="button">NFL <b id="count-nfl">--</b></button>
-        <button class="nav-pill" data-view="NCAAB" type="button">NCAAB <b id="count-ncaab">--</b></button>
-        <button class="nav-pill" data-view="NCAAF" type="button">NCAAF <b id="count-ncaaf">--</b></button>
-        <button class="nav-pill" data-view="picks" type="button">PICKS <b id="count-picks">--</b></button>
-        <button class="nav-pill" data-view="props" type="button">PROPS <b id="count-props">--</b></button>
-        <button class="nav-pill" data-view="news" type="button">WIRE <b id="count-news">--</b></button>
-      </nav>
+      <div class="nav-drop" id="league-drop">
+        <button class="nav-trigger" id="league-trigger" type="button" aria-expanded="false" aria-controls="league-seg" aria-haspopup="menu">
+          <span class="lp-ico" id="league-trigger-ico"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.6" y="1.6" width="5" height="5" rx="1.6"/><rect x="9.4" y="1.6" width="5" height="5" rx="1.6"/><rect x="1.6" y="9.4" width="5" height="5" rx="1.6"/><rect x="9.4" y="9.4" width="5" height="5" rx="1.6"/></svg></span>
+          <span class="nav-current" id="league-current">All leagues</span>
+          <svg class="nav-chev" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.2 6.4 8 10.2l3.8-3.8"/></svg>
+        </button>
+        <nav class="seg" id="league-seg" aria-label="Leagues and surfaces" role="menu">
+        <button class="lp-row active" data-view="all" type="button" role="menuitem"><span class="lp-ico"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.6" y="1.6" width="5" height="5" rx="1.6"/><rect x="9.4" y="1.6" width="5" height="5" rx="1.6"/><rect x="1.6" y="9.4" width="5" height="5" rx="1.6"/><rect x="9.4" y="9.4" width="5" height="5" rx="1.6"/></svg></span><span class="lp-name">All leagues</span><b id="count-all">--</b></button>
+        <button class="lp-row" data-view="NBA" type="button" role="menuitem"><span class="lp-ico"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.3"/><path d="M8 1.7v12.6M1.7 8h12.6M3.3 3.6c2.6 1.2 2.6 7.6 0 8.8M12.7 3.6c-2.6 1.2-2.6 7.6 0 8.8"/></svg></span><span class="lp-name">NBA</span><b id="count-nba">--</b></button>
+        <button class="lp-row" data-view="NHL" type="button" role="menuitem"><span class="lp-ico"><svg viewBox="0 0 16 16" aria-hidden="true"><ellipse cx="8" cy="9.4" rx="6.3" ry="3.1"/><path d="M4.2 6.2V4.1M11.8 6.2V4.1"/></svg></span><span class="lp-name">NHL</span><b id="count-nhl">--</b></button>
+        <button class="lp-row" data-view="NFL" type="button" role="menuitem"><span class="lp-ico"><svg viewBox="0 0 16 16" aria-hidden="true"><ellipse cx="8" cy="8" rx="6.5" ry="3.7" transform="rotate(-38 8 8)"/><path d="M6.2 9.8l3.6-3.6M7.2 7.6l.9.9M8.4 6.4l.9.9M6 8.8l.9.9"/></svg></span><span class="lp-name">NFL</span><b id="count-nfl">--</b></button>
+        <button class="lp-row" data-view="NCAAB" type="button" role="menuitem"><span class="lp-ico"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.6 6.4 8 3l6.4 3.4L8 9.8 1.6 6.4Z"/><path d="M4.4 7.9v3.4c0 .9 1.6 1.6 3.6 1.6s3.6-.7 3.6-1.6V7.9"/></svg></span><span class="lp-name">NCAAB</span><b id="count-ncaab">--</b></button>
+        <button class="lp-row" data-view="NCAAF" type="button" role="menuitem"><span class="lp-ico"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.9 3 4.4v4.2c0 3 2.2 5 5 5.9 2.8-.9 5-2.9 5-5.9V4.4L8 1.9Z"/><path d="M8 5.4v5"/></svg></span><span class="lp-name">NCAAF</span><b id="count-ncaaf">--</b></button>
+        <div class="lp-sep" role="separator"></div>
+        <button class="lp-row" data-view="picks" type="button" role="menuitem"><span class="lp-ico"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.6 8.4l3.2 3.2 7-7"/></svg></span><span class="lp-name">Picks</span><b id="count-picks">--</b></button>
+        <button class="lp-row" data-view="props" type="button" role="menuitem"><span class="lp-ico"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.4 4.6h11.2M2.4 8h8.4M2.4 11.4h5.6"/></svg></span><span class="lp-name">Props</span><b id="count-props">--</b></button>
+        <button class="lp-row" data-view="news" type="button" role="menuitem"><span class="lp-ico"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2.2" y="3.2" width="11.6" height="9.6" rx="1.8"/><path d="M4.8 6.2h6.4M4.8 8.6h6.4M4.8 11h4"/></svg></span><span class="lp-name">Wire</span><b id="count-news">--</b></button>
+        </nav>
+      </div>
 
       <div class="topbar-right">
         <span class="live"><i></i>LIVE MODEL</span>

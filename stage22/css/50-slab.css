@@ -1,0 +1,114 @@
+/* stage21:50-slab */
+/* ==========================================================================
+   21. The slip
+   The card stops being a sheet of dark glass and becomes a grey slab the way a
+   printed slip is: one flat surface a couple of steps lighter than the page,
+   white type on it, nothing tinted, and the logo sitting on it clean instead of
+   inside a dark ring. Semantic colour stays for grades only.
+   ========================================================================== */
+:root {
+  --slab-top: #35353a;
+  --slab-bottom: #2b2b30;
+  --slab-line: rgba(255, 255, 255, .075);
+  --slab-ink: #ffffff;
+  --slab-ink-2: #c6c6cd;
+  --slab-ink-3: #9b9ba4;
+  --ink: #ffffff;
+  --ink-2: #c6c6cd;
+  --ink-3: #9b9ba4;
+}
+
+/* the surface */
+.game-card, .pick-card, .record-strip, .status-card, .kpi-card {
+  background: linear-gradient(180deg, var(--slab-top) 0%, var(--slab-bottom) 100%);
+  border: 1px solid var(--slab-line);
+  border-radius: 26px;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, .05) inset, 0 18px 40px -28px rgba(0, 0, 0, .9);
+}
+.game-card { padding: 20px 22px 18px; }
+.pick-card { padding: 20px 22px 18px; }
+/* no team-coloured glow, no violet wash */
+.game-card::before, .game-card[data-sport="NHL"]::before, .game-card[data-sport="NFL"]::before,
+.pick-card::before, .pick-card::after { display: none !important; }
+.game-card:hover, .pick-card:hover { border-color: rgba(255, 255, 255, .14); }
+
+/* the logo sits on the slab, not in a ring */
+.team-logo, .gc-logo, .team-logo-fallback {
+  border-radius: 0; background: none; border: 0; padding: 0;
+  width: 30px; height: 30px; object-fit: contain;
+}
+.team-logo-fallback {
+  border-radius: 8px; background: rgba(255, 255, 255, .10);
+  font-size: 9px; font-weight: 700; letter-spacing: .04em; color: #fff;
+  display: grid; place-items: center;
+}
+.gc-team { gap: 13px; padding: 8px 0; }
+
+/* type on the slab */
+.gc-id b, .pk-label, .pk-match b { color: var(--slab-ink); }
+.gc-id span, .gc-time, .gc-venue, .pk-sub, .pk-match { color: var(--slab-ink-3); }
+.gc-score { color: var(--slab-ink); font-weight: 600; }
+.gc-pcts { color: var(--slab-ink-2); }
+.gc-pcts .dim, .gc-mkt-row em, .pk-stat em, .rec-item em, .head-note { color: var(--slab-ink-3); }
+.gc-mkt, .gc-foot, .pk-foot, .picks-foot { border-color: rgba(255, 255, 255, .08); }
+.gc-mkt-row b, .pk-stat b, .rec-item b, .rec-num { color: var(--slab-ink); }
+
+/* the split bar reads as ink on paper: white for the boundary, grey behind */
+.gc-split, .prob-bar { background: rgba(0, 0, 0, .34); }
+.gc-split i, .prob-away,
+.game-card[data-sport="NHL"] .gc-split i, .game-card[data-sport="NFL"] .gc-split i {
+  background: linear-gradient(90deg, rgba(255, 255, 255, .55), #ffffff);
+}
+
+/* badges lose their tint, keep their meaning */
+.sport-badge, .sport-badge[data-sport="NHL"], .sport-badge[data-sport="NFL"],
+.sport-badge[data-sport="NCAAB"], .sport-badge[data-sport="NCAAF"] {
+  background: rgba(255, 255, 255, .12); color: #fff; border: 0;
+  font-size: 9.5px; font-weight: 700; letter-spacing: .12em;
+  padding: 3px 8px; border-radius: 6px;
+}
+.wx-pill, .wx-pill.applied, .wx-pill.quiet {
+  background: rgba(255, 255, 255, .08); border-color: transparent; color: var(--slab-ink-2);
+}
+.card-cta {
+  background: none; border: 1px solid rgba(255, 255, 255, .16); box-shadow: none;
+  color: var(--slab-ink-2);
+}
+
+/* the pick strip becomes the slip's label / value columns */
+.gc-mkt { grid-template-columns: 1fr; }
+.gc-mkt-row { grid-template-columns: 30px 1fr auto; }
+.gc-mkt-row b { font-size: 14px; font-weight: 600; color: #fff; }
+.mkt-edge { font-size: 14px; }
+
+/* a shade more presence for the mark, still nothing behind it */
+.team-logo, .gc-logo { width: 34px; height: 34px; }
+.gc-id b { font-size: 16.5px; }
+
+/* the rest of the board's cards are the same slab */
+.prop-card, .news-card {
+  background: linear-gradient(180deg, var(--slab-top) 0%, var(--slab-bottom) 100%);
+  border: 1px solid var(--slab-line); border-radius: 22px;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, .05) inset;
+}
+.prop-card:hover, .news-card:hover { border-color: rgba(255, 255, 255, .14); }
+.prop-player, .news-headline { color: #fff; font-size: 15.5px; font-weight: 600; }
+.prop-stat, .prop-range, .news-meta { color: var(--slab-ink-3); }
+.prop-mean, .news-title { color: #fff; }
+.prop-lines { border-color: rgba(255, 255, 255, .08); }
+.news-summary { color: var(--slab-ink-2); }
+@media (max-width: 620px) {
+  .game-card, .pick-card, .prop-card, .news-card { border-radius: 20px; }
+}
+
+/* drawer sheets read as the same paper */
+.panel-card, .kpi-card {
+  background: linear-gradient(180deg, var(--slab-top) 0%, var(--slab-bottom) 100%);
+  border: 1px solid var(--slab-line); box-shadow: none;
+}
+.kpi-label, .panel-title { color: var(--slab-ink); }
+.kpi-sub, .kpi-label { color: var(--slab-ink-3); }
+.kpi-label { color: var(--slab-ink-3); }
+.kpi-value { color: #fff; font-size: 20px; font-weight: 600; }
+
+.game-card, .pick-card { padding-bottom: 20px; }

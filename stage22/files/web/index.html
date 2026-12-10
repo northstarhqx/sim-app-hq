@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amphibian — Monte Carlo Sports Desk</title>
+  <meta name="description" content="Fifty thousand Monte Carlo trials per matchup across the NBA, NHL and NFL, settled every morning at 06:00 Athens." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2716%27 fill=%27%2305050a%27/%3E%3Ccircle cx=%2732%27 cy=%2732%27 r=%2720%27 fill=%27%237b74f0%27/%3E%3Cellipse cx=%2732%27 cy=%2733%27 rx=%2713%27 ry=%275.8%27 fill=%27%2308060f%27/%3E%3Ccircle cx=%2725%27 cy=%2725%27 r=%274.4%27 fill=%27%23fff%27 fill-opacity=%27.55%27/%3E%3C/svg%3E" />
+  <meta name="theme-color" content="#05050a" />
+  <meta name="color-scheme" content="dark" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Amphibian" />
+  <meta property="og:title" content="Amphibian — model vs. market" />
+  <meta property="og:description" content="25 matchups simulated 50,000 times each across the NBA, NHL and NFL. Percentiles, lineups, kickoff weather and 1,600 player markets — settled every morning at 06:00 Athens." />
+  <meta property="og:url" content="https://northstarhqx.github.io/sim-app-hq/web/" />
+  <meta property="og:image" content="https://northstarhqx.github.io/sim-app-hq/web/img/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Amphibian — model vs. market" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Amphibian — model vs. market" />
+  <meta name="twitter:description" content="25 matchups, 50,000 Monte Carlo trials each, NBA / NHL / NFL. Settled 06:00 Athens." />
+  <meta name="twitter:image" content="https://northstarhqx.github.io/sim-app-hq/web/img/og.png" />
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Amphibian" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/arena.css" />
+  <script defer src="js/app.js"></script>
+  <script defer src="js/ui.js"></script>
+</head>
+<body>
+
+  <!-- ── Top bar ─────────────────────────────────────────────────────────── -->
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <div class="brand" data-view="all" role="button" tabindex="0" aria-label="Amphibian — all slate">
+        <span class="brand-mark" aria-hidden="true">
+          <svg class="eye eye-logo" viewBox="0 0 32 32" fill="none">
+            <defs>
+              <radialGradient id="scleraG" cx="38%" cy="30%" r="75%">
+                <stop offset="0%" stop-color="#b9b2ff"/>
+                <stop offset="55%" stop-color="#7b74f0"/>
+                <stop offset="100%" stop-color="#2a2470"/>
+              </radialGradient>
+            </defs>
+            <g class="eye-blink">
+              <circle cx="16" cy="16" r="13.2" fill="url(#scleraG)"/>
+              <ellipse cx="16" cy="15.9" rx="8.2" ry="3.5" fill="#08060f"/>
+              <circle cx="11.9" cy="11.6" r="2.3" fill="#ffffff" opacity=".6"/>
+              <circle cx="16" cy="16" r="13.2" stroke="rgba(255,255,255,.35)" stroke-width="1"/>
+            </g>
+          </svg>
+        </span>
+        <span class="brand-word">amphibian</span>
+      </div>
+
+      <div class="nav-drop" id="league-drop">
+        <button class="nav-trigger" id="league-trigger" type="button" aria-expanded="false" aria-controls="league-seg" aria-haspopup="menu">
+          <span class="lp-ico" id="league-trigger-ico"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.6" y="1.6" width="5" height="5" rx="1.6"/><rect x="9.4" y="1.6" width="5" height="5" rx="1.6"/><rect x="1.6" y="9.4" width="5" height="5" rx="1.6"/><rect x="9.4" y="9.4" width="5" height="5" rx="1.6"/></svg></span>
+          <span class="nav-current" id="league-current">All leagues</span>
+          <svg class="nav-chev" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.2 6.4 8 10.2l3.8-3.8"/></svg>
+        </button>
+        <nav class="seg" id="league-seg" aria-label="Leagues and surfaces" role="menu">
+        <button class="lp-row active" data-view="all" type="button" role="menuitem"><span class="lp-ico"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.6" y="1.6" width="5" height="5" rx="1.6"/><rect x="9.4" y="1.6" width="5" height="5" rx="1.6"/><rect x="1.6" y="9.4" width="5" height="5" rx="1.6"/><rect x="9.4" y="9.4" width="5" height="5" rx="1.6"/></svg></span><span class="lp-name">All leagues</span><b id="count-all">--</b></button>
+        <button class="lp-row" data-view="NBA" type="button" role="menuitem"><span class="lp-ico"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.3"/><path d="M8 1.7v12.6M1.7 8h12.6M3.3 3.6c2.6 1.2 2.6 7.6 0 8.8M12.7 3.6c-2.6 1.2-2.6 7.6 0 8.8"/></svg></span><span class="lp-name">NBA</span><b id="count-nba">--</b></button>
+        <button class="lp-row" data-view="NHL" type="button" role="menuitem"><span class="lp-ico"><svg viewBox="0 0 16 16" aria-hidden="true"><ellipse cx="8" cy="9.4" rx="6.3" ry="3.1"/><path d="M4.2 6.2V4.1M11.8 6.2V4.1"/></svg></span><span class="lp-name">NHL</span><b id="count-nhl">--</b></button>
+        <button class="lp-row" data-view="NFL" type="button" role="menuitem"><span class="lp-ico"><svg viewBox="0 0 16 16" aria-hidden="true"><ellipse cx="8" cy="8" rx="6.5" ry="3.7" transform="rotate(-38 8 8)"/><path d="M6.2 9.8l3.6-3.6M7.2 7.6l.9.9M8.4 6.4l.9.9M6 8.8l.9.9"/></svg></span><span class="lp-name">NFL</span><b id="count-nfl">--</b></button>
+        <button class="lp-row" data-view="NCAAB" type="button" role="menuitem"><span class="lp-ico"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.6 6.4 8 3l6.4 3.4L8 9.8 1.6 6.4Z"/><path d="M4.4 7.9v3.4c0 .9 1.6 1.6 3.6 1.6s3.6-.7 3.6-1.6V7.9"/></svg></span><span class="lp-name">NCAAB</span><b id="count-ncaab">--</b></button>
+        <button class="lp-row" data-view="NCAAF" type="button" role="menuitem"><span class="lp-ico"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.9 3 4.4v4.2c0 3 2.2 5 5 5.9 2.8-.9 5-2.9 5-5.9V4.4L8 1.9Z"/><path d="M8 5.4v5"/></svg></span><span class="lp-name">NCAAF</span><b id="count-ncaaf">--</b></button>
+        <div class="lp-sep" role="separator"></div>
+        <button class="lp-row" data-view="picks" type="button" role="menuitem"><span class="lp-ico"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.6 8.4l3.2 3.2 7-7"/></svg></span><span class="lp-name">Picks</span><b id="count-picks">--</b></button>
+        <button class="lp-row" data-view="props" type="button" role="menuitem"><span class="lp-ico"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.4 4.6h11.2M2.4 8h8.4M2.4 11.4h5.6"/></svg></span><span class="lp-name">Props</span><b id="count-props">--</b></button>
+        <button class="lp-row" data-view="news" type="button" role="menuitem"><span class="lp-ico"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2.2" y="3.2" width="11.6" height="9.6" rx="1.8"/><path d="M4.8 6.2h6.4M4.8 8.6h6.4M4.8 11h4"/></svg></span><span class="lp-name">Wire</span><b id="count-news">--</b></button>
+        </nav>
+      </div>
+
+      <div class="topbar-right">
+        <span class="live"><i></i>LIVE MODEL</span>
+        <span class="topbar-clock" id="athens-clock">ATHENS --:--</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+
+    <!-- ── Masthead ──────────────────────────────────────────────────────── -->
+    <section class="hero">
+<div class="hero-kicker">Monte Carlo desk · five leagues · Athens</div>
+      <h1 class="hero-title">model vs. <em>market</em></h1>
+      <p class="hero-sub">Fifty thousand simulations per game, run on live rosters, confirmed starters, goalie assignments and kickoff weather — then priced against the market.</p>
+      <div class="hero-stats">
+        <div class="hero-stat"><span class="hero-stat-k">Slate</span><b id="status-trials">—</b></div>
+        <div class="hero-stat"><span class="hero-stat-k">Last build</span><b id="status-updated">—</b></div>
+        <div class="hero-stat"><span class="hero-stat-k">Graded</span><b id="status-graded">06:00 ATH</b></div>
+      </div>
+      <div class="hero-pills" id="telemetry-stats"></div>
+    </section>
+
+    <!-- live ticker: the board, in one moving line -->
+    <section class="ticker" id="board-ticker" aria-label="Slate ticker"><div class="ticker-track" id="ticker-track"></div></section>
+
+    <!-- ── Toolbar ───────────────────────────────────────────────────────── -->
+    <section class="toolbar" aria-label="Search and filters">
+      <div class="search">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8" /><path d="m16.5 16.5 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></svg>
+        <input id="search-input" type="search" placeholder="Search teams, players, props, venues…" autocomplete="off" spellcheck="false" aria-label="Search slate" />
+        <kbd>/</kbd>
+      </div>
+      <div class="toolbar-hint">Press <b>/</b> to search · <b>↵</b> opens the model · <b>←</b> <b>→</b> steps matchups · <b>j</b>/<b>k</b> walks the board · <b>esc</b> closes</div>
+    </section>
+
+    <div id="sub-toolbar" class="sub-toolbar hidden"></div>
+
+    <!-- ── Loading / error state ─────────────────────────────────────────── -->
+    <div id="status-card" class="status-card">
+      <span class="spinner" aria-hidden="true"></span>
+      <p id="status-message">Loading simulation bundle…</p>
+    </div>
+
+    <!-- ── Content ───────────────────────────────────────────────────────── -->
+    <div id="content-root" class="content-root" aria-live="polite"></div>
+
+    <footer class="site-foot">
+      <span>Open-Meteo forecast · ESPN wire · deterministic seed</span>
+      <span class="foot-sep">·</span>
+      <span>Model v100 · 50,000 trials / matchup · lines via ESPN feed</span>
+      <span class="foot-right">Next build 06:00 Athens</span>
+    </footer>
+  </main>
+
+  <!-- ── Matchup drawer ──────────────────────────────────────────────────── -->
+  <div class="drawer-backdrop" id="drawer-backdrop" aria-hidden="true"></div>
+  <aside class="detail-drawer" id="detail-drawer" role="dialog" aria-modal="true" aria-label="Matchup detail" aria-hidden="true">
+    <header class="drawer-head">
+      <div class="drawer-title-row">
+        <span class="sport-badge" id="drawer-sport-badge" data-sport="NBA">NBA</span>
+        <span class="drawer-meta-time" id="drawer-meta-time">—</span>
+        <div class="drawer-nav">
+          <button class="drawer-arrow" id="drawer-prev" type="button" aria-label="Previous matchup">‹</button>
+          <span class="drawer-pos" id="drawer-pos">—</span>
+          <button class="drawer-arrow" id="drawer-next" type="button" aria-label="Next matchup">›</button>
+        </div>
+        <button class="drawer-close" id="drawer-close" type="button" aria-label="Close matchup detail">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" /></svg>
+        </button>
+      </div>
+      <div class="drawer-scoreboard" id="drawer-scoreboard"></div>
+      <nav class="drawer-tabs" aria-label="Detail sections">
+        <button class="drawer-tab active" data-dtab="sim" type="button">Simulation</button>
+        <button class="drawer-tab" data-dtab="lineups" type="button">Lineups</button>
+        <button class="drawer-tab" data-dtab="weather" type="button">Weather</button>
+        <button class="drawer-tab" data-dtab="props" type="button">Props</button>
+        <button class="drawer-tab" data-dtab="news" type="button">Wire</button>
+      </nav>
+    </header>
+    <div class="drawer-body" id="drawer-body"></div>
+  </aside>
+
+</body>
+</html>

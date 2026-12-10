@@ -1,0 +1,148 @@
+/* stage22:60-theme */
+/* ==========================================================================
+   22. Daylight graphite
+   The page leaves black behind for a graphite that is two steps lighter, the
+   cards go frosted instead of glossed (translucent white over that graphite,
+   a hairline and an inner light — no blur, so nothing repaints), and the league
+   row becomes one small dropdown at the top left.
+   ========================================================================== */
+:root {
+  --bg: #26262c;
+  --bg-2: #2c2c33;
+  --panel: rgba(255, 255, 255, .055);
+  --panel-2: rgba(255, 255, 255, .085);
+  --panel-solid: #2e2e35;
+  --line: rgba(255, 255, 255, .10);
+  --line-2: rgba(255, 255, 255, .20);
+  --ink: #ffffff;
+  --ink-2: #d3d3da;
+  --ink-3: #a2a2ac;
+  --slab-top: rgba(255, 255, 255, .10);
+  --slab-bottom: rgba(255, 255, 255, .055);
+  --slab-line: rgba(255, 255, 255, .12);
+  --slab-ink: #ffffff;
+  --slab-ink-2: #d3d3da;
+  --slab-ink-3: #a2a2ac;
+  --frost-hi: inset 0 1px 0 rgba(255, 255, 255, .16);
+  --shadow: 0 22px 48px -30px rgba(0, 0, 0, .85);
+}
+
+body {
+  background: var(--bg);
+  background-image:
+    radial-gradient(1100px 620px at 78% -18%, rgba(255, 255, 255, .075), transparent 62%),
+    radial-gradient(900px 540px at -6% 4%, rgba(255, 255, 255, .05), transparent 60%);
+  color: var(--ink);
+}
+
+/* frosted, not glossy: translucent white, one hairline, one inner light */
+.game-card, .pick-card, .prop-card, .news-card, .record-strip, .status-card,
+.kpi-card, .panel-card {
+  background: linear-gradient(180deg, var(--slab-top) 0%, var(--slab-bottom) 100%);
+  border: 1px solid var(--slab-line);
+  box-shadow: var(--frost-hi), 0 18px 40px -34px rgba(0, 0, 0, .9);
+}
+.game-card:hover, .pick-card:hover, .prop-card:hover, .news-card:hover {
+  background: linear-gradient(180deg, rgba(255, 255, 255, .135) 0%, rgba(255, 255, 255, .075) 100%);
+  border-color: rgba(255, 255, 255, .20);
+}
+
+/* the top bar floats over the page on the same frosted sheet */
+.topbar {
+  background: rgba(38, 38, 44, .88);
+  border-bottom: 1px solid rgba(255, 255, 255, .08);
+  box-shadow: 0 10px 30px -26px rgba(0, 0, 0, .9);
+}
+.brand-word { color: #fff; }
+
+/* ---- the league dropdown ---- */
+.nav-drop { position: relative; flex: none; }
+.nav-trigger {
+  display: inline-flex; align-items: center; gap: 9px;
+  height: 36px; padding: 0 12px 0 11px;
+  border-radius: 11px; border: 1px solid rgba(255, 255, 255, .14);
+  background: rgba(255, 255, 255, .09);
+  color: #fff; font-family: var(--sans); font-size: 13px; font-weight: 600; letter-spacing: -.01em;
+  cursor: pointer;
+  transition: background .18s var(--ease), border-color .18s var(--ease), transform .18s var(--ease);
+}
+.nav-trigger:hover { background: rgba(255, 255, 255, .15); border-color: rgba(255, 255, 255, .22); }
+.nav-trigger:active { transform: scale(.985); }
+.nav-trigger:focus-visible { outline: 2px solid rgba(255, 255, 255, .5); outline-offset: 2px; }
+.nav-current { min-width: 0; white-space: nowrap; }
+.nav-chev {
+  width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 1.7;
+  stroke-linecap: round; stroke-linejoin: round; opacity: .7;
+  transition: transform .22s var(--ease), opacity .18s;
+}
+.nav-drop.open .nav-chev { transform: rotate(180deg); opacity: 1; }
+
+.lp-ico { display: inline-grid; place-items: center; width: 16px; height: 16px; flex: none; color: #fff; opacity: .9; }
+.lp-ico svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.35; stroke-linecap: round; stroke-linejoin: round; }
+
+.seg#league-seg {
+  position: absolute; top: calc(100% + 9px); left: 0;
+  display: flex; flex-direction: column; gap: 1px;
+  min-width: 232px; padding: 7px;
+  border-radius: 16px;
+  background: rgba(44, 44, 51, .97);
+  border: 1px solid rgba(255, 255, 255, .13);
+  box-shadow: 0 28px 60px -26px rgba(0, 0, 0, .95), var(--frost-hi);
+  opacity: 0; visibility: hidden; transform: translateY(-6px) scale(.985);
+  transform-origin: top left;
+  transition: opacity .16s var(--ease), transform .2s var(--ease), visibility .16s;
+  z-index: 60;
+}
+.nav-drop.open .seg#league-seg { opacity: 1; visibility: visible; transform: none; }
+
+.lp-row {
+  display: flex; align-items: center; gap: 11px;
+  width: 100%; padding: 9px 10px;
+  border: 0; border-radius: 10px; background: none;
+  color: var(--ink-2); font-family: var(--sans); font-size: 13.5px; font-weight: 500;
+  text-align: left; cursor: pointer;
+  transition: background .14s var(--ease), color .14s var(--ease);
+}
+.lp-row:hover, .lp-row:focus-visible { background: rgba(255, 255, 255, .10); color: #fff; outline: none; }
+.lp-row.active { background: rgba(255, 255, 255, .14); color: #fff; font-weight: 600; }
+.lp-row.active .lp-ico { opacity: 1; }
+.lp-name { flex: 1; min-width: 0; }
+.lp-row b {
+  font-family: var(--sans); font-size: 12px; font-weight: 600;
+  color: var(--ink-3); font-variant-numeric: tabular-nums;
+}
+.lp-row.active b { color: rgba(255, 255, 255, .72); }
+.lp-sep { height: 1px; margin: 6px 8px; background: rgba(255, 255, 255, .10); }
+
+@media (prefers-reduced-motion: reduce) {
+  .seg#league-seg, .nav-trigger, .nav-chev, .lp-row { transition: none !important; }
+  .seg#league-seg { transform: none; }
+}
+
+/* chips, search and the ticker sit a step lighter than before */
+.search-wrap, #search-input { background: rgba(255, 255, 255, .07); border-color: rgba(255, 255, 255, .12); }
+.filter-chip, .lane-chip {
+  background: rgba(255, 255, 255, .06); border-color: rgba(255, 255, 255, .12); color: var(--ink-2);
+}
+.filter-chip:hover, .lane-chip:hover { background: rgba(255, 255, 255, .12); color: #fff; }
+.filter-chip.active, .lane-chip.active { background: #fff; border-color: #fff; color: #1c1c21; }
+.ticker, .ticker-wrap { border-color: rgba(255, 255, 255, .08); }
+
+/* the menu has to sit above the board, not under it */
+.topbar { z-index: 50; }
+
+/* the dropdown is a panel, not a strip: never let the old nav rules stretch it */
+.seg#league-seg { width: auto; max-width: calc(100vw - 32px); }
+@media (max-width: 620px) {
+  .seg#league-seg { order: 0; width: auto; position: absolute; min-width: 220px; }
+  .nav-trigger { height: 34px; font-size: 12.5px; }
+}
+/* the panel needs to be opaque enough that the page behind does not ghost through */
+.seg#league-seg { background: rgba(43, 43, 50, .985); }
+
+/* ticker, hero kicker and section notes sit on graphite, not black */
+.ticker, .ticker-track { background: transparent; }
+.ticker { border-top: 1px solid rgba(255, 255, 255, .08); border-bottom: 1px solid rgba(255, 255, 255, .08); }
+.hero-kicker, .league-title, .head-note, .site-foot { color: var(--ink-3); }
+.hero-sub b, .hero-stats b { color: #fff; }
+.picks-foot, .hint, .search-hint { color: rgba(255, 255, 255, .55); }

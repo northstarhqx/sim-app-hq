@@ -1,0 +1,9 @@
+/* stage20:40-strip-fix */
+/* the record strip stays one line; only the pick-card stats take the label-over-value shape */
+.record-strip { align-items: center; }
+.rec-item { display: inline-flex; flex-direction: row; align-items: baseline; gap: 6px; }
+.rec-item em { letter-spacing: .1em; }
+.rec-num { font-size: var(--t-sub); font-weight: 600; }
+.mkt-edge { font-size: var(--t-data); }
+.gc-nums { font-size: var(--t-label); }
+.gc-nums b { font-size: var(--t-data); font-weight: 500; }

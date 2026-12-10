@@ -22,7 +22,11 @@
   };
 
   const els = {
-    navPills: document.querySelectorAll(".nav-pill"),
+    navPills: document.querySelectorAll("#league-seg [data-view]"),
+    leagueDrop: document.getElementById("league-drop"),
+    leagueTrigger: document.getElementById("league-trigger"),
+    leagueCurrent: document.getElementById("league-current"),
+    leagueTriggerIco: document.getElementById("league-trigger-ico"),
     brand: document.querySelector(".brand"),
     search: document.getElementById("search-input"),
     statusCard: document.getElementById("status-card"),
@@ -659,7 +663,7 @@
   function fmtSignedEdge(edge) {
     if (typeof edge !== "number" || Number.isNaN(edge)) return "--";
     const v = edge * 100;
-    return `${v >= 0 ? "+" : ""}${v.toFixed(1)}`;
+    return `${v >= 0 ? "+" : ""}${v.toFixed(1)}%`;   // a percentage like every other number on the card
   }
 
   function pickSportList() {
@@ -1488,18 +1492,85 @@
     countUpNodes(els.drawerScoreboard, ".sb-score");
   }
 
+  const VIEW_NAME = {
+    all: "All leagues", NBA: "NBA", NHL: "NHL", NFL: "NFL", NCAAB: "NCAAB",
+    NCAAF: "NCAAF", picks: "Picks", props: "Props", news: "Wire",
+  };
+
+  function setLeagueMenu(open) {
+    if (!els.leagueDrop) return;
+    els.leagueDrop.classList.toggle("open", open);
+    els.leagueTrigger.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+
+  function closeLeagueMenu() { setLeagueMenu(false); }
+
+  // the trigger reports the surface you are actually looking at
+  function syncLeagueLabel(btn) {
+    const view = (btn && btn.dataset.view) || state.view;
+    if (els.leagueCurrent) els.leagueCurrent.textContent = VIEW_NAME[view] || "All leagues";
+    const ico = btn && btn.querySelector(".lp-ico");
+    if (ico && els.leagueTriggerIco) els.leagueTriggerIco.innerHTML = ico.innerHTML;
+  }
+
   function bindEvents() {
     els.navPills.forEach(btn => {
       btn.addEventListener("click", () => {
         state.view = btn.dataset.view;
         els.navPills.forEach(b => b.classList.toggle("active", b === btn));
+        syncLeagueLabel(btn);
+        closeLeagueMenu();
         renderMain();
       });
     });
 
+    if (els.leagueTrigger) {
+      els.leagueTrigger.addEventListener("click", e => {
+        e.stopPropagation();
+        const open = !els.leagueDrop.classList.contains("open");
+        setLeagueMenu(open);
+        if (open) {
+          // the panel is hidden until the class lands, so focus once it is on screen
+          setTimeout(() => {
+            const first = els.leagueDrop.querySelector(".lp-row");
+            if (first) first.focus({ preventScroll: true });
+          }, 30);
+        }
+      });
+      document.addEventListener("click", e => {
+        if (!els.leagueDrop.contains(e.target)) closeLeagueMenu();
+      });
+      document.addEventListener("keydown", e => {
+        if (e.key === "Escape") closeLeagueMenu();
+      });
+      // down arrow on the closed trigger opens the menu, like every other menu
+      els.leagueTrigger.addEventListener("keydown", e => {
+        if (e.key === "ArrowDown") {
+          e.preventDefault();
+          setLeagueMenu(true);
+          setTimeout(() => {
+            const first = els.leagueDrop.querySelector(".lp-row");
+            if (first) first.focus({ preventScroll: true });
+          }, 30);
+        }
+      });
+      // arrow keys walk the menu the way a menu should
+      els.leagueDrop.addEventListener("keydown", e => {
+        if (e.key !== "ArrowDown" && e.key !== "ArrowUp") return;
+        const rows = [...els.leagueDrop.querySelectorAll(".lp-row")];
+        const i = rows.indexOf(document.activeElement);
+        if (i === -1) return;
+        e.preventDefault();
+        const next = rows[(i + (e.key === "ArrowDown" ? 1 : rows.length - 1)) % rows.length];
+        next.focus({ preventScroll: true });
+      });
+    }
+
     els.brand.addEventListener("click", () => {
       state.view = "all";
       els.navPills.forEach(b => b.classList.toggle("active", b.dataset.view === "all"));
+      syncLeagueLabel(els.leagueDrop.querySelector('[data-view="all"]'));
+      closeLeagueMenu();
       renderMain();
     });
 
