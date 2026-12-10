@@ -2460,3 +2460,7 @@ body {
 .hero-kicker, .league-title, .head-note, .site-foot { color: var(--ink-3); }
 .hero-sub b, .hero-stats b { color: #fff; }
 .picks-foot, .hint, .search-hint { color: rgba(255, 255, 255, .55); }
+
+/* stage24:70-brand */
+.brand { gap: 0; }
+.brand-mark, .eye-logo, .eye-blink { display: none !important; animation: none !important; }

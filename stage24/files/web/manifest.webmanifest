@@ -1,0 +1,29 @@
+{
+  "name": "Amphibian — Monte Carlo Sports Desk",
+  "short_name": "Amphibian",
+  "description": "Monte Carlo sports desk for the NBA, NHL, NFL, NCAAB and NCAAF. 50,000 trials per matchup, settled every morning at 06:00 Athens.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#26262c",
+  "theme_color": "#26262c",
+  "icons": [
+    {
+      "src": "img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
