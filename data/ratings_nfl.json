@@ -2,7 +2,7 @@
   "meta": {
     "league": "NFL",
     "source": "ESPN public standings feed (unofficial)",
-    "fetched_at": "2026-12-10T21:33:04+00:00",
+    "fetched_at": "2026-12-11T05:27:36+00:00",
     "team_count": 32
   },
   "teams": {
@@ -207,28 +207,6 @@
         "lockedDivRank": 0.0
       }
     },
-    "NE": {
-      "espn_id": "17",
-      "name": "New England Patriots",
-      "stats": {
-        "differential": 6.0,
-        "gamesBehind": 3.0,
-        "losses": 5.0,
-        "playoffSeed": 7.0,
-        "pointDifferential": 6.0,
-        "pointsAgainst": 276.0,
-        "pointsFor": 282.0,
-        "streak": 2.0,
-        "ties": 0.0,
-        "winPercent": 0.5833333,
-        "wins": 7.0,
-        "divisionLosses": 0.0,
-        "divisionRecord": 0.0,
-        "divisionTies": 0.0,
-        "divisionWins": 4.0,
-        "lockedDivRank": 0.0
-      }
-    },
     "CLE": {
       "espn_id": "5",
       "name": "Cleveland Browns",
@@ -236,7 +214,7 @@
         "differential": -18.0,
         "gamesBehind": 3.0,
         "losses": 5.0,
-        "playoffSeed": 8.0,
+        "playoffSeed": 7.0,
         "pointDifferential": -18.0,
         "pointsAgainst": 246.0,
         "pointsFor": 228.0,
@@ -248,6 +226,28 @@
         "divisionRecord": 0.0,
         "divisionTies": 0.0,
         "divisionWins": 3.0,
+        "lockedDivRank": 0.0
+      }
+    },
+    "NE": {
+      "espn_id": "17",
+      "name": "New England Patriots",
+      "stats": {
+        "differential": 5.0,
+        "gamesBehind": 3.5,
+        "losses": 6.0,
+        "playoffSeed": 8.0,
+        "pointDifferential": 5.0,
+        "pointsAgainst": 286.0,
+        "pointsFor": 291.0,
+        "streak": -1.0,
+        "ties": 0.0,
+        "winPercent": 0.53846157,
+        "wins": 7.0,
+        "divisionLosses": 0.0,
+        "divisionRecord": 0.0,
+        "divisionTies": 0.0,
+        "divisionWins": 4.0,
         "lockedDivRank": 0.0
       }
     },
@@ -428,6 +428,28 @@
         "lockedDivRank": 0.0
       }
     },
+    "MIN": {
+      "espn_id": "16",
+      "name": "Minnesota Vikings",
+      "stats": {
+        "differential": 53.0,
+        "gamesBehind": 1.5,
+        "losses": 3.0,
+        "playoffSeed": 5.0,
+        "pointDifferential": 53.0,
+        "pointsAgainst": 201.0,
+        "pointsFor": 254.0,
+        "streak": 3.0,
+        "ties": 0.0,
+        "winPercent": 0.7692308,
+        "wins": 10.0,
+        "divisionLosses": 1.0,
+        "divisionRecord": 0.0,
+        "divisionTies": 0.0,
+        "divisionWins": 3.0,
+        "lockedDivRank": 0.0
+      }
+    },
     "DET": {
       "espn_id": "8",
       "name": "Detroit Lions",
@@ -435,7 +457,7 @@
         "differential": 72.0,
         "gamesBehind": 2.0,
         "losses": 3.0,
-        "playoffSeed": 5.0,
+        "playoffSeed": 6.0,
         "pointDifferential": 72.0,
         "pointsAgainst": 271.0,
         "pointsFor": 343.0,
@@ -447,28 +469,6 @@
         "divisionRecord": 0.0,
         "divisionTies": 0.0,
         "divisionWins": 2.0,
-        "lockedDivRank": 0.0
-      }
-    },
-    "MIN": {
-      "espn_id": "16",
-      "name": "Minnesota Vikings",
-      "stats": {
-        "differential": 52.0,
-        "gamesBehind": 2.0,
-        "losses": 3.0,
-        "playoffSeed": 6.0,
-        "pointDifferential": 52.0,
-        "pointsAgainst": 192.0,
-        "pointsFor": 244.0,
-        "streak": 2.0,
-        "ties": 0.0,
-        "winPercent": 0.75,
-        "wins": 9.0,
-        "divisionLosses": 1.0,
-        "divisionRecord": 0.0,
-        "divisionTies": 0.0,
-        "divisionWins": 3.0,
         "lockedDivRank": 0.0
       }
     },
