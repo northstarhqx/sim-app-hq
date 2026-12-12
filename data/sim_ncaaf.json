@@ -1,9 +1,574 @@
 {
   "meta": {
     "league": "NCAAF",
-    "generated_at": "2026-12-11T05:28:07+00:00",
-    "schedule_date_et": "20261211",
-    "games": 0
+    "run_id": "20261212T051643",
+    "generated_at": "2026-12-12T05:16:43+00:00",
+    "iterations": 50000,
+    "schedule_date_et": "20261212",
+    "model_basis": "drive_based_college_baseline",
+    "constants": {
+      "home_adv_net": 2.8,
+      "neutral_home_adv": 0.0,
+      "shrink": 0.45,
+      "drives_mean": 12.0,
+      "strength_sd": 3.2,
+      "weather": {
+        "wind_start_mph": 10.0,
+        "wind_per_mph": 0.0035,
+        "wind_cap": 0.06,
+        "rain_per_inch": 0.35,
+        "rain_cap": 0.04,
+        "snow_per_inch": 0.5,
+        "snow_cap": 0.03,
+        "cold_below_32": 0.01,
+        "cold_below_20": 0.02,
+        "total_cap": 0.1,
+        "calibrated": false
+      }
+    },
+    "league_avg_ppg": 27.56359160163508,
+    "is_sample": false
   },
-  "games": []
+  "games": [
+    {
+      "id": "ncaaf-401862844",
+      "sport": "NCAAF",
+      "start_time": "2026-12-12T20:00Z",
+      "status": "pre",
+      "venue": {
+        "name": "MetLife Stadium",
+        "city": "East Rutherford",
+        "state": "NJ",
+        "indoor": false
+      },
+      "teams": {
+        "away": {
+          "espn_id": "2426",
+          "name": "Navy Midshipmen",
+          "abbr": "NAVY",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2426.png",
+          "record": "5-6"
+        },
+        "home": {
+          "espn_id": "349",
+          "name": "Army Black Knights",
+          "abbr": "ARMY",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png",
+          "record": "6-5"
+        }
+      },
+      "simulation": {
+        "iterations": 50000,
+        "model_basis": "drive_based_college_baseline",
+        "win_prob": {
+          "away": 0.3931,
+          "home": 0.60386,
+          "tie": 0.00304
+        },
+        "overtime_prob": 0.05752,
+        "score_mean": {
+          "away": 26.4499,
+          "home": 30.62072
+        },
+        "score_median": {
+          "away": 27.0,
+          "home": 30.0
+        },
+        "regulation_score_mean": {
+          "away": 26.31352,
+          "home": 30.46028
+        },
+        "total_mean": 57.07062,
+        "margin_mean": 4.17082,
+        "percentiles": {
+          "away_points": {
+            "p10": 13.0,
+            "p25": 19.0,
+            "p50": 27.0,
+            "p75": 34.0,
+            "p90": 41.0
+          },
+          "home_points": {
+            "p10": 16.0,
+            "p25": 23.0,
+            "p50": 30.0,
+            "p75": 38.0,
+            "p90": 45.0
+          },
+          "total_points": {
+            "p10": 36.0,
+            "p25": 45.0,
+            "p50": 57.0,
+            "p75": 68.0,
+            "p90": 79.0
+          },
+          "margin": {
+            "p10": -16.0,
+            "p25": -7.0,
+            "p50": 5.0,
+            "p75": 14.0,
+            "p90": 24.0
+          }
+        },
+        "dist": {
+          "margin": {
+            "step": 1.0,
+            "lo": -60.0,
+            "n": 136,
+            "cdf": [
+              0.0,
+              2e-05,
+              2e-05,
+              4e-05,
+              8e-05,
+              0.0001,
+              0.0001,
+              0.00016,
+              0.00024,
+              0.0003,
+              0.00032,
+              0.0004,
+              0.00054,
+              0.00066,
+              0.00078,
+              0.00104,
+              0.00122,
+              0.00154,
+              0.00202,
+              0.0024,
+              0.00262,
+              0.00322,
+              0.0042,
+              0.0048,
+              0.00558,
+              0.00712,
+              0.00856,
+              0.00942,
+              0.01144,
+              0.01366,
+              0.01524,
+              0.01684,
+              0.02156,
+              0.02492,
+              0.02748,
+              0.03244,
+              0.039,
+              0.04304,
+              0.0479,
+              0.0588,
+              0.06668,
+              0.0709,
+              0.08296,
+              0.09788,
+              0.10518,
+              0.11536,
+              0.1347,
+              0.14782,
+              0.15682,
+              0.17698,
+              0.19844,
+              0.20866,
+              0.22498,
+              0.2548,
+              0.29102,
+              0.3036,
+              0.33138,
+              0.36294,
+              0.3749,
+              0.3931,
+              0.39614,
+              0.41218,
+              0.4264,
+              0.46364,
+              0.4935,
+              0.50714,
+              0.55366,
+              0.59128,
+              0.60954,
+              0.62476,
+              0.6588,
+              0.6845,
+              0.69688,
+              0.71966,
+              0.7506,
+              0.76526,
+              0.77808,
+              0.80348,
+              0.82204,
+              0.83122,
+              0.8482,
+              0.86904,
+              0.8778,
+              0.88682,
+              0.9039,
+              0.91508,
+              0.92062,
+              0.93072,
+              0.94252,
+              0.94746,
+              0.9531,
+              0.96172,
+              0.96668,
+              0.96944,
+              0.97432,
+              0.9796,
+              0.98148,
+              0.98382,
+              0.98686,
+              0.98878,
+              0.98968,
+              0.99172,
+              0.99362,
+              0.99428,
+              0.99536,
+              0.99624,
+              0.99694,
+              0.99728,
+              0.9979,
+              0.99842,
+              0.99854,
+              0.99882,
+              0.99914,
+              0.99926,
+              0.99934,
+              0.99942,
+              0.99954,
+              0.9996,
+              0.99968,
+              0.99978,
+              0.99984,
+              0.99984,
+              0.99986,
+              0.9999,
+              0.99992,
+              0.99992,
+              0.99992,
+              0.99994,
+              0.99996,
+              0.99996,
+              0.99998,
+              0.99998,
+              0.99998,
+              0.99998,
+              1.0,
+              1.0
+            ]
+          },
+          "total": {
+            "step": 1.0,
+            "lo": 2.0,
+            "n": 132,
+            "cdf": [
+              0.0,
+              6e-05,
+              6e-05,
+              6e-05,
+              0.00014,
+              0.00022,
+              0.00022,
+              0.00036,
+              0.00074,
+              0.00074,
+              0.00082,
+              0.00154,
+              0.00172,
+              0.00186,
+              0.00294,
+              0.00466,
+              0.00488,
+              0.00612,
+              0.00844,
+              0.01004,
+              0.01108,
+              0.01522,
+              0.01986,
+              0.0205,
+              0.02488,
+              0.03328,
+              0.03568,
+              0.039,
+              0.04952,
+              0.05904,
+              0.06208,
+              0.07216,
+              0.08668,
+              0.09258,
+              0.10126,
+              0.12108,
+              0.13618,
+              0.14248,
+              0.16148,
+              0.1851,
+              0.19192,
+              0.20814,
+              0.23694,
+              0.25486,
+              0.26666,
+              0.29394,
+              0.32152,
+              0.33386,
+              0.3538,
+              0.38766,
+              0.40862,
+              0.4221,
+              0.4547,
+              0.48374,
+              0.49466,
+              0.51858,
+              0.55202,
+              0.5705,
+              0.58824,
+              0.61586,
+              0.64084,
+              0.65388,
+              0.67664,
+              0.70456,
+              0.72156,
+              0.73368,
+              0.75896,
+              0.77902,
+              0.78862,
+              0.8049,
+              0.82538,
+              0.83606,
+              0.84862,
+              0.86512,
+              0.87682,
+              0.88436,
+              0.89614,
+              0.90822,
+              0.91614,
+              0.92296,
+              0.93216,
+              0.9398,
+              0.94338,
+              0.94996,
+              0.95676,
+              0.96062,
+              0.9648,
+              0.96946,
+              0.97296,
+              0.9752,
+              0.9786,
+              0.98178,
+              0.98376,
+              0.98524,
+              0.9878,
+              0.98952,
+              0.99066,
+              0.9923,
+              0.9937,
+              0.9941,
+              0.995,
+              0.99582,
+              0.9965,
+              0.9968,
+              0.99732,
+              0.99802,
+              0.99846,
+              0.99868,
+              0.999,
+              0.99912,
+              0.99932,
+              0.99952,
+              0.9996,
+              0.99964,
+              0.99972,
+              0.99982,
+              0.99984,
+              0.99984,
+              0.99984,
+              0.9999,
+              0.99992,
+              0.99992,
+              0.99994,
+              0.99994,
+              0.99994,
+              0.99994,
+              0.99996,
+              0.99998,
+              0.99998,
+              0.99998,
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "game_script": {
+          "one_score_within_8": 0.40088,
+          "multi_score_9_plus": 0.59912,
+          "blowout_14_plus": 0.41504,
+          "blowout_17_plus": 0.3198,
+          "overtime": 0.05752
+        },
+        "top_scorelines": [
+          {
+            "away": 24,
+            "home": 30,
+            "prob": 0.0058
+          },
+          {
+            "away": 24,
+            "home": 27,
+            "prob": 0.0046
+          },
+          {
+            "away": 24,
+            "home": 31,
+            "prob": 0.00436
+          },
+          {
+            "away": 21,
+            "home": 27,
+            "prob": 0.0043
+          },
+          {
+            "away": 24,
+            "home": 34,
+            "prob": 0.00424
+          }
+        ],
+        "total_distribution": [
+          {
+            "range": "0-9",
+            "prob": 0.00036
+          },
+          {
+            "range": "10-19",
+            "prob": 0.00576
+          },
+          {
+            "range": "20-29",
+            "prob": 0.03288
+          },
+          {
+            "range": "30-39",
+            "prob": 0.10348
+          },
+          {
+            "range": "40-49",
+            "prob": 0.19138
+          },
+          {
+            "range": "50-59",
+            "prob": 0.23664
+          },
+          {
+            "range": "60-69",
+            "prob": 0.20852
+          },
+          {
+            "range": "70-79",
+            "prob": 0.1292
+          },
+          {
+            "range": "80-89",
+            "prob": 0.06124
+          },
+          {
+            "range": "90-99",
+            "prob": 0.02284
+          },
+          {
+            "range": "100-109",
+            "prob": 0.0077
+          }
+        ],
+        "inputs": {
+          "expected_points_before_noise": {
+            "away": 26.443640839836494,
+            "home": 30.49364083983649
+          },
+          "season_ppg": {
+            "away": 29.90909090909091,
+            "home": 30.09090909090909
+          },
+          "season_papg": {
+            "away": 30.363636363636363,
+            "home": 23.181818181818183
+          },
+          "league_avg_ppg": 27.56359160163508,
+          "games_played": {
+            "away": 11,
+            "home": 11
+          },
+          "injury_adjustment": {
+            "away": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            },
+            "home": {
+              "pts_delta": -0.0,
+              "qb_out": [],
+              "qb_q": [],
+              "out_starters": [],
+              "q_starters": []
+            }
+          },
+          "neutral_site": true,
+          "home_adv_used": 0.0
+        }
+      },
+      "lineups": null,
+      "weather": {
+        "game_id": "ncaaf-401862844",
+        "venue": "MetLife Stadium",
+        "city": "East Rutherford",
+        "state": "NJ",
+        "roof": "outdoor",
+        "indoor": false,
+        "source": "Open-Meteo",
+        "available": true,
+        "affects_model": true,
+        "forecast_hour_utc": "2026-12-12T20:00",
+        "location_match": {
+          "lat": 40.83399,
+          "lon": -74.09709,
+          "state_match": true,
+          "matched": "East Rutherford, New Jersey, US"
+        },
+        "temp_f": 47.7,
+        "feels_like_f": 39.9,
+        "wind_mph": 7.2,
+        "gust_mph": 11.2,
+        "wind_dir_deg": 286,
+        "wind_dir": "WNW",
+        "precip_prob_pct": 0,
+        "precip_in": 0.0,
+        "snow_in": 0.0,
+        "condition": "Overcast",
+        "notes": [
+          "Mild conditions: no meaningful weather penalty expected."
+        ],
+        "fetched_at": "2026-12-12T05:16:21+00:00",
+        "model_adjustment": {
+          "applied": true,
+          "scoring_multiplier": 1.0,
+          "components": {
+            "effective_wind_mph": 8.4,
+            "wind": 0.0,
+            "rain": 0.0,
+            "snow": 0.0,
+            "cold": 0.0,
+            "total_reduction": 0.0
+          },
+          "assumptions": "General football rules of thumb, not yet calibrated against results"
+        }
+      },
+      "props": [],
+      "news_ids": [],
+      "data_gaps": [
+        "No strength of schedule: a 10-0 record against weak opponents reads as 10-0",
+        "No dependable injury feed for college teams; QB/starter penalties rarely fire",
+        "Scoring is split into touchdowns and field goals by a league-typical ratio, not per-team play-by-play",
+        "Neutral-site games are handled as zero home edge, not as a separate venue effect",
+        "Rest, travel and short weeks are not modeled; rivalry and look-ahead spots are ignored",
+        "No TD/FG detail for NAVY; used league-average scoring mix",
+        "No TD/FG detail for ARMY; used league-average scoring mix"
+      ]
+    }
+  ]
 }

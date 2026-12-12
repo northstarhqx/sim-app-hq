@@ -2,7 +2,40 @@
   "meta": {
     "league": "NCAAF",
     "source": "Open-Meteo (free, no key)",
-    "fetched_at": "2026-12-11T05:28:00+00:00"
+    "fetched_at": "2026-12-12T05:16:21+00:00"
   },
-  "games": {}
+  "games": {
+    "ncaaf-401862844": {
+      "game_id": "ncaaf-401862844",
+      "venue": "MetLife Stadium",
+      "city": "East Rutherford",
+      "state": "NJ",
+      "roof": "outdoor",
+      "indoor": false,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": true,
+      "forecast_hour_utc": "2026-12-12T20:00",
+      "location_match": {
+        "lat": 40.83399,
+        "lon": -74.09709,
+        "state_match": true,
+        "matched": "East Rutherford, New Jersey, US"
+      },
+      "temp_f": 47.7,
+      "feels_like_f": 39.9,
+      "wind_mph": 7.2,
+      "gust_mph": 11.2,
+      "wind_dir_deg": 286,
+      "wind_dir": "WNW",
+      "precip_prob_pct": 0,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
+      "notes": [
+        "Mild conditions: no meaningful weather penalty expected."
+      ],
+      "fetched_at": "2026-12-12T05:16:21+00:00"
+    }
+  }
 }

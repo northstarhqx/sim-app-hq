@@ -2,40 +2,312 @@
   "meta": {
     "league": "NCAAB",
     "source": "Open-Meteo (free, no key)",
-    "fetched_at": "2026-12-11T05:28:00+00:00"
+    "fetched_at": "2026-12-12T05:16:20+00:00"
   },
   "games": {
-    "ncaab-401906856": {
-      "game_id": "ncaab-401906856",
-      "venue": "Mackey Arena",
-      "city": "West Lafayette",
+    "ncaab-401920313": {
+      "game_id": "ncaab-401920313",
+      "venue": "Kia Center",
+      "city": "Orlando",
+      "state": "FL",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-12T17:00",
+      "location_match": {
+        "lat": 28.53834,
+        "lon": -81.37924,
+        "state_match": true,
+        "matched": "Orlando, Florida, US"
+      },
+      "temp_f": 66.4,
+      "feels_like_f": 66.9,
+      "wind_mph": 5.1,
+      "gust_mph": 14.3,
+      "wind_dir_deg": 77,
+      "wind_dir": "ENE",
+      "precip_prob_pct": 0,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Clear",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-12T05:14:14+00:00"
+    },
+    "ncaab-401916293": {
+      "game_id": "ncaab-401916293",
+      "venue": "Simon Skjodt Assembly Hall",
+      "city": "Bloomington",
       "state": "IN",
       "roof": "indoor",
       "indoor": true,
       "source": "Open-Meteo",
       "available": true,
       "affects_model": false,
-      "forecast_hour_utc": "2026-12-12T01:00",
+      "forecast_hour_utc": "2026-12-12T17:00",
       "location_match": {
-        "lat": 40.42587,
-        "lon": -86.90807,
+        "lat": 39.16533,
+        "lon": -86.52639,
         "state_match": true,
-        "matched": "West Lafayette, Indiana, US"
+        "matched": "Bloomington, Indiana, US"
       },
-      "temp_f": 36.4,
-      "feels_like_f": 30.3,
-      "wind_mph": 5.8,
-      "gust_mph": 15.2,
-      "wind_dir_deg": 182,
+      "temp_f": 47.5,
+      "feels_like_f": 37.9,
+      "wind_mph": 15.7,
+      "gust_mph": 32.2,
+      "wind_dir_deg": 187,
+      "wind_dir": "S",
+      "precip_prob_pct": 0,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-12T05:14:14+00:00"
+    },
+    "ncaab-401921888": {
+      "game_id": "ncaab-401921888",
+      "available": false,
+      "roof": "unknown",
+      "notes": [
+        "Weather fetch failed: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
+      ]
+    },
+    "ncaab-401924813": {
+      "game_id": "ncaab-401924813",
+      "available": false,
+      "roof": "unknown",
+      "notes": [
+        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
+      ]
+    },
+    "ncaab-401917908": {
+      "game_id": "ncaab-401917908",
+      "available": false,
+      "roof": "unknown",
+      "notes": [
+        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
+      ]
+    },
+    "ncaab-401917986": {
+      "game_id": "ncaab-401917986",
+      "available": false,
+      "roof": "unknown",
+      "notes": [
+        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
+      ]
+    },
+    "ncaab-401909746": {
+      "game_id": "ncaab-401909746",
+      "available": false,
+      "roof": "unknown",
+      "notes": [
+        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
+      ]
+    },
+    "ncaab-401906765": {
+      "game_id": "ncaab-401906765",
+      "available": false,
+      "roof": "unknown",
+      "notes": [
+        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
+      ]
+    },
+    "ncaab-401918952": {
+      "game_id": "ncaab-401918952",
+      "venue": "Rupp Arena",
+      "city": "Lexington",
+      "state": "KY",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-12T21:00",
+      "location_match": {
+        "lat": 37.98869,
+        "lon": -84.47772,
+        "state_match": true,
+        "matched": "Lexington, Kentucky, US"
+      },
+      "temp_f": 55.2,
+      "feels_like_f": 46.2,
+      "wind_mph": 13.5,
+      "gust_mph": 28.6,
+      "wind_dir_deg": 177,
       "wind_dir": "S",
       "precip_prob_pct": 1,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-12T05:16:17+00:00"
+    },
+    "ncaab-401920162": {
+      "game_id": "ncaab-401920162",
+      "venue": "Marriott Center",
+      "city": "Provo",
+      "state": "UT",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-12T21:00",
+      "location_match": {
+        "lat": 40.23384,
+        "lon": -111.65853,
+        "state_match": true,
+        "matched": "Provo, Utah, US"
+      },
+      "temp_f": 31.3,
+      "feels_like_f": 22.0,
+      "wind_mph": 8.4,
+      "gust_mph": 13.2,
+      "wind_dir_deg": 323,
+      "wind_dir": "NW",
+      "precip_prob_pct": 5,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-12T05:16:18+00:00"
+    },
+    "ncaab-401906872": {
+      "game_id": "ncaab-401906872",
+      "venue": "Toyota Center (Houston)",
+      "city": "Houston",
+      "state": "TX",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-12T22:00",
+      "location_match": {
+        "lat": 29.76328,
+        "lon": -95.36327,
+        "state_match": true,
+        "matched": "Houston, Texas, US"
+      },
+      "temp_f": 73.1,
+      "feels_like_f": 74.2,
+      "wind_mph": 9.2,
+      "gust_mph": 19.2,
+      "wind_dir_deg": 204,
+      "wind_dir": "SSW",
+      "precip_prob_pct": 7,
       "precip_in": 0.0,
       "snow_in": 0.0,
       "condition": "Partly cloudy",
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-11T05:28:00+00:00"
+      "fetched_at": "2026-12-12T05:16:18+00:00"
+    },
+    "ncaab-401921690": {
+      "game_id": "ncaab-401921690",
+      "venue": "T-Mobile Center",
+      "city": "Kansas City",
+      "state": "MO",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-13T00:00",
+      "location_match": {
+        "lat": 39.09973,
+        "lon": -94.57857,
+        "state_match": true,
+        "matched": "Kansas City, Missouri, US"
+      },
+      "temp_f": 38.5,
+      "feels_like_f": 30.8,
+      "wind_mph": 7.8,
+      "gust_mph": 20.1,
+      "wind_dir_deg": 318,
+      "wind_dir": "NW",
+      "precip_prob_pct": 0,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-12T05:16:19+00:00"
+    },
+    "ncaab-401909792": {
+      "game_id": "ncaab-401909792",
+      "venue": "M&T Bank Center at Gampel Pavilion",
+      "city": "Storrs",
+      "state": "CT",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-13T01:00",
+      "location_match": {
+        "lat": 41.80843,
+        "lon": -72.24952,
+        "state_match": true,
+        "matched": "Storrs, Connecticut, US"
+      },
+      "temp_f": 31.8,
+      "feels_like_f": 25.0,
+      "wind_mph": 3.8,
+      "gust_mph": 8.3,
+      "wind_dir_deg": 292,
+      "wind_dir": "WNW",
+      "precip_prob_pct": 0,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-12T05:16:20+00:00"
+    },
+    "ncaab-401925714": {
+      "game_id": "ncaab-401925714",
+      "venue": "Dee Glen Smith Spectrum",
+      "city": "Logan",
+      "state": "UT",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-13T03:00",
+      "location_match": {
+        "lat": 41.73549,
+        "lon": -111.83439,
+        "state_match": true,
+        "matched": "Logan, Utah, US"
+      },
+      "temp_f": 22.7,
+      "feels_like_f": 17.0,
+      "wind_mph": 0.7,
+      "gust_mph": 1.1,
+      "wind_dir_deg": 171,
+      "wind_dir": "S",
+      "precip_prob_pct": 3,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-12T05:16:20+00:00"
     }
   }
 }

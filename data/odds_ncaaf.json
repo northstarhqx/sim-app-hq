@@ -1,11 +1,29 @@
 {
   "meta": {
     "league": "NCAAF",
-    "date_et": "20261211",
+    "date_et": "20261212",
     "source": "ESPN scoreboard odds feed (unofficial)",
-    "provider": null,
-    "fetched_at": "2026-12-11T05:28:06+00:00",
-    "game_count": 0
+    "provider": "DraftKings",
+    "fetched_at": "2026-12-12T05:16:42+00:00",
+    "game_count": 1
   },
-  "games": {}
+  "games": {
+    "ncaaf-401862844": {
+      "id": "ncaaf-401862844",
+      "provider": "DraftKings",
+      "details": "NAVY -3",
+      "home_spread": 3.0,
+      "spread_price": -110.0,
+      "total": 36.5,
+      "total_price": -110.0,
+      "over_price": -110.0,
+      "under_price": -110.0,
+      "ml_home": 124.0,
+      "ml_away": -148.0,
+      "favourite": "away",
+      "home_abbr": "ARMY",
+      "away_abbr": "NAVY",
+      "start_time": "2026-12-12T20:00Z"
+    }
+  }
 }

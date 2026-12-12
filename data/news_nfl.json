@@ -2,683 +2,123 @@
   "meta": {
     "league": "NFL",
     "source": "ESPN public news feed",
-    "fetched_at": "2026-12-11T05:28:05+00:00",
+    "fetched_at": "2026-12-12T05:16:40+00:00",
     "count": 35,
     "matched_to_schedule": 0
   },
   "articles": [
     {
-      "id": "nfl-50742425",
+      "id": "nfl-50742461",
       "sport": "NFL",
-      "headline": "Week 14 TNF Vikings at Patriots: Highlights, key plays",
-      "summary": "Check out the biggest touchdowns and highlights from the Vikings versus Patriots at Gillette Stadium.",
-      "published": "2026-12-11T05:00:07Z",
-      "byline": "Mike Reiss and Kevin Seifert",
-      "url": "https://www.espn.com/nfl/story/_/id/50742425/nfl-thursday-night-football-vikings-patriots-devito-cousins",
-      "image": "https://a.espncdn.com/photo/2026/1211/r1758474_608x342_16-9.jpg",
+      "headline": "Fantasy football Week 14 inactives: Who's in and who's out?",
+      "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
+      "published": "2026-12-12T01:33:14Z",
+      "byline": "Michael F. Florio",
+      "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50742461/fantasy-football-injuries-nfl-week-14-inactive-active",
+      "image": "https://a.espncdn.com/photo/2026/1211/r1758859_1296x729_16-9.jpg",
       "premium": false,
       "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "17",
-          "abbr": "NE",
-          "name": "New England Patriots"
-        },
-        {
-          "espn_id": "16",
-          "abbr": "MIN",
-          "name": "Minnesota Vikings"
-        }
-      ],
+      "teams": [],
       "players": [
-        "Justin Jefferson",
-        "Kirk Cousins",
-        "Tommy DeVito"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50742398",
-      "sport": "NFL",
-      "headline": "Vikings prevail over Patriots in tight defensive battle",
-      "summary": "There wasn't much in the way of offense Thursday night, but Minnesota got just enough to win.",
-      "published": "2026-12-11T04:56:26Z",
-      "byline": "Mike Reiss and Kevin Seifert",
-      "url": "https://www.espn.com/nfl/story/_/id/50742398/patriots-vikings-tommy-devito-kirk-cousins-tnf",
-      "image": "https://a.espncdn.com/photo/2026/1211/r1758525_608x342_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "17",
-          "abbr": "NE",
-          "name": "New England Patriots"
-        },
-        {
-          "espn_id": "16",
-          "abbr": "MIN",
-          "name": "Minnesota Vikings"
-        }
-      ],
-      "players": [
-        "Tommy DeVito",
-        "Justin Jefferson",
-        "Kirk Cousins",
-        "Kevin Byard",
-        "Andy Borregales",
-        "Caleb Lomu"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50748854",
-      "sport": "NFL",
-      "headline": "Jordan Mason rushes for TD, Vikings survive 3 turnovers by Kirk Cousins to beat Patriots 10-9",
-      "summary": "\u2014 Jordan Mason rushed for a touchdown and rookie Jacob Thomas intercepted New England's Tommy DeVito in the final minute to help the Minnesota Vikings survive three turnovers by...",
-      "published": "2026-12-11T04:55:32Z",
-      "byline": null,
-      "url": "http://www.espn.com/nfl/recap?gameId=401873109",
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873109.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "17",
-          "abbr": "NE",
-          "name": "New England Patriots"
-        },
-        {
-          "espn_id": "16",
-          "abbr": "MIN",
-          "name": "Minnesota Vikings"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50748887",
-      "sport": "NFL",
-      "headline": "Minnesota Vikings vs. New England Patriots: Game Highlights",
-      "summary": "Minnesota Vikings vs. New England Patriots: Game Highlights",
-      "published": "2026-12-11T04:41:43Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50748887/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1211/625a4732-4b2b-4fe3-9c7d-03f86ba53ad5/625a4732-4b2b-4fe3-9c7d-03f86ba53ad5.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "16",
-          "abbr": "MIN",
-          "name": "Minnesota Vikings"
-        },
-        {
-          "espn_id": "17",
-          "abbr": "NE",
-          "name": "New England Patriots"
-        }
-      ],
-      "players": [
-        "Christian Gonzalez",
-        "Jacob Thomas",
-        "TJ Hockenson",
-        "Jordan Mason",
-        "Kevin Byard",
-        "Craig Woodson"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-40994229",
-      "sport": "NFL",
-      "headline": "What are the longest field goals in NFL history?",
-      "summary": "Timely field goals can change game trajectories in a dramatic fashion. Check out the longest field goals in NFL history now.",
-      "published": "2026-12-11T04:21:55Z",
-      "byline": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/40994229/what-longest-field-goals-nfl-history",
-      "image": "https://a.espncdn.com/photo/2025/0810/r1529808_608x342_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "33",
-          "abbr": "BAL",
-          "name": "Baltimore Ravens"
-        },
-        {
-          "espn_id": "6",
-          "abbr": "DAL",
-          "name": "Dallas Cowboys"
-        },
-        {
-          "espn_id": "17",
-          "abbr": "NE",
-          "name": "New England Patriots"
-        },
-        {
-          "espn_id": "29",
-          "abbr": "CAR",
-          "name": "Carolina Panthers"
-        },
-        {
-          "espn_id": "25",
-          "abbr": "SF",
-          "name": "San Francisco 49ers"
-        },
-        {
-          "espn_id": "18",
-          "abbr": "NO",
-          "name": "New Orleans Saints"
-        },
-        {
-          "espn_id": "22",
-          "abbr": "ARI",
-          "name": "Arizona Cardinals"
-        },
-        {
-          "espn_id": "12",
-          "abbr": "KC",
-          "name": "Kansas City Chiefs"
-        },
-        {
-          "espn_id": "27",
-          "abbr": "TB",
-          "name": "Tampa Bay Buccaneers"
-        },
-        {
-          "espn_id": "2",
-          "abbr": "BUF",
-          "name": "Buffalo Bills"
-        },
-        {
-          "espn_id": "21",
-          "abbr": "PHI",
-          "name": "Philadelphia Eagles"
-        },
-        {
-          "espn_id": "28",
-          "abbr": "WSH",
-          "name": "Washington Commanders"
-        },
-        {
-          "espn_id": "16",
-          "abbr": "MIN",
-          "name": "Minnesota Vikings"
-        },
-        {
-          "espn_id": "34",
-          "abbr": "HOU",
-          "name": "Houston Texans"
-        },
-        {
-          "espn_id": "26",
-          "abbr": "SEA",
-          "name": "Seattle Seahawks"
-        },
-        {
-          "espn_id": "14",
-          "abbr": "LAR",
-          "name": "Los Angeles Rams"
-        },
-        {
-          "espn_id": "15",
-          "abbr": "MIA",
-          "name": "Miami Dolphins"
-        },
-        {
-          "espn_id": "10",
-          "abbr": "TEN",
-          "name": "Tennessee Titans"
-        },
-        {
-          "espn_id": "5",
-          "abbr": "CLE",
-          "name": "Cleveland Browns"
-        },
-        {
-          "espn_id": "4",
-          "abbr": "CIN",
-          "name": "Cincinnati Bengals"
-        }
-      ],
-      "players": [
-        "Justin Tucker",
-        "Joey Slye",
-        "Matt Prater",
-        "Brett Maher",
-        "Graham Gano",
-        "Jake Elliott",
-        "Greg Joseph",
-        "Wil Lutz",
-        "Chris Boswell",
-        "Evan McPherson"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50745368",
-      "sport": "NFL",
-      "headline": "Giants' Malik Nabers denies mocking or yelling at J.J. McCarthy on Sunday",
-      "summary": "Giants star wide receiver Malik Nabers on Thursday denied mocking or yelling at quarterback J.J. McCarthy on the sideline during Sunday's loss to the 49ers.",
-      "published": "2026-12-11T02:21:56Z",
-      "byline": "Jordan Raanan",
-      "url": "https://www.espn.com/nfl/story/_/id/50745368/giants-malik-nabers-denies-mocking-jj-mccarthy-sunday",
-      "image": "https://a.espncdn.com/photo/2026/1210/r1758405_1296x729_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "19",
-          "abbr": "NYG",
-          "name": "New York Giants"
-        }
-      ],
-      "players": [
+        "Quinshon Judkins",
+        "Michael Penix Jr",
+        "Rico Dowdle",
+        "Parker Washington",
+        "Brenton Strange",
+        "Bhayshul Tuten",
+        "Josh Jacobs",
+        "Christian Watson",
+        "Deebo Samuel Sr",
+        "Mike Evans",
+        "Cam Skattebo",
         "Malik Nabers",
-        "JJ McCarthy"
+        "Kyren Williams",
+        "Brock Bowers",
+        "Jayden Daniels",
+        "Brandon Aiyuk",
+        "Chris Godwin Jr",
+        "DeVonta Smith",
+        "Ollie Gordon II",
+        "Malik Willis",
+        "Jahmyr Gibbs",
+        "Denzel Boston",
+        "Tee Higgins",
+        "Joe Burrow",
+        "D'Andre Swift",
+        "Darren Waller",
+        "Kyle Pitts Sr"
       ],
       "game_ids": []
     },
     {
-      "id": "nfl-50746416",
+      "id": "nfl-50754728",
       "sport": "NFL",
-      "headline": "Chargers' Shane Day working with Justin Herbert on footwork, comfortability",
-      "summary": "New OC Shane Day said he's letting Justin Herbert experiment with what feels best to him in an effort to recapture the comfort he's shown in the past.",
-      "published": "2026-12-11T01:08:49Z",
-      "byline": "Alanis Thames",
-      "url": "https://www.espn.com/nfl/story/_/id/50746416/interim-chargers-oc-shane-day-working-justin-herbert",
-      "image": "https://a.espncdn.com/photo/2026/0925/r1721515_600x600_1-1.jpg",
+      "headline": "Lions keeping TE Sam LaPorta with 4-year, $76M extension",
+      "summary": "After being unable to reach an agreement through the first part of the 2026 season, the Lions on Friday signed tight end Sam LaPorta to a four-year extension that is worth $76 million.",
+      "published": "2026-12-11T23:45:30Z",
+      "byline": "Eric Woodyard",
+      "url": "https://www.espn.com/nfl/story/_/id/50754728/lions-te-sam-laporta-reach-4-year-76m-extension",
+      "image": "https://a.espncdn.com/photo/2026/1007/r1727531_1296x729_16-9.jpg",
       "premium": false,
       "source": "ESPN",
       "teams": [
-        {
-          "espn_id": "24",
-          "abbr": "LAC",
-          "name": "Los Angeles Chargers"
-        }
-      ],
-      "players": [
-        "Justin Herbert"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50746677",
-      "sport": "NFL",
-      "headline": "Mahomes and Burrow could take a back seat as the Chiefs-Bengals matchup turns gritty",
-      "summary": "\u2014 Patrick Mahomes and Joe Burrow are usually the focus any time the Kansas City Chiefs face the Cincinnati Bengals. But Sunday's matchup of 8-4 teams might come down to the defenses and the run games.",
-      "published": "2026-12-11T00:57:34Z",
-      "byline": null,
-      "url": "http://www.espn.com/nfl/preview?gameId=401873119",
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873119.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "4",
-          "abbr": "CIN",
-          "name": "Cincinnati Bengals"
-        },
-        {
-          "espn_id": "12",
-          "abbr": "KC",
-          "name": "Kansas City Chiefs"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50746310",
-      "sport": "NFL",
-      "headline": "Truck driver's attorneys say lawsuit vs. Mark Sanchez 'successfully resolved'",
-      "summary": "Lawyers for a truck driver who was seriously injured in a fight over a year ago with Mark Sanchez say they have \"successfully resolved\" a lawsuit against the former QB.",
-      "published": "2026-12-11T00:41:44Z",
-      "byline": null,
-      "url": "https://www.espn.com/nfl/story/_/id/50746310/truck-driver-attorneys-say-lawsuit-vs-mark-sanchez-resolved",
-      "image": "https://a.espncdn.com/photo/2025/1004/r1555562_600x600_1-1.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "20",
-          "abbr": "NYJ",
-          "name": "New York Jets"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50746580",
-      "sport": "NFL",
-      "headline": "The Ravens will try to shake their home woes against Bucky Irving and the Tampa Bay running game",
-      "summary": "After seven consecutive losses, the Baltimore Ravens will try to find some way to stay motivated toward the end of a season that fell apart in miserable fashion.",
-      "published": "2026-12-11T00:39:33Z",
-      "byline": null,
-      "url": "http://www.espn.com/nfl/preview?gameId=401873116",
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873116.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "33",
-          "abbr": "BAL",
-          "name": "Baltimore Ravens"
-        },
-        {
-          "espn_id": "27",
-          "abbr": "TB",
-          "name": "Tampa Bay Buccaneers"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50744553",
-      "sport": "NFL",
-      "headline": "NFL Week 14 arrivals: Patriots WR Mack Hollins pays homage to Patriots legend",
-      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 14.",
-      "published": "2026-12-11T00:23:45Z",
-      "byline": "ESPN Staff",
-      "url": "https://www.espn.com/nfl/story/_/id/50744553/week-14-nfl-fashion",
-      "image": "https://a.espncdn.com/photo/2026/1210/r1758438_608x342_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "22",
-          "abbr": "ARI",
-          "name": "Arizona Cardinals"
-        },
-        {
-          "espn_id": "1",
-          "abbr": "ATL",
-          "name": "Atlanta Falcons"
-        },
-        {
-          "espn_id": "33",
-          "abbr": "BAL",
-          "name": "Baltimore Ravens"
-        },
-        {
-          "espn_id": "2",
-          "abbr": "BUF",
-          "name": "Buffalo Bills"
-        },
-        {
-          "espn_id": "29",
-          "abbr": "CAR",
-          "name": "Carolina Panthers"
-        },
-        {
-          "espn_id": "3",
-          "abbr": "CHI",
-          "name": "Chicago Bears"
-        },
-        {
-          "espn_id": "4",
-          "abbr": "CIN",
-          "name": "Cincinnati Bengals"
-        },
-        {
-          "espn_id": "5",
-          "abbr": "CLE",
-          "name": "Cleveland Browns"
-        },
-        {
-          "espn_id": "6",
-          "abbr": "DAL",
-          "name": "Dallas Cowboys"
-        },
-        {
-          "espn_id": "7",
-          "abbr": "DEN",
-          "name": "Denver Broncos"
-        },
         {
           "espn_id": "8",
           "abbr": "DET",
           "name": "Detroit Lions"
-        },
-        {
-          "espn_id": "34",
-          "abbr": "HOU",
-          "name": "Houston Texans"
-        },
-        {
-          "espn_id": "9",
-          "abbr": "GB",
-          "name": "Green Bay Packers"
-        },
-        {
-          "espn_id": "11",
-          "abbr": "IND",
-          "name": "Indianapolis Colts"
-        },
-        {
-          "espn_id": "30",
-          "abbr": "JAX",
-          "name": "Jacksonville Jaguars"
-        },
-        {
-          "espn_id": "12",
-          "abbr": "KC",
-          "name": "Kansas City Chiefs"
-        },
-        {
-          "espn_id": "13",
-          "abbr": "LV",
-          "name": "Las Vegas Raiders"
-        },
-        {
-          "espn_id": "24",
-          "abbr": "LAC",
-          "name": "Los Angeles Chargers"
-        },
-        {
-          "espn_id": "14",
-          "abbr": "LAR",
-          "name": "Los Angeles Rams"
-        },
-        {
-          "espn_id": "15",
-          "abbr": "MIA",
-          "name": "Miami Dolphins"
-        },
-        {
-          "espn_id": "16",
-          "abbr": "MIN",
-          "name": "Minnesota Vikings"
-        },
-        {
-          "espn_id": "17",
-          "abbr": "NE",
-          "name": "New England Patriots"
-        },
-        {
-          "espn_id": "18",
-          "abbr": "NO",
-          "name": "New Orleans Saints"
-        },
-        {
-          "espn_id": "19",
-          "abbr": "NYG",
-          "name": "New York Giants"
-        },
-        {
-          "espn_id": "20",
-          "abbr": "NYJ",
-          "name": "New York Jets"
-        },
-        {
-          "espn_id": "21",
-          "abbr": "PHI",
-          "name": "Philadelphia Eagles"
-        },
-        {
-          "espn_id": "23",
-          "abbr": "PIT",
-          "name": "Pittsburgh Steelers"
-        },
-        {
-          "espn_id": "25",
-          "abbr": "SF",
-          "name": "San Francisco 49ers"
-        },
+        }
+      ],
+      "players": [
+        "Sam LaPorta"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50747520",
+      "sport": "NFL",
+      "headline": "Can the Seahawks' run game hit its stride with Zach Charbonnet?",
+      "summary": "With the return of OL Quenton Nelson, Charbonnet had a career performance vs. Dallas. Can the run game success continue for Seattle?",
+      "published": "2026-12-11T23:27:34Z",
+      "byline": "Brady Henderson",
+      "url": "https://www.espn.com/nfl/story/_/id/50747520/seahawks-running-back-zach-charbonnet-week-14",
+      "image": "https://a.espncdn.com/photo/2026/1211/r1758501_608x342_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
         {
           "espn_id": "26",
           "abbr": "SEA",
           "name": "Seattle Seahawks"
-        },
-        {
-          "espn_id": "27",
-          "abbr": "TB",
-          "name": "Tampa Bay Buccaneers"
-        },
-        {
-          "espn_id": "10",
-          "abbr": "TEN",
-          "name": "Tennessee Titans"
-        },
-        {
-          "espn_id": "28",
-          "abbr": "WSH",
-          "name": "Washington Commanders"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50746454",
-      "sport": "NFL",
-      "headline": "Jaguars looking for another bounce-back game at home against the surging Steelers on Monday night",
-      "summary": "\u2014 The Jacksonville Jaguars seemingly have the ideal setup for another bounce-back performance: playing at home and facing the",
-      "published": "2026-12-11T00:22:34Z",
-      "byline": null,
-      "url": "http://www.espn.com/nfl/preview?gameId=401873123",
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873123.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "30",
-          "abbr": "JAX",
-          "name": "Jacksonville Jaguars"
-        },
-        {
-          "espn_id": "23",
-          "abbr": "PIT",
-          "name": "Pittsburgh Steelers"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50745907",
-      "sport": "NFL",
-      "headline": "Sources: Tyrique Stevenson signing with Dolphins after being released by Bears",
-      "summary": "Cornerback Tyrique Stevenson Sr. is signing with the Dolphins, sources told ESPN on Thursday.",
-      "published": "2026-12-11T00:06:02Z",
-      "byline": "Marcel Louis-Jacques",
-      "url": "https://www.espn.com/nfl/story/_/id/50745907/sources-cb-tyrique-stevenson-signing-dolphins",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757456_1296x729_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "15",
-          "abbr": "MIA",
-          "name": "Miami Dolphins"
-        },
-        {
-          "espn_id": "3",
-          "abbr": "CHI",
-          "name": "Chicago Bears"
         }
       ],
       "players": [
-        "Tyrique Stevenson Sr"
+        "Jadarian Price",
+        "Zach Charbonnet",
+        "Quenton Nelson"
       ],
       "game_ids": []
     },
     {
-      "id": "nfl-50746309",
+      "id": "nfl-50754623",
       "sport": "NFL",
-      "headline": "Washington still looking to find offensive identity as Texans and Commanders cling to playoff hopes",
-      "summary": "\u2014 With five games left in the season, the Washington Commanders and Houston Texans are both clinging to playoff hopes by a thread that's thinning each week.",
-      "published": "2026-12-10T23:48:33Z",
-      "byline": null,
-      "url": "http://www.espn.com/nfl/preview?gameId=401873113",
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873113.png?templateId=espn.applewatch.awayhome.1",
+      "headline": "Lions RB Jahmyr Gibbs (ankle) returns to practice, feels 'really good'",
+      "summary": "Lions RB Jahmyr Gibbs, who had not practiced all week due to an ankle injury, says he \"felt really good\" after returning to practice Friday.",
+      "published": "2026-12-11T22:02:48Z",
+      "byline": "Eric Woodyard",
+      "url": "https://www.espn.com/nfl/story/_/id/50754623/lions-rb-jahmyr-gibbs-returns-practice-feels-really-good",
+      "image": "https://a.espncdn.com/photo/2026/0912/r1715614_600x400_3-2.jpg",
       "premium": false,
       "source": "ESPN",
       "teams": [
         {
-          "espn_id": "28",
-          "abbr": "WSH",
-          "name": "Washington Commanders"
-        },
-        {
-          "espn_id": "34",
-          "abbr": "HOU",
-          "name": "Houston Texans"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50745437",
-      "sport": "NFL",
-      "headline": "With hamstring 'great,' Bengals' Tee Higgins expecting to return vs. Chiefs",
-      "summary": "The Bengals likely will have star receiver Tee Higgins for Sunday's showdown against the Chiefs.",
-      "published": "2026-12-10T23:27:45Z",
-      "byline": "Ben Baby",
-      "url": "https://www.espn.com/nfl/story/_/id/50745437/bengals-tee-higgins-hamstring-expects-face-chiefs",
-      "image": "https://a.espncdn.com/photo/2026/1207/r1756961_600x600_1-1.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "4",
-          "abbr": "CIN",
-          "name": "Cincinnati Bengals"
+          "espn_id": "8",
+          "abbr": "DET",
+          "name": "Detroit Lions"
         }
       ],
       "players": [
-        "Tee Higgins"
+        "Jahmyr Gibbs"
       ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50746122",
-      "sport": "NFL",
-      "headline": "Raiders cling to playoff hopes as 1-11 Chargers head to Las Vegas",
-      "summary": "\u2014 When the 2026 season kicked off, the idea that Sunday's Chargers -- Raiders game would have potential playoff implications would not...",
-      "published": "2026-12-10T23:18:32Z",
-      "byline": null,
-      "url": "http://www.espn.com/nfl/preview?gameId=401873118",
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873118.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "13",
-          "abbr": "LV",
-          "name": "Las Vegas Raiders"
-        },
-        {
-          "espn_id": "24",
-          "abbr": "LAC",
-          "name": "Los Angeles Chargers"
-        }
-      ],
-      "players": [],
       "game_ids": []
     },
     {
@@ -686,7 +126,7 @@
       "sport": "NFL",
       "headline": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
       "summary": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
-      "published": "2026-12-10T23:04:48Z",
+      "published": "2026-12-11T21:34:16Z",
       "byline": "Anthony Gharib",
       "url": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms",
       "image": "https://a.espncdn.com/photo/2026/1208/wk14-uniforms-16x9.jpg",
@@ -858,169 +298,251 @@
       "game_ids": []
     },
     {
-      "id": "nfl-50744982",
+      "id": "nfl-50754368",
       "sport": "NFL",
-      "headline": "New Jaguars RB J.K. Dobbins tries to set record straight on Broncos suspension",
-      "summary": "J.K. Dobbins was adamant his one-game suspension in Denver wasn't due to anything that should have been termed conduct detrimental to the team.",
-      "published": "2026-12-10T22:38:23Z",
-      "byline": "Michael Dirocco",
-      "url": "https://www.espn.com/nfl/story/_/id/50744982/jaguars-jk-dobbins-talks-1-game-broncos-suspension",
-      "image": "https://a.espncdn.com/photo/2026/1124/r1750794_600x600_1-1.jpg",
+      "headline": "Dallas Cowboys cheerleaders file trademark for Christmas day uniforms",
+      "summary": "The Cowboys cheerleaders began wearing the uniforms as early as 2012.",
+      "published": "2026-12-11T21:18:26Z",
+      "byline": "Michael Rothstein",
+      "url": "https://www.espn.com/nfl/story/_/id/50754368/dallas-cowboys-cheerleaders-christmas-uniforms-trademark",
+      "image": "https://a.espncdn.com/photo/2026/1211/r1758802_608x342_16-9.jpg",
       "premium": false,
       "source": "ESPN",
       "teams": [
+        {
+          "espn_id": "6",
+          "abbr": "DAL",
+          "name": "Dallas Cowboys"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50754455",
+      "sport": "NFL",
+      "headline": "Texans' Blake Fisher using assault accusation as 'learning experience'",
+      "summary": "Texans OT Blake Fisher, who has been accused of assault after walking into a group he had argued with, said he's using the situation as a \"learning experience.\"",
+      "published": "2026-12-11T21:18:26Z",
+      "byline": "DJ Bien-Aime",
+      "url": "https://www.espn.com/nfl/story/_/id/50754455/texans-blake-fisher-using-assault-accusation-learning-experience",
+      "image": "https://a.espncdn.com/photo/2026/1129/r1753042_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "34",
+          "abbr": "HOU",
+          "name": "Houston Texans"
+        }
+      ],
+      "players": [
+        "Blake Fisher"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50754040",
+      "sport": "NFL",
+      "headline": "Rashee Rice: 'Won't be able to afford' to pay debts from lawsuits",
+      "summary": "Chiefs wide receiver Rashee Rice spoke in a hearing about his filing for bankruptcy. He claimed in November that he had more than $3.45 million in debts.",
+      "published": "2026-12-11T21:00:18Z",
+      "byline": "Michael Rothstein",
+      "url": "https://www.espn.com/nfl/story/_/id/50754040/chiefs-rashee-rice-explains-bankruptcy-filing-hearing",
+      "image": "https://a.espncdn.com/photo/2026/1004/r1726051_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "12",
+          "abbr": "KC",
+          "name": "Kansas City Chiefs"
+        }
+      ],
+      "players": [
+        "Rashee Rice"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50754421",
+      "sport": "NFL",
+      "headline": "Bears RB D'Andre Swift questionable, CB Kyler Gordon set to play vs. Dolphins",
+      "summary": "Bears running back D'Andre Swift is listed as questionable to play against the Dolphins after being a limited participant in practice all week. Nickel cornerback Kyler Gordon will make his return after missing the past three games.",
+      "published": "2026-12-11T20:55:59Z",
+      "byline": "Courtney Cronin",
+      "url": "https://www.espn.com/nfl/story/_/id/50754421/bears-list-dandre-swift-questionable-vs-dolphins",
+      "image": "https://a.espncdn.com/photo/2026/1023/r1734814_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "3",
+          "abbr": "CHI",
+          "name": "Chicago Bears"
+        },
+        {
+          "espn_id": "15",
+          "abbr": "MIA",
+          "name": "Miami Dolphins"
+        },
         {
           "espn_id": "30",
           "abbr": "JAX",
           "name": "Jacksonville Jaguars"
         },
         {
-          "espn_id": "7",
-          "abbr": "DEN",
-          "name": "Denver Broncos"
+          "espn_id": "1",
+          "abbr": "ATL",
+          "name": "Atlanta Falcons"
+        },
+        {
+          "espn_id": "8",
+          "abbr": "DET",
+          "name": "Detroit Lions"
+        },
+        {
+          "espn_id": "27",
+          "abbr": "TB",
+          "name": "Tampa Bay Buccaneers"
         }
       ],
       "players": [
-        "JK Dobbins"
+        "D'Andre Swift",
+        "Kyler Gordon",
+        "Colston Loveland",
+        "Josh Blackwell",
+        "Kyle Monangai",
+        "Roschon Johnson",
+        "Salvon Ahmed"
       ],
       "game_ids": []
     },
     {
-      "id": "nfl-50745637",
+      "id": "nfl-50753785",
       "sport": "NFL",
-      "headline": "Mike Macdonald faces mentor John Harbaugh for first time as Seahawks host Giants",
-      "summary": "\u2014 Mike Macdonald and John Harbaugh will be on opposite sidelines for the first time in their coaching careers on Sunday when the",
-      "published": "2026-12-10T22:29:34Z",
-      "byline": null,
-      "url": "http://www.espn.com/nfl/preview?gameId=401873121",
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873121.png?templateId=espn.applewatch.awayhome.1",
+      "headline": "Ravens DE Trey Hendrickson (elbow) out vs. Buccaneers",
+      "summary": "The Ravens will be without Trey Hendrickson on Sunday against the Bucs as he deals with an elbow injury.",
+      "published": "2026-12-11T20:11:56Z",
+      "byline": "Jamison Hensley",
+      "url": "https://www.espn.com/nfl/story/_/id/50753785/ravens-de-trey-hendrickson-elbow-vs-buccaneers",
+      "image": "https://a.espncdn.com/photo/2026/1211/r1758752_1296x729_16-9.jpg",
       "premium": false,
       "source": "ESPN",
       "teams": [
         {
-          "espn_id": "26",
-          "abbr": "SEA",
-          "name": "Seattle Seahawks"
-        },
+          "espn_id": "33",
+          "abbr": "BAL",
+          "name": "Baltimore Ravens"
+        }
+      ],
+      "players": [
+        "Trey Hendrickson"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50752380",
+      "sport": "NFL",
+      "headline": "Why Mike Clay has a lot of concern about Malik Nabers in Week 14",
+      "summary": "Why Mike Clay has a lot of concern about Malik Nabers in Week 14",
+      "published": "2026-12-11T20:07:48Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50752380/why-mike-clay-lot-concern-malik-nabers-week-14",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_110943165_3785874/ss_20261211_110943165_3785874.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [
+        "Malik Nabers"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50752382",
+      "sport": "NFL",
+      "headline": "Mike Clay: Travis Etienne Jr. has to show something vs. Panthers",
+      "summary": "Mike Clay: Travis Etienne Jr. has to show something vs. Panthers",
+      "published": "2026-12-11T20:06:34Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50752382/travis-etienne-jr-show-vs-panthers",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_111146270_3785877/ss_20261211_111146270_3785877.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [
+        "Travis Etienne Jr"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50753779",
+      "sport": "NFL",
+      "headline": "Bills sack leader Greg Rousseau (knee) out for SNF vs. Packers",
+      "summary": "Bills OLB Greg Rousseau has been ruled out for Sunday night's match against the Packers with a knee injury.",
+      "published": "2026-12-11T19:49:00Z",
+      "byline": "Nick Suss",
+      "url": "https://www.espn.com/nfl/story/_/id/50753779/bills-olb-greg-rousseau-knee-ruled-snf-vs-packers",
+      "image": "https://a.espncdn.com/photo/2026/1116/r1746745_600x400_3-2.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "2",
+          "abbr": "BUF",
+          "name": "Buffalo Bills"
+        }
+      ],
+      "players": [
+        "Greg Rousseau"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50753108",
+      "sport": "NFL",
+      "headline": "Sources: Jaxson Dart's return highly unlikely this season",
+      "summary": "New York Giants quarterback Jaxson Dart's return this season is highly unlikely, multiple sources told ESPN.",
+      "published": "2026-12-11T19:15:59Z",
+      "byline": "Jordan Raanan",
+      "url": "https://www.espn.com/nfl/story/_/id/50753108/jaxson-dart-return-highly-unlikely-season",
+      "image": "https://a.espncdn.com/photo/2026/0922/r1720452_600x400_3-2.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
         {
           "espn_id": "19",
           "abbr": "NYG",
           "name": "New York Giants"
         }
       ],
-      "players": [],
+      "players": [
+        "Jaxson Dart"
+      ],
       "game_ids": []
     },
     {
-      "id": "nfl-50745414",
+      "id": "nfl-50751813",
       "sport": "NFL",
-      "headline": "Former Eagles coordinator Shane Steichen returns to Philly with Colts ready to take down Sirianni",
-      "summary": "\u2014 Indianapolis and Philadelphia's seasons are lost.",
-      "published": "2026-12-10T22:12:33Z",
-      "byline": null,
-      "url": "http://www.espn.com/nfl/preview?gameId=401873114",
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873114.png?templateId=espn.applewatch.awayhome.1",
+      "headline": "Week 14 betting preview: Analysis, best bets, TD predictions for Sunday",
+      "summary": "Our experts offer picks for Chiefs-Bengals and 49ers-Rams, and bet on a productive return for Brock Bowers.",
+      "published": "2026-12-11T19:10:24Z",
+      "byline": "Ben Solak and Matt Bowen and Seth Walder and Mike Clay",
+      "url": "https://www.espn.com/fantasy/football/story/_/id/50751813/week-14-nfl-odds-touchdown-props-best-bets-sunday-games",
+      "image": "https://a.espncdn.com/photo/2026/1211/r1758698_1296x729_16-9.jpg",
       "premium": false,
       "source": "ESPN",
       "teams": [
         {
-          "espn_id": "21",
-          "abbr": "PHI",
-          "name": "Philadelphia Eagles"
+          "espn_id": "4",
+          "abbr": "CIN",
+          "name": "Cincinnati Bengals"
         },
         {
-          "espn_id": "11",
-          "abbr": "IND",
-          "name": "Indianapolis Colts"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50744979",
-      "sport": "NFL",
-      "headline": "Commanders QB Jayden Daniels says ankle 'feels good,' he'll have no limitations",
-      "summary": "Commanders quarterback Jayden Daniels said he will have no limitations when returning to the field Sunday against the Texans.",
-      "published": "2026-12-10T21:50:26Z",
-      "byline": "John Keim",
-      "url": "https://www.espn.com/nfl/story/_/id/50744979/commanders-qb-jayden-daniels-says-ankle-feels-good",
-      "image": "https://a.espncdn.com/photo/2026/1202/r1754470_1296x729_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "28",
-          "abbr": "WSH",
-          "name": "Washington Commanders"
-        }
-      ],
-      "players": [
-        "Jayden Daniels"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50745040",
-      "sport": "NFL",
-      "headline": "Broncos have won 7 of past 8 games and face a refreshed Jets team that has a 2-game winning streak",
-      "summary": "\u2014 Bo Nix and the Denver Broncos got back on track last week in",
-      "published": "2026-12-10T21:36:33Z",
-      "byline": null,
-      "url": "http://www.espn.com/nfl/preview?gameId=401873112",
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873112.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "20",
-          "abbr": "NYJ",
-          "name": "New York Jets"
+          "espn_id": "12",
+          "abbr": "KC",
+          "name": "Kansas City Chiefs"
         },
-        {
-          "espn_id": "7",
-          "abbr": "DEN",
-          "name": "Denver Broncos"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50744882",
-      "sport": "NFL",
-      "headline": "Falcons QB Michael Penix says he has Grade 2 AC joint sprain",
-      "summary": "Falcons quarterback Michael Penix Jr. said Thursday he has a Grade 2 AC joint sprain in his left, throwing shoulder and still expects to play in Week 18.",
-      "published": "2026-12-10T21:29:20Z",
-      "byline": "Marc Raimondi",
-      "url": "https://www.espn.com/nfl/story/_/id/50744882/falcons-michael-penix-says-grade-2-ac-joint-sprain",
-      "image": "https://a.espncdn.com/photo/2026/1210/r1758374_1296x729_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "1",
-          "abbr": "ATL",
-          "name": "Atlanta Falcons"
-        }
-      ],
-      "players": [
-        "Michael Penix Jr"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50744877",
-      "sport": "NFL",
-      "headline": "The 49ers look to clinch the division, while the Rams are fighting to stay in playoff contention",
-      "summary": "\u2014 Plenty has changed in the NFC West hierarchy since the San Francisco 49ers opened the season in Australia with a lopsided win over the Los Angeles...",
-      "published": "2026-12-10T21:09:33Z",
-      "byline": null,
-      "url": "http://www.espn.com/nfl/preview?gameId=401873120",
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873120.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
         {
           "espn_id": "25",
           "abbr": "SF",
@@ -1036,189 +558,44 @@
       "game_ids": []
     },
     {
-      "id": "nfl-39908218",
+      "id": "nfl-50753267",
       "sport": "NFL",
-      "headline": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
-      "summary": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
-      "published": "2026-12-10T21:08:20Z",
+      "headline": "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+      "summary": "dsdBuild a winning DFS lineup with our DraftKings NFL Week 14 cheat sheet identifying the best stacks and values",
+      "published": "2026-12-11T19:01:43Z",
+      "byline": "Mike Clay",
+      "url": "https://www.espn.com/fantasy/football/story/_/id/50753267/draftkings-nfl-dfs-values-week-14",
+      "image": "https://a.espncdn.com/photo/2026/1211/r1758719_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50753729",
+      "sport": "NFL",
+      "headline": "Steelers vs. Jaguars: Where to watch 'Monday Night Football'",
+      "summary": "Here's what to know about the Week 14 matchup.",
+      "published": "2026-12-11T18:57:48Z",
       "byline": "ESPN",
-      "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
-      "image": "https://a.espncdn.com/photo/2026/1102/sports_betting_scandal_v2_1296x729.png",
+      "url": "https://www.espn.com/nfl/story/_/id/50753729/steelers-vs-jaguars-watch-monday-night-football-week-14",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1208/dm_261208_nfl_steelers_jagspromo/dm_261208_nfl_steelers_jagspromo.jpg",
       "premium": false,
       "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "1",
-          "abbr": "ATL",
-          "name": "Atlanta Falcons"
-        },
-        {
-          "espn_id": "22",
-          "abbr": "ARI",
-          "name": "Arizona Cardinals"
-        },
-        {
-          "espn_id": "20",
-          "abbr": "NYJ",
-          "name": "New York Jets"
-        },
-        {
-          "espn_id": "8",
-          "abbr": "DET",
-          "name": "Detroit Lions"
-        },
-        {
-          "espn_id": "28",
-          "abbr": "WSH",
-          "name": "Washington Commanders"
-        },
-        {
-          "espn_id": "11",
-          "abbr": "IND",
-          "name": "Indianapolis Colts"
-        },
-        {
-          "espn_id": "30",
-          "abbr": "JAX",
-          "name": "Jacksonville Jaguars"
-        }
-      ],
+      "teams": [],
       "players": [],
       "game_ids": []
     },
     {
-      "id": "nfl-50744510",
+      "id": "nfl-50753617",
       "sport": "NFL",
-      "headline": "Lions riding streak they last accomplished in the 1930s as they prepare to face struggling Titans",
-      "summary": "\u2014 The Detroit Lions have clinched a winning record for the fifth straight year, a feat the franchise had not accomplished since the Portsmouth Spartans started a nine-year run of success in Ohio...",
-      "published": "2026-12-10T20:37:33Z",
-      "byline": null,
-      "url": "http://www.espn.com/nfl/preview?gameId=401873117",
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873117.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "8",
-          "abbr": "DET",
-          "name": "Detroit Lions"
-        },
-        {
-          "espn_id": "10",
-          "abbr": "TEN",
-          "name": "Tennessee Titans"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50744507",
-      "sport": "NFL",
-      "headline": "Panthers look to get back to run game success in NFC South rematch against Saints",
-      "summary": "\u2014 The Carolina Panthers know the formula to winning the NFC South and it's pretty simple: establish the run game.",
-      "published": "2026-12-10T20:36:33Z",
-      "byline": null,
-      "url": "http://www.espn.com/nfl/preview?gameId=401873115",
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873115.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "29",
-          "abbr": "CAR",
-          "name": "Carolina Panthers"
-        },
-        {
-          "espn_id": "18",
-          "abbr": "NO",
-          "name": "New Orleans Saints"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50744032",
-      "sport": "NFL",
-      "headline": "How Kansas City Chiefs QB Patrick Mahomes became the NFL's toughest to sack",
-      "summary": "Mahomes has been pressured on 35% of his dropbacks this season, yet has been sacked a league-low 14 times.",
-      "published": "2026-12-10T20:34:51Z",
-      "byline": "Nate Taylor",
-      "url": "https://www.espn.com/nfl/story/_/id/50744032/chiefs-qb-patrick-mahomes-sacks-pressure-legs-injury",
-      "image": "https://a.espncdn.com/photo/2026/1210/r1758324_608x342_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "12",
-          "abbr": "KC",
-          "name": "Kansas City Chiefs"
-        }
-      ],
-      "players": [
-        "Patrick Mahomes"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50743564",
-      "sport": "NFL",
-      "headline": "Russell Wilson, Ciara tour their 18,000-square-foot home",
-      "summary": "Wilson and Ciara worked with designer Ryan Saghian, who they met through a mutual acquaintance with singer Kelly Rowland.",
-      "published": "2026-12-10T20:26:42Z",
-      "byline": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/50743564/russell-wilson-ciara-house-tour",
-      "image": "https://a.espncdn.com/photo/2026/1210/r1758280_1296x729_16-9.png",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "26",
-          "abbr": "SEA",
-          "name": "Seattle Seahawks"
-        }
-      ],
-      "players": [
-        "Russell Wilson"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50744279",
-      "sport": "NFL",
-      "headline": "Josh Allen returns to Lambeau Field for the first time since his rookie year as Bills visit Packers",
-      "summary": "\u2014 Buffalo Bills quarterback Josh Allen\u2019s first game at Lambeau Field since his rookie season eight years ago gives him a chance to break out of his recent funk and hinder the Green Bay Packers\u2019 playoff drive.",
-      "published": "2026-12-10T20:01:33Z",
-      "byline": null,
-      "url": "http://www.espn.com/nfl/preview?gameId=401873122",
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873122.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "9",
-          "abbr": "GB",
-          "name": "Green Bay Packers"
-        },
-        {
-          "espn_id": "2",
-          "abbr": "BUF",
-          "name": "Buffalo Bills"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50744069",
-      "sport": "NFL",
-      "headline": "Stefanski returns with Falcons to face Browns and Sanders for first time with familiar QB issues",
-      "summary": "\u2014 Kevin Stefanski spent most of his six seasons with Cleveland desperate for a franchise quarterback to lead his team.",
-      "published": "2026-12-10T19:34:34Z",
-      "byline": null,
-      "url": "http://www.espn.com/nfl/preview?gameId=401873110",
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873110.png?templateId=espn.applewatch.awayhome.1",
+      "headline": "Browns rule out Quinshon Judkins (concussion) vs. Falcons",
+      "summary": "Browns leading rusher Quinshon Judkins, who has 522 yards and 4 TDs this season, will not play vs. the Falcons on Sunday as he recovers from a concussion.",
+      "published": "2026-12-11T18:47:11Z",
+      "byline": "Daniel Oyefusi",
+      "url": "https://www.espn.com/nfl/story/_/id/50753617/browns-rule-quinshon-judkins-concussion-vs-falcons",
+      "image": "https://a.espncdn.com/photo/2026/0608/r1669791_1296x729_16-9.jpg",
       "premium": false,
       "source": "ESPN",
       "teams": [
@@ -1226,68 +603,211 @@
           "espn_id": "5",
           "abbr": "CLE",
           "name": "Cleveland Browns"
-        },
+        }
+      ],
+      "players": [
+        "Quinshon Judkins",
+        "Dylan Sampson",
+        "Raheim Sanders"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50752239",
+      "sport": "NFL",
+      "headline": "LB Bobby Wagner joins Lions' active roster, to play vs. Titans",
+      "summary": "Veteran linebacker Bobby Wagner has been added to the Lions' active roster and will play in Sunday's game against the Titans.",
+      "published": "2026-12-11T18:00:39Z",
+      "byline": "Eric Woodyard",
+      "url": "https://www.espn.com/nfl/story/_/id/50752239/source-lions-sign-lb-bobby-wagner-active-roster",
+      "image": "https://a.espncdn.com/photo/2026/1211/r1758658_600x400_3-2.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "8",
+          "abbr": "DET",
+          "name": "Detroit Lions"
+        }
+      ],
+      "players": [
+        "Bobby Wagner"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50753238",
+      "sport": "NFL",
+      "headline": "Dan Campbell confirms plan to play Wagner vs. Titans",
+      "summary": "Dan Campbell confirms plan to play Wagner vs. Titans",
+      "published": "2026-12-11T18:00:13Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50753238/dan-campbell-confirms-plan-play-wagner-vs-titans",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_125530085_3785946/ss_20261211_125530085_3785946.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "8",
+          "abbr": "DET",
+          "name": "Detroit Lions"
+        }
+      ],
+      "players": [
+        "Bobby Wagner"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50752803",
+      "sport": "NFL",
+      "headline": "Falcons sign K Jake Moody to 2-year extension",
+      "summary": "The Falcons have signed kicker Jake Moody to a two-year extension. Moody joined the team in November.",
+      "published": "2026-12-11T17:15:48Z",
+      "byline": "Marc Raimondi",
+      "url": "https://www.espn.com/nfl/story/_/id/50752803/falcons-sign-k-jake-moody-2-year-extension",
+      "image": "https://a.espncdn.com/photo/2026/1211/r1758688_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
         {
           "espn_id": "1",
           "abbr": "ATL",
           "name": "Atlanta Falcons"
         }
       ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nfl-50743676",
-      "sport": "NFL",
-      "headline": "Why Bowen expects C.J. Stroud to bounce back vs. the Commanders",
-      "summary": "Why Bowen expects C.J. Stroud to bounce back vs. the Commanders",
-      "published": "2026-12-10T19:02:06Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50743676/why-bowen-expects-cj-stroud-bounce-back-vs-commanders",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1210/ss_20261210_135907251_3784690/ss_20261210_135907251_3784690.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
       "players": [
-        "CJ Stroud"
+        "Jake Moody"
       ],
       "game_ids": []
     },
     {
-      "id": "nfl-50743161",
+      "id": "nfl-50752375",
       "sport": "NFL",
-      "headline": "Wetzel: Why the NFL's patience with Tyreek Hill may finally be up",
-      "summary": "For 10 years, Hill's ability meant more to NFL teams than his inability to stay out of trouble. That may have changed.",
-      "published": "2026-12-10T18:50:20Z",
-      "byline": "Dan Wetzel",
-      "url": "https://www.espn.com/nfl/story/_/id/50743161/tyreek-hill-chiefs-dolphins-nfl-suspension",
-      "image": "https://a.espncdn.com/photo/2026/0220/r1617738_800x533_3-2.jpg",
+      "headline": "Why Mike Clay sees Emeka Egbuka as a solid flex option in Week 14",
+      "summary": "Why Mike Clay sees Emeka Egbuka as a solid flex option in Week 14",
+      "published": "2026-12-11T16:57:41Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50752375/why-mike-clay-sees-emeka-egbuka-solid-flex-option-week-14",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_110737617_3785872/ss_20261211_110737617_3785872.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [
+        "Emeka Egbuka"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50752584",
+      "sport": "NFL",
+      "headline": "Stephen A.: Belichick and Jerry Jones would be a 'marriage made in heaven'",
+      "summary": "Stephen A.: Belichick and Jerry Jones would be a 'marriage made in heaven'",
+      "published": "2026-12-11T16:55:56Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50752584/belichick-jerry-jones-marriage-made-heaven",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_114504016_3785897714/ss_20261211_114504016_3785897714.jpg",
       "premium": false,
       "source": "ESPN",
       "teams": [
         {
-          "espn_id": "15",
-          "abbr": "MIA",
-          "name": "Miami Dolphins"
-        },
-        {
-          "espn_id": "12",
-          "abbr": "KC",
-          "name": "Kansas City Chiefs"
+          "espn_id": "6",
+          "abbr": "DAL",
+          "name": "Dallas Cowboys"
         }
       ],
       "players": [],
       "game_ids": []
     },
     {
-      "id": "nfl-50743012",
+      "id": "nfl-50752389",
       "sport": "NFL",
-      "headline": "South Carolina star edge rusher Dylan Stewart declaring for NFL draft",
-      "summary": "South Carolina star edge rusher Dylan Stewart is declaring for the NFL draft, he told ESPN, a move that brings one of the best defensive players in college football to the next level.",
-      "published": "2026-12-10T18:47:40Z",
-      "byline": "Pete Thamel",
-      "url": "https://www.espn.com/nfl/story/_/id/50743012/south-carolina-star-dylan-stewart-declaring-nfl-draft",
-      "image": "https://a.espncdn.com/photo/2026/0805/r1698141_600x400_3-2.jpg",
+      "headline": "Why Field Yates expects Josh Jacobs' best game of the season vs. Bills",
+      "summary": "Why Field Yates expects Josh Jacobs' best game of the season vs. Bills",
+      "published": "2026-12-11T16:54:57Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50752389/why-field-yates-expects-josh-jacobs-best-game-season-vs-bills",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_111400747_3785879/ss_20261211_111400747_3785879.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [
+        "Josh Jacobs"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50752400",
+      "sport": "NFL",
+      "headline": "What is Justin Jefferson's fantasy ceiling with Kirk Cousins?",
+      "summary": "What is Justin Jefferson's fantasy ceiling with Kirk Cousins?",
+      "published": "2026-12-11T16:52:08Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50752400/what-justin-jefferson-fantasy-ceiling-kirk-cousins",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_111659849_3785882/ss_20261211_111659849_3785882.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [
+        "Justin Jefferson"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50752373",
+      "sport": "NFL",
+      "headline": "Skip Bayless: Shedeur Sanders is the biggest draft steal since Tom Brady",
+      "summary": "Skip Bayless: Shedeur Sanders is the biggest draft steal since Tom Brady",
+      "published": "2026-12-11T16:21:11Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50752373/shedeur-sanders-biggest-draft-steal-tom-brady",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_110656106_3785871/ss_20261211_110656106_3785871.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "5",
+          "abbr": "CLE",
+          "name": "Cleveland Browns"
+        }
+      ],
+      "players": [
+        "Shedeur Sanders"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50752235",
+      "sport": "NFL",
+      "headline": "Stephen A.: 'I believe in Caleb Williams against anybody'",
+      "summary": "Stephen A.: 'I believe in Caleb Williams against anybody'",
+      "published": "2026-12-11T15:51:52Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50752235/believe-caleb-williams-anybody",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_103320282_3785853/ss_20261211_103320282_3785853.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "3",
+          "abbr": "CHI",
+          "name": "Chicago Bears"
+        }
+      ],
+      "players": [
+        "Caleb Williams"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50723950",
+      "sport": "NFL",
+      "headline": "Fantasy football flex and superflex rankings for Week 14",
+      "summary": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
+      "published": "2026-12-11T15:29:50Z",
+      "byline": "Eric Karabell",
+      "url": "https://www.espn.com/fantasy/football/story/_/id/50723950/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+      "image": "https://a.espncdn.com/photo/2026/1208/r1757355_1296x729_16-9.jpg",
       "premium": false,
       "source": "ESPN",
       "teams": [],
@@ -1295,20 +815,108 @@
       "game_ids": []
     },
     {
-      "id": "nfl-50743259",
+      "id": "nfl-49797082",
       "sport": "NFL",
-      "headline": "Free agent DT Perrion Winfrey suspended by NFL for at least one year",
-      "summary": "Free agent defensive tackle Perrion Winfrey was suspended by the NFL on Wednesday for at least one year for undisclosed reasons.",
-      "published": "2026-12-10T18:42:07Z",
-      "byline": null,
-      "url": "https://www.espn.com/nfl/story/_/id/50743259/dt-perrion-winfrey-suspended-nfl-least-one-year",
-      "image": "https://a.espncdn.com/photo/2025/0829/r1538403_1296x729_16-9.jpg",
+      "headline": "Fantasy football rankings Week 14: PPR and superflex",
+      "summary": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
+      "published": "2026-12-11T15:27:39Z",
+      "byline": "ESPN Fantasy",
+      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
+      "image": "https://a.espncdn.com/photo/2026/1208/r1757119_1296x729_16-9.jpg",
       "premium": false,
       "source": "ESPN",
       "teams": [],
-      "players": [
-        "Perrion Winfrey"
-      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50711881",
+      "sport": "NFL",
+      "headline": "Fantasy football rankings for Week 14: Running back",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "published": "2026-12-11T15:24:58Z",
+      "byline": "ESPN Fantasy",
+      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50711881/nfl-fantasy-football-rankings-2026-rb-running-back",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756759_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50711916",
+      "sport": "NFL",
+      "headline": "Fantasy football rankings for Week 14: Wide receiver",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "published": "2026-12-11T15:24:03Z",
+      "byline": "ESPN Fantasy",
+      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50711916/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756760_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50711811",
+      "sport": "NFL",
+      "headline": "Fantasy football rankings for Week 14: Quarterback",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "published": "2026-12-11T15:22:55Z",
+      "byline": "ESPN Fantasy",
+      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50711811/nfl-fantasy-football-rankings-2026-qb-quarterback",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756758_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50711961",
+      "sport": "NFL",
+      "headline": "Fantasy football rankings for Week 14: Tight end",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "published": "2026-12-11T15:21:29Z",
+      "byline": "ESPN Fantasy",
+      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50711961/nfl-fantasy-football-rankings-2026-te-tight-end",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756762_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50712074",
+      "sport": "NFL",
+      "headline": "Fantasy football rankings for Week 14: D/ST",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "published": "2026-12-11T15:20:30Z",
+      "byline": "ESPN Fantasy",
+      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50712074/nfl-fantasy-football-rankings-2026-dst-defense",
+      "image": "https://a.espncdn.com/photo/2026/1027/r1736992_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nfl-50712030",
+      "sport": "NFL",
+      "headline": "Fantasy football rankings for Week 14: Kicker",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "published": "2026-12-11T15:19:20Z",
+      "byline": "ESPN Fantasy",
+      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50712030/nfl-fantasy-football-rankings-2026-k-kicker",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756763_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [],
       "game_ids": []
     }
   ]

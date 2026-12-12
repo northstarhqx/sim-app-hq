@@ -1,10 +1,41 @@
 {
   "meta": {
     "league": "NCAAF",
-    "date_et": "20261211",
+    "date_et": "20261212",
     "source": "ESPN public scoreboard feed (unofficial)",
-    "fetched_at": "2026-12-11T05:27:35+00:00",
-    "game_count": 0
+    "fetched_at": "2026-12-12T05:11:43+00:00",
+    "game_count": 1
   },
-  "games": []
+  "games": [
+    {
+      "id": "ncaaf-401862844",
+      "sport": "NCAAF",
+      "start_time": "2026-12-12T20:00Z",
+      "status": "pre",
+      "status_detail": "Scheduled",
+      "neutral": true,
+      "venue": {
+        "name": "MetLife Stadium",
+        "city": "East Rutherford",
+        "state": "NJ",
+        "indoor": false
+      },
+      "teams": {
+        "away": {
+          "espn_id": "2426",
+          "name": "Navy Midshipmen",
+          "abbr": "NAVY",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2426.png",
+          "record": "5-6"
+        },
+        "home": {
+          "espn_id": "349",
+          "name": "Army Black Knights",
+          "abbr": "ARMY",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png",
+          "record": "6-5"
+        }
+      }
+    }
+  ]
 }

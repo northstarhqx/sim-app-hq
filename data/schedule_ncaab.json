@@ -1,39 +1,429 @@
 {
   "meta": {
     "league": "NCAAB",
-    "date_et": "20261211",
+    "date_et": "20261212",
     "source": "ESPN public scoreboard feed (unofficial)",
-    "fetched_at": "2026-12-11T05:27:35+00:00",
-    "game_count": 1
+    "fetched_at": "2026-12-12T05:11:42+00:00",
+    "game_count": 14
   },
   "games": [
     {
-      "id": "ncaab-401906856",
+      "id": "ncaab-401920313",
       "sport": "NCAAB",
-      "start_time": "2026-12-12T01:00Z",
+      "start_time": "2026-12-12T17:00Z",
+      "status": "pre",
+      "status_detail": "Scheduled",
+      "neutral": true,
+      "venue": {
+        "name": "Kia Center",
+        "city": "Orlando",
+        "state": "FL",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "59",
+          "name": "Georgia Tech Yellow Jackets",
+          "abbr": "GT",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/59.png",
+          "record": "7-4"
+        },
+        "home": {
+          "espn_id": "57",
+          "name": "Florida Gators",
+          "abbr": "FLA",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
+          "record": "8-2"
+        }
+      }
+    },
+    {
+      "id": "ncaab-401916293",
+      "sport": "NCAAB",
+      "start_time": "2026-12-12T17:00Z",
       "status": "pre",
       "status_detail": "Scheduled",
       "neutral": false,
       "venue": {
-        "name": "Mackey Arena",
-        "city": "West Lafayette",
+        "name": "Simon Skjodt Assembly Hall",
+        "city": "Bloomington",
         "state": "IN",
         "indoor": true
       },
       "teams": {
         "away": {
-          "espn_id": "2633",
-          "name": "Tennessee Volunteers",
-          "abbr": "TENN",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png",
-          "record": "8-2"
+          "espn_id": "2116",
+          "name": "UCF Knights",
+          "abbr": "UCF",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2116.png",
+          "record": "7-3"
         },
         "home": {
-          "espn_id": "2509",
-          "name": "Purdue Boilermakers",
-          "abbr": "PUR",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2509.png",
-          "record": "5-6"
+          "espn_id": "84",
+          "name": "Indiana Hoosiers",
+          "abbr": "IU",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
+          "record": "11-0"
+        }
+      }
+    },
+    {
+      "id": "ncaab-401921888",
+      "sport": "NCAAB",
+      "start_time": "2026-12-12T19:00Z",
+      "status": "pre",
+      "status_detail": "Scheduled",
+      "neutral": false,
+      "venue": {
+        "name": "State Farm Center",
+        "city": "Champaign",
+        "state": "IL",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "213",
+          "name": "Penn State Nittany Lions",
+          "abbr": "PSU",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
+          "record": "7-3"
+        },
+        "home": {
+          "espn_id": "356",
+          "name": "Illinois Fighting Illini",
+          "abbr": "ILL",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
+          "record": "9-1"
+        }
+      }
+    },
+    {
+      "id": "ncaab-401924813",
+      "sport": "NCAAB",
+      "start_time": "2026-12-12T19:00Z",
+      "status": "pre",
+      "status_detail": "Scheduled",
+      "neutral": false,
+      "venue": {
+        "name": "Breslin Center",
+        "city": "East Lansing",
+        "state": "MI",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "2771",
+          "name": "Merrimack Warriors",
+          "abbr": "MRMK",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2771.png",
+          "record": "4-7"
+        },
+        "home": {
+          "espn_id": "127",
+          "name": "Michigan State Spartans",
+          "abbr": "MSU",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
+          "record": "9-1"
+        }
+      }
+    },
+    {
+      "id": "ncaab-401917908",
+      "sport": "NCAAB",
+      "start_time": "2026-12-12T19:00Z",
+      "status": "pre",
+      "status_detail": "Scheduled",
+      "neutral": false,
+      "venue": {
+        "name": "Memorial Gymnasium (TN)",
+        "city": "Nashville",
+        "state": "TN",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "2698",
+          "name": "West Georgia Wolves",
+          "abbr": "WGA",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2698.png",
+          "record": "4-6"
+        },
+        "home": {
+          "espn_id": "238",
+          "name": "Vanderbilt Commodores",
+          "abbr": "VAN",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/238.png",
+          "record": "10-0"
+        }
+      }
+    },
+    {
+      "id": "ncaab-401917986",
+      "sport": "NCAAB",
+      "start_time": "2026-12-12T19:00Z",
+      "status": "pre",
+      "status_detail": "Scheduled",
+      "neutral": true,
+      "venue": {
+        "name": "Landers Center",
+        "city": "Southaven",
+        "state": "MS",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "2433",
+          "name": "UL Monroe Warhawks",
+          "abbr": "ULM",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2433.png",
+          "record": "2-10"
+        },
+        "home": {
+          "espn_id": "145",
+          "name": "Ole Miss Rebels",
+          "abbr": "MISS",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
+          "record": "8-1"
+        }
+      }
+    },
+    {
+      "id": "ncaab-401909746",
+      "sport": "NCAAB",
+      "start_time": "2026-12-12T19:30Z",
+      "status": "pre",
+      "status_detail": "Scheduled",
+      "neutral": false,
+      "venue": {
+        "name": "McKale Center at ALKEME Arena",
+        "city": "Tucson",
+        "state": "AZ",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "2635",
+          "name": "Tennessee Tech Golden Eagles",
+          "abbr": "TNTC",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2635.png",
+          "record": "10-2"
+        },
+        "home": {
+          "espn_id": "12",
+          "name": "Arizona Wildcats",
+          "abbr": "ARIZ",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
+          "record": "8-2"
+        }
+      }
+    },
+    {
+      "id": "ncaab-401906765",
+      "sport": "NCAAB",
+      "start_time": "2026-12-12T20:30Z",
+      "status": "pre",
+      "status_detail": "Scheduled",
+      "neutral": true,
+      "venue": {
+        "name": "Legacy Arena at BJCC",
+        "city": "Birmingham",
+        "state": "AL",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "2599",
+          "name": "St. John's Red Storm",
+          "abbr": "SJU",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2599.png",
+          "record": "10-1"
+        },
+        "home": {
+          "espn_id": "333",
+          "name": "Alabama Crimson Tide",
+          "abbr": "ALA",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
+          "record": "6-4"
+        }
+      }
+    },
+    {
+      "id": "ncaab-401918952",
+      "sport": "NCAAB",
+      "start_time": "2026-12-12T21:00Z",
+      "status": "pre",
+      "status_detail": "Scheduled",
+      "neutral": false,
+      "venue": {
+        "name": "Rupp Arena",
+        "city": "Lexington",
+        "state": "KY",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "97",
+          "name": "Louisville Cardinals",
+          "abbr": "LOU",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
+          "record": "7-3"
+        },
+        "home": {
+          "espn_id": "96",
+          "name": "Kentucky Wildcats",
+          "abbr": "UK",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
+          "record": "7-3"
+        }
+      }
+    },
+    {
+      "id": "ncaab-401920162",
+      "sport": "NCAAB",
+      "start_time": "2026-12-12T21:30Z",
+      "status": "pre",
+      "status_detail": "Scheduled",
+      "neutral": false,
+      "venue": {
+        "name": "Marriott Center",
+        "city": "Provo",
+        "state": "UT",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "2239",
+          "name": "Cal State Fullerton Titans",
+          "abbr": "CSUF",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2239.png",
+          "record": "6-3"
+        },
+        "home": {
+          "espn_id": "252",
+          "name": "BYU Cougars",
+          "abbr": "BYU",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
+          "record": "8-2"
+        }
+      }
+    },
+    {
+      "id": "ncaab-401906872",
+      "sport": "NCAAB",
+      "start_time": "2026-12-12T22:30Z",
+      "status": "pre",
+      "status_detail": "Scheduled",
+      "neutral": true,
+      "venue": {
+        "name": "Toyota Center (Houston)",
+        "city": "Houston",
+        "state": "TX",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "2390",
+          "name": "Miami Hurricanes",
+          "abbr": "MIA",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
+          "record": "9-2"
+        },
+        "home": {
+          "espn_id": "251",
+          "name": "Texas Longhorns",
+          "abbr": "TEX",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
+          "record": "10-0"
+        }
+      }
+    },
+    {
+      "id": "ncaab-401921690",
+      "sport": "NCAAB",
+      "start_time": "2026-12-13T00:00Z",
+      "status": "pre",
+      "status_detail": "Scheduled",
+      "neutral": true,
+      "venue": {
+        "name": "T-Mobile Center",
+        "city": "Kansas City",
+        "state": "MO",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "142",
+          "name": "Missouri Tigers",
+          "abbr": "MIZ",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
+          "record": "7-3"
+        },
+        "home": {
+          "espn_id": "158",
+          "name": "Nebraska Cornhuskers",
+          "abbr": "NEB",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
+          "record": "9-1"
+        }
+      }
+    },
+    {
+      "id": "ncaab-401909792",
+      "sport": "NCAAB",
+      "start_time": "2026-12-13T01:00Z",
+      "status": "pre",
+      "status_detail": "Scheduled",
+      "neutral": false,
+      "venue": {
+        "name": "M&T Bank Center at Gampel Pavilion",
+        "city": "Storrs",
+        "state": "CT",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "2305",
+          "name": "Kansas Jayhawks",
+          "abbr": "KU",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2305.png",
+          "record": "9-1"
+        },
+        "home": {
+          "espn_id": "41",
+          "name": "UConn Huskies",
+          "abbr": "CONN",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
+          "record": "6-3"
+        }
+      }
+    },
+    {
+      "id": "ncaab-401925714",
+      "sport": "NCAAB",
+      "start_time": "2026-12-13T03:00Z",
+      "status": "pre",
+      "status_detail": "Scheduled",
+      "neutral": false,
+      "venue": {
+        "name": "Dee Glen Smith Spectrum",
+        "city": "Logan",
+        "state": "UT",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "2737",
+          "name": "Winthrop Eagles",
+          "abbr": "WIN",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2737.png",
+          "record": "3-8"
+        },
+        "home": {
+          "espn_id": "328",
+          "name": "Utah State Aggies",
+          "abbr": "USU",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/328.png",
+          "record": "9-1"
         }
       }
     }

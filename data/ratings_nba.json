@@ -2,7 +2,7 @@
   "meta": {
     "league": "NBA",
     "source": "ESPN public standings feed (unofficial)",
-    "fetched_at": "2026-12-11T05:27:35+00:00",
+    "fetched_at": "2026-12-12T05:11:43+00:00",
     "team_count": 30
   },
   "teams": {
@@ -340,66 +340,44 @@
       "espn_id": "23",
       "name": "Sacramento Kings",
       "stats": {
-        "avgPointsAgainst": 119.0,
-        "avgPointsFor": 106.0,
-        "differential": -13.0,
+        "avgPointsAgainst": 118.434784,
+        "avgPointsFor": 106.13043,
+        "differential": -12.300000000000011,
         "divisionWinPercent": 0.0,
-        "gamesBehind": 16.5,
-        "leagueWinPercent": 0.05263158,
+        "gamesBehind": 16.0,
+        "leagueWinPercent": 0.1,
         "losses": 20.0,
         "playoffSeed": 15.0,
-        "pointDifferential": -286.0,
-        "points": -9.0,
-        "pointsAgainst": 2618.0,
-        "pointsFor": 2332.0,
-        "streak": -6.0,
-        "winPercent": 0.09090909,
-        "wins": 2.0,
-        "gamesAhead": 0.0
-      }
-    },
-    "UTAH": {
-      "espn_id": "26",
-      "name": "Utah Jazz",
-      "stats": {
-        "avgPointsAgainst": 114.75,
-        "avgPointsFor": 109.458336,
-        "differential": -5.299999999999997,
-        "divisionWinPercent": 0.0,
-        "gamesBehind": 13.5,
-        "leagueWinPercent": 0.23809524,
-        "losses": 18.0,
-        "playoffSeed": 13.0,
-        "pointDifferential": -127.0,
-        "points": -6.0,
-        "pointsAgainst": 2754.0,
-        "pointsFor": 2627.0,
+        "pointDifferential": -283.0,
+        "points": -8.5,
+        "pointsAgainst": 2724.0,
+        "pointsFor": 2441.0,
         "streak": 1.0,
-        "winPercent": 0.25,
-        "wins": 6.0,
-        "gamesAhead": 3.0
+        "winPercent": 0.13043478,
+        "wins": 3.0,
+        "gamesAhead": 0.0
       }
     },
     "LAC": {
       "espn_id": "12",
       "name": "LA Clippers",
       "stats": {
-        "avgPointsAgainst": 114.90909,
-        "avgPointsFor": 109.318184,
-        "differential": -5.6000000000000085,
+        "avgPointsAgainst": 115.434784,
+        "avgPointsFor": 109.478264,
+        "differential": -5.900000000000006,
         "divisionWinPercent": 0.2857143,
-        "gamesBehind": 13.5,
-        "leagueWinPercent": 0.21052632,
-        "losses": 17.0,
+        "gamesBehind": 14.0,
+        "leagueWinPercent": 0.2,
+        "losses": 18.0,
         "playoffSeed": 14.0,
-        "pointDifferential": -123.0,
-        "points": -6.0,
-        "pointsAgainst": 2528.0,
-        "pointsFor": 2405.0,
-        "streak": -2.0,
-        "winPercent": 0.22727273,
+        "pointDifferential": -137.0,
+        "points": -6.5,
+        "pointsAgainst": 2655.0,
+        "pointsFor": 2518.0,
+        "streak": -3.0,
+        "winPercent": 0.2173913,
         "wins": 5.0,
-        "gamesAhead": 3.0
+        "gamesAhead": 2.0
       }
     },
     "NO": {
@@ -421,7 +399,29 @@
         "streak": -3.0,
         "winPercent": 0.28,
         "wins": 7.0,
-        "gamesAhead": 3.5
+        "gamesAhead": 3.0
+      }
+    },
+    "UTAH": {
+      "espn_id": "26",
+      "name": "Utah Jazz",
+      "stats": {
+        "avgPointsAgainst": 114.92,
+        "avgPointsFor": 109.88,
+        "differential": -5.0,
+        "divisionWinPercent": 0.0,
+        "gamesBehind": 13.0,
+        "leagueWinPercent": 0.27272728,
+        "losses": 18.0,
+        "playoffSeed": 13.0,
+        "pointDifferential": -126.0,
+        "points": -5.5,
+        "pointsAgainst": 2873.0,
+        "pointsFor": 2747.0,
+        "streak": 2.0,
+        "winPercent": 0.28,
+        "wins": 7.0,
+        "gamesAhead": 3.0
       }
     },
     "PHX": {
@@ -443,7 +443,7 @@
         "streak": -2.0,
         "winPercent": 0.4347826,
         "wins": 10.0,
-        "gamesAhead": 7.5
+        "gamesAhead": 7.0
       }
     },
     "OKC": {
@@ -465,51 +465,29 @@
         "streak": 1.0,
         "winPercent": 0.5,
         "wins": 12.0,
-        "gamesAhead": 9.0
-      }
-    },
-    "GS": {
-      "espn_id": "9",
-      "name": "Golden State Warriors",
-      "stats": {
-        "avgPointsAgainst": 112.13636,
-        "avgPointsFor": 111.318184,
-        "differential": -0.7999999999999972,
-        "divisionWinPercent": 0.71428573,
-        "gamesBehind": 6.5,
-        "leagueWinPercent": 0.47368422,
-        "losses": 10.0,
-        "playoffSeed": 9.0,
-        "pointDifferential": -18.0,
-        "points": 1.0,
-        "pointsAgainst": 2467.0,
-        "pointsFor": 2449.0,
-        "streak": 1.0,
-        "winPercent": 0.54545456,
-        "wins": 12.0,
-        "gamesAhead": 10.0
+        "gamesAhead": 8.5
       }
     },
     "DEN": {
       "espn_id": "7",
       "name": "Denver Nuggets",
       "stats": {
-        "avgPointsAgainst": 114.57143,
-        "avgPointsFor": 114.190475,
-        "differential": -0.3999999999999915,
+        "avgPointsAgainst": 115.818184,
+        "avgPointsFor": 114.318184,
+        "differential": -1.5,
         "divisionWinPercent": 0.33333334,
-        "gamesBehind": 6.0,
-        "leagueWinPercent": 0.5714286,
-        "losses": 9.0,
-        "playoffSeed": 7.0,
-        "pointDifferential": -8.0,
-        "points": 1.5,
-        "pointsAgainst": 2406.0,
-        "pointsFor": 2398.0,
-        "streak": 1.0,
-        "winPercent": 0.5714286,
+        "gamesBehind": 6.5,
+        "leagueWinPercent": 0.53333336,
+        "losses": 10.0,
+        "playoffSeed": 9.0,
+        "pointDifferential": -33.0,
+        "points": 1.0,
+        "pointsAgainst": 2548.0,
+        "pointsFor": 2515.0,
+        "streak": -1.0,
+        "winPercent": 0.54545456,
         "wins": 12.0,
-        "gamesAhead": 10.5
+        "gamesAhead": 9.5
       }
     },
     "DAL": {
@@ -523,7 +501,7 @@
         "gamesBehind": 6.0,
         "leagueWinPercent": 0.6,
         "losses": 10.0,
-        "playoffSeed": 8.0,
+        "playoffSeed": 7.0,
         "pointDifferential": 17.0,
         "points": 1.5,
         "pointsAgainst": 2575.0,
@@ -531,7 +509,29 @@
         "streak": 1.0,
         "winPercent": 0.5652174,
         "wins": 13.0,
-        "gamesAhead": 10.5
+        "gamesAhead": 10.0
+      }
+    },
+    "GS": {
+      "espn_id": "9",
+      "name": "Golden State Warriors",
+      "stats": {
+        "avgPointsAgainst": 112.347824,
+        "avgPointsFor": 112.652176,
+        "differential": 0.4000000000000057,
+        "divisionWinPercent": 0.71428573,
+        "gamesBehind": 6.0,
+        "leagueWinPercent": 0.5,
+        "losses": 10.0,
+        "playoffSeed": 8.0,
+        "pointDifferential": 7.0,
+        "points": 1.5,
+        "pointsAgainst": 2584.0,
+        "pointsFor": 2591.0,
+        "streak": 2.0,
+        "winPercent": 0.5652174,
+        "wins": 13.0,
+        "gamesAhead": 10.0
       }
     },
     "POR": {
@@ -553,7 +553,7 @@
         "streak": -2.0,
         "winPercent": 0.625,
         "wins": 15.0,
-        "gamesAhead": 12.0
+        "gamesAhead": 11.5
       }
     },
     "MEM": {
@@ -575,72 +575,72 @@
         "streak": -1.0,
         "winPercent": 0.64,
         "wins": 16.0,
-        "gamesAhead": 12.5
+        "gamesAhead": 12.0
       }
     },
     "MIN": {
       "espn_id": "16",
       "name": "Minnesota Timberwolves",
       "stats": {
-        "avgPointsAgainst": 106.333336,
-        "avgPointsFor": 115.625,
-        "differential": 9.299999999999997,
+        "avgPointsAgainst": 106.44,
+        "avgPointsFor": 115.24,
+        "differential": 8.799999999999997,
         "divisionWinPercent": 1.0,
-        "gamesBehind": 1.5,
-        "leagueWinPercent": 0.8125,
-        "losses": 6.0,
+        "gamesBehind": 2.0,
+        "leagueWinPercent": 0.7647059,
+        "losses": 7.0,
         "playoffSeed": 4.0,
-        "pointDifferential": 223.0,
-        "points": 6.0,
-        "pointsAgainst": 2552.0,
-        "pointsFor": 2775.0,
-        "streak": 4.0,
-        "winPercent": 0.75,
+        "pointDifferential": 220.0,
+        "points": 5.5,
+        "pointsAgainst": 2661.0,
+        "pointsFor": 2881.0,
+        "streak": -1.0,
+        "winPercent": 0.72,
         "wins": 18.0,
-        "gamesAhead": 15.0
-      }
-    },
-    "HOU": {
-      "espn_id": "10",
-      "name": "Houston Rockets",
-      "stats": {
-        "avgPointsAgainst": 109.13043,
-        "avgPointsFor": 118.391304,
-        "differential": 9.300000000000011,
-        "divisionWinPercent": 0.6666667,
-        "gamesBehind": 1.0,
-        "leagueWinPercent": 0.71428573,
-        "losses": 5.0,
-        "playoffSeed": 2.0,
-        "pointDifferential": 213.0,
-        "points": 6.5,
-        "pointsAgainst": 2510.0,
-        "pointsFor": 2723.0,
-        "streak": 6.0,
-        "winPercent": 0.7826087,
-        "wins": 18.0,
-        "gamesAhead": 15.5
+        "gamesAhead": 14.0
       }
     },
     "LAL": {
       "espn_id": "13",
       "name": "Los Angeles Lakers",
       "stats": {
-        "avgPointsAgainst": 111.695656,
-        "avgPointsFor": 117.347824,
-        "differential": 5.599999999999994,
+        "avgPointsAgainst": 112.041664,
+        "avgPointsFor": 117.416664,
+        "differential": 5.400000000000006,
         "divisionWinPercent": 0.85714287,
-        "gamesBehind": 1.0,
-        "leagueWinPercent": 0.7058824,
-        "losses": 5.0,
+        "gamesBehind": 1.5,
+        "leagueWinPercent": 0.6666667,
+        "losses": 6.0,
         "playoffSeed": 3.0,
-        "pointDifferential": 130.0,
-        "points": 6.5,
-        "pointsAgainst": 2569.0,
-        "pointsFor": 2699.0,
-        "streak": 2.0,
-        "winPercent": 0.7826087,
+        "pointDifferential": 129.0,
+        "points": 6.0,
+        "pointsAgainst": 2689.0,
+        "pointsFor": 2818.0,
+        "streak": -1.0,
+        "winPercent": 0.75,
         "wins": 18.0,
+        "gamesAhead": 14.5
+      }
+    },
+    "HOU": {
+      "espn_id": "10",
+      "name": "Houston Rockets",
+      "stats": {
+        "avgPointsAgainst": 109.291664,
+        "avgPointsFor": 118.75,
+        "differential": 9.5,
+        "divisionWinPercent": 0.6666667,
+        "gamesBehind": 0.5,
+        "leagueWinPercent": 0.73333335,
+        "losses": 5.0,
+        "playoffSeed": 2.0,
+        "pointDifferential": 227.0,
+        "points": 7.0,
+        "pointsAgainst": 2623.0,
+        "pointsFor": 2850.0,
+        "streak": 7.0,
+        "winPercent": 0.7916667,
+        "wins": 19.0,
         "gamesAhead": 15.5
       }
     },
@@ -663,7 +663,7 @@
         "streak": 3.0,
         "winPercent": 0.8,
         "wins": 20.0,
-        "gamesAhead": 16.5
+        "gamesAhead": 16.0
       }
     }
   }

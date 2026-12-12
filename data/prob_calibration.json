@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-12-11T05:29:59+00:00",
+  "updated_at": "2026-12-12T05:18:47+00:00",
   "method": "walk-forward margin residuals; sigma minimising Brier on win probabilities",
   "min_sample": 150,
   "leagues": {
     "NBA": {
       "league": "NBA",
-      "n": 1906,
+      "n": 1911,
       "variant": "A",
       "sigma_current": 13.0,
       "source": "default",
-      "residual_sd": 14.33,
-      "margin_bias": -0.5,
-      "brier_current": 0.2193,
+      "residual_sd": 14.32,
+      "margin_bias": -0.49,
+      "brier_current": 0.2196,
       "sigma_fitted": 14.75,
-      "brier_fitted": 0.219,
-      "delta": 0.0003,
+      "brier_fitted": 0.2192,
+      "delta": 0.0004,
       "significance": {
-        "n": 1906,
-        "mean_gain_per_game": 0.00033,
+        "n": 1911,
+        "mean_gain_per_game": 0.00035,
         "ci90": [
-          -0.00031,
-          0.00093
+          -0.00029,
+          0.00097
         ],
-        "p_new_better": 0.793
+        "p_new_better": 0.818
       },
-      "rejected": "improvement is within noise (P(better)=0.79 < 0.9)",
+      "rejected": "improvement is within noise (P(better)=0.82 < 0.9)",
       "temperature_fit": {
         "temperature": 0.95,
         "offset": -0.04,
-        "brier_holdout_before": 0.2295,
-        "brier_holdout_after": 0.2287
+        "brier_holdout_before": 0.2307,
+        "brier_holdout_after": 0.2298
       }
     },
     "NFL": {
@@ -63,31 +63,31 @@
     },
     "NHL": {
       "league": "NHL",
-      "n": 2155,
+      "n": 2158,
       "variant": "A",
       "sigma_current": 2.5,
       "source": "default",
       "residual_sd": 2.61,
       "margin_bias": 0.06,
-      "brier_current": 0.2507,
+      "brier_current": 0.2506,
       "sigma_fitted": 5.0,
-      "brier_fitted": 0.2463,
+      "brier_fitted": 0.2462,
       "delta": 0.0044,
       "significance": {
-        "n": 2155,
-        "mean_gain_per_game": 0.0044,
+        "n": 2158,
+        "mean_gain_per_game": 0.00435,
         "ci90": [
-          0.00218,
-          0.00643
+          0.00209,
+          0.00637
         ],
-        "p_new_better": 1.0
+        "p_new_better": 0.999
       },
       "rejected": "fit ran to the edge of the grid - unstable, keeping the model constant",
       "temperature_fit": {
         "temperature": 1.3,
         "offset": 0.16,
-        "brier_holdout_before": 0.2462,
-        "brier_holdout_after": 0.2455
+        "brier_holdout_before": 0.2461,
+        "brier_holdout_after": 0.2454
       }
     },
     "NCAAB": {

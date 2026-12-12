@@ -1,7 +1,7 @@
 {
  "meta": {
   "source": "ESPN public team-statistics feed (unofficial)",
-  "fetched_at": "2026-12-11T05:27:54+00:00",
+  "fetched_at": "2026-12-12T05:12:00+00:00",
   "team_count": 32
  },
  "teams": {
@@ -12319,84 +12319,84 @@
    "results.stats|passing": {
     "completionPct": {
      "value": 63.2,
-     "perGame": 62.52199935913086
+     "perGame": 62.57099914550781
     },
     "completions": {
-     "value": 234.0,
+     "value": 258.0,
      "perGame": 19.0
     },
     "interceptionPct": {
-     "value": 2.4,
-     "perGame": 2.3929998874664307
+     "value": 2.7,
+     "perGame": 2.61299991607666
     },
     "interceptions": {
-     "value": 9.0
+     "value": 11.0
     },
     "longPassing": {
      "value": 64.0,
-     "perGame": 35.0
+     "perGame": 34.0
     },
     "netPassingYards": {
-     "value": 2270.0,
-     "perGame": 189.0
+     "value": 2522.0,
+     "perGame": 194.0
     },
     "netPassingYardsPerGame": {
-     "value": 189.16667
+     "value": 194.0
     },
     "passingAttempts": {
-     "value": 370.0,
-     "perGame": 30.0
+     "value": 408.0,
+     "perGame": 31.0
     },
     "passingTouchdownPct": {
-     "value": 3.5,
-     "perGame": 3.3333334922790527
+     "value": 3.2,
+     "perGame": 3.22580623626709
     },
     "passingTouchdowns": {
      "value": 13.0,
      "perGame": 1.0
     },
     "QBRating": {
-     "value": 84.2,
-     "perGame": 83.00027465820312
+     "value": 82.2,
+     "perGame": 81.88268280029297
     },
     "sacks": {
-     "value": 30.0,
+     "value": 32.0,
      "perGame": 2.0
     },
     "sackYardsLost": {
-     "value": 206.0,
-     "perGame": 17.0
+     "value": 220.0,
+     "perGame": 16.0
     },
     "yardsPerPassAttempt": {
      "value": 6.7,
-     "perGame": 6.642000198364258
+     "perGame": 6.670000076293945
     },
     "passingYards": {
-     "value": 2476.0,
-     "perGame": 206.0
+     "value": 2742.0,
+     "perGame": 210.0
     },
     "passingFumblesLost": {
      "value": 2.0
     },
     "teamGamesPlayed": {
-     "value": 12.0
+     "value": 13.0
     },
     "yardsPerGame": {
-     "value": 313.833
+     "value": 315.615
     },
     "totalPointsPerGame": {
-     "value": 20.33
+     "value": 19.54
     },
     "totalPoints": {
-     "value": 244.0,
-     "perGame": 20.0
+     "value": 254.0,
+     "perGame": 19.0
     },
     "totalTouchdowns": {
-     "value": 23.0,
+     "value": 24.0,
      "perGame": 1.0
     },
     "passingYardsPerGame": {
-     "value": 206.333
+     "value": 210.923
     },
     "completionAttempts": {
      "value": null
@@ -12407,16 +12407,16 @@
    },
    "results.stats|rushing": {
     "rushingAttempts": {
-     "value": 322.0,
+     "value": 347.0,
      "perGame": 26.0
     },
     "rushingYards": {
-     "value": 1290.0,
-     "perGame": 107.0
+     "value": 1361.0,
+     "perGame": 104.0
     },
     "yardsPerRushAttempt": {
-     "value": 4.0,
-     "perGame": 4.011000156402588
+     "value": 3.9,
+     "perGame": 3.9210000038146973
     },
     "longRushing": {
      "value": 35.0,
@@ -12426,10 +12426,10 @@
      "value": 6.0
     },
     "rushingTouchdowns": {
-     "value": 8.0
+     "value": 9.0
     },
     "rushingYardsPerGame": {
-     "value": 107.5
+     "value": 104.7
     },
     "rushingFumbles": {
      "value": 2.0
@@ -12438,44 +12438,44 @@
      "value": 1.0
     },
     "rushingFirstDowns": {
-     "value": 69.0,
+     "value": 71.0,
      "perGame": 5.0
     },
     "teamGamesPlayed": {
-     "value": 12.0
+     "value": 13.0
     },
     "totalYards": {
-     "value": 3766.0,
-     "perGame": 296.0
+     "value": 4103.0,
+     "perGame": 298.0
     },
     "totalOffensivePlays": {
-     "value": 722.0,
-     "perGame": 58.0
+     "value": 787.0,
+     "perGame": 59.0
     },
     "totalPointsPerGame": {
-     "value": 20.33
+     "value": 19.54
     },
     "totalPoints": {
-     "value": 244.0,
-     "perGame": 20.0
+     "value": 254.0,
+     "perGame": 19.0
     },
     "totalTouchdowns": {
-     "value": 23.0,
+     "value": 24.0,
      "perGame": 1.0
     }
    },
    "results.stats|receiving": {
     "receptions": {
-     "value": 234.0,
+     "value": 258.0,
      "perGame": 19.0
     },
     "receivingTargets": {
-     "value": 351.0,
+     "value": 388.0,
      "perGame": 29.0
     },
     "receivingYards": {
-     "value": 2476.0,
-     "perGame": 206.0
+     "value": 2742.0,
+     "perGame": 210.0
     },
     "receivingTouchdowns": {
      "value": 13.0,
@@ -12483,13 +12483,13 @@
     },
     "longReception": {
      "value": 64.0,
-     "perGame": 35.0
+     "perGame": 34.0
     },
     "receivingBigPlays": {
-     "value": 33.0
+     "value": 36.0
     },
     "receivingYardsPerGame": {
-     "value": 206.33
+     "value": 210.92
     },
     "receivingFumbles": {
      "value": 4.0
@@ -12498,107 +12498,107 @@
      "value": 2.0
     },
     "receivingYardsAfterCatch": {
-     "value": 1152.0,
-     "perGame": 96.0
+     "value": 1320.0,
+     "perGame": 101.0
     },
     "receivingFirstDowns": {
-     "value": 120.0
+     "value": 134.0
     },
     "teamGamesPlayed": {
-     "value": 12.0
+     "value": 13.0
     },
     "yardsPerReception": {
      "value": 10.6,
-     "perGame": 10.694999694824219
+     "perGame": 10.725000381469727
     },
     "totalPointsPerGame": {
-     "value": 20.33
+     "value": 19.54
     },
     "totalPoints": {
-     "value": 244.0,
-     "perGame": 20.0
+     "value": 254.0,
+     "perGame": 19.0
     },
     "totalTouchdowns": {
-     "value": 23.0,
+     "value": 24.0,
      "perGame": 1.0
     }
    },
    "results.stats|miscellaneous": {
     "firstDowns": {
-     "value": 208.0,
+     "value": 225.0,
      "perGame": 17.0
     },
     "firstDownsRushing": {
-     "value": 69.0,
+     "value": 71.0,
      "perGame": 5.0
     },
     "firstDownsPassing": {
-     "value": 120.0,
+     "value": 134.0,
      "perGame": 10.0
     },
     "firstDownsPenalty": {
-     "value": 19.0,
+     "value": 20.0,
      "perGame": 1.0
     },
     "thirdDownConvs": {
-     "value": 61.0,
-     "perGame": 5.0
+     "value": 64.0,
+     "perGame": 4.0
     },
     "thirdDownAttempts": {
-     "value": 162.0,
+     "value": 175.0,
      "perGame": 13.0
     },
     "thirdDownConvPct": {
-     "value": 37.654,
-     "perGame": 34.75
+     "value": 36.571,
+     "perGame": 33.85200119018555
     },
     "fourthDownConvs": {
      "value": 8.0
     },
     "fourthDownAttempts": {
-     "value": 15.0,
+     "value": 16.0,
      "perGame": 1.0
     },
     "fourthDownConvPct": {
-     "value": 53.333,
-     "perGame": 52.77799987792969
+     "value": 50.0,
+     "perGame": 48.71799850463867
     },
     "totalPenalties": {
-     "value": 58.0,
-     "perGame": 4.0
+     "value": 66.0,
+     "perGame": 5.0
     },
     "totalPenaltyYards": {
-     "value": 467.0,
-     "perGame": 38.0
+     "value": 527.0,
+     "perGame": 40.0
     },
     "possessionTimeSeconds": {
-     "value": 22091.0,
-     "perGame": 1840.0
+     "value": 24063.0,
+     "perGame": 1851.0
     },
     "redzoneFieldGoalPct": {
-     "value": 28.13
+     "value": 26.47
     },
     "redzoneScoringPct": {
-     "value": 75.0,
-     "perGame": 38.0
+     "value": 73.53,
+     "perGame": 39.0
     },
     "redzoneEfficiencyPct": {
-     "value": 58.929
+     "value": 58.403
     },
     "redzoneTouchdownPct": {
-     "value": 46.88
+     "value": 47.06
     },
     "totalTakeaways": {
-     "value": 21.0
+     "value": 23.0
     },
     "totalGiveaways": {
-     "value": 13.0
+     "value": 16.0
     },
     "turnOverDifferential": {
-     "value": 8.0
+     "value": 7.0
     },
     "fumblesLost": {
-     "value": 4.0
+     "value": 5.0
     },
     "thirdDownEff": {
      "value": null
@@ -12612,36 +12612,36 @@
    },
    "results.stats|defensive": {
     "soloTackles": {
-     "value": 444.0,
+     "value": 480.0,
      "perGame": 35.0
     },
     "assistTackles": {
-     "value": 345.0,
+     "value": 371.0,
      "perGame": 28.0
     },
     "totalTackles": {
-     "value": 789.0,
+     "value": 851.0,
      "perGame": 63.0
     },
     "sacks": {
-     "value": 44.0,
-     "perGame": 3.6670000553131104
+     "value": 47.0,
+     "perGame": 3.615000009536743
     },
     "sackYards": {
-     "value": 317.0,
-     "perGame": 26.41699981689453
+     "value": 341.0,
+     "perGame": 26.231000900268555
     },
     "stuffs": {
-     "value": 50.0,
-     "perGame": 4.0
-    },
-    "passesDefended": {
      "value": 54.0,
      "perGame": 4.0
     },
+    "passesDefended": {
+     "value": 66.0,
+     "perGame": 5.0
+    },
     "avgInterceptionYards": {
-     "value": 9.615,
-     "perGame": 9.0
+     "value": 9.267,
+     "perGame": 8.845999717712402
     },
     "longInterception": {
      "value": 54.0
@@ -12653,20 +12653,20 @@
      "value": 1.0
     },
     "tacklesForLoss": {
-     "value": 80.0,
-     "perGame": 5.75
+     "value": 87.0,
+     "perGame": 5.614999771118164
     },
     "teamGamesPlayed": {
-     "value": 12.0
+     "value": 13.0
     }
    },
    "results.stats|defensiveInterceptions": {
     "interceptions": {
-     "value": 13.0,
+     "value": 15.0,
      "perGame": 1.0
     },
     "interceptionYards": {
-     "value": 125.0,
+     "value": 139.0,
      "perGame": 10.0
     },
     "interceptionTouchdowns": {
@@ -12678,7 +12678,7 @@
    },
    "results.stats|general": {
     "fumbles": {
-     "value": 10.0
+     "value": 12.0
     },
     "fumblesForced": {
      "value": 10.0
@@ -12691,7 +12691,7 @@
      "value": 0.0
     },
     "gamesPlayed": {
-     "value": 12.0
+     "value": 13.0
     },
     "fumblesAndLost": {
      "value": null
@@ -12699,45 +12699,45 @@
    },
    "results.stats|returning": {
     "kickReturns": {
-     "value": 36.0,
+     "value": 40.0,
      "perGame": 3.0
     },
     "kickReturnYards": {
-     "value": 1079.0,
+     "value": 1169.0,
      "perGame": 89.0
     },
     "yardsPerKickReturn": {
-     "value": 29.972221,
+     "value": 29.225,
      "perGame": 29.66666603088379
     },
     "longKickReturn": {
      "value": 99.0,
-     "perGame": 40.0
+     "perGame": 39.0
     },
     "kickReturnTouchdowns": {
      "value": 1.0
     },
     "puntReturns": {
-     "value": 18.0,
+     "value": 20.0,
      "perGame": 1.0
     },
     "puntReturnYards": {
      "value": 295.0,
-     "perGame": 24.0
+     "perGame": 22.0
     },
     "yardsPerPuntReturn": {
-     "value": 16.38889,
-     "perGame": 24.0
+     "value": 14.75,
+     "perGame": 22.0
     },
     "longPuntReturn": {
      "value": 86.0,
-     "perGame": 20.0
+     "perGame": 18.0
     },
     "puntReturnTouchdowns": {
      "value": 1.0
     },
     "puntReturnFairCatches": {
-     "value": 19.0,
+     "value": 22.0,
      "perGame": 1.0
     },
     "kickReturnFumblesLost": {
@@ -12747,7 +12747,7 @@
      "value": 0.0
     },
     "teamGamesPlayed": {
-     "value": 12.0
+     "value": 13.0
     },
     "totalPuntReturnsYards": {
      "value": null
@@ -12755,20 +12755,20 @@
    },
    "results.stats|kicking": {
     "fieldGoalsMade": {
-     "value": 27.0,
+     "value": 28.0,
      "perGame": 2.0
     },
     "fieldGoalAttempts": {
-     "value": 32.0,
+     "value": 33.0,
      "perGame": 2.0
     },
     "fieldGoalPct": {
-     "value": 84.375,
-     "perGame": 73.61100006103516
+     "value": 84.848,
+     "perGame": 75.64099884033203
     },
     "longFieldGoalMade": {
-     "value": 56.0,
-     "perGame": 43.0
+     "value": 57.0,
+     "perGame": 44.0
     },
     "fieldGoalAttempts1_19": {
      "value": 0.0
@@ -12783,19 +12783,19 @@
      "value": 11.0
     },
     "fieldGoalAttempts50": {
-     "value": 11.0
+     "value": 12.0
     },
     "extraPointsMade": {
-     "value": 21.0,
+     "value": 22.0,
      "perGame": 1.0
     },
     "extraPointAttempts": {
-     "value": 21.0,
+     "value": 22.0,
      "perGame": 1.0
     },
     "extraPointPct": {
      "value": 100.0,
-     "perGame": 75.0
+     "perGame": 76.9229965209961
     },
     "fieldGoalsMade1_19": {
      "value": 0.0
@@ -12810,26 +12810,642 @@
      "value": 10.0
     },
     "fieldGoalsMade50": {
-     "value": 7.0
+     "value": 8.0
     },
     "totalKickingPoints": {
-     "value": 102.0,
+     "value": 106.0,
      "perGame": 8.0
     },
     "teamGamesPlayed": {
-     "value": 12.0
+     "value": 13.0
     },
     "touchbackPct": {
-     "value": 10.169,
-     "perGame": 12.79800033569336
+     "value": 9.677,
+     "perGame": 11.814000129699707
     },
     "avgKickoffReturnYards": {
-     "value": 25.736,
-     "perGame": 34.61399841308594
+     "value": 25.696,
+     "perGame": 33.68199920654297
     },
     "kickoffReturnYards": {
-     "value": 1364.0,
+     "value": 1439.0,
      "perGame": 89.0
+    },
+    "kickoffReturns": {
+     "value": 56.0,
+     "perGame": 3.0
+    },
+    "totalKickoffYards": {
+     "value": null
+    },
+    "totalGoalsVsAttemps": {
+     "value": null
+    }
+   },
+   "results.stats|punting": {
+    "punts": {
+     "value": 52.0,
+     "perGame": 4.0
+    },
+    "puntYards": {
+     "value": 2465.0,
+     "perGame": 189.0
+    },
+    "longPunt": {
+     "value": 66.0,
+     "perGame": 56.0
+    },
+    "grossAvgPuntYards": {
+     "value": 47.404,
+     "perGame": 47.659000396728516
+    },
+    "netAvgPuntYards": {
+     "value": 45.173077,
+     "perGame": 43.560001373291016
+    },
+    "puntsBlocked": {
+     "value": 0.0
+    },
+    "puntsInside20": {
+     "value": 24.0,
+     "perGame": 1.0
+    },
+    "touchbacks": {
+     "value": 5.0
+    },
+    "fairCatches": {
+     "value": 16.0,
+     "perGame": 1.0
+    },
+    "puntReturns": {
+     "value": 18.0,
+     "perGame": 1.0
+    },
+    "puntReturnYards": {
+     "value": 116.0,
+     "perGame": 10.0
+    },
+    "avgPuntReturnYards": {
+     "value": 6.444,
+     "perGame": 11.307999610900879
+    },
+    "teamGamesPlayed": {
+     "value": 13.0
+    },
+    "totalPuntsYards": {
+     "value": null
+    }
+   },
+   "results.stats|scoring": {
+    "rushingTouchdowns": {
+     "value": 9.0
+    },
+    "receivingTouchdowns": {
+     "value": 13.0,
+     "perGame": 1.0
+    },
+    "returnTouchdowns": {
+     "value": 2.0
+    },
+    "totalTouchdowns": {
+     "value": 24.0,
+     "perGame": 1.0
+    },
+    "fieldGoals": {
+     "value": 28.0,
+     "perGame": 2.0
+    },
+    "kickExtraPoints": {
+     "value": 22.0,
+     "perGame": 1.0
+    },
+    "totalTwoPointConvs": {
+     "value": 2.0
+    },
+    "totalPoints": {
+     "value": 254.0,
+     "perGame": 19.0
+    },
+    "totalPointsPerGame": {
+     "value": 19.538
+    }
+   }
+  },
+  "NE": {
+   "results.stats|passing": {
+    "completionPct": {
+     "value": 64.3,
+     "perGame": 65.38300323486328
+    },
+    "completions": {
+     "value": 250.0,
+     "perGame": 19.0
+    },
+    "interceptionPct": {
+     "value": 3.9,
+     "perGame": 3.6549999713897705
+    },
+    "interceptions": {
+     "value": 15.0,
+     "perGame": 1.0
+    },
+    "longPassing": {
+     "value": 63.0,
+     "perGame": 39.0
+    },
+    "netPassingYards": {
+     "value": 2871.0,
+     "perGame": 220.0
+    },
+    "netPassingYardsPerGame": {
+     "value": 220.84616
+    },
+    "passingAttempts": {
+     "value": 389.0,
+     "perGame": 29.0
+    },
+    "passingTouchdownPct": {
+     "value": 5.9,
+     "perGame": 3.4482758045196533
+    },
+    "passingTouchdowns": {
+     "value": 23.0,
+     "perGame": 1.0
+    },
+    "QBRating": {
+     "value": 92.4,
+     "perGame": 86.54258728027344
+    },
+    "sacks": {
+     "value": 36.0,
+     "perGame": 2.0
+    },
+    "sackYardsLost": {
+     "value": 223.0,
+     "perGame": 17.0
+    },
+    "yardsPerPassAttempt": {
+     "value": 8.0,
+     "perGame": 8.09000015258789
+    },
+    "passingYards": {
+     "value": 3094.0,
+     "perGame": 238.0
+    },
+    "passingFumblesLost": {
+     "value": 4.0
+    },
+    "teamGamesPlayed": {
+     "value": 13.0
+    },
+    "yardsPerGame": {
+     "value": 352.231
+    },
+    "totalPointsPerGame": {
+     "value": 22.38
+    },
+    "totalPoints": {
+     "value": 291.0,
+     "perGame": 22.0
+    },
+    "totalTouchdowns": {
+     "value": 34.0,
+     "perGame": 2.0
+    },
+    "passingYardsPerGame": {
+     "value": 238.0
+    },
+    "completionAttempts": {
+     "value": null
+    },
+    "sacksYardsLost": {
+     "value": null
+    }
+   },
+   "results.stats|rushing": {
+    "rushingAttempts": {
+     "value": 363.0,
+     "perGame": 27.0
+    },
+    "rushingYards": {
+     "value": 1485.0,
+     "perGame": 114.0
+    },
+    "yardsPerRushAttempt": {
+     "value": 4.1,
+     "perGame": 4.09499979019165
+    },
+    "longRushing": {
+     "value": 52.0,
+     "perGame": 22.0
+    },
+    "rushingBigPlays": {
+     "value": 10.0
+    },
+    "rushingTouchdowns": {
+     "value": 10.0
+    },
+    "rushingYardsPerGame": {
+     "value": 114.2
+    },
+    "rushingFumbles": {
+     "value": 3.0
+    },
+    "rushingFumblesLost": {
+     "value": 2.0
+    },
+    "rushingFirstDowns": {
+     "value": 88.0,
+     "perGame": 6.0
+    },
+    "teamGamesPlayed": {
+     "value": 13.0
+    },
+    "totalYards": {
+     "value": 4579.0,
+     "perGame": 335.0
+    },
+    "totalOffensivePlays": {
+     "value": 788.0,
+     "perGame": 58.0
+    },
+    "totalPointsPerGame": {
+     "value": 22.38
+    },
+    "totalPoints": {
+     "value": 291.0,
+     "perGame": 22.0
+    },
+    "totalTouchdowns": {
+     "value": 34.0,
+     "perGame": 2.0
+    }
+   },
+   "results.stats|receiving": {
+    "receptions": {
+     "value": 250.0,
+     "perGame": 19.0
+    },
+    "receivingTargets": {
+     "value": 367.0,
+     "perGame": 28.0
+    },
+    "receivingYards": {
+     "value": 3094.0,
+     "perGame": 238.0
+    },
+    "receivingTouchdowns": {
+     "value": 23.0,
+     "perGame": 1.0
+    },
+    "longReception": {
+     "value": 63.0,
+     "perGame": 39.0
+    },
+    "receivingBigPlays": {
+     "value": 44.0
+    },
+    "receivingYardsPerGame": {
+     "value": 238.0
+    },
+    "receivingFumbles": {
+     "value": 8.0
+    },
+    "receivingFumblesLost": {
+     "value": 4.0
+    },
+    "receivingYardsAfterCatch": {
+     "value": 1303.0,
+     "perGame": 102.0
+    },
+    "receivingFirstDowns": {
+     "value": 139.0
+    },
+    "teamGamesPlayed": {
+     "value": 13.0
+    },
+    "yardsPerReception": {
+     "value": 12.4,
+     "perGame": 12.3100004196167
+    },
+    "totalPointsPerGame": {
+     "value": 22.38
+    },
+    "totalPoints": {
+     "value": 291.0,
+     "perGame": 22.0
+    },
+    "totalTouchdowns": {
+     "value": 34.0,
+     "perGame": 2.0
+    }
+   },
+   "results.stats|miscellaneous": {
+    "firstDowns": {
+     "value": 255.0,
+     "perGame": 19.0
+    },
+    "firstDownsRushing": {
+     "value": 88.0,
+     "perGame": 6.0
+    },
+    "firstDownsPassing": {
+     "value": 139.0,
+     "perGame": 10.0
+    },
+    "firstDownsPenalty": {
+     "value": 28.0,
+     "perGame": 2.0
+    },
+    "thirdDownConvs": {
+     "value": 61.0,
+     "perGame": 4.0
+    },
+    "thirdDownAttempts": {
+     "value": 159.0,
+     "perGame": 12.0
+    },
+    "thirdDownConvPct": {
+     "value": 38.365,
+     "perGame": 38.16999816894531
+    },
+    "fourthDownConvs": {
+     "value": 12.0
+    },
+    "fourthDownAttempts": {
+     "value": 15.0,
+     "perGame": 1.0
+    },
+    "fourthDownConvPct": {
+     "value": 80.0,
+     "perGame": 46.15399932861328
+    },
+    "totalPenalties": {
+     "value": 90.0,
+     "perGame": 6.0
+    },
+    "totalPenaltyYards": {
+     "value": 690.0,
+     "perGame": 53.0
+    },
+    "possessionTimeSeconds": {
+     "value": 23387.0,
+     "perGame": 1799.0
+    },
+    "redzoneFieldGoalPct": {
+     "value": 33.33
+    },
+    "redzoneScoringPct": {
+     "value": 91.67,
+     "perGame": 50.0
+    },
+    "redzoneEfficiencyPct": {
+     "value": 72.619
+    },
+    "redzoneTouchdownPct": {
+     "value": 58.33
+    },
+    "totalTakeaways": {
+     "value": 17.0
+    },
+    "totalGiveaways": {
+     "value": 23.0
+    },
+    "turnOverDifferential": {
+     "value": -6.0
+    },
+    "fumblesLost": {
+     "value": 8.0
+    },
+    "thirdDownEff": {
+     "value": null
+    },
+    "fourthDownEff": {
+     "value": null
+    },
+    "totalPenaltiesYards": {
+     "value": null
+    }
+   },
+   "results.stats|defensive": {
+    "soloTackles": {
+     "value": 472.0,
+     "perGame": 35.0
+    },
+    "assistTackles": {
+     "value": 402.0,
+     "perGame": 30.0
+    },
+    "totalTackles": {
+     "value": 874.0,
+     "perGame": 65.0
+    },
+    "sacks": {
+     "value": 31.0,
+     "perGame": 2.384999990463257
+    },
+    "sackYards": {
+     "value": 199.0,
+     "perGame": 15.307999610900879
+    },
+    "stuffs": {
+     "value": 62.0,
+     "perGame": 4.0
+    },
+    "passesDefended": {
+     "value": 55.0,
+     "perGame": 4.0
+    },
+    "avgInterceptionYards": {
+     "value": 8.909,
+     "perGame": 7.538000106811523
+    },
+    "longInterception": {
+     "value": 45.0
+    },
+    "miscTouchdowns": {
+     "value": 0.0
+    },
+    "kicksBlocked": {
+     "value": 0.0
+    },
+    "tacklesForLoss": {
+     "value": 64.0,
+     "perGame": 4.461999893188477
+    },
+    "teamGamesPlayed": {
+     "value": 13.0
+    }
+   },
+   "results.stats|defensiveInterceptions": {
+    "interceptions": {
+     "value": 11.0
+    },
+    "interceptionYards": {
+     "value": 98.0,
+     "perGame": 7.0
+    },
+    "interceptionTouchdowns": {
+     "value": 0.0
+    },
+    "totalInterceptionsYards": {
+     "value": null
+    }
+   },
+   "results.stats|general": {
+    "fumbles": {
+     "value": 19.0,
+     "perGame": 1.0
+    },
+    "fumblesForced": {
+     "value": 8.0
+    },
+    "fumblesRecovered": {
+     "value": 6.0,
+     "perGame": 1.0
+    },
+    "fumblesTouchdowns": {
+     "value": 1.0
+    },
+    "gamesPlayed": {
+     "value": 13.0
+    },
+    "fumblesAndLost": {
+     "value": null
+    }
+   },
+   "results.stats|returning": {
+    "kickReturns": {
+     "value": 51.0,
+     "perGame": 3.0
+    },
+    "kickReturnYards": {
+     "value": 1293.0,
+     "perGame": 99.0
+    },
+    "yardsPerKickReturn": {
+     "value": 25.352942,
+     "perGame": 33.0
+    },
+    "longKickReturn": {
+     "value": 43.0,
+     "perGame": 28.0
+    },
+    "kickReturnTouchdowns": {
+     "value": 0.0
+    },
+    "puntReturns": {
+     "value": 26.0,
+     "perGame": 2.0
+    },
+    "puntReturnYards": {
+     "value": 260.0,
+     "perGame": 20.0
+    },
+    "yardsPerPuntReturn": {
+     "value": 10.0,
+     "perGame": 10.0
+    },
+    "longPuntReturn": {
+     "value": 26.0,
+     "perGame": 14.0
+    },
+    "puntReturnTouchdowns": {
+     "value": 0.0
+    },
+    "puntReturnFairCatches": {
+     "value": 11.0
+    },
+    "kickReturnFumblesLost": {
+     "value": 0.0
+    },
+    "puntReturnFumblesLost": {
+     "value": 0.0
+    },
+    "teamGamesPlayed": {
+     "value": 13.0
+    },
+    "totalPuntReturnsYards": {
+     "value": null
+    }
+   },
+   "results.stats|kicking": {
+    "fieldGoalsMade": {
+     "value": 18.0,
+     "perGame": 1.0
+    },
+    "fieldGoalAttempts": {
+     "value": 21.0,
+     "perGame": 1.0
+    },
+    "fieldGoalPct": {
+     "value": 85.714,
+     "perGame": 67.9489974975586
+    },
+    "longFieldGoalMade": {
+     "value": 60.0,
+     "perGame": 42.0
+    },
+    "fieldGoalAttempts1_19": {
+     "value": 0.0
+    },
+    "fieldGoalAttempts20_29": {
+     "value": 3.0
+    },
+    "fieldGoalAttempts30_39": {
+     "value": 8.0
+    },
+    "fieldGoalAttempts40_49": {
+     "value": 7.0
+    },
+    "fieldGoalAttempts50": {
+     "value": 3.0
+    },
+    "extraPointsMade": {
+     "value": 31.0,
+     "perGame": 2.0
+    },
+    "extraPointAttempts": {
+     "value": 32.0,
+     "perGame": 2.0
+    },
+    "extraPointPct": {
+     "value": 96.875,
+     "perGame": 82.0770034790039
+    },
+    "fieldGoalsMade1_19": {
+     "value": 0.0
+    },
+    "fieldGoalsMade20_29": {
+     "value": 3.0
+    },
+    "fieldGoalsMade30_39": {
+     "value": 7.0
+    },
+    "fieldGoalsMade40_49": {
+     "value": 5.0
+    },
+    "fieldGoalsMade50": {
+     "value": 3.0
+    },
+    "totalKickingPoints": {
+     "value": 85.0,
+     "perGame": 6.0
+    },
+    "teamGamesPlayed": {
+     "value": 13.0
+    },
+    "touchbackPct": {
+     "value": 14.063,
+     "perGame": 11.630000114440918
+    },
+    "avgKickoffReturnYards": {
+     "value": 25.245,
+     "perGame": 23.944000244140625
+    },
+    "kickoffReturnYards": {
+     "value": 1338.0,
+     "perGame": 99.0
     },
     "kickoffReturns": {
      "value": 53.0,
@@ -12844,670 +13460,53 @@
    },
    "results.stats|punting": {
     "punts": {
-     "value": 46.0,
-     "perGame": 3.0
-    },
-    "puntYards": {
-     "value": 2155.0,
-     "perGame": 179.0
-    },
-    "longPunt": {
-     "value": 66.0,
-     "perGame": 56.0
-    },
-    "grossAvgPuntYards": {
-     "value": 46.848,
-     "perGame": 47.32500076293945
-    },
-    "netAvgPuntYards": {
-     "value": 44.326088,
-     "perGame": 43.37099838256836
-    },
-    "puntsBlocked": {
-     "value": 0.0
-    },
-    "puntsInside20": {
-     "value": 21.0,
-     "perGame": 1.0
-    },
-    "touchbacks": {
-     "value": 4.0
-    },
-    "fairCatches": {
-     "value": 15.0,
-     "perGame": 1.0
-    },
-    "puntReturns": {
-     "value": 15.0,
-     "perGame": 1.0
-    },
-    "puntReturnYards": {
-     "value": 116.0,
-     "perGame": 9.0
-    },
-    "avgPuntReturnYards": {
-     "value": 7.733,
-     "perGame": 12.25
-    },
-    "teamGamesPlayed": {
-     "value": 12.0
-    },
-    "totalPuntsYards": {
-     "value": null
-    }
-   },
-   "results.stats|scoring": {
-    "rushingTouchdowns": {
-     "value": 8.0
-    },
-    "receivingTouchdowns": {
-     "value": 13.0,
-     "perGame": 1.0
-    },
-    "returnTouchdowns": {
-     "value": 2.0
-    },
-    "totalTouchdowns": {
-     "value": 23.0,
-     "perGame": 1.0
-    },
-    "fieldGoals": {
-     "value": 27.0,
-     "perGame": 2.0
-    },
-    "kickExtraPoints": {
-     "value": 21.0,
-     "perGame": 1.0
-    },
-    "totalTwoPointConvs": {
-     "value": 2.0
-    },
-    "totalPoints": {
-     "value": 244.0,
-     "perGame": 20.0
-    },
-    "totalPointsPerGame": {
-     "value": 20.333
-    }
-   }
-  },
-  "NE": {
-   "results.stats|passing": {
-    "completionPct": {
-     "value": 65.7,
-     "perGame": 66.79199981689453
-    },
-    "completions": {
-     "value": 234.0,
-     "perGame": 19.0
-    },
-    "interceptionPct": {
-     "value": 3.7,
-     "perGame": 3.4549999237060547
-    },
-    "interceptions": {
-     "value": 13.0,
-     "perGame": 1.0
-    },
-    "longPassing": {
-     "value": 63.0,
-     "perGame": 40.0
-    },
-    "netPassingYards": {
-     "value": 2732.0,
-     "perGame": 227.0
-    },
-    "netPassingYardsPerGame": {
-     "value": 227.66667
-    },
-    "passingAttempts": {
-     "value": 356.0,
-     "perGame": 29.0
-    },
-    "passingTouchdownPct": {
-     "value": 6.5,
-     "perGame": 3.4482758045196533
-    },
-    "passingTouchdowns": {
-     "value": 23.0,
-     "perGame": 1.0
-    },
-    "QBRating": {
-     "value": 97.5,
-     "perGame": 89.64175415039062
-    },
-    "sacks": {
-     "value": 33.0,
-     "perGame": 2.0
-    },
-    "sackYardsLost": {
-     "value": 199.0,
-     "perGame": 16.0
-    },
-    "yardsPerPassAttempt": {
-     "value": 8.2,
-     "perGame": 8.35200023651123
-    },
-    "passingYards": {
-     "value": 2931.0,
-     "perGame": 244.0
-    },
-    "passingFumblesLost": {
-     "value": 4.0
-    },
-    "teamGamesPlayed": {
-     "value": 12.0
-    },
-    "yardsPerGame": {
-     "value": 363.5
-    },
-    "totalPointsPerGame": {
-     "value": 23.5
-    },
-    "totalPoints": {
-     "value": 282.0,
-     "perGame": 23.0
-    },
-    "totalTouchdowns": {
-     "value": 34.0,
-     "perGame": 2.0
-    },
-    "passingYardsPerGame": {
-     "value": 244.25
-    },
-    "completionAttempts": {
-     "value": null
-    },
-    "sacksYardsLost": {
-     "value": null
-    }
-   },
-   "results.stats|rushing": {
-    "rushingAttempts": {
-     "value": 340.0,
-     "perGame": 28.0
-    },
-    "rushingYards": {
-     "value": 1431.0,
-     "perGame": 119.0
-    },
-    "yardsPerRushAttempt": {
-     "value": 4.2,
-     "perGame": 4.241000175476074
-    },
-    "longRushing": {
      "value": 52.0,
-     "perGame": 23.0
-    },
-    "rushingBigPlays": {
-     "value": 10.0
-    },
-    "rushingTouchdowns": {
-     "value": 10.0
-    },
-    "rushingYardsPerGame": {
-     "value": 119.3
-    },
-    "rushingFumbles": {
-     "value": 3.0
-    },
-    "rushingFumblesLost": {
-     "value": 2.0
-    },
-    "rushingFirstDowns": {
-     "value": 87.0,
-     "perGame": 7.0
-    },
-    "teamGamesPlayed": {
-     "value": 12.0
-    },
-    "totalYards": {
-     "value": 4362.0,
-     "perGame": 346.0
-    },
-    "totalOffensivePlays": {
-     "value": 729.0,
-     "perGame": 59.0
-    },
-    "totalPointsPerGame": {
-     "value": 23.5
-    },
-    "totalPoints": {
-     "value": 282.0,
-     "perGame": 23.0
-    },
-    "totalTouchdowns": {
-     "value": 34.0,
-     "perGame": 2.0
-    }
-   },
-   "results.stats|receiving": {
-    "receptions": {
-     "value": 234.0,
-     "perGame": 19.0
-    },
-    "receivingTargets": {
-     "value": 335.0,
-     "perGame": 27.0
-    },
-    "receivingYards": {
-     "value": 2931.0,
-     "perGame": 244.0
-    },
-    "receivingTouchdowns": {
-     "value": 23.0,
-     "perGame": 1.0
-    },
-    "longReception": {
-     "value": 63.0,
-     "perGame": 40.0
-    },
-    "receivingBigPlays": {
-     "value": 41.0
-    },
-    "receivingYardsPerGame": {
-     "value": 244.25
-    },
-    "receivingFumbles": {
-     "value": 8.0
-    },
-    "receivingFumblesLost": {
-     "value": 4.0
-    },
-    "receivingYardsAfterCatch": {
-     "value": 1234.0,
-     "perGame": 104.0
-    },
-    "receivingFirstDowns": {
-     "value": 129.0
-    },
-    "teamGamesPlayed": {
-     "value": 12.0
-    },
-    "yardsPerReception": {
-     "value": 12.5,
-     "perGame": 12.487000465393066
-    },
-    "totalPointsPerGame": {
-     "value": 23.5
-    },
-    "totalPoints": {
-     "value": 282.0,
-     "perGame": 23.0
-    },
-    "totalTouchdowns": {
-     "value": 34.0,
-     "perGame": 2.0
-    }
-   },
-   "results.stats|miscellaneous": {
-    "firstDowns": {
-     "value": 241.0,
-     "perGame": 20.0
-    },
-    "firstDownsRushing": {
-     "value": 87.0,
-     "perGame": 7.0
-    },
-    "firstDownsPassing": {
-     "value": 129.0,
-     "perGame": 10.0
-    },
-    "firstDownsPenalty": {
-     "value": 25.0,
-     "perGame": 2.0
-    },
-    "thirdDownConvs": {
-     "value": 56.0,
      "perGame": 4.0
-    },
-    "thirdDownAttempts": {
-     "value": 144.0,
-     "perGame": 12.0
-    },
-    "thirdDownConvPct": {
-     "value": 38.889,
-     "perGame": 38.573001861572266
-    },
-    "fourthDownConvs": {
-     "value": 12.0,
-     "perGame": 1.0
-    },
-    "fourthDownAttempts": {
-     "value": 15.0,
-     "perGame": 1.0
-    },
-    "fourthDownConvPct": {
-     "value": 80.0,
-     "perGame": 50.0
-    },
-    "totalPenalties": {
-     "value": 87.0,
-     "perGame": 7.0
-    },
-    "totalPenaltyYards": {
-     "value": 656.0,
-     "perGame": 54.0
-    },
-    "possessionTimeSeconds": {
-     "value": 21759.0,
-     "perGame": 1813.0
-    },
-    "redzoneFieldGoalPct": {
-     "value": 31.43
-    },
-    "redzoneScoringPct": {
-     "value": 91.43,
-     "perGame": 54.0
-    },
-    "redzoneEfficiencyPct": {
-     "value": 73.469
-    },
-    "redzoneTouchdownPct": {
-     "value": 60.0
-    },
-    "totalTakeaways": {
-     "value": 14.0
-    },
-    "totalGiveaways": {
-     "value": 21.0
-    },
-    "turnOverDifferential": {
-     "value": -7.0
-    },
-    "fumblesLost": {
-     "value": 8.0
-    },
-    "thirdDownEff": {
-     "value": null
-    },
-    "fourthDownEff": {
-     "value": null
-    },
-    "totalPenaltiesYards": {
-     "value": null
-    }
-   },
-   "results.stats|defensive": {
-    "soloTackles": {
-     "value": 434.0,
-     "perGame": 34.0
-    },
-    "assistTackles": {
-     "value": 369.0,
-     "perGame": 30.0
-    },
-    "totalTackles": {
-     "value": 803.0,
-     "perGame": 64.0
-    },
-    "sacks": {
-     "value": 29.0,
-     "perGame": 2.4170000553131104
-    },
-    "sackYards": {
-     "value": 185.0,
-     "perGame": 15.416999816894531
-    },
-    "stuffs": {
-     "value": 56.0,
-     "perGame": 4.0
-    },
-    "passesDefended": {
-     "value": 48.0,
-     "perGame": 4.0
-    },
-    "avgInterceptionYards": {
-     "value": 10.889,
-     "perGame": 8.166999816894531
-    },
-    "longInterception": {
-     "value": 45.0
-    },
-    "miscTouchdowns": {
-     "value": 0.0
-    },
-    "kicksBlocked": {
-     "value": 0.0
-    },
-    "tacklesForLoss": {
-     "value": 59.0,
-     "perGame": 4.416999816894531
-    },
-    "teamGamesPlayed": {
-     "value": 12.0
-    }
-   },
-   "results.stats|defensiveInterceptions": {
-    "interceptions": {
-     "value": 9.0
-    },
-    "interceptionYards": {
-     "value": 98.0,
-     "perGame": 8.0
-    },
-    "interceptionTouchdowns": {
-     "value": 0.0
-    },
-    "totalInterceptionsYards": {
-     "value": null
-    }
-   },
-   "results.stats|general": {
-    "fumbles": {
-     "value": 19.0,
-     "perGame": 1.0
-    },
-    "fumblesForced": {
-     "value": 8.0
-    },
-    "fumblesRecovered": {
-     "value": 5.0,
-     "perGame": 1.0
-    },
-    "fumblesTouchdowns": {
-     "value": 1.0
-    },
-    "gamesPlayed": {
-     "value": 12.0
-    },
-    "fumblesAndLost": {
-     "value": null
-    }
-   },
-   "results.stats|returning": {
-    "kickReturns": {
-     "value": 48.0,
-     "perGame": 4.0
-    },
-    "kickReturnYards": {
-     "value": 1218.0,
-     "perGame": 101.0
-    },
-    "yardsPerKickReturn": {
-     "value": 25.375,
-     "perGame": 25.25
-    },
-    "longKickReturn": {
-     "value": 43.0,
-     "perGame": 28.0
-    },
-    "kickReturnTouchdowns": {
-     "value": 0.0
-    },
-    "puntReturns": {
-     "value": 23.0,
-     "perGame": 1.0
-    },
-    "puntReturnYards": {
-     "value": 245.0,
-     "perGame": 20.0
-    },
-    "yardsPerPuntReturn": {
-     "value": 10.652174,
-     "perGame": 20.0
-    },
-    "longPuntReturn": {
-     "value": 26.0,
-     "perGame": 14.0
-    },
-    "puntReturnTouchdowns": {
-     "value": 0.0
-    },
-    "puntReturnFairCatches": {
-     "value": 10.0
-    },
-    "kickReturnFumblesLost": {
-     "value": 0.0
-    },
-    "puntReturnFumblesLost": {
-     "value": 0.0
-    },
-    "teamGamesPlayed": {
-     "value": 12.0
-    },
-    "totalPuntReturnsYards": {
-     "value": null
-    }
-   },
-   "results.stats|kicking": {
-    "fieldGoalsMade": {
-     "value": 15.0,
-     "perGame": 1.0
-    },
-    "fieldGoalAttempts": {
-     "value": 18.0,
-     "perGame": 1.0
-    },
-    "fieldGoalPct": {
-     "value": 83.333,
-     "perGame": 65.27799987792969
-    },
-    "longFieldGoalMade": {
-     "value": 54.0,
-     "perGame": 40.0
-    },
-    "fieldGoalAttempts1_19": {
-     "value": 0.0
-    },
-    "fieldGoalAttempts20_29": {
-     "value": 2.0
-    },
-    "fieldGoalAttempts30_39": {
-     "value": 8.0
-    },
-    "fieldGoalAttempts40_49": {
-     "value": 6.0
-    },
-    "fieldGoalAttempts50": {
-     "value": 2.0
-    },
-    "extraPointsMade": {
-     "value": 31.0,
-     "perGame": 2.0
-    },
-    "extraPointAttempts": {
-     "value": 32.0,
-     "perGame": 2.0
-    },
-    "extraPointPct": {
-     "value": 96.875,
-     "perGame": 88.91699981689453
-    },
-    "fieldGoalsMade1_19": {
-     "value": 0.0
-    },
-    "fieldGoalsMade20_29": {
-     "value": 2.0
-    },
-    "fieldGoalsMade30_39": {
-     "value": 7.0
-    },
-    "fieldGoalsMade40_49": {
-     "value": 4.0
-    },
-    "fieldGoalsMade50": {
-     "value": 2.0
-    },
-    "totalKickingPoints": {
-     "value": 76.0,
-     "perGame": 6.0
-    },
-    "teamGamesPlayed": {
-     "value": 12.0
-    },
-    "touchbackPct": {
-     "value": 15.0,
-     "perGame": 12.598999977111816
-    },
-    "avgKickoffReturnYards": {
-     "value": 25.469,
-     "perGame": 23.856000900268555
-    },
-    "kickoffReturnYards": {
-     "value": 1248.0,
-     "perGame": 101.0
-    },
-    "kickoffReturns": {
-     "value": 49.0,
-     "perGame": 4.0
-    },
-    "totalKickoffYards": {
-     "value": null
-    },
-    "totalGoalsVsAttemps": {
-     "value": null
-    }
-   },
-   "results.stats|punting": {
-    "punts": {
-     "value": 45.0,
-     "perGame": 3.0
     },
     "puntYards": {
-     "value": 2073.0,
-     "perGame": 172.0
+     "value": 2383.0,
+     "perGame": 183.0
     },
     "longPunt": {
      "value": 73.0,
      "perGame": 54.0
     },
     "grossAvgPuntYards": {
-     "value": 46.067,
-     "perGame": 46.097999572753906
+     "value": 45.827,
+     "perGame": 45.95800018310547
     },
     "netAvgPuntYards": {
-     "value": 43.533333,
-     "perGame": 41.57500076293945
+     "value": 43.634617,
+     "perGame": 41.784000396728516
     },
     "puntsBlocked": {
      "value": 0.0
     },
     "puntsInside20": {
-     "value": 22.0,
+     "value": 24.0,
      "perGame": 1.0
     },
     "touchbacks": {
      "value": 3.0
     },
     "fairCatches": {
-     "value": 16.0,
+     "value": 19.0,
      "perGame": 1.0
     },
     "puntReturns": {
-     "value": 14.0,
+     "value": 16.0,
      "perGame": 1.0
     },
     "puntReturnYards": {
      "value": 114.0,
-     "perGame": 9.0
+     "perGame": 8.0
     },
     "avgPuntReturnYards": {
-     "value": 8.143,
-     "perGame": 10.097999572753906
+     "value": 7.125,
+     "perGame": 9.704999923706055
     },
     "teamGamesPlayed": {
-     "value": 12.0
+     "value": 13.0
     },
     "totalPuntsYards": {
      "value": null
@@ -13529,7 +13528,7 @@
      "perGame": 2.0
     },
     "fieldGoals": {
-     "value": 15.0,
+     "value": 18.0,
      "perGame": 1.0
     },
     "kickExtraPoints": {
@@ -13540,11 +13539,11 @@
      "value": 1.0
     },
     "totalPoints": {
-     "value": 282.0,
-     "perGame": 23.0
+     "value": 291.0,
+     "perGame": 22.0
     },
     "totalPointsPerGame": {
-     "value": 23.5
+     "value": 22.385
     }
    }
   },
@@ -15078,15 +15077,15 @@
    },
    "results.stats|defensive": {
     "soloTackles": {
-     "value": 437.0,
+     "value": 436.0,
      "perGame": 35.0
     },
     "assistTackles": {
-     "value": 411.0,
+     "value": 413.0,
      "perGame": 33.0
     },
     "totalTackles": {
-     "value": 848.0,
+     "value": 849.0,
      "perGame": 68.0
     },
     "sacks": {
