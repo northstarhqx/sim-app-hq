@@ -2,7 +2,7 @@
   "meta": {
     "league": "NCAAF",
     "source": "ESPN public standings feed (unofficial)",
-    "fetched_at": "2026-12-12T05:11:44+00:00",
+    "fetched_at": "2026-12-13T05:54:05+00:00",
     "team_count": 138
   },
   "teams": {
@@ -32,7 +32,7 @@
       "stats": {
         "gamesBehind": 2.5,
         "leagueWinPercent": 0.625,
-        "playoffSeed": 3.0,
+        "playoffSeed": 4.0,
         "pointDifferential": 77.0,
         "pointsAgainst": 383.0,
         "pointsFor": 460.0,
@@ -52,7 +52,7 @@
       "stats": {
         "gamesBehind": 2.5,
         "leagueWinPercent": 0.625,
-        "playoffSeed": 4.0,
+        "playoffSeed": 5.0,
         "pointDifferential": 129.0,
         "pointsAgainst": 326.0,
         "pointsFor": 455.0,
@@ -86,13 +86,33 @@
         "gamesPlayed": 13.0
       }
     },
+    "ARMY": {
+      "espn_id": "349",
+      "name": "Army Black Knights",
+      "stats": {
+        "gamesBehind": 3.5,
+        "leagueWinPercent": 0.6666667,
+        "playoffSeed": 3.0,
+        "pointDifferential": 79.0,
+        "pointsAgainst": 279.0,
+        "pointsFor": 358.0,
+        "streak": 2.0,
+        "wins": 7.0,
+        "divisionLosses": 0.0,
+        "divisionTies": 0.0,
+        "divisionWins": 0.0,
+        "lockedDivRank": 0.0,
+        "losses": 5.0,
+        "gamesPlayed": 12.0
+      }
+    },
     "ECU": {
       "espn_id": "151",
       "name": "East Carolina Pirates",
       "stats": {
         "gamesBehind": 3.5,
         "leagueWinPercent": 0.625,
-        "playoffSeed": 5.0,
+        "playoffSeed": 6.0,
         "pointDifferential": -19.0,
         "pointsAgainst": 274.0,
         "pointsFor": 255.0,
@@ -146,26 +166,6 @@
         "gamesPlayed": 12.0
       }
     },
-    "ARMY": {
-      "espn_id": "349",
-      "name": "Army Black Knights",
-      "stats": {
-        "gamesBehind": 4.0,
-        "leagueWinPercent": 0.625,
-        "playoffSeed": 6.0,
-        "pointDifferential": 76.0,
-        "pointsAgainst": 255.0,
-        "pointsFor": 331.0,
-        "streak": 1.0,
-        "wins": 6.0,
-        "divisionLosses": 0.0,
-        "divisionTies": 0.0,
-        "divisionWins": 0.0,
-        "lockedDivRank": 0.0,
-        "losses": 5.0,
-        "gamesPlayed": 11.0
-      }
-    },
     "TULN": {
       "espn_id": "2655",
       "name": "Tulane Green Wave",
@@ -210,20 +210,20 @@
       "espn_id": "2426",
       "name": "Navy Midshipmen",
       "stats": {
-        "gamesBehind": 5.0,
-        "leagueWinPercent": 0.5,
+        "gamesBehind": 5.5,
+        "leagueWinPercent": 0.44444445,
         "playoffSeed": 10.0,
-        "pointDifferential": -5.0,
-        "pointsAgainst": 334.0,
-        "pointsFor": 329.0,
-        "streak": 3.0,
+        "pointDifferential": -8.0,
+        "pointsAgainst": 361.0,
+        "pointsFor": 353.0,
+        "streak": -1.0,
         "wins": 5.0,
         "divisionLosses": 0.0,
         "divisionTies": 0.0,
         "divisionWins": 0.0,
         "lockedDivRank": 0.0,
-        "losses": 6.0,
-        "gamesPlayed": 11.0
+        "losses": 7.0,
+        "gamesPlayed": 12.0
       }
     },
     "TEM": {
