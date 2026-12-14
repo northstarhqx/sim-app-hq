@@ -2,7 +2,7 @@
   "meta": {
     "league": "NBA",
     "source": "ESPN public standings feed (unofficial)",
-    "fetched_at": "2026-12-13T05:54:03+00:00",
+    "fetched_at": "2026-12-14T05:37:47+00:00",
     "team_count": 30
   },
   "teams": {
@@ -50,6 +50,28 @@
         "gamesAhead": 2.5
       }
     },
+    "BKN": {
+      "espn_id": "17",
+      "name": "Brooklyn Nets",
+      "stats": {
+        "avgPointsAgainst": 116.791664,
+        "avgPointsFor": 111.041664,
+        "differential": -5.799999999999997,
+        "divisionWinPercent": 0.0,
+        "gamesBehind": 9.0,
+        "leagueWinPercent": 0.29411766,
+        "losses": 16.0,
+        "playoffSeed": 13.0,
+        "pointDifferential": -138.0,
+        "points": -4.0,
+        "pointsAgainst": 2803.0,
+        "pointsFor": 2665.0,
+        "streak": -1.0,
+        "winPercent": 0.33333334,
+        "wins": 8.0,
+        "gamesAhead": 4.0
+      }
+    },
     "WSH": {
       "espn_id": "27",
       "name": "Washington Wizards",
@@ -72,50 +94,6 @@
         "gamesAhead": 4.5
       }
     },
-    "BKN": {
-      "espn_id": "17",
-      "name": "Brooklyn Nets",
-      "stats": {
-        "avgPointsAgainst": 116.86957,
-        "avgPointsFor": 111.304344,
-        "differential": -5.6000000000000085,
-        "divisionWinPercent": 0.0,
-        "gamesBehind": 8.5,
-        "leagueWinPercent": 0.3125,
-        "losses": 15.0,
-        "playoffSeed": 13.0,
-        "pointDifferential": -128.0,
-        "points": -3.5,
-        "pointsAgainst": 2688.0,
-        "pointsFor": 2560.0,
-        "streak": 3.0,
-        "winPercent": 0.3478261,
-        "wins": 8.0,
-        "gamesAhead": 4.5
-      }
-    },
-    "IND": {
-      "espn_id": "11",
-      "name": "Indiana Pacers",
-      "stats": {
-        "avgPointsAgainst": 114.333336,
-        "avgPointsFor": 112.958336,
-        "differential": -1.2999999999999972,
-        "divisionWinPercent": 0.25,
-        "gamesBehind": 8.0,
-        "leagueWinPercent": 0.3529412,
-        "losses": 15.0,
-        "playoffSeed": 11.0,
-        "pointDifferential": -33.0,
-        "points": -3.0,
-        "pointsAgainst": 2744.0,
-        "pointsFor": 2711.0,
-        "streak": -1.0,
-        "winPercent": 0.375,
-        "wins": 9.0,
-        "gamesAhead": 5.0
-      }
-    },
     "CLE": {
       "espn_id": "5",
       "name": "Cleveland Cavaliers",
@@ -127,7 +105,7 @@
         "gamesBehind": 7.5,
         "leagueWinPercent": 0.42105263,
         "losses": 15.0,
-        "playoffSeed": 9.0,
+        "playoffSeed": 10.0,
         "pointDifferential": -76.0,
         "points": -2.5,
         "pointsAgainst": 2948.0,
@@ -138,25 +116,25 @@
         "gamesAhead": 5.5
       }
     },
-    "CHI": {
-      "espn_id": "4",
-      "name": "Chicago Bulls",
+    "IND": {
+      "espn_id": "11",
+      "name": "Indiana Pacers",
       "stats": {
-        "avgPointsAgainst": 120.21739,
-        "avgPointsFor": 114.21739,
-        "differential": -6.0,
-        "divisionWinPercent": 0.6,
+        "avgPointsAgainst": 114.08,
+        "avgPointsFor": 113.32,
+        "differential": -0.7999999999999972,
+        "divisionWinPercent": 0.4,
         "gamesBehind": 7.5,
-        "leagueWinPercent": 0.4,
-        "losses": 14.0,
-        "playoffSeed": 10.0,
-        "pointDifferential": -138.0,
+        "leagueWinPercent": 0.3888889,
+        "losses": 15.0,
+        "playoffSeed": 11.0,
+        "pointDifferential": -19.0,
         "points": -2.5,
-        "pointsAgainst": 2765.0,
-        "pointsFor": 2627.0,
+        "pointsAgainst": 2852.0,
+        "pointsFor": 2833.0,
         "streak": 1.0,
-        "winPercent": 0.39130434,
-        "wins": 9.0,
+        "winPercent": 0.4,
+        "wins": 10.0,
         "gamesAhead": 5.5
       }
     },
@@ -164,22 +142,44 @@
       "espn_id": "28",
       "name": "Toronto Raptors",
       "stats": {
-        "avgPointsAgainst": 111.82609,
-        "avgPointsFor": 113.391304,
-        "differential": 1.6000000000000085,
+        "avgPointsAgainst": 112.0,
+        "avgPointsFor": 113.25,
+        "differential": 1.2999999999999972,
         "divisionWinPercent": 0.2,
-        "gamesBehind": 6.5,
+        "gamesBehind": 7.0,
         "leagueWinPercent": 0.53333336,
-        "losses": 13.0,
+        "losses": 14.0,
         "playoffSeed": 8.0,
-        "pointDifferential": 36.0,
-        "points": -1.5,
-        "pointsAgainst": 2572.0,
-        "pointsFor": 2608.0,
-        "streak": 2.0,
-        "winPercent": 0.4347826,
+        "pointDifferential": 30.0,
+        "points": -2.0,
+        "pointsAgainst": 2688.0,
+        "pointsFor": 2718.0,
+        "streak": -1.0,
+        "winPercent": 0.41666666,
         "wins": 10.0,
-        "gamesAhead": 6.5
+        "gamesAhead": 6.0
+      }
+    },
+    "CHI": {
+      "espn_id": "4",
+      "name": "Chicago Bulls",
+      "stats": {
+        "avgPointsAgainst": 119.666664,
+        "avgPointsFor": 114.25,
+        "differential": -5.400000000000006,
+        "divisionWinPercent": 0.6,
+        "gamesBehind": 7.0,
+        "leagueWinPercent": 0.4,
+        "losses": 14.0,
+        "playoffSeed": 9.0,
+        "pointDifferential": -130.0,
+        "points": -2.0,
+        "pointsAgainst": 2872.0,
+        "pointsFor": 2742.0,
+        "streak": 2.0,
+        "winPercent": 0.41666666,
+        "wins": 10.0,
+        "gamesAhead": 6.0
       }
     },
     "ORL": {
@@ -237,7 +237,7 @@
         "gamesBehind": 2.0,
         "leagueWinPercent": 0.7222222,
         "losses": 9.0,
-        "playoffSeed": 5.0,
+        "playoffSeed": 4.0,
         "pointDifferential": 67.0,
         "points": 3.0,
         "pointsAgainst": 2680.0,
@@ -252,22 +252,22 @@
       "espn_id": "8",
       "name": "Detroit Pistons",
       "stats": {
-        "avgPointsAgainst": 105.521736,
-        "avgPointsFor": 111.04348,
-        "differential": 5.5,
-        "divisionWinPercent": 1.0,
-        "gamesBehind": 1.5,
-        "leagueWinPercent": 0.6111111,
-        "losses": 8.0,
-        "playoffSeed": 4.0,
-        "pointDifferential": 127.0,
-        "points": 3.5,
-        "pointsAgainst": 2427.0,
-        "pointsFor": 2554.0,
-        "streak": 1.0,
-        "winPercent": 0.65217394,
+        "avgPointsAgainst": 106.208336,
+        "avgPointsFor": 110.916664,
+        "differential": 4.700000000000003,
+        "divisionWinPercent": 0.5,
+        "gamesBehind": 2.0,
+        "leagueWinPercent": 0.57894737,
+        "losses": 9.0,
+        "playoffSeed": 5.0,
+        "pointDifferential": 113.0,
+        "points": 3.0,
+        "pointsAgainst": 2549.0,
+        "pointsFor": 2662.0,
+        "streak": -1.0,
+        "winPercent": 0.625,
         "wins": 15.0,
-        "gamesAhead": 11.5
+        "gamesAhead": 11.0
       }
     },
     "MIA": {
@@ -281,7 +281,7 @@
         "gamesBehind": 1.0,
         "leagueWinPercent": 0.73333335,
         "losses": 8.0,
-        "playoffSeed": 2.0,
+        "playoffSeed": 3.0,
         "pointDifferential": 58.0,
         "points": 4.0,
         "pointsAgainst": 2792.0,
@@ -296,22 +296,22 @@
       "espn_id": "2",
       "name": "Boston Celtics",
       "stats": {
-        "avgPointsAgainst": 102.708336,
-        "avgPointsFor": 111.291664,
-        "differential": 8.599999999999994,
+        "avgPointsAgainst": 102.8,
+        "avgPointsFor": 111.44,
+        "differential": 8.600000000000009,
         "divisionWinPercent": 1.0,
-        "gamesBehind": 1.0,
-        "leagueWinPercent": 0.8235294,
+        "gamesBehind": 0.5,
+        "leagueWinPercent": 0.8333333,
         "losses": 8.0,
-        "playoffSeed": 3.0,
-        "pointDifferential": 206.0,
-        "points": 4.0,
-        "pointsAgainst": 2465.0,
-        "pointsFor": 2671.0,
-        "streak": 4.0,
-        "winPercent": 0.6666667,
-        "wins": 16.0,
-        "gamesAhead": 12.0
+        "playoffSeed": 2.0,
+        "pointDifferential": 216.0,
+        "points": 4.5,
+        "pointsAgainst": 2570.0,
+        "pointsFor": 2786.0,
+        "streak": 5.0,
+        "winPercent": 0.68,
+        "wins": 17.0,
+        "gamesAhead": 12.5
       }
     },
     "PHI": {
@@ -340,20 +340,20 @@
       "espn_id": "23",
       "name": "Sacramento Kings",
       "stats": {
-        "avgPointsAgainst": 118.434784,
-        "avgPointsFor": 106.13043,
-        "differential": -12.300000000000011,
+        "avgPointsAgainst": 118.583336,
+        "avgPointsFor": 106.291664,
+        "differential": -12.299999999999997,
         "divisionWinPercent": 0.0,
-        "gamesBehind": 16.0,
-        "leagueWinPercent": 0.1,
-        "losses": 20.0,
+        "gamesBehind": 17.0,
+        "leagueWinPercent": 0.0952381,
+        "losses": 21.0,
         "playoffSeed": 15.0,
-        "pointDifferential": -283.0,
-        "points": -8.5,
-        "pointsAgainst": 2724.0,
-        "pointsFor": 2441.0,
-        "streak": 1.0,
-        "winPercent": 0.13043478,
+        "pointDifferential": -295.0,
+        "points": -9.0,
+        "pointsAgainst": 2846.0,
+        "pointsFor": 2551.0,
+        "streak": -1.0,
+        "winPercent": 0.125,
         "wins": 3.0,
         "gamesAhead": 0.0
       }
@@ -362,20 +362,20 @@
       "espn_id": "12",
       "name": "LA Clippers",
       "stats": {
-        "avgPointsAgainst": 115.434784,
-        "avgPointsFor": 109.478264,
-        "differential": -5.900000000000006,
+        "avgPointsAgainst": 115.25,
+        "avgPointsFor": 109.333336,
+        "differential": -6.0,
         "divisionWinPercent": 0.2857143,
-        "gamesBehind": 14.0,
-        "leagueWinPercent": 0.2,
-        "losses": 18.0,
+        "gamesBehind": 15.0,
+        "leagueWinPercent": 0.1904762,
+        "losses": 19.0,
         "playoffSeed": 14.0,
-        "pointDifferential": -137.0,
-        "points": -6.5,
-        "pointsAgainst": 2655.0,
-        "pointsFor": 2518.0,
-        "streak": -3.0,
-        "winPercent": 0.2173913,
+        "pointDifferential": -142.0,
+        "points": -7.0,
+        "pointsAgainst": 2766.0,
+        "pointsFor": 2624.0,
+        "streak": -4.0,
+        "winPercent": 0.20833333,
         "wins": 5.0,
         "gamesAhead": 2.0
       }
@@ -388,7 +388,7 @@
         "avgPointsFor": 110.38461,
         "differential": -5.3999999999999915,
         "divisionWinPercent": 0.0,
-        "gamesBehind": 13.5,
+        "gamesBehind": 14.0,
         "leagueWinPercent": 0.26086956,
         "losses": 19.0,
         "playoffSeed": 13.0,
@@ -399,29 +399,29 @@
         "streak": -1.0,
         "winPercent": 0.26923078,
         "wins": 7.0,
-        "gamesAhead": 2.5
+        "gamesAhead": 3.0
       }
     },
     "NO": {
       "espn_id": "3",
       "name": "New Orleans Pelicans",
       "stats": {
-        "avgPointsAgainst": 120.76,
-        "avgPointsFor": 114.44,
-        "differential": -6.3999999999999915,
+        "avgPointsAgainst": 120.34615,
+        "avgPointsFor": 114.73077,
+        "differential": -5.599999999999994,
         "divisionWinPercent": 0.33333334,
         "gamesBehind": 13.0,
-        "leagueWinPercent": 0.3,
+        "leagueWinPercent": 0.33333334,
         "losses": 18.0,
         "playoffSeed": 12.0,
-        "pointDifferential": -158.0,
-        "points": -5.5,
-        "pointsAgainst": 3019.0,
-        "pointsFor": 2861.0,
-        "streak": -3.0,
-        "winPercent": 0.28,
-        "wins": 7.0,
-        "gamesAhead": 3.0
+        "pointDifferential": -146.0,
+        "points": -5.0,
+        "pointsAgainst": 3129.0,
+        "pointsFor": 2983.0,
+        "streak": 1.0,
+        "winPercent": 0.30769232,
+        "wins": 8.0,
+        "gamesAhead": 4.0
       }
     },
     "PHX": {
@@ -432,7 +432,7 @@
         "avgPointsFor": 112.166664,
         "differential": -2.799999999999997,
         "divisionWinPercent": 0.5714286,
-        "gamesBehind": 9.5,
+        "gamesBehind": 10.0,
         "leagueWinPercent": 0.36363637,
         "losses": 14.0,
         "playoffSeed": 11.0,
@@ -443,29 +443,29 @@
         "streak": -3.0,
         "winPercent": 0.41666666,
         "wins": 10.0,
-        "gamesAhead": 6.5
+        "gamesAhead": 7.0
       }
     },
     "OKC": {
       "espn_id": "25",
       "name": "Oklahoma City Thunder",
       "stats": {
-        "avgPointsAgainst": 110.708336,
-        "avgPointsFor": 113.083336,
-        "differential": 2.3999999999999915,
+        "avgPointsAgainst": 110.68,
+        "avgPointsFor": 113.2,
+        "differential": 2.5,
         "divisionWinPercent": 0.25,
         "gamesBehind": 7.5,
         "leagueWinPercent": 0.53333336,
         "losses": 12.0,
         "playoffSeed": 10.0,
-        "pointDifferential": 57.0,
-        "points": 0.0,
-        "pointsAgainst": 2657.0,
-        "pointsFor": 2714.0,
-        "streak": 1.0,
-        "winPercent": 0.5,
-        "wins": 12.0,
-        "gamesAhead": 8.5
+        "pointDifferential": 63.0,
+        "points": 0.5,
+        "pointsAgainst": 2767.0,
+        "pointsFor": 2830.0,
+        "streak": 2.0,
+        "winPercent": 0.52,
+        "wins": 13.0,
+        "gamesAhead": 9.5
       }
     },
     "DAL": {
@@ -476,7 +476,7 @@
         "avgPointsFor": 112.695656,
         "differential": 0.7000000000000028,
         "divisionWinPercent": 0.2,
-        "gamesBehind": 6.0,
+        "gamesBehind": 6.5,
         "leagueWinPercent": 0.6,
         "losses": 10.0,
         "playoffSeed": 8.0,
@@ -487,7 +487,7 @@
         "streak": 1.0,
         "winPercent": 0.5652174,
         "wins": 13.0,
-        "gamesAhead": 10.0
+        "gamesAhead": 10.5
       }
     },
     "DEN": {
@@ -498,7 +498,7 @@
         "avgPointsFor": 115.304344,
         "differential": -0.7999999999999972,
         "divisionWinPercent": 0.5,
-        "gamesBehind": 6.0,
+        "gamesBehind": 6.5,
         "leagueWinPercent": 0.5625,
         "losses": 10.0,
         "playoffSeed": 9.0,
@@ -509,7 +509,7 @@
         "streak": 1.0,
         "winPercent": 0.5652174,
         "wins": 13.0,
-        "gamesAhead": 10.0
+        "gamesAhead": 10.5
       }
     },
     "GS": {
@@ -520,7 +520,7 @@
         "avgPointsFor": 112.791664,
         "differential": 0.7000000000000028,
         "divisionWinPercent": 0.71428573,
-        "gamesBehind": 5.5,
+        "gamesBehind": 6.0,
         "leagueWinPercent": 0.5,
         "losses": 10.0,
         "playoffSeed": 7.0,
@@ -531,7 +531,7 @@
         "streak": 3.0,
         "winPercent": 0.5833333,
         "wins": 14.0,
-        "gamesAhead": 10.5
+        "gamesAhead": 11.0
       }
     },
     "POR": {
@@ -542,7 +542,7 @@
         "avgPointsFor": 113.96,
         "differential": 3.4000000000000057,
         "divisionWinPercent": 0.625,
-        "gamesBehind": 5.0,
+        "gamesBehind": 5.5,
         "leagueWinPercent": 0.61904764,
         "losses": 10.0,
         "playoffSeed": 6.0,
@@ -553,7 +553,7 @@
         "streak": -3.0,
         "winPercent": 0.6,
         "wins": 15.0,
-        "gamesAhead": 11.0
+        "gamesAhead": 11.5
       }
     },
     "MEM": {
@@ -564,7 +564,7 @@
         "avgPointsFor": 115.57692,
         "differential": 7.299999999999997,
         "divisionWinPercent": 0.33333334,
-        "gamesBehind": 3.5,
+        "gamesBehind": 4.0,
         "leagueWinPercent": 0.64705884,
         "losses": 9.0,
         "playoffSeed": 5.0,
@@ -575,7 +575,7 @@
         "streak": 1.0,
         "winPercent": 0.65384614,
         "wins": 17.0,
-        "gamesAhead": 12.5
+        "gamesAhead": 13.0
       }
     },
     "LAL": {
@@ -586,7 +586,7 @@
         "avgPointsFor": 117.416664,
         "differential": 5.400000000000006,
         "divisionWinPercent": 0.85714287,
-        "gamesBehind": 1.5,
+        "gamesBehind": 2.0,
         "leagueWinPercent": 0.6666667,
         "losses": 6.0,
         "playoffSeed": 3.0,
@@ -597,7 +597,7 @@
         "streak": -1.0,
         "winPercent": 0.75,
         "wins": 18.0,
-        "gamesAhead": 14.5
+        "gamesAhead": 15.0
       }
     },
     "MIN": {
@@ -608,7 +608,7 @@
         "avgPointsFor": 115.84615,
         "differential": 8.899999999999991,
         "divisionWinPercent": 1.0,
-        "gamesBehind": 1.5,
+        "gamesBehind": 2.0,
         "leagueWinPercent": 0.7777778,
         "losses": 7.0,
         "playoffSeed": 4.0,
@@ -619,27 +619,27 @@
         "streak": 1.0,
         "winPercent": 0.7307692,
         "wins": 19.0,
-        "gamesAhead": 14.5
+        "gamesAhead": 15.0
       }
     },
     "HOU": {
       "espn_id": "10",
       "name": "Houston Rockets",
       "stats": {
-        "avgPointsAgainst": 109.291664,
-        "avgPointsFor": 118.75,
-        "differential": 9.5,
+        "avgPointsAgainst": 109.52,
+        "avgPointsFor": 118.28,
+        "differential": 8.799999999999997,
         "divisionWinPercent": 0.6666667,
-        "gamesBehind": 0.5,
+        "gamesBehind": 1.5,
         "leagueWinPercent": 0.73333335,
-        "losses": 5.0,
+        "losses": 6.0,
         "playoffSeed": 2.0,
-        "pointDifferential": 227.0,
-        "points": 7.0,
-        "pointsAgainst": 2623.0,
-        "pointsFor": 2850.0,
-        "streak": 7.0,
-        "winPercent": 0.7916667,
+        "pointDifferential": 219.0,
+        "points": 6.5,
+        "pointsAgainst": 2738.0,
+        "pointsFor": 2957.0,
+        "streak": -1.0,
+        "winPercent": 0.76,
         "wins": 19.0,
         "gamesAhead": 15.5
       }
@@ -648,22 +648,22 @@
       "espn_id": "24",
       "name": "San Antonio Spurs",
       "stats": {
-        "avgPointsAgainst": 106.76,
-        "avgPointsFor": 117.44,
-        "differential": 10.600000000000009,
+        "avgPointsAgainst": 106.73077,
+        "avgPointsFor": 117.19231,
+        "differential": 10.5,
         "divisionWinPercent": 0.8333333,
         "gamesBehind": 0.0,
-        "leagueWinPercent": 0.85,
+        "leagueWinPercent": 0.85714287,
         "losses": 5.0,
         "playoffSeed": 1.0,
-        "pointDifferential": 267.0,
-        "points": 7.5,
-        "pointsAgainst": 2669.0,
-        "pointsFor": 2936.0,
-        "streak": 3.0,
-        "winPercent": 0.8,
-        "wins": 20.0,
-        "gamesAhead": 16.0
+        "pointDifferential": 272.0,
+        "points": 8.0,
+        "pointsAgainst": 2775.0,
+        "pointsFor": 3047.0,
+        "streak": 4.0,
+        "winPercent": 0.8076923,
+        "wins": 21.0,
+        "gamesAhead": 17.0
       }
     }
   }

@@ -2,88 +2,168 @@
   "meta": {
     "league": "NHL",
     "source": "Open-Meteo (free, no key)",
-    "fetched_at": "2026-12-13T05:55:09+00:00"
+    "fetched_at": "2026-12-14T05:38:45+00:00"
   },
   "games": {
-    "nhl-401892922": {
-      "game_id": "nhl-401892922",
-      "venue": "Lenovo Center",
-      "city": "Raleigh",
-      "state": "NC",
+    "nhl-401892926": {
+      "game_id": "nhl-401892926",
+      "venue": "Canadian Tire Centre",
+      "city": "Ottawa",
+      "state": "ON",
       "roof": "indoor",
       "indoor": true,
       "source": "Open-Meteo",
       "available": true,
       "affects_model": false,
-      "forecast_hour_utc": "2026-12-13T18:00",
+      "forecast_hour_utc": "2026-12-14T19:00",
       "location_match": {
-        "lat": 35.7721,
-        "lon": -78.63861,
+        "lat": 45.41117,
+        "lon": -75.69812,
         "state_match": true,
-        "matched": "Raleigh, North Carolina, US"
+        "matched": "Ottawa, Ontario, CA"
       },
-      "temp_f": 53.0,
-      "feels_like_f": 49.8,
-      "wind_mph": 5.4,
+      "temp_f": 43.0,
+      "feels_like_f": 39.0,
+      "wind_mph": 5.1,
       "gust_mph": 8.3,
-      "wind_dir_deg": 109,
-      "wind_dir": "ESE",
-      "precip_prob_pct": 18,
-      "precip_in": 0.185,
+      "wind_dir_deg": 62,
+      "wind_dir": "ENE",
+      "precip_prob_pct": 94,
+      "precip_in": 0.169,
       "snow_in": 0.0,
       "condition": "Rain",
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-13T05:54:27+00:00"
+      "fetched_at": "2026-12-14T05:38:41+00:00"
     },
-    "nhl-401892923": {
-      "game_id": "nhl-401892923",
-      "venue": "Madison Square Garden",
-      "city": "New York",
-      "state": "NY",
+    "nhl-401892927": {
+      "game_id": "nhl-401892927",
+      "venue": "Xfinity Mobile Arena",
+      "city": "Philadelphia",
+      "state": "PA",
       "roof": "indoor",
       "indoor": true,
       "source": "Open-Meteo",
       "available": true,
       "affects_model": false,
-      "forecast_hour_utc": "2026-12-13T23:00",
+      "forecast_hour_utc": "2026-12-15T00:00",
       "location_match": {
-        "lat": 40.71427,
-        "lon": -74.00597,
+        "lat": 39.95238,
+        "lon": -75.16362,
         "state_match": true,
-        "matched": "New York, New York, US"
+        "matched": "Philadelphia, Pennsylvania, US"
       },
-      "temp_f": 45.1,
-      "feels_like_f": 40.2,
-      "wind_mph": 5.7,
-      "gust_mph": 16.1,
-      "wind_dir_deg": 174,
-      "wind_dir": "S",
-      "precip_prob_pct": 3,
-      "precip_in": 0.0,
+      "temp_f": 59.9,
+      "feels_like_f": 55.1,
+      "wind_mph": 17.2,
+      "gust_mph": 37.1,
+      "wind_dir_deg": 147,
+      "wind_dir": "SSE",
+      "precip_prob_pct": 95,
+      "precip_in": 0.043,
       "snow_in": 0.0,
-      "condition": "Overcast",
+      "condition": "Drizzle",
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-13T05:54:28+00:00"
+      "fetched_at": "2026-12-14T05:38:42+00:00"
     },
-    "nhl-401892924": {
-      "game_id": "nhl-401892924",
-      "available": false,
-      "roof": "unknown",
+    "nhl-401892928": {
+      "game_id": "nhl-401892928",
+      "venue": "Bell Centre",
+      "city": "Montreal",
+      "state": "QC",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-15T00:00",
+      "location_match": {
+        "lat": 45.50884,
+        "lon": -73.58781,
+        "state_match": true,
+        "matched": "Montreal, Quebec, CA"
+      },
+      "temp_f": 49.2,
+      "feels_like_f": 43.1,
+      "wind_mph": 12.8,
+      "gust_mph": 23.0,
+      "wind_dir_deg": 158,
+      "wind_dir": "SSE",
+      "precip_prob_pct": 100,
+      "precip_in": 0.087,
+      "snow_in": 0.0,
+      "condition": "Rain",
       "notes": [
-        "Weather fetch failed: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
-      ]
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-14T05:38:43+00:00"
     },
-    "nhl-401892925": {
-      "game_id": "nhl-401892925",
-      "available": false,
-      "roof": "unknown",
+    "nhl-401892929": {
+      "game_id": "nhl-401892929",
+      "venue": "Ball Arena",
+      "city": "Denver",
+      "state": "CO",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-15T02:00",
+      "location_match": {
+        "lat": 39.73915,
+        "lon": -104.9847,
+        "state_match": true,
+        "matched": "Denver, Colorado, US"
+      },
+      "temp_f": 24.5,
+      "feels_like_f": 15.7,
+      "wind_mph": 5.2,
+      "gust_mph": 5.4,
+      "wind_dir_deg": 158,
+      "wind_dir": "SSE",
+      "precip_prob_pct": 0,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Clear",
       "notes": [
-        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
-      ]
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-14T05:38:44+00:00"
+    },
+    "nhl-401892930": {
+      "game_id": "nhl-401892930",
+      "venue": "SAP Center at San Jose",
+      "city": "San Jose",
+      "state": "CA",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-15T03:00",
+      "location_match": {
+        "lat": 37.33939,
+        "lon": -121.89496,
+        "state_match": true,
+        "matched": "San Jose, California, US"
+      },
+      "temp_f": 51.6,
+      "feels_like_f": 47.7,
+      "wind_mph": 4.1,
+      "gust_mph": 4.3,
+      "wind_dir_deg": 174,
+      "wind_dir": "S",
+      "precip_prob_pct": 0,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Clear",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-14T05:38:45+00:00"
     }
   }
 }
