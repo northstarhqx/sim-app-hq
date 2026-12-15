@@ -1,93 +1,93 @@
 {
-  "updated_at": "2026-12-14T05:42:32+00:00",
+  "updated_at": "2026-12-15T05:37:03+00:00",
   "method": "walk-forward margin residuals; sigma minimising Brier on win probabilities",
   "min_sample": 150,
   "leagues": {
     "NBA": {
       "league": "NBA",
-      "n": 1925,
+      "n": 1936,
       "variant": "A",
       "sigma_current": 13.0,
       "source": "default",
       "residual_sd": 14.31,
-      "margin_bias": -0.5,
-      "brier_current": 0.2197,
+      "margin_bias": -0.47,
+      "brier_current": 0.2198,
       "sigma_fitted": 14.75,
-      "brier_fitted": 0.2193,
+      "brier_fitted": 0.2194,
       "delta": 0.0004,
       "significance": {
-        "n": 1925,
-        "mean_gain_per_game": 0.00036,
+        "n": 1936,
+        "mean_gain_per_game": 0.00037,
         "ci90": [
-          -0.00026,
+          -0.00025,
           0.00098
         ],
-        "p_new_better": 0.825
+        "p_new_better": 0.836
       },
-      "rejected": "improvement is within noise (P(better)=0.82 < 0.9)",
+      "rejected": "improvement is within noise (P(better)=0.84 < 0.9)",
       "temperature_fit": {
         "temperature": 0.95,
         "offset": -0.04,
-        "brier_holdout_before": 0.2302,
-        "brier_holdout_after": 0.2293
+        "brier_holdout_before": 0.2303,
+        "brier_holdout_after": 0.2294
       }
     },
     "NFL": {
       "league": "NFL",
-      "n": 653,
+      "n": 654,
       "variant": "B",
       "sigma_current": 13.6,
       "source": "default",
       "residual_sd": 13.01,
-      "margin_bias": -0.06,
-      "brier_current": 0.2191,
+      "margin_bias": -0.04,
+      "brier_current": 0.219,
       "sigma_fitted": 13.0,
-      "brier_fitted": 0.2191,
-      "delta": 0.0,
+      "brier_fitted": 0.2189,
+      "delta": 0.0001,
       "significance": {
-        "n": 653,
+        "n": 654,
         "mean_gain_per_game": 5e-05,
         "ci90": [
           -0.00031,
-          0.0004
+          0.00041
         ],
-        "p_new_better": 0.59
+        "p_new_better": 0.601
       },
-      "rejected": "improvement is within noise (P(better)=0.59 < 0.9)",
+      "rejected": "improvement is within noise (P(better)=0.60 < 0.9)",
       "temperature_fit": {
         "temperature": 1.1,
         "offset": -0.08,
-        "brier_holdout_before": 0.2233,
-        "brier_holdout_after": 0.223
+        "brier_holdout_before": 0.2224,
+        "brier_holdout_after": 0.2222
       }
     },
     "NHL": {
       "league": "NHL",
-      "n": 2176,
+      "n": 2180,
       "variant": "A",
       "sigma_current": 2.5,
       "source": "default",
       "residual_sd": 2.61,
       "margin_bias": 0.06,
-      "brier_current": 0.2505,
+      "brier_current": 0.2508,
       "sigma_fitted": 5.0,
-      "brier_fitted": 0.2462,
-      "delta": 0.0043,
+      "brier_fitted": 0.2463,
+      "delta": 0.0045,
       "significance": {
-        "n": 2176,
-        "mean_gain_per_game": 0.00432,
+        "n": 2180,
+        "mean_gain_per_game": 0.00445,
         "ci90": [
-          0.00206,
-          0.00631
+          0.00223,
+          0.00642
         ],
         "p_new_better": 0.999
       },
       "rejected": "fit ran to the edge of the grid - unstable, keeping the model constant",
       "temperature_fit": {
         "temperature": 1.3,
-        "offset": 0.16,
-        "brier_holdout_before": 0.246,
-        "brier_holdout_after": 0.2455
+        "offset": 0.12,
+        "brier_holdout_before": 0.2462,
+        "brier_holdout_after": 0.2452
       }
     },
     "NCAAB": {
@@ -100,31 +100,31 @@
     },
     "NCAAF": {
       "league": "NCAAF",
-      "n": 213,
+      "n": 217,
       "variant": "A",
       "sigma_current": 14.5,
       "source": "default",
-      "residual_sd": 15.6,
-      "margin_bias": 0.48,
-      "brier_current": 0.2108,
-      "sigma_fitted": 17.0,
-      "brier_fitted": 0.2102,
-      "delta": 0.0006,
+      "residual_sd": 15.92,
+      "margin_bias": 0.59,
+      "brier_current": 0.2114,
+      "sigma_fitted": 17.5,
+      "brier_fitted": 0.2106,
+      "delta": 0.0008,
       "significance": {
-        "n": 213,
-        "mean_gain_per_game": 0.00062,
+        "n": 217,
+        "mean_gain_per_game": 0.00079,
         "ci90": [
-          -0.00201,
-          0.00321
+          -0.00228,
+          0.00383
         ],
-        "p_new_better": 0.638
+        "p_new_better": 0.648
       },
-      "rejected": "improvement is within noise (P(better)=0.64 < 0.9)",
+      "rejected": "improvement is within noise (P(better)=0.65 < 0.9)",
       "temperature_fit": {
         "temperature": 0.7,
         "offset": 0.0,
-        "brier_holdout_before": 0.2052,
-        "brier_holdout_after": 0.2058
+        "brier_holdout_before": 0.2106,
+        "brier_holdout_after": 0.2098
       }
     }
   }

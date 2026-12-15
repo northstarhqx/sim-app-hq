@@ -2,40 +2,7 @@
   "meta": {
     "league": "NFL",
     "source": "Open-Meteo (free, no key)",
-    "fetched_at": "2026-12-14T05:38:46+00:00"
+    "fetched_at": "2026-12-15T05:33:06+00:00"
   },
-  "games": {
-    "nfl-401873123": {
-      "game_id": "nfl-401873123",
-      "venue": "EverBank Stadium",
-      "city": "Jacksonville",
-      "state": "FL",
-      "roof": "outdoor",
-      "indoor": false,
-      "source": "Open-Meteo",
-      "available": true,
-      "affects_model": true,
-      "forecast_hour_utc": "2026-12-15T01:00",
-      "location_match": {
-        "lat": 30.33218,
-        "lon": -81.65565,
-        "state_match": true,
-        "matched": "Jacksonville, Florida, US"
-      },
-      "temp_f": 66.8,
-      "feels_like_f": 69.8,
-      "wind_mph": 6.3,
-      "gust_mph": 10.7,
-      "wind_dir_deg": 190,
-      "wind_dir": "S",
-      "precip_prob_pct": 85,
-      "precip_in": 0.028,
-      "snow_in": 0.0,
-      "condition": "Drizzle",
-      "notes": [
-        "Mild conditions: no meaningful weather penalty expected."
-      ],
-      "fetched_at": "2026-12-14T05:38:46+00:00"
-    }
-  }
+  "games": {}
 }

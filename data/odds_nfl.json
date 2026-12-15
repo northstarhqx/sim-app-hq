@@ -1,29 +1,11 @@
 {
   "meta": {
     "league": "NFL",
-    "date_et": "20261214",
+    "date_et": "20261215",
     "source": "ESPN scoreboard odds feed (unofficial)",
-    "provider": "Draft Kings",
-    "fetched_at": "2026-12-14T05:40:43+00:00",
-    "game_count": 1
+    "provider": null,
+    "fetched_at": "2026-12-15T05:34:18+00:00",
+    "game_count": 0
   },
-  "games": {
-    "nfl-401873123": {
-      "id": "nfl-401873123",
-      "provider": "Draft Kings",
-      "details": "JAX -6",
-      "home_spread": -6.0,
-      "spread_price": -110.0,
-      "total": 37.5,
-      "total_price": -110.0,
-      "over_price": -110.0,
-      "under_price": -110.0,
-      "ml_home": -273.0,
-      "ml_away": 224.0,
-      "favourite": "home",
-      "home_abbr": "JAX",
-      "away_abbr": "PIT",
-      "start_time": "2026-12-15T01:15Z"
-    }
-  }
+  "games": {}
 }

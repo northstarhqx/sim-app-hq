@@ -2,360 +2,72 @@
   "meta": {
     "league": "NBA",
     "source": "Open-Meteo (free, no key)",
-    "fetched_at": "2026-12-14T05:38:40+00:00"
+    "fetched_at": "2026-12-15T05:30:58+00:00"
   },
   "games": {
-    "nba-401910104": {
-      "game_id": "nba-401910104",
-      "venue": "Spectrum Center",
-      "city": "Charlotte",
-      "state": "NC",
+    "nba-401910115": {
+      "game_id": "nba-401910115",
+      "venue": "Rocket Arena",
+      "city": "Cleveland",
+      "state": "OH",
       "roof": "indoor",
       "indoor": true,
       "source": "Open-Meteo",
       "available": true,
       "affects_model": false,
-      "forecast_hour_utc": "2026-12-15T00:00",
+      "forecast_hour_utc": "2026-12-16T01:00",
       "location_match": {
-        "lat": 35.22709,
-        "lon": -80.84313,
+        "lat": 41.4995,
+        "lon": -81.69541,
         "state_match": true,
-        "matched": "Charlotte, North Carolina, US"
+        "matched": "Cleveland, Ohio, US"
       },
-      "temp_f": 62.8,
-      "feels_like_f": 63.5,
-      "wind_mph": 7.4,
-      "gust_mph": 21.9,
-      "wind_dir_deg": 219,
-      "wind_dir": "SW",
-      "precip_prob_pct": 17,
-      "precip_in": 0.0,
-      "snow_in": 0.0,
-      "condition": "Overcast",
-      "notes": [
-        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
-      ],
-      "fetched_at": "2026-12-14T05:38:30+00:00"
-    },
-    "nba-401910105": {
-      "game_id": "nba-401910105",
-      "venue": "Little Caesars Arena",
-      "city": "Detroit",
-      "state": "MI",
-      "roof": "indoor",
-      "indoor": true,
-      "source": "Open-Meteo",
-      "available": true,
-      "affects_model": false,
-      "forecast_hour_utc": "2026-12-15T00:00",
-      "location_match": {
-        "lat": 42.33143,
-        "lon": -83.04575,
-        "state_match": true,
-        "matched": "Detroit, Michigan, US"
-      },
-      "temp_f": 32.9,
-      "feels_like_f": 23.8,
-      "wind_mph": 12.3,
-      "gust_mph": 30.9,
-      "wind_dir_deg": 5,
-      "wind_dir": "N",
-      "precip_prob_pct": 69,
-      "precip_in": 0.071,
-      "snow_in": 0.358,
-      "condition": "Snow",
-      "notes": [
-        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
-      ],
-      "fetched_at": "2026-12-14T05:38:31+00:00"
-    },
-    "nba-401910106": {
-      "game_id": "nba-401910106",
-      "venue": "Kia Center",
-      "city": "Orlando",
-      "state": "FL",
-      "roof": "indoor",
-      "indoor": true,
-      "source": "Open-Meteo",
-      "available": true,
-      "affects_model": false,
-      "forecast_hour_utc": "2026-12-15T00:00",
-      "location_match": {
-        "lat": 28.53834,
-        "lon": -81.37924,
-        "state_match": true,
-        "matched": "Orlando, Florida, US"
-      },
-      "temp_f": 69.9,
-      "feels_like_f": 76.1,
-      "wind_mph": 2.1,
-      "gust_mph": 3.6,
-      "wind_dir_deg": 113,
-      "wind_dir": "ESE",
-      "precip_prob_pct": 44,
-      "precip_in": 0.0,
-      "snow_in": 0.0,
-      "condition": "Overcast",
-      "notes": [
-        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
-      ],
-      "fetched_at": "2026-12-14T05:38:32+00:00"
-    },
-    "nba-401910107": {
-      "game_id": "nba-401910107",
-      "venue": "TD Garden",
-      "city": "Boston",
-      "state": "MA",
-      "roof": "indoor",
-      "indoor": true,
-      "source": "Open-Meteo",
-      "available": true,
-      "affects_model": false,
-      "forecast_hour_utc": "2026-12-15T00:00",
-      "location_match": {
-        "lat": 42.35843,
-        "lon": -71.05977,
-        "state_match": true,
-        "matched": "Boston, Massachusetts, US"
-      },
-      "temp_f": 56.6,
-      "feels_like_f": 52.4,
-      "wind_mph": 12.9,
-      "gust_mph": 31.5,
-      "wind_dir_deg": 173,
-      "wind_dir": "S",
-      "precip_prob_pct": 65,
-      "precip_in": 0.028,
-      "snow_in": 0.0,
-      "condition": "Drizzle",
-      "notes": [
-        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
-      ],
-      "fetched_at": "2026-12-14T05:38:33+00:00"
-    },
-    "nba-401910108": {
-      "game_id": "nba-401910108",
-      "venue": "United Center",
-      "city": "Chicago",
-      "state": "IL",
-      "roof": "indoor",
-      "indoor": true,
-      "source": "Open-Meteo",
-      "available": true,
-      "affects_model": false,
-      "forecast_hour_utc": "2026-12-15T01:00",
-      "location_match": {
-        "lat": 41.85003,
-        "lon": -87.65005,
-        "state_match": true,
-        "matched": "Chicago, Illinois, US"
-      },
-      "temp_f": 34.5,
-      "feels_like_f": 27.5,
-      "wind_mph": 5.8,
-      "gust_mph": 18.8,
-      "wind_dir_deg": 304,
-      "wind_dir": "NW",
-      "precip_prob_pct": 36,
-      "precip_in": 0.0,
-      "snow_in": 0.0,
-      "condition": "Overcast",
-      "notes": [
-        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
-      ],
-      "fetched_at": "2026-12-14T05:38:34+00:00"
-    },
-    "nba-401910109": {
-      "game_id": "nba-401910109",
-      "venue": "American Airlines Center",
-      "city": "Dallas",
-      "state": "TX",
-      "roof": "indoor",
-      "indoor": true,
-      "source": "Open-Meteo",
-      "available": true,
-      "affects_model": false,
-      "forecast_hour_utc": "2026-12-15T01:00",
-      "location_match": {
-        "lat": 32.78306,
-        "lon": -96.80667,
-        "state_match": true,
-        "matched": "Dallas, Texas, US"
-      },
-      "temp_f": 41.2,
-      "feels_like_f": 36.5,
-      "wind_mph": 3.8,
-      "gust_mph": 8.3,
-      "wind_dir_deg": 291,
-      "wind_dir": "WNW",
-      "precip_prob_pct": 0,
-      "precip_in": 0.0,
-      "snow_in": 0.0,
-      "condition": "Overcast",
-      "notes": [
-        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
-      ],
-      "fetched_at": "2026-12-14T05:38:35+00:00"
-    },
-    "nba-401910110": {
-      "game_id": "nba-401910110",
-      "venue": "FedExForum",
-      "city": "Memphis",
-      "state": "TN",
-      "roof": "indoor",
-      "indoor": true,
-      "source": "Open-Meteo",
-      "available": true,
-      "affects_model": false,
-      "forecast_hour_utc": "2026-12-15T01:00",
-      "location_match": {
-        "lat": 35.14953,
-        "lon": -90.04898,
-        "state_match": true,
-        "matched": "Memphis, Tennessee, US"
-      },
-      "temp_f": 36.7,
-      "feels_like_f": 28.5,
-      "wind_mph": 11.0,
-      "gust_mph": 25.3,
-      "wind_dir_deg": 338,
+      "temp_f": 36.0,
+      "feels_like_f": 24.2,
+      "wind_mph": 18.9,
+      "gust_mph": 24.2,
+      "wind_dir_deg": 336,
       "wind_dir": "NNW",
-      "precip_prob_pct": 1,
+      "precip_prob_pct": 50,
       "precip_in": 0.0,
       "snow_in": 0.0,
       "condition": "Overcast",
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-14T05:38:36+00:00"
+      "fetched_at": "2026-12-15T05:30:57+00:00"
     },
-    "nba-401910111": {
-      "game_id": "nba-401910111",
-      "venue": "Toyota Center (Houston)",
-      "city": "Houston",
-      "state": "TX",
+    "nba-401910116": {
+      "game_id": "nba-401910116",
+      "venue": "Moda Center",
+      "city": "Portland",
+      "state": "OR",
       "roof": "indoor",
       "indoor": true,
       "source": "Open-Meteo",
       "available": true,
       "affects_model": false,
-      "forecast_hour_utc": "2026-12-15T01:00",
+      "forecast_hour_utc": "2026-12-16T04:00",
       "location_match": {
-        "lat": 29.76328,
-        "lon": -95.36327,
+        "lat": 45.52345,
+        "lon": -122.67621,
         "state_match": true,
-        "matched": "Houston, Texas, US"
+        "matched": "Portland, Oregon, US"
       },
-      "temp_f": 42.7,
-      "feels_like_f": 36.5,
-      "wind_mph": 8.1,
-      "gust_mph": 23.7,
-      "wind_dir_deg": 337,
-      "wind_dir": "NNW",
+      "temp_f": 40.4,
+      "feels_like_f": 36.6,
+      "wind_mph": 1.1,
+      "gust_mph": 4.5,
+      "wind_dir_deg": 153,
+      "wind_dir": "SSE",
       "precip_prob_pct": 0,
-      "precip_in": 0.0,
-      "snow_in": 0.0,
-      "condition": "Clear",
-      "notes": [
-        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
-      ],
-      "fetched_at": "2026-12-14T05:38:37+00:00"
-    },
-    "nba-401910112": {
-      "game_id": "nba-401910112",
-      "venue": "Mortgage Matchup Center",
-      "city": "Phoenix",
-      "state": "AZ",
-      "roof": "indoor",
-      "indoor": true,
-      "source": "Open-Meteo",
-      "available": true,
-      "affects_model": false,
-      "forecast_hour_utc": "2026-12-15T02:00",
-      "location_match": {
-        "lat": 33.44838,
-        "lon": -112.07404,
-        "state_match": true,
-        "matched": "Phoenix, Arizona, US"
-      },
-      "temp_f": 51.2,
-      "feels_like_f": 44.8,
-      "wind_mph": 2.5,
-      "gust_mph": 7.4,
-      "wind_dir_deg": 271,
-      "wind_dir": "W",
-      "precip_prob_pct": 0,
-      "precip_in": 0.0,
-      "snow_in": 0.0,
-      "condition": "Clear",
-      "notes": [
-        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
-      ],
-      "fetched_at": "2026-12-14T05:38:38+00:00"
-    },
-    "nba-401910113": {
-      "game_id": "nba-401910113",
-      "venue": "Delta Center",
-      "city": "Salt Lake City",
-      "state": "UT",
-      "roof": "indoor",
-      "indoor": true,
-      "source": "Open-Meteo",
-      "available": true,
-      "affects_model": false,
-      "forecast_hour_utc": "2026-12-15T02:00",
-      "location_match": {
-        "lat": 40.76078,
-        "lon": -111.89105,
-        "state_match": true,
-        "matched": "Salt Lake City, Utah, US"
-      },
-      "temp_f": 33.5,
-      "feels_like_f": 27.7,
-      "wind_mph": 3.5,
-      "gust_mph": 6.0,
-      "wind_dir_deg": 121,
-      "wind_dir": "ESE",
-      "precip_prob_pct": 4,
       "precip_in": 0.0,
       "snow_in": 0.0,
       "condition": "Overcast",
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-14T05:38:39+00:00"
-    },
-    "nba-401910114": {
-      "game_id": "nba-401910114",
-      "venue": "crypto.com Arena",
-      "city": "Los Angeles",
-      "state": "CA",
-      "roof": "indoor",
-      "indoor": true,
-      "source": "Open-Meteo",
-      "available": true,
-      "affects_model": false,
-      "forecast_hour_utc": "2026-12-15T03:00",
-      "location_match": {
-        "lat": 34.05223,
-        "lon": -118.24368,
-        "state_match": true,
-        "matched": "Los Angeles, California, US"
-      },
-      "temp_f": 59.6,
-      "feels_like_f": 55.2,
-      "wind_mph": 4.2,
-      "gust_mph": 4.0,
-      "wind_dir_deg": 23,
-      "wind_dir": "NNE",
-      "precip_prob_pct": 0,
-      "precip_in": 0.0,
-      "snow_in": 0.0,
-      "condition": "Clear",
-      "notes": [
-        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
-      ],
-      "fetched_at": "2026-12-14T05:38:40+00:00"
+      "fetched_at": "2026-12-15T05:30:58+00:00"
     }
   }
 }

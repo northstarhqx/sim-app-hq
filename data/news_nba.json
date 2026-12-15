@@ -2,692 +2,113 @@
   "meta": {
     "league": "NBA",
     "source": "ESPN public news feed",
-    "fetched_at": "2026-12-14T05:40:41+00:00",
+    "fetched_at": "2026-12-15T05:34:17+00:00",
     "count": 35,
-    "matched_to_schedule": 29
+    "matched_to_schedule": 1
   },
   "articles": [
     {
-      "id": "nba-50777507",
+      "id": "nba-50786276",
       "sport": "NBA",
-      "headline": "Michael Porter Jr. leads Pelicans with 28 points in winning debut",
-      "summary": "Michael Porter Jr. had 28 points in his Pelicans debut to help New Orleans snap a three-game skid with a 122-110 win over the Kings.",
-      "published": "2026-12-14T05:28:33Z",
+      "headline": "Boston native AJ Dybantsa makes return to TD Garden as pro",
+      "summary": "The Wizards rookie and No. 1 draft pick returned to his birth city to play in the Garden for the first time as a professional.",
+      "published": "2026-12-15T05:21:35Z",
       "byline": null,
-      "url": "https://www.espn.com/nba/story/_/id/50777507/porter-jr-leads-pelicans-28-points-winning-debut",
-      "image": "https://a.espncdn.com/photo/2026/1214/r1759797_600x400_3-2.jpg",
+      "url": "https://www.espn.com/nba/story/_/id/50786276/boston-native-aj-dybantsa-makes-return-td-garden",
+      "image": "https://a.espncdn.com/photo/2026/1215/r1760206_600x400_3-2.jpg",
       "premium": false,
       "source": "ESPN",
       "teams": [
         {
-          "espn_id": "3",
-          "abbr": "NO",
-          "name": "New Orleans Pelicans"
+          "espn_id": "27",
+          "abbr": "WSH",
+          "name": "Washington Wizards"
         }
       ],
       "players": [
-        "Michael Porter Jr"
-      ],
-      "game_ids": [
-        "nba-401910114"
-      ]
-    },
-    {
-      "id": "nba-50777532",
-      "sport": "NBA",
-      "headline": "New Orleans Pelicans vs. Sacramento Kings: Game Highlights",
-      "summary": "New Orleans Pelicans vs. Sacramento Kings: Game Highlights",
-      "published": "2026-12-14T04:55:51Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50777532/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1214/ee831f56-f47a-4b53-b33e-2669c6bcd83f/ee831f56-f47a-4b53-b33e-2669c6bcd83f.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "3",
-          "abbr": "NO",
-          "name": "New Orleans Pelicans"
-        }
-      ],
-      "players": [
-        "Darius Acuff Jr",
-        "Maxime Raynaud",
-        "Michael Porter Jr"
-      ],
-      "game_ids": [
-        "nba-401910114"
-      ]
-    },
-    {
-      "id": "nba-50777482",
-      "sport": "NBA",
-      "headline": "Porter scores 28 points in his debut as Pelicans down Kings 122-110 to end 3-game skid",
-      "summary": "\u2014 Michael Porter Jr. had 28 points and seven rebounds in his debut and helped the New Orleans Pelicans snap a three-game skid with a 122-110 win over the Sacramento Kings on Sunday night.",
-      "published": "2026-12-14T04:44:33Z",
-      "byline": null,
-      "url": "http://www.espn.com/nba/recap?gameId=401910103",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910103.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "23",
-          "abbr": "SAC",
-          "name": "Sacramento Kings"
-        },
-        {
-          "espn_id": "3",
-          "abbr": "NO",
-          "name": "New Orleans Pelicans"
-        }
-      ],
-      "players": [],
-      "game_ids": [
-        "nba-401910114"
-      ]
-    },
-    {
-      "id": "nba-50776976",
-      "sport": "NBA",
-      "headline": "Wembanyama has 46 points, 15 rebounds as Spurs rally to topple Clippers 111-106 in overtime",
-      "summary": "\u2014 Victor Wembanyama had 46 points, 15 rebounds, and eight assists and the San Antonio Spurs rallied from a 24-point deficit in the first half to beat the Los Angeles Clippers 111-106 in overtime Sunday night.",
-      "published": "2026-12-14T03:43:32Z",
-      "byline": null,
-      "url": "http://www.espn.com/nba/recap?gameId=401910102",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910102.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "24",
-          "abbr": "SA",
-          "name": "San Antonio Spurs"
-        },
-        {
-          "espn_id": "12",
-          "abbr": "LAC",
-          "name": "LA Clippers"
-        }
-      ],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nba-50776902",
-      "sport": "NBA",
-      "headline": "LA Clippers vs. San Antonio Spurs: Game Highlights",
-      "summary": "LA Clippers vs. San Antonio Spurs: Game Highlights",
-      "published": "2026-12-14T03:03:29Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50776902/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1214/9cb39416-a4a2-4c03-ad6b-392d98630e19/9cb39416-a4a2-4c03-ad6b-392d98630e19.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "24",
-          "abbr": "SA",
-          "name": "San Antonio Spurs"
-        },
-        {
-          "espn_id": "12",
-          "abbr": "LAC",
-          "name": "LA Clippers"
-        }
-      ],
-      "players": [
-        "Brandon Ingram",
-        "Carter Bryant",
-        "Julian Champagnie"
+        "AJ Dybantsa"
       ],
       "game_ids": []
     },
     {
-      "id": "nba-50773886",
+      "id": "nba-50786341",
       "sport": "NBA",
-      "headline": "Sources: Spurs' De'Aaron Fox to miss several weeks with hamstring strain",
-      "summary": "Spurs guard De'Aaron Fox joined San Antonio's lengthy injury list and is expected to miss several weeks due to a right hamstring strain.",
-      "published": "2026-12-14T03:02:34Z",
+      "headline": "LaMelo Ball sparks Wolves with 29 in return from ankle sprain",
+      "summary": "LaMelo Ball had 29 points and seven assists in his return to the Timberwolves after missing seven games with an ankle sprain.",
+      "published": "2026-12-15T05:21:09Z",
       "byline": null,
-      "url": "https://www.espn.com/nba/story/_/id/50773886/sourcesspurs-fox-hamstring-strain-miss-several-weeks",
-      "image": "https://a.espncdn.com/photo/2026/1213/r1759623_600x400_3-2.jpg",
+      "url": "https://www.espn.com/nba/story/_/id/50786341/lamelo-ball-paces-wolves-29-return-ankle-sprain",
+      "image": "https://a.espncdn.com/photo/2026/1215/r1760200_600x400_3-2.jpg",
       "premium": false,
       "source": "ESPN",
       "teams": [
-        {
-          "espn_id": "24",
-          "abbr": "SA",
-          "name": "San Antonio Spurs"
-        }
-      ],
-      "players": [
-        "De'Aaron Fox",
-        "Dylan Harper"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nba-50776271",
-      "sport": "NBA",
-      "headline": "Lakers star Luka Doncic (calf) to miss game vs. Pelicans",
-      "summary": "Luka Doncic will miss a second straight game because of a right calf contusion when the Lakers host the Pelicans on Monday night.",
-      "published": "2026-12-14T02:03:42Z",
-      "byline": "Dave McMenamin",
-      "url": "https://www.espn.com/nba/story/_/id/50776271/lakers-star-luka-doncic-calf-miss-game-vs-pelicans",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/5ee6f8f3314d4f63aab6b1a257acc7171362/5ee6f8f3314d4f63aab6b1a257acc7171362.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "13",
-          "abbr": "LAL",
-          "name": "Los Angeles Lakers"
-        }
-      ],
-      "players": [
-        "Luka Doncic"
-      ],
-      "game_ids": [
-        "nba-401910114"
-      ]
-    },
-    {
-      "id": "nba-50776150",
-      "sport": "NBA",
-      "headline": "Houston Rockets vs. Chicago Bulls: Game Highlights",
-      "summary": "Houston Rockets vs. Chicago Bulls: Game Highlights",
-      "published": "2026-12-14T01:38:40Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50776150/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1214/3a273969-06ce-4422-aa9e-69667a15e389/3a273969-06ce-4422-aa9e-69667a15e389.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "10",
-          "abbr": "HOU",
-          "name": "Houston Rockets"
-        },
-        {
-          "espn_id": "4",
-          "abbr": "CHI",
-          "name": "Chicago Bulls"
-        }
-      ],
-      "players": [
-        "Jordan Hawkins",
-        "Buddy Hield",
-        "Amen Thompson",
-        "Matas Buzelis"
-      ],
-      "game_ids": [
-        "nba-401910111",
-        "nba-401910108"
-      ]
-    },
-    {
-      "id": "nba-50776240",
-      "sport": "NBA",
-      "headline": "Hawkins and Buzelis help the Bulls cool off the Rockets with a 115-107 win",
-      "summary": "\u2014 Jordan Hawkins scored 19 points, Matas Buzelis had 18 and the Chicago Bulls stopped Houston's seven-game win streak with a 115-107 victory over the Rockets on Sunday night.",
-      "published": "2026-12-14T01:33:33Z",
-      "byline": null,
-      "url": "http://www.espn.com/nba/recap?gameId=401910101",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910101.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "4",
-          "abbr": "CHI",
-          "name": "Chicago Bulls"
-        },
-        {
-          "espn_id": "10",
-          "abbr": "HOU",
-          "name": "Houston Rockets"
-        }
-      ],
-      "players": [],
-      "game_ids": [
-        "nba-401910108",
-        "nba-401910111"
-      ]
-    },
-    {
-      "id": "nba-50775747",
-      "sport": "NBA",
-      "headline": "Detroit Pistons vs. Indiana Pacers: Game Highlights",
-      "summary": "Detroit Pistons vs. Indiana Pacers: Game Highlights",
-      "published": "2026-12-14T01:10:22Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50775747/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1214/b6aaf95f-54b6-4b1d-b9d1-992f59a27488/b6aaf95f-54b6-4b1d-b9d1-992f59a27488.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "11",
-          "abbr": "IND",
-          "name": "Indiana Pacers"
-        },
-        {
-          "espn_id": "8",
-          "abbr": "DET",
-          "name": "Detroit Pistons"
-        }
-      ],
-      "players": [
-        "Duncan Robinson",
-        "Pascal Siakam",
-        "Kelly Oubre Jr",
-        "Daniss Jenkins",
-        "Aaron Nesmith"
-      ],
-      "game_ids": [
-        "nba-401910105"
-      ]
-    },
-    {
-      "id": "nba-50774114",
-      "sport": "NBA",
-      "headline": "Introducing 'LeAce James': LeBron posts his first hole-in-one",
-      "summary": "The 76ers star shared his first ace on Instagram, drawing reactions from Stephen Curry, Jamie Foxx and Callaway Golf.",
-      "published": "2026-12-14T01:00:41Z",
-      "byline": "Brianna Williams",
-      "url": "https://www.espn.com/nba/story/_/id/50774114/lebron-james-first-hole-one",
-      "image": "https://a.espncdn.com/photo/2026/1105/r1741385_608x342_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "20",
-          "abbr": "PHI",
-          "name": "Philadelphia 76ers"
-        }
-      ],
-      "players": [
-        "LeBron James"
-      ],
-      "game_ids": [
-        "nba-401910106"
-      ]
-    },
-    {
-      "id": "nba-50775823",
-      "sport": "NBA",
-      "headline": "Ivica Zubac scores 28 as the Pacers beat the Pistons 122-108",
-      "summary": "\u2014 Ivica Zubac put together his best game of the season with 28 points and 16 rebounds to lead the Indiana Pacers to a 122-108 victory over the Detroit Pistons on Sunday.",
-      "published": "2026-12-14T00:52:34Z",
-      "byline": null,
-      "url": "http://www.espn.com/nba/recap?gameId=401910100",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910100.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "11",
-          "abbr": "IND",
-          "name": "Indiana Pacers"
-        },
-        {
-          "espn_id": "8",
-          "abbr": "DET",
-          "name": "Detroit Pistons"
-        }
-      ],
-      "players": [],
-      "game_ids": [
-        "nba-401910105"
-      ]
-    },
-    {
-      "id": "nba-50774288",
-      "sport": "NBA",
-      "headline": "Tatum leads the Celtics past the Nets 115-105 in their return from the NBA Cup title",
-      "summary": "\u2014 Jayson Tatum had 36 points and 11 assists, Derrick White added 22 points and the Boston Celtics returned to action following their",
-      "published": "2026-12-14T00:02:47Z",
-      "byline": null,
-      "url": "http://www.espn.com/nba/recap?gameId=401910098",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910098.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "17",
-          "abbr": "BKN",
-          "name": "Brooklyn Nets"
-        },
-        {
-          "espn_id": "2",
-          "abbr": "BOS",
-          "name": "Boston Celtics"
-        }
-      ],
-      "players": [],
-      "game_ids": [
-        "nba-401910105",
-        "nba-401910107"
-      ]
-    },
-    {
-      "id": "nba-50774659",
-      "sport": "NBA",
-      "headline": "Thunder rally in the 4th quarter and beat the Raptors 116-110",
-      "summary": "\u2014 Shai Gilgeous-Alexander scored 32 points, and the Oklahoma City Thunder rallied in the fourth quarter for a 116-110 win over the Toronto Raptors on Sunday.",
-      "published": "2026-12-13T23:29:47Z",
-      "byline": null,
-      "url": "http://www.espn.com/nba/recap?gameId=401910099",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910099.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "25",
-          "abbr": "OKC",
-          "name": "Oklahoma City Thunder"
-        },
-        {
-          "espn_id": "28",
-          "abbr": "TOR",
-          "name": "Toronto Raptors"
-        }
-      ],
-      "players": [],
-      "game_ids": [
-        "nba-401910104"
-      ]
-    },
-    {
-      "id": "nba-50774536",
-      "sport": "NBA",
-      "headline": "Toronto Raptors vs. Oklahoma City Thunder: Game Highlights",
-      "summary": "Toronto Raptors vs. Oklahoma City Thunder: Game Highlights",
-      "published": "2026-12-13T23:29:14Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50774536/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/cf7a21b5-fd47-4679-8bdd-441051e30bd6/cf7a21b5-fd47-4679-8bdd-441051e30bd6.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "28",
-          "abbr": "TOR",
-          "name": "Toronto Raptors"
-        },
-        {
-          "espn_id": "25",
-          "abbr": "OKC",
-          "name": "Oklahoma City Thunder"
-        }
-      ],
-      "players": [
-        "Jared McCain",
-        "Scottie Barnes",
-        "Shai Gilgeous-Alexander"
-      ],
-      "game_ids": [
-        "nba-401910104"
-      ]
-    },
-    {
-      "id": "nba-50774188",
-      "sport": "NBA",
-      "headline": "LeBron's first hole-in-one sparks incredible reaction",
-      "summary": "LeBron's first hole-in-one sparks incredible reaction",
-      "published": "2026-12-13T22:56:29Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50774188/lebron-first-hole-one-sparks-incredible-reaction",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/dm_261213_lebron_hold_in_one/dm_261213_lebron_hold_in_one.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "20",
-          "abbr": "PHI",
-          "name": "Philadelphia 76ers"
-        }
-      ],
-      "players": [
-        "LeBron James"
-      ],
-      "game_ids": [
-        "nba-401910106"
-      ]
-    },
-    {
-      "id": "nba-50774022",
-      "sport": "NBA",
-      "headline": "Boston Celtics vs. Brooklyn Nets: Game Highlights",
-      "summary": "Boston Celtics vs. Brooklyn Nets: Game Highlights",
-      "published": "2026-12-13T22:51:11Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50774022/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/ddc96c2d-eda4-4b7a-aacb-521f6ded8f06/ddc96c2d-eda4-4b7a-aacb-521f6ded8f06.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "2",
-          "abbr": "BOS",
-          "name": "Boston Celtics"
-        }
-      ],
-      "players": [
-        "Chaney Johnson",
-        "Jayson Tatum",
-        "Julius Randle",
-        "Derrick White"
-      ],
-      "game_ids": [
-        "nba-401910107"
-      ]
-    },
-    {
-      "id": "nba-50773253",
-      "sport": "NBA",
-      "headline": "Sources: Magic's Franz Wagner out at least 7-10 days with ankle sprain",
-      "summary": "Orlando Magic star Franz Wagner will be reevaluated in 7-10 days with a left ankle sprain, sources told ESPN.",
-      "published": "2026-12-13T22:22:01Z",
-      "byline": null,
-      "url": "https://www.espn.com/nba/story/_/id/50773253/sourcesmagic-wagner-7-10-days-due-ankle-sprain",
-      "image": "https://a.espncdn.com/photo/2026/1213/r1759254_600x400_3-2.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "19",
-          "abbr": "ORL",
-          "name": "Orlando Magic"
-        }
-      ],
-      "players": [
-        "Franz Wagner"
-      ],
-      "game_ids": [
-        "nba-401910106"
-      ]
-    },
-    {
-      "id": "nba-50766986",
-      "sport": "NBA",
-      "headline": "Hawks' Jalen Johnson hurts left ankle, exits vs. Trail Blazers",
-      "summary": "The Hawks ruled Jalen Johnson out due to a left ankle injury he suffered in the first quarter against the Trail Blazers.",
-      "published": "2026-12-13T19:31:04Z",
-      "byline": null,
-      "url": "https://www.espn.com/nba/story/_/id/50766986/hawks-jalen-johnson-hurts-left-ankle-vs-blazers-ruled-out",
-      "image": "https://a.espncdn.com/photo/2026/1213/r1759310_600x400_3-2.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "1",
-          "abbr": "ATL",
-          "name": "Atlanta Hawks"
-        }
-      ],
-      "players": [
-        "Jalen Johnson"
-      ],
-      "game_ids": [
-        "nba-401910112"
-      ]
-    },
-    {
-      "id": "nba-50767516",
-      "sport": "NBA",
-      "headline": "Cavaliers shrug off boos, have 'no doubt' they will overcome slump",
-      "summary": "The Cavaliers were booed by their fans after a fourth consecutive home loss, but the team maintained it has the ability to break out of this recent rut.",
-      "published": "2026-12-13T16:59:21Z",
-      "byline": "Anthony Slater",
-      "url": "https://www.espn.com/nba/story/_/id/50767516/cavs-shrug-boos-no-doubt-overcome-slump",
-      "image": "https://a.espncdn.com/photo/2026/1213/r1759326_600x400_3-2.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "5",
-          "abbr": "CLE",
-          "name": "Cleveland Cavaliers"
-        }
-      ],
-      "players": [
-        "Donovan Mitchell",
-        "James Harden"
-      ],
-      "game_ids": []
-    },
-    {
-      "id": "nba-50767822",
-      "sport": "NBA",
-      "headline": "Mike Brown remains optimistic as Knicks' struggles against East's elite mount",
-      "summary": "The defending champion Knicks fell to 1-6 against the East's top six teams with Saturday's loss to Miami, but coach Mike Brown remains confident the team will \"figure it out.\"",
-      "published": "2026-12-13T16:54:04Z",
-      "byline": "Vincent Goodwill",
-      "url": "https://www.espn.com/nba/story/_/id/50767822/brown-optimistic-knicks-struggles-east-elite-mount",
-      "image": "https://a.espncdn.com/photo/2026/1213/r1759337_600x400_3-2.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "18",
-          "abbr": "NY",
-          "name": "New York Knicks"
-        }
-      ],
-      "players": [
-        "Jalen Brunson"
-      ],
-      "game_ids": [
-        "nba-401910111"
-      ]
-    },
-    {
-      "id": "nba-50767389",
-      "sport": "NBA",
-      "headline": "Scuffling 76ers booed after 'hard to watch' loss to Magic",
-      "summary": "The Sixers were booed for most of the night following another lifeless performance in a 118-100 loss to the Magic, their third straight defeat.",
-      "published": "2026-12-13T16:31:32Z",
-      "byline": "Kris Rhim",
-      "url": "https://www.espn.com/nba/story/_/id/50767389/scuffling-76ers-booed-hard-watch-loss-magic",
-      "image": "https://a.espncdn.com/photo/2026/1213/r1759323_600x400_3-2.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "20",
-          "abbr": "PHI",
-          "name": "Philadelphia 76ers"
-        }
-      ],
-      "players": [
-        "Tyrese Maxey",
-        "LeBron James"
-      ],
-      "game_ids": [
-        "nba-401910106"
-      ]
-    },
-    {
-      "id": "nba-50768792",
-      "sport": "NBA",
-      "headline": "Fantasy basketball adds and NBA bets: New looks for Pelicans and Nets on display",
-      "summary": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-      "published": "2026-12-13T15:54:02Z",
-      "byline": "Jim McCormick",
-      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50768792/fantasy-basketball-tips-nba-betting-picks-today",
-      "image": "https://a.espncdn.com/photo/2026/1213/r1759436_576x324_16-9.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [],
-      "players": [],
-      "game_ids": []
-    },
-    {
-      "id": "nba-50767954",
-      "sport": "NBA",
-      "headline": "McDaniels, Timberwolves take on the Jazz",
-      "summary": "Minnesota Timberwolves (19-7, fourth in the Western Conference) vs. Utah Jazz (7-19, 13th in the Western Conference)",
-      "published": "2026-12-13T07:03:36Z",
-      "byline": null,
-      "url": "http://www.espn.com/nba/preview?gameId=401910113",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910113.png?templateId=espn.applewatch.awayhome.1",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "26",
-          "abbr": "UTAH",
-          "name": "Utah Jazz"
-        },
         {
           "espn_id": "16",
           "abbr": "MIN",
           "name": "Minnesota Timberwolves"
         }
       ],
-      "players": [],
-      "game_ids": [
-        "nba-401910113"
-      ]
+      "players": [
+        "LaMelo Ball"
+      ],
+      "game_ids": []
     },
     {
-      "id": "nba-50767953",
+      "id": "nba-47987750",
       "sport": "NBA",
-      "headline": "Philadelphia takes on Orlando on 3-game losing streak",
-      "summary": "Philadelphia 76ers (18-8, first in the Eastern Conference) vs. Orlando Magic (12-11, sixth in the Eastern Conference)",
-      "published": "2026-12-13T07:03:34Z",
+      "headline": "Which NBA players have the most triple-doubles of all time?",
+      "summary": "Russell Westbrook holds the NBA record for most triple-doubles in a career. See who else joins him on the list.",
+      "published": "2026-12-15T05:04:39Z",
+      "byline": "Keith Jenkins",
+      "url": "https://www.espn.com/nba/story/_/id/47987750/which-nba-players-most-triple-doubles-all",
+      "image": "https://a.espncdn.com/photo/2026/0220/r1617781_608x342_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [
+        "Nikola Jokic",
+        "Luka Doncic",
+        "LeBron James",
+        "James Harden",
+        "Giannis Antetokounmpo",
+        "Draymond Green"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50786303",
+      "sport": "NBA",
+      "headline": "Mikal Bridges scores season-best 30 points as the Knicks beat the Rockets 113-107",
+      "summary": "\u2014 Mikal Bridges scored a season-high 30 points and the New York Knicks held on for a 113-107 win over the Houston Rockets on Monday night.",
+      "published": "2026-12-15T04:56:32Z",
       "byline": null,
-      "url": "http://www.espn.com/nba/preview?gameId=401910106",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910106.png?templateId=espn.applewatch.awayhome.1",
+      "url": "http://www.espn.com/nba/recap?gameId=401910111",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910111.png?templateId=espn.applewatch.awayhome.1",
       "premium": false,
       "source": "ESPN",
       "teams": [
         {
-          "espn_id": "19",
-          "abbr": "ORL",
-          "name": "Orlando Magic"
+          "espn_id": "10",
+          "abbr": "HOU",
+          "name": "Houston Rockets"
         },
         {
-          "espn_id": "20",
-          "abbr": "PHI",
-          "name": "Philadelphia 76ers"
+          "espn_id": "18",
+          "abbr": "NY",
+          "name": "New York Knicks"
         }
       ],
       "players": [],
-      "game_ids": [
-        "nba-401910106"
-      ]
+      "game_ids": []
     },
     {
-      "id": "nba-50767952",
+      "id": "nba-50786383",
       "sport": "NBA",
-      "headline": "Phoenix takes on Atlanta, looks to halt 3-game slide",
-      "summary": "Atlanta Hawks (15-9, fifth in the Eastern Conference) vs. Phoenix Suns (10-14, 11th in the Western Conference)",
-      "published": "2026-12-13T07:03:33Z",
+      "headline": "Booker scores 33 points as Suns snap 3-game losing streak by beating the Hawks 124-106",
+      "summary": "\u2014 Devin Booker scored 33 points, Collin Gillespie added 25 and the Phoenix Suns snapped a three-game losing streak by beating the Atlanta Hawks 124-106 on Monday night.",
+      "published": "2026-12-15T04:45:32Z",
       "byline": null,
-      "url": "http://www.espn.com/nba/preview?gameId=401910112",
+      "url": "http://www.espn.com/nba/recap?gameId=401910112",
       "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910112.png?templateId=espn.applewatch.awayhome.1",
       "premium": false,
       "source": "ESPN",
@@ -704,18 +125,156 @@
         }
       ],
       "players": [],
-      "game_ids": [
-        "nba-401910112"
-      ]
+      "game_ids": []
     },
     {
-      "id": "nba-50767951",
+      "id": "nba-50786127",
       "sport": "NBA",
-      "headline": "Golden State faces Memphis on 3-game win streak",
-      "summary": "Golden State Warriors (14-10, seventh in the Western Conference) vs. Memphis Grizzlies (17-9, fifth in the Western Conference)",
-      "published": "2026-12-13T07:03:32Z",
+      "headline": "Giannis Antetokounmpo has a triple-double in the Heat's 125-120 win over the Bulls",
+      "summary": "\u2014 Giannis Antetokounmpo posted his third triple-double with Miami as the Heat held off a late charge to beat the Chicago Bulls 125-120 on Monday night.",
+      "published": "2026-12-15T04:44:35Z",
       "byline": null,
-      "url": "http://www.espn.com/nba/preview?gameId=401910110",
+      "url": "http://www.espn.com/nba/recap?gameId=401910108",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910108.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "4",
+          "abbr": "CHI",
+          "name": "Chicago Bulls"
+        },
+        {
+          "espn_id": "14",
+          "abbr": "MIA",
+          "name": "Miami Heat"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50786278",
+      "sport": "NBA",
+      "headline": "Atlanta Hawks vs. Phoenix Suns: Game Highlights",
+      "summary": "Atlanta Hawks vs. Phoenix Suns: Game Highlights",
+      "published": "2026-12-15T04:44:25Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50786278/game-highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/4d9a7317-ba31-446a-9d9f-97e9b309fb3a/4d9a7317-ba31-446a-9d9f-97e9b309fb3a.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "21",
+          "abbr": "PHX",
+          "name": "Phoenix Suns"
+        },
+        {
+          "espn_id": "1",
+          "abbr": "ATL",
+          "name": "Atlanta Hawks"
+        }
+      ],
+      "players": [
+        "Miles Bridges",
+        "Aaron Wiggins",
+        "Devin Booker",
+        "Kingston Flemings",
+        "Dillon Brooks"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50786301",
+      "sport": "NBA",
+      "headline": "Minnesota Timberwolves vs. Utah Jazz: Game Highlights",
+      "summary": "Minnesota Timberwolves vs. Utah Jazz: Game Highlights",
+      "published": "2026-12-15T04:44:15Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50786301/game-highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/b2509001-4b3d-4891-9c84-6b692034e7c3/b2509001-4b3d-4891-9c84-6b692034e7c3.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "26",
+          "abbr": "UTAH",
+          "name": "Utah Jazz"
+        },
+        {
+          "espn_id": "16",
+          "abbr": "MIN",
+          "name": "Minnesota Timberwolves"
+        }
+      ],
+      "players": [
+        "Rudy Gobert",
+        "LaMelo Ball",
+        "Keyonte George"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50786333",
+      "sport": "NBA",
+      "headline": "LaMelo Ball scores 29 in return from ankle sprain as Timberwolves edge Jazz 119-115",
+      "summary": "\u2014 LaMelo Ball had 29 points and seven assists in his return after missing seven games with a left ankle sprain, leading the Minnesota Timberwolves to a 119-115 victory over the Utah Jazz on Monday night.",
+      "published": "2026-12-15T04:39:32Z",
+      "byline": null,
+      "url": "http://www.espn.com/nba/recap?gameId=401910113",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910113.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "26",
+          "abbr": "UTAH",
+          "name": "Utah Jazz"
+        },
+        {
+          "espn_id": "16",
+          "abbr": "MIN",
+          "name": "Minnesota Timberwolves"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50785573",
+      "sport": "NBA",
+      "headline": "Rockets coach Ime Udoka ejected after yelling at officials",
+      "summary": "Houston coach Ime Udoka was ejected Monday in the second quarter of the club's loss to the New York Knicks.",
+      "published": "2026-12-15T04:22:05Z",
+      "byline": "Michael C. Wright",
+      "url": "https://www.espn.com/nba/story/_/id/50785573/rockets-coach-ime-udoka-ejected-yelling-officials",
+      "image": "https://a.espncdn.com/photo/2026/1215/r1760183_600x400_3-2.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "10",
+          "abbr": "HOU",
+          "name": "Houston Rockets"
+        },
+        {
+          "espn_id": "18",
+          "abbr": "NY",
+          "name": "New York Knicks"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50786167",
+      "sport": "NBA",
+      "headline": "Coward scores career-high 44 as Grizzlies overcome Curry's 40 and beat Warriors 135-129",
+      "summary": "\u2014 Cedric Coward scored a career-high 44 points and the Memphis Grizzlies overcame a 40-point effort from Stephen Curry to beat the Golden State Warriors 135-129 on Monday night.",
+      "published": "2026-12-15T04:19:39Z",
+      "byline": null,
+      "url": "http://www.espn.com/nba/recap?gameId=401910110",
       "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910110.png?templateId=espn.applewatch.awayhome.1",
       "premium": false,
       "source": "ESPN",
@@ -732,18 +291,47 @@
         }
       ],
       "players": [],
-      "game_ids": [
-        "nba-401910110"
-      ]
+      "game_ids": []
     },
     {
-      "id": "nba-50767950",
+      "id": "nba-50786118",
       "sport": "NBA",
-      "headline": "Milwaukee plays Dallas on 3-game road skid",
-      "summary": "Milwaukee Bucks (5-21, 15th in the Eastern Conference) vs. Dallas Mavericks (13-10, eighth in the Western Conference)",
-      "published": "2026-12-13T07:02:38Z",
+      "headline": "New York Knicks vs. Houston Rockets: Game Highlights",
+      "summary": "New York Knicks vs. Houston Rockets: Game Highlights",
+      "published": "2026-12-15T04:17:52Z",
       "byline": null,
-      "url": "http://www.espn.com/nba/preview?gameId=401910109",
+      "url": "https://www.espn.com/video/clip/_/id/50786118/game-highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/90f0986c-0002-4ef9-a5c6-67d7df1e58d2/90f0986c-0002-4ef9-a5c6-67d7df1e58d2.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "10",
+          "abbr": "HOU",
+          "name": "Houston Rockets"
+        },
+        {
+          "espn_id": "18",
+          "abbr": "NY",
+          "name": "New York Knicks"
+        }
+      ],
+      "players": [
+        "OG Anunoby",
+        "Kevin Durant",
+        "Amen Thompson",
+        "Mikal Bridges"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50785723",
+      "sport": "NBA",
+      "headline": "Cooper Flagg has 35 points, 11 assists and 7 rebounds as the Mavericks beat the Bucks 119-104",
+      "summary": "\u2014 Cooper Flagg had 35 points, 11 assists and seven rebounds, and the Dallas Mavericks beat the Milwaukee Bucks 119-104 on Monday night.",
+      "published": "2026-12-15T04:11:32Z",
+      "byline": null,
+      "url": "http://www.espn.com/nba/recap?gameId=401910109",
       "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910109.png?templateId=espn.applewatch.awayhome.1",
       "premium": false,
       "source": "ESPN",
@@ -760,206 +348,627 @@
         }
       ],
       "players": [],
-      "game_ids": [
-        "nba-401910109"
-      ]
+      "game_ids": []
     },
     {
-      "id": "nba-50767586",
+      "id": "nba-50786076",
       "sport": "NBA",
-      "headline": "Hawks overcome a 16-point deficit to beat the Trail Blazers 121-114",
-      "summary": "\u2014 Nickeil Alexander-Walker scored 24 points, Kingston Flemings had 16 points and 17 assists and the Atlanta Hawks overcame a 16-point deficit to beat the Portland Trail Blazers 121-114 on Saturday night.",
-      "published": "2026-12-13T05:43:32Z",
+      "headline": "Miami Heat vs. Chicago Bulls: Game Highlights",
+      "summary": "Miami Heat vs. Chicago Bulls: Game Highlights",
+      "published": "2026-12-15T04:09:42Z",
       "byline": null,
-      "url": "http://www.espn.com/nba/recap?gameId=401910097",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910097.png?templateId=espn.applewatch.awayhome.1",
+      "url": "https://www.espn.com/video/clip/_/id/50786076/game-highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/1e7b121f-6ac0-4808-ab6d-b318dce71cbc/1e7b121f-6ac0-4808-ab6d-b318dce71cbc.jpg",
       "premium": false,
       "source": "ESPN",
       "teams": [
         {
-          "espn_id": "22",
-          "abbr": "POR",
-          "name": "Portland Trail Blazers"
+          "espn_id": "14",
+          "abbr": "MIA",
+          "name": "Miami Heat"
         },
         {
-          "espn_id": "1",
-          "abbr": "ATL",
-          "name": "Atlanta Hawks"
-        }
-      ],
-      "players": [],
-      "game_ids": [
-        "nba-401910112"
-      ]
-    },
-    {
-      "id": "nba-50767541",
-      "sport": "NBA",
-      "headline": "Atlanta Hawks vs. Portland Trail Blazers: Game Highlights",
-      "summary": "Atlanta Hawks vs. Portland Trail Blazers: Game Highlights",
-      "published": "2026-12-13T05:38:11Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50767541/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/74629d02-08dd-4161-87ae-98d84d69b644/74629d02-08dd-4161-87ae-98d84d69b644.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "22",
-          "abbr": "POR",
-          "name": "Portland Trail Blazers"
-        },
-        {
-          "espn_id": "1",
-          "abbr": "ATL",
-          "name": "Atlanta Hawks"
+          "espn_id": "4",
+          "abbr": "CHI",
+          "name": "Chicago Bulls"
         }
       ],
       "players": [
-        "Dyson Daniels",
-        "Nickeil Alexander-Walker",
-        "Deni Avdija"
+        "Giannis Antetokounmpo",
+        "Bam Adebayo",
+        "Norman Powell"
       ],
-      "game_ids": [
-        "nba-401910112"
-      ]
+      "game_ids": []
     },
     {
-      "id": "nba-50767393",
+      "id": "nba-50785854",
       "sport": "NBA",
-      "headline": "Murray scores 31 points and Nuggets race past Jazz after Adelman's ejection",
-      "summary": "\u2014 Jamal Murray scored 31 points to lead hot-shooting Denver to a 137-123 victory over the Utah Jazz on Saturday night after Nuggets coach David Adelman was ejected.",
-      "published": "2026-12-13T05:21:32Z",
+      "headline": "Golden State Warriors vs. Memphis Grizzlies: Game Highlights",
+      "summary": "Golden State Warriors vs. Memphis Grizzlies: Game Highlights",
+      "published": "2026-12-15T03:51:59Z",
       "byline": null,
-      "url": "http://www.espn.com/nba/recap?gameId=401910096",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910096.png?templateId=espn.applewatch.awayhome.1",
+      "url": "https://www.espn.com/video/clip/_/id/50785854/game-highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/c2afc5b8-46a8-4f15-9255-9c53335ae15a/c2afc5b8-46a8-4f15-9255-9c53335ae15a.jpg",
       "premium": false,
       "source": "ESPN",
       "teams": [
         {
-          "espn_id": "26",
-          "abbr": "UTAH",
-          "name": "Utah Jazz"
+          "espn_id": "29",
+          "abbr": "MEM",
+          "name": "Memphis Grizzlies"
         },
         {
-          "espn_id": "7",
-          "abbr": "DEN",
-          "name": "Denver Nuggets"
-        }
-      ],
-      "players": [],
-      "game_ids": [
-        "nba-401910113"
-      ]
-    },
-    {
-      "id": "nba-50767350",
-      "sport": "NBA",
-      "headline": "Denver Nuggets vs. Utah Jazz: Game Highlights",
-      "summary": "Denver Nuggets vs. Utah Jazz: Game Highlights",
-      "published": "2026-12-13T05:12:44Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50767350/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/02f37c80-cf05-410c-b084-9d3d67d95a5d/02f37c80-cf05-410c-b084-9d3d67d95a5d.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "26",
-          "abbr": "UTAH",
-          "name": "Utah Jazz"
-        },
-        {
-          "espn_id": "7",
-          "abbr": "DEN",
-          "name": "Denver Nuggets"
+          "espn_id": "9",
+          "abbr": "GS",
+          "name": "Golden State Warriors"
         }
       ],
       "players": [
-        "Jamal Murray",
-        "Cam Thomas",
-        "Jusuf Nurkic",
-        "Brice Sensabaugh",
-        "Julian Strawther"
+        "Stephen Curry",
+        "De'Anthony Melton",
+        "Cedric Coward"
       ],
-      "game_ids": [
-        "nba-401910113"
-      ]
+      "game_ids": []
     },
     {
-      "id": "nba-50767160",
+      "id": "nba-50785663",
       "sport": "NBA",
-      "headline": "Bones Hyland scores 28 points, leading the Timberwolves past the Suns 131-119",
-      "summary": "\u2014 Bones Hyland scored 28 points, Zyon Pullin added a career-high 25 and the Minnesota Timberwolves never trailed in a 131-119 victory over the Phoenix Suns on Saturday night.",
-      "published": "2026-12-13T05:05:33Z",
+      "headline": "Brooklyn Nets vs. Detroit Pistons: Game Highlights",
+      "summary": "Brooklyn Nets vs. Detroit Pistons: Game Highlights",
+      "published": "2026-12-15T03:37:44Z",
       "byline": null,
-      "url": "http://www.espn.com/nba/recap?gameId=401910095",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910095.png?templateId=espn.applewatch.awayhome.1",
+      "url": "https://www.espn.com/video/clip/_/id/50785663/game-highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/8cf5a414-6122-48e4-b581-4d03ea5e3f4e/8cf5a414-6122-48e4-b581-4d03ea5e3f4e.jpg",
       "premium": false,
       "source": "ESPN",
       "teams": [
         {
-          "espn_id": "21",
-          "abbr": "PHX",
-          "name": "Phoenix Suns"
-        },
-        {
-          "espn_id": "16",
-          "abbr": "MIN",
-          "name": "Minnesota Timberwolves"
-        }
-      ],
-      "players": [],
-      "game_ids": [
-        "nba-401910112",
-        "nba-401910113"
-      ]
-    },
-    {
-      "id": "nba-50767172",
-      "sport": "NBA",
-      "headline": "Minnesota Timberwolves vs. Phoenix Suns: Game Highlights",
-      "summary": "Minnesota Timberwolves vs. Phoenix Suns: Game Highlights",
-      "published": "2026-12-13T05:02:00Z",
-      "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50767172/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/62d7b52f8b894e188e3a920cb89be4a41/62d7b52f8b894e188e3a920cb89be4a41.jpg",
-      "premium": false,
-      "source": "ESPN",
-      "teams": [
-        {
-          "espn_id": "21",
-          "abbr": "PHX",
-          "name": "Phoenix Suns"
-        },
-        {
-          "espn_id": "16",
-          "abbr": "MIN",
-          "name": "Minnesota Timberwolves"
+          "espn_id": "8",
+          "abbr": "DET",
+          "name": "Detroit Pistons"
         }
       ],
       "players": [
-        "Bones Hyland",
-        "Ayo Dosunmu",
-        "Dillon Brooks"
+        "Duncan Robinson",
+        "Julius Randle",
+        "Noah Clowney",
+        "Daniss Jenkins"
       ],
-      "game_ids": [
-        "nba-401910112",
-        "nba-401910113"
-      ]
+      "game_ids": []
     },
     {
-      "id": "nba-50767233",
+      "id": "nba-50785638",
       "sport": "NBA",
-      "headline": "Shaq trolls Chuck over his lack of DJ Khaled lyrics knowledge",
-      "summary": "Shaq trolls Chuck over his lack of DJ Khaled lyrics knowledge",
-      "published": "2026-12-13T05:01:04Z",
+      "headline": "Milwaukee Bucks vs. Dallas Mavericks: Game Highlights",
+      "summary": "Milwaukee Bucks vs. Dallas Mavericks: Game Highlights",
+      "published": "2026-12-15T03:33:10Z",
       "byline": null,
-      "url": "https://www.espn.com/video/clip/_/id/50767233/shaq-trolls-chuck-lack-dj-khaled-lyrics-knowledge",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1212/ss_20261212_235457942_3788560/ss_20261212_235457942_3788560.jpg",
+      "url": "https://www.espn.com/video/clip/_/id/50785638/game-highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/b52dc77c-04da-47b7-98bb-0e0b77a7ec9b/b52dc77c-04da-47b7-98bb-0e0b77a7ec9b.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "6",
+          "abbr": "DAL",
+          "name": "Dallas Mavericks"
+        }
+      ],
+      "players": [
+        "Zaccharie Risacher",
+        "Ryan Rollins",
+        "Cooper Flagg"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50785481",
+      "sport": "NBA",
+      "headline": "Washington Wizards vs. Boston Celtics: Game Highlights",
+      "summary": "Washington Wizards vs. Boston Celtics: Game Highlights",
+      "published": "2026-12-15T03:11:24Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50785481/game-highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/ba56ac1f-a858-4d74-8005-cfbead710516/ba56ac1f-a858-4d74-8005-cfbead710516.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "27",
+          "abbr": "WSH",
+          "name": "Washington Wizards"
+        },
+        {
+          "espn_id": "2",
+          "abbr": "BOS",
+          "name": "Boston Celtics"
+        }
+      ],
+      "players": [
+        "Baylor Scheierman",
+        "Anthony Davis",
+        "Derrick White",
+        "Neemias Queta"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50785470",
+      "sport": "NBA",
+      "headline": "Jalen Suggs scores 26 as Magic extend 76ers' season-worst skid to 4 games with 133-101 win",
+      "summary": "\u2014 Jalen Suggs scored a season-high 26 points to go with 10 rebounds and seven assists, and the Orlando Magic extended Philadelphia's season-worst losing streak to four games, beating LeBron James and the 76ers 133-101 on Monday night to sweep a...",
+      "published": "2026-12-15T03:03:32Z",
+      "byline": null,
+      "url": "http://www.espn.com/nba/recap?gameId=401910106",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910106.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "19",
+          "abbr": "ORL",
+          "name": "Orlando Magic"
+        },
+        {
+          "espn_id": "20",
+          "abbr": "PHI",
+          "name": "Philadelphia 76ers"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50785391",
+      "sport": "NBA",
+      "headline": "Toronto Raptors vs. Charlotte Hornets: Game Highlights",
+      "summary": "Toronto Raptors vs. Charlotte Hornets: Game Highlights",
+      "published": "2026-12-15T03:00:34Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50785391/game-highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/e603249f-0e3c-4e87-b954-91d93f433476/e603249f-0e3c-4e87-b954-91d93f433476.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "28",
+          "abbr": "TOR",
+          "name": "Toronto Raptors"
+        },
+        {
+          "espn_id": "30",
+          "abbr": "CHA",
+          "name": "Charlotte Hornets"
+        }
+      ],
+      "players": [
+        "Moussa Diabate",
+        "Scottie Barnes",
+        "Brandon Miller",
+        "Grayson Allen"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50785460",
+      "sport": "NBA",
+      "headline": "Brandon Miller scores 23 as Hornets beat Raptors 110-99 for 1st win streak since October",
+      "summary": "\u2014 Brandon Miller overcame a scoreless first quarter to finish with 23 points, Coby White added 21 and the Charlotte Hornets opened a five-game homestand with a 110-99 win over the Toronto Raptors on Monday night.",
+      "published": "2026-12-15T03:00:33Z",
+      "byline": null,
+      "url": "http://www.espn.com/nba/recap?gameId=401910104",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910104.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "30",
+          "abbr": "CHA",
+          "name": "Charlotte Hornets"
+        },
+        {
+          "espn_id": "28",
+          "abbr": "TOR",
+          "name": "Toronto Raptors"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50785455",
+      "sport": "NBA",
+      "headline": "Julius Randle's turnaround jumper at the buzzer gives Nets a 108-106 win over Pistons",
+      "summary": "\u2014 Julius Randle hit a turnaround jumper as time expired to give the Brooklyn Nets a 108-106 win over the Detroit Pistons on Monday at Little Caesars Arena.",
+      "published": "2026-12-15T02:57:32Z",
+      "byline": null,
+      "url": "http://www.espn.com/nba/recap?gameId=401910105",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910105.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "8",
+          "abbr": "DET",
+          "name": "Detroit Pistons"
+        },
+        {
+          "espn_id": "17",
+          "abbr": "BKN",
+          "name": "Brooklyn Nets"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50785363",
+      "sport": "NBA",
+      "headline": "Philadelphia 76ers vs. Orlando Magic: Game Highlights",
+      "summary": "Philadelphia 76ers vs. Orlando Magic: Game Highlights",
+      "published": "2026-12-15T02:40:11Z",
+      "byline": null,
+      "url": "https://www.espn.com/video/clip/_/id/50785363/game-highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/1c090965-79df-4afe-88aa-ad49e547b9de/1c090965-79df-4afe-88aa-ad49e547b9de.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "20",
+          "abbr": "PHI",
+          "name": "Philadelphia 76ers"
+        },
+        {
+          "espn_id": "19",
+          "abbr": "ORL",
+          "name": "Orlando Magic"
+        }
+      ],
+      "players": [
+        "Goga Bitadze",
+        "Jalen Suggs",
+        "Tyrese Maxey",
+        "Anthony Black",
+        "Joel Embiid"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50783027",
+      "sport": "NBA",
+      "headline": "Sources: 76ers' Jaylen Brown targeting Thursday vs. Mavs for return",
+      "summary": "76ers forward Jaylen Brown is targeting Thursday's game against the Mavericks for his return from a left hamstring injury that has kept him out since Nov. 25.",
+      "published": "2026-12-15T02:37:51Z",
+      "byline": "Kris Rhim",
+      "url": "https://www.espn.com/nba/story/_/id/50783027/sources76ers-brown-targeting-thursday-vs-mavs-return",
+      "image": "https://a.espncdn.com/photo/2026/1126/r1751408_600x400_3-2.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "20",
+          "abbr": "PHI",
+          "name": "Philadelphia 76ers"
+        }
+      ],
+      "players": [
+        "Jaylen Brown"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50784841",
+      "sport": "NBA",
+      "headline": "Spectrum SportsNet plans to shut down, sever contract with Lakers after season",
+      "summary": "Spectrum SportsNet, the Lakers' regional sports television network provider contracted to carry the team's games through 2031-32, informed the franchise Monday it will shutter its operation after this season, a network spokesperson confirmed to ESPN.",
+      "published": "2026-12-15T02:16:09Z",
+      "byline": "Dave McMenamin",
+      "url": "https://www.espn.com/nba/story/_/id/50784841/spectrum-sportsnet-plans-sever-contract-lakers-rsn-provider-season",
+      "image": "https://a.espncdn.com/photo/2026/1215/r1760136_600x400_3-2.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "13",
+          "abbr": "LAL",
+          "name": "Los Angeles Lakers"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50783889",
+      "sport": "NBA",
+      "headline": "Sources: Duke's Cameron Indoor early favorite to host '27 NBA Cup final",
+      "summary": "Duke's Cameron Indoor Stadium sits at the top of the NBA's list of prospective venues for the 2027 NBA Cup final, sources told ESPN's Shams Charania.",
+      "published": "2026-12-15T00:12:33Z",
+      "byline": "Ben Golliver",
+      "url": "https://www.espn.com/nba/story/_/id/50783889/cameron-indoor-early-fave-host-27-nba-cup-final",
+      "image": "sportscenter://x-callback-url/showStory?uid=50744972",
       "premium": false,
       "source": "ESPN",
       "teams": [],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50784061",
+      "sport": "NBA",
+      "headline": "Hawks' Jalen Johnson out at least 2 weeks with left ankle sprain",
+      "summary": "Hawks forward Jalen Johnson will miss at least the next 10-14 days due to a left ankle sprain, the team announced on Monday.",
+      "published": "2026-12-14T23:49:08Z",
+      "byline": null,
+      "url": "https://www.espn.com/nba/story/_/id/50784061/hawks-f-johnson-lest-2-weeks-left-ankle-sprain",
+      "image": "https://a.espncdn.com/photo/2026/1213/r1759310_600x400_3-2.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "1",
+          "abbr": "ATL",
+          "name": "Atlanta Hawks"
+        }
+      ],
+      "players": [
+        "Jalen Johnson"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50028196",
+      "sport": "NBA",
+      "headline": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
+      "summary": "News, rumblings and analysis from ESPN's insiders on the latest happenings in the NBA.",
+      "published": "2026-12-14T21:03:16Z",
+      "byline": "ESPN staff",
+      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+      "image": "https://a.espncdn.com/photo/2026/1211/r1758499_608x342_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50782004",
+      "sport": "NBA",
+      "headline": "Fantasy adds, NBA bets to make for Monday: Go with Daniss Jenkins, Dillon Brooks",
+      "summary": "Andre Snellings breaks down Monday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+      "published": "2026-12-14T19:22:58Z",
+      "byline": "Andre Snellings",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50782004/fantasy-basketball-tips-nba-betting-picks-today",
+      "image": "https://a.espncdn.com/photo/2026/1214/r1759991_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [
+        "Daniss Jenkins",
+        "Danny Wolf",
+        "Dillon Brooks",
+        "Daniel Gafford"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50781460",
+      "sport": "NBA",
+      "headline": "Risers and fallers: Barnes, Williamson reaching new heights; Time to drop DeRozan",
+      "summary": "Steve Alexander looks at three players on the rise and three who are slumping and how fantasy managers should react.",
+      "published": "2026-12-14T17:48:43Z",
+      "byline": "Steve Alexander",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50781460/fantasy-basketball-risers-fallers-keep-cut-add-today",
+      "image": "https://a.espncdn.com/photo/2026/1214/r1759969_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [
+        "Paul George",
+        "Devin Vassell",
+        "Zion Williamson",
+        "Scottie Barnes",
+        "DeMar DeRozan",
+        "Ayo Dosunmu"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50771971",
+      "sport": "NBA",
+      "headline": "NBA newcomer rankings: Where LeBron, Giannis, PG-13, AD, top rookies check in",
+      "summary": "Which offseason additions are making the biggest impact? Ben Golliver breaks down his top 20 through the first two months of 2026-27.",
+      "published": "2026-12-14T15:34:47Z",
+      "byline": "Ben Golliver",
+      "url": "https://www.espn.com/nba/story/_/id/50771971/lebron-giannis-lamelo-rookies-top-newcomers",
+      "image": "https://a.espncdn.com/photo/2026/1213/r1759597_2_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "2",
+          "abbr": "BOS",
+          "name": "Boston Celtics"
+        },
+        {
+          "espn_id": "29",
+          "abbr": "MEM",
+          "name": "Memphis Grizzlies"
+        },
+        {
+          "espn_id": "1",
+          "abbr": "ATL",
+          "name": "Atlanta Hawks"
+        },
+        {
+          "espn_id": "17",
+          "abbr": "BKN",
+          "name": "Brooklyn Nets"
+        },
+        {
+          "espn_id": "30",
+          "abbr": "CHA",
+          "name": "Charlotte Hornets"
+        },
+        {
+          "espn_id": "9",
+          "abbr": "GS",
+          "name": "Golden State Warriors"
+        },
+        {
+          "espn_id": "13",
+          "abbr": "LAL",
+          "name": "Los Angeles Lakers"
+        },
+        {
+          "espn_id": "14",
+          "abbr": "MIA",
+          "name": "Miami Heat"
+        },
+        {
+          "espn_id": "15",
+          "abbr": "MIL",
+          "name": "Milwaukee Bucks"
+        },
+        {
+          "espn_id": "16",
+          "abbr": "MIN",
+          "name": "Minnesota Timberwolves"
+        },
+        {
+          "espn_id": "20",
+          "abbr": "PHI",
+          "name": "Philadelphia 76ers"
+        },
+        {
+          "espn_id": "22",
+          "abbr": "POR",
+          "name": "Portland Trail Blazers"
+        },
+        {
+          "espn_id": "23",
+          "abbr": "SAC",
+          "name": "Sacramento Kings"
+        },
+        {
+          "espn_id": "27",
+          "abbr": "WSH",
+          "name": "Washington Wizards"
+        }
+      ],
+      "players": [
+        "Jayson Tatum",
+        "Giannis Antetokounmpo",
+        "LeBron James",
+        "Damian Lillard",
+        "LaMelo Ball",
+        "Paul George",
+        "Anthony Davis",
+        "Jaylen Brown",
+        "Yaxel Lendeborg",
+        "Cameron Boozer",
+        "Walker Kessler",
+        "Julius Randle",
+        "AJ Dybantsa",
+        "Tyler Herro",
+        "Darius Acuff Jr",
+        "Jonathan Kuminga",
+        "Aaron Wiggins",
+        "Klay Thompson",
+        "Rui Hachimura",
+        "Norman Powell",
+        "Matisse Thybulle"
+      ],
+      "game_ids": [
+        "nba-401910116"
+      ]
+    },
+    {
+      "id": "nba-50776378",
+      "sport": "NBA",
+      "headline": "How an NBA Cup run turned around the Boston Celtics' season",
+      "summary": "Boston had lost six of seven games before the knockout round of the NBA Cup. Now, with a trophy in hand, they know who they want to be.",
+      "published": "2026-12-14T13:28:44Z",
+      "byline": "Jamal Collier",
+      "url": "https://www.espn.com/nba/story/_/id/50776378/how-nba-cup-run-turned-boston-celtics-season-around",
+      "image": "https://a.espncdn.com/photo/2026/1214/r1759763_608x342_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "2",
+          "abbr": "BOS",
+          "name": "Boston Celtics"
+        }
+      ],
+      "players": [
+        "Jayson Tatum"
+      ],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50778264",
+      "sport": "NBA",
+      "headline": "Former FIFA, NBA execs, Real Madrid external advisor unite to fight stadium decay in Africa",
+      "summary": "A new 29-member African Collaborations Group (ACG) advisory board is engaging African governments to ensure sporting facilities do not go to waste.",
+      "published": "2026-12-14T10:27:58Z",
+      "byline": "Leonard Solms",
+      "url": "https://www.espn.com/espn/story/_/id/50778264/former-fifa-nba-execs-real-madrid-external-advisor-unite-fight-stadium-decay-africa",
+      "image": "https://a.espncdn.com/photo/2017/0729/r237513_1296x729_16-9.jpg",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50777931",
+      "sport": "NBA",
+      "headline": "Antetokounmpo and the Heat visit conference foe Chicago",
+      "summary": "Miami Heat (16-8, third in the Eastern Conference) vs. Chicago Bulls (10-14, ninth in the Eastern Conference)",
+      "published": "2026-12-14T07:03:41Z",
+      "byline": null,
+      "url": "http://www.espn.com/nba/preview?gameId=401910108",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910108.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "4",
+          "abbr": "CHI",
+          "name": "Chicago Bulls"
+        },
+        {
+          "espn_id": "14",
+          "abbr": "MIA",
+          "name": "Miami Heat"
+        }
+      ],
+      "players": [],
+      "game_ids": []
+    },
+    {
+      "id": "nba-50777930",
+      "sport": "NBA",
+      "headline": "Williamson, Pelicans square off against the Lakers",
+      "summary": "New Orleans Pelicans (8-18, 12th in the Western Conference) vs. Los Angeles Lakers (18-6, third in the Western Conference)",
+      "published": "2026-12-14T07:03:40Z",
+      "byline": null,
+      "url": "http://www.espn.com/nba/preview?gameId=401910114",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910114.png?templateId=espn.applewatch.awayhome.1",
+      "premium": false,
+      "source": "ESPN",
+      "teams": [
+        {
+          "espn_id": "13",
+          "abbr": "LAL",
+          "name": "Los Angeles Lakers"
+        },
+        {
+          "espn_id": "3",
+          "abbr": "NO",
+          "name": "New Orleans Pelicans"
+        }
+      ],
       "players": [],
       "game_ids": []
     }

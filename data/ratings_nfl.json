@@ -2,7 +2,7 @@
   "meta": {
     "league": "NFL",
     "source": "ESPN public standings feed (unofficial)",
-    "fetched_at": "2026-12-14T05:37:48+00:00",
+    "fetched_at": "2026-12-15T05:30:39+00:00",
     "team_count": 32
   },
   "teams": {
@@ -119,6 +119,28 @@
         "lockedDivRank": 0.0
       }
     },
+    "JAX": {
+      "espn_id": "30",
+      "name": "Jacksonville Jaguars",
+      "stats": {
+        "differential": 137.0,
+        "gamesBehind": 2.0,
+        "losses": 4.0,
+        "playoffSeed": 3.0,
+        "pointDifferential": 137.0,
+        "pointsAgainst": 223.0,
+        "pointsFor": 360.0,
+        "streak": 1.0,
+        "ties": 0.0,
+        "winPercent": 0.6923077,
+        "wins": 9.0,
+        "divisionLosses": 1.0,
+        "divisionRecord": 0.0,
+        "divisionTies": 0.0,
+        "divisionWins": 3.0,
+        "lockedDivRank": 0.0
+      }
+    },
     "CIN": {
       "espn_id": "4",
       "name": "Cincinnati Bengals",
@@ -126,7 +148,7 @@
         "differential": 86.0,
         "gamesBehind": 2.0,
         "losses": 4.0,
-        "playoffSeed": 3.0,
+        "playoffSeed": 4.0,
         "pointDifferential": 86.0,
         "pointsAgainst": 271.0,
         "pointsFor": 357.0,
@@ -163,20 +185,20 @@
         "lockedDivRank": 0.0
       }
     },
-    "JAX": {
-      "espn_id": "30",
-      "name": "Jacksonville Jaguars",
+    "CLE": {
+      "espn_id": "5",
+      "name": "Cleveland Browns",
       "stats": {
-        "differential": 119.0,
-        "gamesBehind": 2.5,
-        "losses": 4.0,
-        "playoffSeed": 4.0,
-        "pointDifferential": 119.0,
-        "pointsAgainst": 214.0,
-        "pointsFor": 333.0,
-        "streak": -1.0,
+        "differential": -4.0,
+        "gamesBehind": 3.0,
+        "losses": 5.0,
+        "playoffSeed": 6.0,
+        "pointDifferential": -4.0,
+        "pointsAgainst": 259.0,
+        "pointsFor": 255.0,
+        "streak": 2.0,
         "ties": 0.0,
-        "winPercent": 0.6666667,
+        "winPercent": 0.61538464,
         "wins": 8.0,
         "divisionLosses": 1.0,
         "divisionRecord": 0.0,
@@ -189,43 +211,21 @@
       "espn_id": "23",
       "name": "Pittsburgh Steelers",
       "stats": {
-        "differential": 38.0,
-        "gamesBehind": 2.5,
-        "losses": 4.0,
-        "playoffSeed": 6.0,
-        "pointDifferential": 38.0,
-        "pointsAgainst": 216.0,
-        "pointsFor": 254.0,
-        "streak": 2.0,
+        "differential": 20.0,
+        "gamesBehind": 3.0,
+        "losses": 5.0,
+        "playoffSeed": 7.0,
+        "pointDifferential": 20.0,
+        "pointsAgainst": 243.0,
+        "pointsFor": 263.0,
+        "streak": -1.0,
         "ties": 0.0,
-        "winPercent": 0.6666667,
+        "winPercent": 0.61538464,
         "wins": 8.0,
         "divisionLosses": 2.0,
         "divisionRecord": 0.0,
         "divisionTies": 0.0,
         "divisionWins": 2.0,
-        "lockedDivRank": 0.0
-      }
-    },
-    "CLE": {
-      "espn_id": "5",
-      "name": "Cleveland Browns",
-      "stats": {
-        "differential": -4.0,
-        "gamesBehind": 3.0,
-        "losses": 5.0,
-        "playoffSeed": 7.0,
-        "pointDifferential": -4.0,
-        "pointsAgainst": 259.0,
-        "pointsFor": 255.0,
-        "streak": 2.0,
-        "ties": 0.0,
-        "winPercent": 0.61538464,
-        "wins": 8.0,
-        "divisionLosses": 1.0,
-        "divisionRecord": 0.0,
-        "divisionTies": 0.0,
-        "divisionWins": 3.0,
         "lockedDivRank": 0.0
       }
     },

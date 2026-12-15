@@ -2,168 +2,216 @@
   "meta": {
     "league": "NHL",
     "source": "Open-Meteo (free, no key)",
-    "fetched_at": "2026-12-14T05:38:45+00:00"
+    "fetched_at": "2026-12-15T05:33:06+00:00"
   },
   "games": {
-    "nhl-401892926": {
-      "game_id": "nhl-401892926",
-      "venue": "Canadian Tire Centre",
-      "city": "Ottawa",
-      "state": "ON",
+    "nhl-401892931": {
+      "game_id": "nhl-401892931",
+      "venue": "TD Garden",
+      "city": "Boston",
+      "state": "MA",
       "roof": "indoor",
       "indoor": true,
       "source": "Open-Meteo",
       "available": true,
       "affects_model": false,
-      "forecast_hour_utc": "2026-12-14T19:00",
+      "forecast_hour_utc": "2026-12-16T00:00",
       "location_match": {
-        "lat": 45.41117,
-        "lon": -75.69812,
+        "lat": 42.35843,
+        "lon": -71.05977,
         "state_match": true,
-        "matched": "Ottawa, Ontario, CA"
+        "matched": "Boston, Massachusetts, US"
       },
-      "temp_f": 43.0,
-      "feels_like_f": 39.0,
-      "wind_mph": 5.1,
-      "gust_mph": 8.3,
-      "wind_dir_deg": 62,
-      "wind_dir": "ENE",
-      "precip_prob_pct": 94,
-      "precip_in": 0.169,
+      "temp_f": 58.9,
+      "feels_like_f": 59.2,
+      "wind_mph": 5.3,
+      "gust_mph": 13.6,
+      "wind_dir_deg": 184,
+      "wind_dir": "S",
+      "precip_prob_pct": 12,
+      "precip_in": 0.0,
       "snow_in": 0.0,
-      "condition": "Rain",
+      "condition": "Overcast",
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-14T05:38:41+00:00"
+      "fetched_at": "2026-12-15T05:30:59+00:00"
     },
-    "nhl-401892927": {
-      "game_id": "nhl-401892927",
-      "venue": "Xfinity Mobile Arena",
-      "city": "Philadelphia",
+    "nhl-401892932": {
+      "game_id": "nhl-401892932",
+      "venue": "KeyBank Center",
+      "city": "Buffalo",
+      "state": "NY",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-16T00:00",
+      "location_match": {
+        "lat": 42.88645,
+        "lon": -78.87837,
+        "state_match": true,
+        "matched": "Buffalo, New York, US"
+      },
+      "temp_f": 33.8,
+      "feels_like_f": 27.1,
+      "wind_mph": 6.3,
+      "gust_mph": 12.8,
+      "wind_dir_deg": 324,
+      "wind_dir": "NW",
+      "precip_prob_pct": 5,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-15T05:31:00+00:00"
+    },
+    "nhl-401892934": {
+      "game_id": "nhl-401892934",
+      "venue": "Prudential Center",
+      "city": "Newark",
+      "state": "NJ",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-16T00:00",
+      "location_match": {
+        "lat": 40.73566,
+        "lon": -74.17237,
+        "state_match": true,
+        "matched": "Newark, New Jersey, US"
+      },
+      "temp_f": 57.7,
+      "feels_like_f": 57.4,
+      "wind_mph": 4.3,
+      "gust_mph": 4.5,
+      "wind_dir_deg": 108,
+      "wind_dir": "ESE",
+      "precip_prob_pct": 31,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-15T05:31:00+00:00"
+    },
+    "nhl-401892935": {
+      "game_id": "nhl-401892935",
+      "venue": "PPG Paints Arena",
+      "city": "Pittsburgh",
       "state": "PA",
       "roof": "indoor",
       "indoor": true,
       "source": "Open-Meteo",
       "available": true,
       "affects_model": false,
-      "forecast_hour_utc": "2026-12-15T00:00",
+      "forecast_hour_utc": "2026-12-16T00:00",
       "location_match": {
-        "lat": 39.95238,
-        "lon": -75.16362,
+        "lat": 40.44062,
+        "lon": -79.99589,
         "state_match": true,
-        "matched": "Philadelphia, Pennsylvania, US"
+        "matched": "Pittsburgh, Pennsylvania, US"
       },
-      "temp_f": 59.9,
-      "feels_like_f": 55.1,
-      "wind_mph": 17.2,
-      "gust_mph": 37.1,
-      "wind_dir_deg": 147,
-      "wind_dir": "SSE",
-      "precip_prob_pct": 95,
-      "precip_in": 0.043,
+      "temp_f": 37.1,
+      "feels_like_f": 30.4,
+      "wind_mph": 7.9,
+      "gust_mph": 15.2,
+      "wind_dir_deg": 271,
+      "wind_dir": "W",
+      "precip_prob_pct": 6,
+      "precip_in": 0.016,
       "snow_in": 0.0,
       "condition": "Drizzle",
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-14T05:38:42+00:00"
+      "fetched_at": "2026-12-15T05:31:01+00:00"
     },
-    "nhl-401892928": {
-      "game_id": "nhl-401892928",
-      "venue": "Bell Centre",
-      "city": "Montreal",
-      "state": "QC",
+    "nhl-401892936": {
+      "game_id": "nhl-401892936",
+      "venue": "Nationwide Arena",
+      "city": "Columbus",
+      "state": "OH",
       "roof": "indoor",
       "indoor": true,
       "source": "Open-Meteo",
       "available": true,
       "affects_model": false,
-      "forecast_hour_utc": "2026-12-15T00:00",
+      "forecast_hour_utc": "2026-12-16T00:00",
       "location_match": {
-        "lat": 45.50884,
-        "lon": -73.58781,
+        "lat": 39.96118,
+        "lon": -82.99879,
         "state_match": true,
-        "matched": "Montreal, Quebec, CA"
+        "matched": "Columbus, Ohio, US"
       },
-      "temp_f": 49.2,
-      "feels_like_f": 43.1,
-      "wind_mph": 12.8,
-      "gust_mph": 23.0,
-      "wind_dir_deg": 158,
-      "wind_dir": "SSE",
-      "precip_prob_pct": 100,
-      "precip_in": 0.087,
-      "snow_in": 0.0,
-      "condition": "Rain",
-      "notes": [
-        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
-      ],
-      "fetched_at": "2026-12-14T05:38:43+00:00"
-    },
-    "nhl-401892929": {
-      "game_id": "nhl-401892929",
-      "venue": "Ball Arena",
-      "city": "Denver",
-      "state": "CO",
-      "roof": "indoor",
-      "indoor": true,
-      "source": "Open-Meteo",
-      "available": true,
-      "affects_model": false,
-      "forecast_hour_utc": "2026-12-15T02:00",
-      "location_match": {
-        "lat": 39.73915,
-        "lon": -104.9847,
-        "state_match": true,
-        "matched": "Denver, Colorado, US"
-      },
-      "temp_f": 24.5,
-      "feels_like_f": 15.7,
-      "wind_mph": 5.2,
-      "gust_mph": 5.4,
-      "wind_dir_deg": 158,
-      "wind_dir": "SSE",
-      "precip_prob_pct": 0,
+      "temp_f": 31.9,
+      "feels_like_f": 23.7,
+      "wind_mph": 9.0,
+      "gust_mph": 22.4,
+      "wind_dir_deg": 323,
+      "wind_dir": "NW",
+      "precip_prob_pct": 10,
       "precip_in": 0.0,
       "snow_in": 0.0,
-      "condition": "Clear",
+      "condition": "Overcast",
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-14T05:38:44+00:00"
+      "fetched_at": "2026-12-15T05:31:03+00:00"
     },
-    "nhl-401892930": {
-      "game_id": "nhl-401892930",
-      "venue": "SAP Center at San Jose",
-      "city": "San Jose",
-      "state": "CA",
-      "roof": "indoor",
-      "indoor": true,
-      "source": "Open-Meteo",
-      "available": true,
-      "affects_model": false,
-      "forecast_hour_utc": "2026-12-15T03:00",
-      "location_match": {
-        "lat": 37.33939,
-        "lon": -121.89496,
-        "state_match": true,
-        "matched": "San Jose, California, US"
-      },
-      "temp_f": 51.6,
-      "feels_like_f": 47.7,
-      "wind_mph": 4.1,
-      "gust_mph": 4.3,
-      "wind_dir_deg": 174,
-      "wind_dir": "S",
-      "precip_prob_pct": 0,
-      "precip_in": 0.0,
-      "snow_in": 0.0,
-      "condition": "Clear",
+    "nhl-401892933": {
+      "game_id": "nhl-401892933",
+      "available": false,
+      "roof": "unknown",
       "notes": [
-        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
-      ],
-      "fetched_at": "2026-12-14T05:38:45+00:00"
+        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
+      ]
+    },
+    "nhl-401892937": {
+      "game_id": "nhl-401892937",
+      "available": false,
+      "roof": "unknown",
+      "notes": [
+        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
+      ]
+    },
+    "nhl-401892938": {
+      "game_id": "nhl-401892938",
+      "available": false,
+      "roof": "unknown",
+      "notes": [
+        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
+      ]
+    },
+    "nhl-401892939": {
+      "game_id": "nhl-401892939",
+      "available": false,
+      "roof": "unknown",
+      "notes": [
+        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
+      ]
+    },
+    "nhl-401892940": {
+      "game_id": "nhl-401892940",
+      "available": false,
+      "roof": "unknown",
+      "notes": [
+        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
+      ]
+    },
+    "nhl-401892941": {
+      "game_id": "nhl-401892941",
+      "available": false,
+      "roof": "unknown",
+      "notes": [
+        "Weather fetch failed: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
+      ]
     }
   }
 }
