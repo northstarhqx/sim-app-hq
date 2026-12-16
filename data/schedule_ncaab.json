@@ -1,159 +1,129 @@
 {
   "meta": {
     "league": "NCAAB",
-    "date_et": "20261215",
+    "date_et": "20261216",
     "source": "ESPN public scoreboard feed (unofficial)",
-    "fetched_at": "2026-12-15T05:30:38+00:00",
-    "game_count": 5
+    "fetched_at": "2026-12-16T04:36:38+00:00",
+    "game_count": 4
   },
   "games": [
     {
-      "id": "ncaab-401909570",
+      "id": "ncaab-401921725",
       "sport": "NCAAB",
-      "start_time": "2026-12-16T00:00Z",
+      "start_time": "2026-12-17T00:00Z",
       "status": "pre",
       "status_detail": "Scheduled",
       "neutral": false,
       "venue": {
-        "name": "Cameron Indoor Stadium",
-        "city": "Durham",
-        "state": "NC",
+        "name": "Watsco Center",
+        "city": "Coral Gables",
+        "state": "FL",
         "indoor": true
       },
       "teams": {
         "away": {
-          "espn_id": "2097",
-          "name": "Campbell Fighting Camels",
-          "abbr": "CAM",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2097.png",
+          "espn_id": "2016",
+          "name": "Alcorn State Braves",
+          "abbr": "ALCN",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2016.png",
+          "record": "0-11"
+        },
+        "home": {
+          "espn_id": "2390",
+          "name": "Miami Hurricanes",
+          "abbr": "MIA",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
+          "record": "9-3"
+        }
+      }
+    },
+    {
+      "id": "ncaab-401921770",
+      "sport": "NCAAB",
+      "start_time": "2026-12-17T00:00Z",
+      "status": "pre",
+      "status_detail": "Scheduled",
+      "neutral": false,
+      "venue": {
+        "name": "Hope Coliseum",
+        "city": "Morgantown",
+        "state": "WV",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "2464",
+          "name": "Northern Arizona Lumberjacks",
+          "abbr": "NAU",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2464.png",
           "record": "5-6"
         },
         "home": {
-          "espn_id": "150",
-          "name": "Duke Blue Devils",
-          "abbr": "DUKE",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
-          "record": "8-2"
+          "espn_id": "277",
+          "name": "West Virginia Mountaineers",
+          "abbr": "WVU",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
+          "record": "9-2"
         }
       }
     },
     {
-      "id": "ncaab-401920689",
+      "id": "ncaab-401906857",
       "sport": "NCAAB",
-      "start_time": "2026-12-16T00:00Z",
+      "start_time": "2026-12-17T01:00Z",
       "status": "pre",
       "status_detail": "Scheduled",
       "neutral": false,
       "venue": {
-        "name": "PeoplesBank Arena",
-        "city": "Hartford",
-        "state": "CT",
+        "name": "Food City Center",
+        "city": "Knoxville",
+        "state": "TN",
         "indoor": true
       },
       "teams": {
         "away": {
-          "espn_id": "2169",
-          "name": "Delaware State Hornets",
-          "abbr": "DSU",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2169.png",
+          "espn_id": "2413",
+          "name": "Morehead State Eagles",
+          "abbr": "MORE",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2413.png",
           "record": "5-7"
         },
         "home": {
-          "espn_id": "41",
-          "name": "UConn Huskies",
-          "abbr": "CONN",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
-          "record": "7-3"
+          "espn_id": "2633",
+          "name": "Tennessee Volunteers",
+          "abbr": "TENN",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png",
+          "record": "8-3"
         }
       }
     },
     {
-      "id": "ncaab-401920754",
+      "id": "ncaab-401906873",
       "sport": "NCAAB",
-      "start_time": "2026-12-16T00:00Z",
+      "start_time": "2026-12-17T02:00Z",
       "status": "pre",
       "status_detail": "Scheduled",
       "neutral": false,
       "venue": {
-        "name": "The Sandy and John Black Pavilion at Ole Miss",
-        "city": "Oxford",
-        "state": "MS",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "2754",
-          "name": "Youngstown State Penguins",
-          "abbr": "YSU",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2754.png",
-          "record": "6-5"
-        },
-        "home": {
-          "espn_id": "145",
-          "name": "Ole Miss Rebels",
-          "abbr": "MISS",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
-          "record": "9-1"
-        }
-      }
-    },
-    {
-      "id": "ncaab-401921137",
-      "sport": "NCAAB",
-      "start_time": "2026-12-16T00:30Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
-      "neutral": false,
-      "venue": {
-        "name": "United Supermarkets Arena",
-        "city": "Lubbock",
+        "name": "Moody Center",
+        "city": "Austin",
         "state": "TX",
         "indoor": true
       },
       "teams": {
         "away": {
-          "espn_id": "2916",
-          "name": "Incarnate Word Cardinals",
-          "abbr": "UIW",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2916.png",
-          "record": "1-10"
+          "espn_id": "235",
+          "name": "Memphis Tigers",
+          "abbr": "MEM",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
+          "record": "7-4"
         },
         "home": {
-          "espn_id": "2641",
-          "name": "Texas Tech Red Raiders",
-          "abbr": "TTU",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
-          "record": "8-2"
-        }
-      }
-    },
-    {
-      "id": "ncaab-401921744",
-      "sport": "NCAAB",
-      "start_time": "2026-12-16T02:00Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
-      "neutral": false,
-      "venue": {
-        "name": "Marriott Center",
-        "city": "Provo",
-        "state": "UT",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "2692",
-          "name": "Weber State Wildcats",
-          "abbr": "WEB",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2692.png",
-          "record": "4-7"
-        },
-        "home": {
-          "espn_id": "252",
-          "name": "BYU Cougars",
-          "abbr": "BYU",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
-          "record": "9-2"
+          "espn_id": "251",
+          "name": "Texas Longhorns",
+          "abbr": "TEX",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
+          "record": "11-0"
         }
       }
     }

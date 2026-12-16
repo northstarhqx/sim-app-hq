@@ -2,7 +2,7 @@
   "meta": {
     "league": "NCAAF",
     "source": "ESPN public standings feed (unofficial)",
-    "fetched_at": "2026-12-15T05:30:40+00:00",
+    "fetched_at": "2026-12-16T04:36:40+00:00",
     "team_count": 138
   },
   "teams": {
@@ -86,6 +86,26 @@
         "gamesPlayed": 13.0
       }
     },
+    "TLSA": {
+      "espn_id": "202",
+      "name": "Tulsa Golden Hurricane",
+      "stats": {
+        "gamesBehind": 3.0,
+        "leagueWinPercent": 0.5,
+        "playoffSeed": 7.0,
+        "pointDifferential": 138.0,
+        "pointsAgainst": 291.0,
+        "pointsFor": 429.0,
+        "streak": 1.0,
+        "wins": 8.0,
+        "divisionLosses": 0.0,
+        "divisionTies": 0.0,
+        "divisionWins": 0.0,
+        "lockedDivRank": 0.0,
+        "losses": 5.0,
+        "gamesPlayed": 13.0
+      }
+    },
     "ARMY": {
       "espn_id": "349",
       "name": "Army Black Knights",
@@ -116,26 +136,6 @@
         "pointDifferential": -19.0,
         "pointsAgainst": 274.0,
         "pointsFor": 255.0,
-        "streak": -1.0,
-        "wins": 7.0,
-        "divisionLosses": 0.0,
-        "divisionTies": 0.0,
-        "divisionWins": 0.0,
-        "lockedDivRank": 0.0,
-        "losses": 5.0,
-        "gamesPlayed": 12.0
-      }
-    },
-    "TLSA": {
-      "espn_id": "202",
-      "name": "Tulsa Golden Hurricane",
-      "stats": {
-        "gamesBehind": 3.5,
-        "leagueWinPercent": 0.5,
-        "playoffSeed": 7.0,
-        "pointDifferential": 132.0,
-        "pointsAgainst": 268.0,
-        "pointsFor": 400.0,
         "streak": -1.0,
         "wins": 7.0,
         "divisionLosses": 0.0,
@@ -1366,26 +1366,6 @@
         "gamesPlayed": 12.0
       }
     },
-    "KENN": {
-      "espn_id": "338",
-      "name": "Kennesaw State Owls",
-      "stats": {
-        "gamesBehind": 4.5,
-        "leagueWinPercent": 0.625,
-        "playoffSeed": 3.0,
-        "pointDifferential": 17.0,
-        "pointsAgainst": 305.0,
-        "pointsFor": 322.0,
-        "streak": 5.0,
-        "wins": 6.0,
-        "divisionLosses": 0.0,
-        "divisionTies": 0.0,
-        "divisionWins": 0.0,
-        "lockedDivRank": 0.0,
-        "losses": 6.0,
-        "gamesPlayed": 12.0
-      }
-    },
     "DEL": {
       "espn_id": "48",
       "name": "Delaware Blue Hens",
@@ -1404,6 +1384,26 @@
         "lockedDivRank": 0.0,
         "losses": 6.0,
         "gamesPlayed": 12.0
+      }
+    },
+    "KENN": {
+      "espn_id": "338",
+      "name": "Kennesaw State Owls",
+      "stats": {
+        "gamesBehind": 5.0,
+        "leagueWinPercent": 0.625,
+        "playoffSeed": 3.0,
+        "pointDifferential": 11.0,
+        "pointsAgainst": 334.0,
+        "pointsFor": 345.0,
+        "streak": -1.0,
+        "wins": 6.0,
+        "divisionLosses": 0.0,
+        "divisionTies": 0.0,
+        "divisionWins": 0.0,
+        "lockedDivRank": 0.0,
+        "losses": 7.0,
+        "gamesPlayed": 13.0
       }
     },
     "FIU": {

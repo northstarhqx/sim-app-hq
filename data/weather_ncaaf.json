@@ -2,48 +2,40 @@
   "meta": {
     "league": "NCAAF",
     "source": "Open-Meteo (free, no key)",
-    "fetched_at": "2026-12-15T05:34:05+00:00"
+    "fetched_at": "2026-12-16T04:39:24+00:00"
   },
   "games": {
-    "ncaaf-401874403": {
-      "game_id": "ncaaf-401874403",
-      "venue": "Cramton Bowl",
-      "city": "Montgomery",
-      "state": "AL",
+    "ncaaf-401932016": {
+      "game_id": "ncaaf-401932016",
+      "venue": "Hiram Bithorn Stadium",
+      "city": "San Juan",
+      "state": null,
       "roof": "outdoor",
       "indoor": false,
       "source": "Open-Meteo",
       "available": true,
       "affects_model": true,
-      "forecast_hour_utc": "2026-12-15T22:00",
+      "forecast_hour_utc": "2026-12-17T00:00",
       "location_match": {
-        "lat": 32.36681,
-        "lon": -86.29997,
-        "state_match": true,
-        "matched": "Montgomery, Alabama, US"
+        "lat": 18.46633,
+        "lon": -66.10572,
+        "state_match": false,
+        "matched": "San Juan, San Juan, PR"
       },
-      "temp_f": 45.0,
-      "feels_like_f": 36.3,
-      "wind_mph": 10.4,
-      "gust_mph": 19.9,
-      "wind_dir_deg": 305,
-      "wind_dir": "NW",
-      "precip_prob_pct": 0,
-      "precip_in": 0.0,
+      "temp_f": 79.9,
+      "feels_like_f": 83.6,
+      "wind_mph": 14.1,
+      "gust_mph": 20.4,
+      "wind_dir_deg": 102,
+      "wind_dir": "ESE",
+      "precip_prob_pct": 55,
+      "precip_in": 0.004,
       "snow_in": 0.0,
-      "condition": "Clear",
+      "condition": "Drizzle",
       "notes": [
-        "Mild conditions: no meaningful weather penalty expected."
+        "Breezy or gusty (14 mph, gusts 20): can hurt deep passing and kicking."
       ],
-      "fetched_at": "2026-12-15T05:33:45+00:00"
-    },
-    "ncaaf-401874404": {
-      "game_id": "ncaaf-401874404",
-      "available": false,
-      "roof": "unknown",
-      "notes": [
-        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
-      ]
+      "fetched_at": "2026-12-16T04:39:23+00:00"
     }
   }
 }
