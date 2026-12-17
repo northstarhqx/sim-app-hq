@@ -1,106 +1,16 @@
 {
   "meta": {
     "league": "NBA",
-    "date_et": "20261216",
+    "date_et": "20261217",
     "source": "ESPN public scoreboard feed (unofficial)",
-    "fetched_at": "2026-12-16T04:36:37+00:00",
-    "game_count": 13
+    "fetched_at": "2026-12-17T04:35:21+00:00",
+    "game_count": 3
   },
   "games": [
     {
-      "id": "nba-401910117",
+      "id": "nba-401910130",
       "sport": "NBA",
-      "start_time": "2026-12-17T00:00Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
-      "neutral": false,
-      "venue": {
-        "name": "TD Garden",
-        "city": "Boston",
-        "state": "MA",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "27",
-          "name": "Washington Wizards",
-          "abbr": "WSH",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
-          "record": "9-17"
-        },
-        "home": {
-          "espn_id": "2",
-          "name": "Boston Celtics",
-          "abbr": "BOS",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-          "record": "18-8"
-        }
-      }
-    },
-    {
-      "id": "nba-401910118",
-      "sport": "NBA",
-      "start_time": "2026-12-17T00:00Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
-      "neutral": false,
-      "venue": {
-        "name": "Spectrum Center",
-        "city": "Charlotte",
-        "state": "NC",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "12",
-          "name": "LA Clippers",
-          "abbr": "LAC",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-          "record": "5-19"
-        },
-        "home": {
-          "espn_id": "30",
-          "name": "Charlotte Hornets",
-          "abbr": "CHA",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-          "record": "7-17"
-        }
-      }
-    },
-    {
-      "id": "nba-401910119",
-      "sport": "NBA",
-      "start_time": "2026-12-17T00:00Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
-      "neutral": false,
-      "venue": {
-        "name": "Little Caesars Arena",
-        "city": "Detroit",
-        "state": "MI",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "21",
-          "name": "Phoenix Suns",
-          "abbr": "PHX",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-          "record": "11-14"
-        },
-        "home": {
-          "espn_id": "8",
-          "name": "Detroit Pistons",
-          "abbr": "DET",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-          "record": "15-10"
-        }
-      }
-    },
-    {
-      "id": "nba-401910120",
-      "sport": "NBA",
-      "start_time": "2026-12-17T00:00Z",
+      "start_time": "2026-12-18T00:00Z",
       "status": "pre",
       "status_detail": "Scheduled",
       "neutral": false,
@@ -112,62 +22,32 @@
       },
       "teams": {
         "away": {
-          "espn_id": "9",
-          "name": "Golden State Warriors",
-          "abbr": "GS",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-          "record": "14-11"
+          "espn_id": "22",
+          "name": "Portland Trail Blazers",
+          "abbr": "POR",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+          "record": "15-11"
         },
         "home": {
           "espn_id": "11",
           "name": "Indiana Pacers",
           "abbr": "IND",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
-          "record": "10-15"
+          "record": "11-15"
         }
       }
     },
     {
-      "id": "nba-401910121",
+      "id": "nba-401910131",
       "sport": "NBA",
-      "start_time": "2026-12-17T00:00Z",
+      "start_time": "2026-12-18T00:00Z",
       "status": "pre",
       "status_detail": "Scheduled",
       "neutral": false,
       "venue": {
-        "name": "Kia Center",
-        "city": "Orlando",
-        "state": "FL",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "5",
-          "name": "Cleveland Cavaliers",
-          "abbr": "CLE",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
-          "record": "10-16"
-        },
-        "home": {
-          "espn_id": "19",
-          "name": "Orlando Magic",
-          "abbr": "ORL",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
-          "record": "13-11"
-        }
-      }
-    },
-    {
-      "id": "nba-401910122",
-      "sport": "NBA",
-      "start_time": "2026-12-17T00:30Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
-      "neutral": false,
-      "venue": {
-        "name": "Barclays Center",
-        "city": "Brooklyn",
-        "state": "NY",
+        "name": "Xfinity Mobile Arena",
+        "city": "Philadelphia",
+        "state": "PA",
         "indoor": true
       },
       "teams": {
@@ -176,224 +56,44 @@
           "name": "Dallas Mavericks",
           "abbr": "DAL",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-          "record": "14-10"
+          "record": "15-10"
         },
         "home": {
-          "espn_id": "17",
-          "name": "Brooklyn Nets",
-          "abbr": "BKN",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-          "record": "9-16"
-        }
-      }
-    },
-    {
-      "id": "nba-401910123",
-      "sport": "NBA",
-      "start_time": "2026-12-17T00:30Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
-      "neutral": false,
-      "venue": {
-        "name": "Scotiabank Arena",
-        "city": "Toronto",
-        "state": "ON",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "24",
-          "name": "San Antonio Spurs",
-          "abbr": "SA",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-          "record": "22-5"
-        },
-        "home": {
-          "espn_id": "28",
-          "name": "Toronto Raptors",
-          "abbr": "TOR",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-          "record": "10-15"
-        }
-      }
-    },
-    {
-      "id": "nba-401910124",
-      "sport": "NBA",
-      "start_time": "2026-12-17T01:00Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
-      "neutral": false,
-      "venue": {
-        "name": "United Center",
-        "city": "Chicago",
-        "state": "IL",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "26",
-          "name": "Utah Jazz",
-          "abbr": "UTAH",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
-          "record": "7-20"
-        },
-        "home": {
-          "espn_id": "4",
-          "name": "Chicago Bulls",
-          "abbr": "CHI",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
-          "record": "10-15"
-        }
-      }
-    },
-    {
-      "id": "nba-401910125",
-      "sport": "NBA",
-      "start_time": "2026-12-17T01:00Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
-      "neutral": false,
-      "venue": {
-        "name": "FedExForum",
-        "city": "Memphis",
-        "state": "TN",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "14",
-          "name": "Miami Heat",
-          "abbr": "MIA",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-          "record": "17-8"
-        },
-        "home": {
-          "espn_id": "29",
-          "name": "Memphis Grizzlies",
-          "abbr": "MEM",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+          "espn_id": "20",
+          "name": "Philadelphia 76ers",
+          "abbr": "PHI",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
           "record": "18-9"
         }
       }
     },
     {
-      "id": "nba-401910126",
+      "id": "nba-401910132",
       "sport": "NBA",
-      "start_time": "2026-12-17T01:00Z",
+      "start_time": "2026-12-18T02:00Z",
       "status": "pre",
       "status_detail": "Scheduled",
       "neutral": false,
       "venue": {
-        "name": "Smoothie King Center",
-        "city": "New Orleans",
-        "state": "LA",
+        "name": "Ball Arena",
+        "city": "Denver",
+        "state": "CO",
         "indoor": true
       },
       "teams": {
         "away": {
-          "espn_id": "18",
-          "name": "New York Knicks",
-          "abbr": "NY",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-          "record": "14-12"
+          "espn_id": "1",
+          "name": "Atlanta Hawks",
+          "abbr": "ATL",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+          "record": "15-10"
         },
         "home": {
-          "espn_id": "3",
-          "name": "New Orleans Pelicans",
-          "abbr": "NO",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-          "record": "8-19"
-        }
-      }
-    },
-    {
-      "id": "nba-401910127",
-      "sport": "NBA",
-      "start_time": "2026-12-17T01:00Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
-      "neutral": false,
-      "venue": {
-        "name": "Paycom Center",
-        "city": "Oklahoma City",
-        "state": "OK",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "23",
-          "name": "Sacramento Kings",
-          "abbr": "SAC",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
-          "record": "3-21"
-        },
-        "home": {
-          "espn_id": "25",
-          "name": "Oklahoma City Thunder",
-          "abbr": "OKC",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-          "record": "13-12"
-        }
-      }
-    },
-    {
-      "id": "nba-401910128",
-      "sport": "NBA",
-      "start_time": "2026-12-17T01:30Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
-      "neutral": false,
-      "venue": {
-        "name": "Toyota Center (Houston)",
-        "city": "Houston",
-        "state": "TX",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "15",
-          "name": "Milwaukee Bucks",
-          "abbr": "MIL",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
-          "record": "5-22"
-        },
-        "home": {
-          "espn_id": "10",
-          "name": "Houston Rockets",
-          "abbr": "HOU",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-          "record": "19-7"
-        }
-      }
-    },
-    {
-      "id": "nba-401910129",
-      "sport": "NBA",
-      "start_time": "2026-12-17T02:30Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
-      "neutral": false,
-      "venue": {
-        "name": "Target Center",
-        "city": "Minneapolis",
-        "state": "MN",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "13",
-          "name": "Los Angeles Lakers",
-          "abbr": "LAL",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-          "record": "19-6"
-        },
-        "home": {
-          "espn_id": "16",
-          "name": "Minnesota Timberwolves",
-          "abbr": "MIN",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-          "record": "20-7"
+          "espn_id": "7",
+          "name": "Denver Nuggets",
+          "abbr": "DEN",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+          "record": "14-10"
         }
       }
     }

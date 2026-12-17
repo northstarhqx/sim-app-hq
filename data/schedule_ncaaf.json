@@ -1,41 +1,10 @@
 {
   "meta": {
     "league": "NCAAF",
-    "date_et": "20261216",
+    "date_et": "20261217",
     "source": "ESPN public scoreboard feed (unofficial)",
-    "fetched_at": "2026-12-16T04:36:38+00:00",
-    "game_count": 1
+    "fetched_at": "2026-12-17T04:35:22+00:00",
+    "game_count": 0
   },
-  "games": [
-    {
-      "id": "ncaaf-401932016",
-      "sport": "NCAAF",
-      "start_time": "2026-12-17T00:30Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
-      "neutral": true,
-      "venue": {
-        "name": "Hiram Bithorn Stadium",
-        "city": "San Juan",
-        "state": null,
-        "indoor": false
-      },
-      "teams": {
-        "away": {
-          "espn_id": "6",
-          "name": "South Alabama Jaguars",
-          "abbr": "USA",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/6.png",
-          "record": "7-5"
-        },
-        "home": {
-          "espn_id": "278",
-          "name": "Fresno State Bulldogs",
-          "abbr": "FRES",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/278.png",
-          "record": "6-6"
-        }
-      }
-    }
-  ]
+  "games": []
 }

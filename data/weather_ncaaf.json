@@ -2,40 +2,7 @@
   "meta": {
     "league": "NCAAF",
     "source": "Open-Meteo (free, no key)",
-    "fetched_at": "2026-12-16T04:39:24+00:00"
+    "fetched_at": "2026-12-17T04:36:06+00:00"
   },
-  "games": {
-    "ncaaf-401932016": {
-      "game_id": "ncaaf-401932016",
-      "venue": "Hiram Bithorn Stadium",
-      "city": "San Juan",
-      "state": null,
-      "roof": "outdoor",
-      "indoor": false,
-      "source": "Open-Meteo",
-      "available": true,
-      "affects_model": true,
-      "forecast_hour_utc": "2026-12-17T00:00",
-      "location_match": {
-        "lat": 18.46633,
-        "lon": -66.10572,
-        "state_match": false,
-        "matched": "San Juan, San Juan, PR"
-      },
-      "temp_f": 79.9,
-      "feels_like_f": 83.6,
-      "wind_mph": 14.1,
-      "gust_mph": 20.4,
-      "wind_dir_deg": 102,
-      "wind_dir": "ESE",
-      "precip_prob_pct": 55,
-      "precip_in": 0.004,
-      "snow_in": 0.0,
-      "condition": "Drizzle",
-      "notes": [
-        "Breezy or gusty (14 mph, gusts 20): can hurt deep passing and kicking."
-      ],
-      "fetched_at": "2026-12-16T04:39:23+00:00"
-    }
-  }
+  "games": {}
 }

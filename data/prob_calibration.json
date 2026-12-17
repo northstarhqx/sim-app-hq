@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-12-16T04:41:38+00:00",
+  "updated_at": "2026-12-17T04:38:17+00:00",
   "method": "walk-forward margin residuals; sigma minimising Brier on win probabilities",
   "min_sample": 150,
   "leagues": {
     "NBA": {
       "league": "NBA",
-      "n": 1937,
+      "n": 1950,
       "variant": "A",
       "sigma_current": 13.0,
       "source": "default",
-      "residual_sd": 14.3,
+      "residual_sd": 14.32,
       "margin_bias": -0.46,
       "brier_current": 0.2197,
       "sigma_fitted": 14.75,
       "brier_fitted": 0.2193,
       "delta": 0.0004,
       "significance": {
-        "n": 1937,
-        "mean_gain_per_game": 0.00036,
+        "n": 1950,
+        "mean_gain_per_game": 0.00037,
         "ci90": [
-          -0.00025,
-          0.00098
+          -0.00024,
+          0.00097
         ],
-        "p_new_better": 0.832
+        "p_new_better": 0.835
       },
       "rejected": "improvement is within noise (P(better)=0.83 < 0.9)",
       "temperature_fit": {
         "temperature": 0.95,
         "offset": -0.04,
-        "brier_holdout_before": 0.2298,
-        "brier_holdout_after": 0.2289
+        "brier_holdout_before": 0.229,
+        "brier_holdout_after": 0.2281
       }
     },
     "NFL": {
@@ -63,22 +63,22 @@
     },
     "NHL": {
       "league": "NHL",
-      "n": 2190,
+      "n": 2193,
       "variant": "A",
       "sigma_current": 2.5,
       "source": "default",
       "residual_sd": 2.61,
       "margin_bias": 0.06,
-      "brier_current": 0.2507,
+      "brier_current": 0.2508,
       "sigma_fitted": 5.0,
-      "brier_fitted": 0.2463,
+      "brier_fitted": 0.2464,
       "delta": 0.0044,
       "significance": {
-        "n": 2190,
-        "mean_gain_per_game": 0.00442,
+        "n": 2193,
+        "mean_gain_per_game": 0.00446,
         "ci90": [
-          0.00223,
-          0.00635
+          0.00226,
+          0.00641
         ],
         "p_new_better": 1.0
       },
@@ -92,39 +92,39 @@
     },
     "NCAAB": {
       "league": "NCAAB",
-      "n": 32,
+      "n": 34,
       "variant": "A",
       "sigma_current": 13.0,
       "source": "default",
-      "note": "needs 150 scored games, has 32"
+      "note": "needs 150 scored games, has 34"
     },
     "NCAAF": {
       "league": "NCAAF",
-      "n": 218,
+      "n": 219,
       "variant": "A",
       "sigma_current": 14.5,
       "source": "default",
-      "residual_sd": 15.88,
-      "margin_bias": 0.58,
-      "brier_current": 0.2108,
+      "residual_sd": 15.86,
+      "margin_bias": 0.62,
+      "brier_current": 0.2113,
       "sigma_fitted": 17.25,
-      "brier_fitted": 0.2101,
-      "delta": 0.0007,
+      "brier_fitted": 0.2105,
+      "delta": 0.0008,
       "significance": {
-        "n": 218,
-        "mean_gain_per_game": 0.0007,
+        "n": 219,
+        "mean_gain_per_game": 0.00074,
         "ci90": [
-          -0.00223,
-          0.00346
+          -0.0021,
+          0.00357
         ],
-        "p_new_better": 0.656
+        "p_new_better": 0.643
       },
-      "rejected": "improvement is within noise (P(better)=0.66 < 0.9)",
+      "rejected": "improvement is within noise (P(better)=0.64 < 0.9)",
       "temperature_fit": {
         "temperature": 0.7,
         "offset": 0.0,
-        "brier_holdout_before": 0.209,
-        "brier_holdout_after": 0.2086
+        "brier_holdout_before": 0.2119,
+        "brier_holdout_after": 0.2109
       }
     }
   }

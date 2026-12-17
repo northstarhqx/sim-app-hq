@@ -2,80 +2,192 @@
   "meta": {
     "league": "NHL",
     "source": "Open-Meteo (free, no key)",
-    "fetched_at": "2026-12-16T04:39:19+00:00"
+    "fetched_at": "2026-12-17T04:36:03+00:00"
   },
   "games": {
-    "nhl-401892942": {
-      "game_id": "nhl-401892942",
-      "available": false,
-      "roof": "unknown",
-      "notes": [
-        "Weather fetch failed: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
-      ]
-    },
-    "nhl-401892943": {
-      "game_id": "nhl-401892943",
-      "available": false,
-      "roof": "unknown",
-      "notes": [
-        "Weather fetch failed: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=20)"
-      ]
-    },
-    "nhl-401892944": {
-      "game_id": "nhl-401892944",
-      "venue": "Honda Center",
-      "city": "Anaheim",
-      "state": "CA",
+    "nhl-401892946": {
+      "game_id": "nhl-401892946",
+      "venue": "TD Garden",
+      "city": "Boston",
+      "state": "MA",
       "roof": "indoor",
       "indoor": true,
       "source": "Open-Meteo",
       "available": true,
       "affects_model": false,
-      "forecast_hour_utc": "2026-12-17T02:00",
+      "forecast_hour_utc": "2026-12-18T00:00",
       "location_match": {
-        "lat": 33.83529,
-        "lon": -117.9145,
+        "lat": 42.35843,
+        "lon": -71.05977,
         "state_match": true,
-        "matched": "Anaheim, California, US"
+        "matched": "Boston, Massachusetts, US"
       },
-      "temp_f": 66.6,
-      "feels_like_f": 61.5,
-      "wind_mph": 4.6,
-      "gust_mph": 4.5,
-      "wind_dir_deg": 116,
+      "temp_f": 33.1,
+      "feels_like_f": 27.2,
+      "wind_mph": 4.3,
+      "gust_mph": 11.2,
+      "wind_dir_deg": 196,
+      "wind_dir": "SSW",
+      "precip_prob_pct": 0,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Clear",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-17T04:35:56+00:00"
+    },
+    "nhl-401892947": {
+      "game_id": "nhl-401892947",
+      "venue": "Benchmark International Arena",
+      "city": "Tampa",
+      "state": "FL",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-18T00:00",
+      "location_match": {
+        "lat": 27.94752,
+        "lon": -82.45843,
+        "state_match": true,
+        "matched": "Tampa, Florida, US"
+      },
+      "temp_f": 51.7,
+      "feels_like_f": 48.9,
+      "wind_mph": 6.0,
+      "gust_mph": 21.3,
+      "wind_dir_deg": 11,
+      "wind_dir": "N",
+      "precip_prob_pct": 1,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-17T04:35:57+00:00"
+    },
+    "nhl-401892949": {
+      "game_id": "nhl-401892949",
+      "venue": "PPG Paints Arena",
+      "city": "Pittsburgh",
+      "state": "PA",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-18T00:00",
+      "location_match": {
+        "lat": 40.44062,
+        "lon": -79.99589,
+        "state_match": true,
+        "matched": "Pittsburgh, Pennsylvania, US"
+      },
+      "temp_f": 34.3,
+      "feels_like_f": 28.7,
+      "wind_mph": 2.7,
+      "gust_mph": 3.1,
+      "wind_dir_deg": 106,
       "wind_dir": "ESE",
-      "precip_prob_pct": 0,
+      "precip_prob_pct": 12,
       "precip_in": 0.0,
       "snow_in": 0.0,
-      "condition": "Clear",
+      "condition": "Overcast",
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-16T04:39:18+00:00"
+      "fetched_at": "2026-12-17T04:35:58+00:00"
     },
-    "nhl-401892945": {
-      "game_id": "nhl-401892945",
-      "venue": "T-Mobile Arena",
-      "city": "Las Vegas",
-      "state": "NV",
+    "nhl-401892950": {
+      "game_id": "nhl-401892950",
+      "venue": "Capital One Arena",
+      "city": "Washington",
+      "state": "DC",
       "roof": "indoor",
       "indoor": true,
       "source": "Open-Meteo",
       "available": true,
       "affects_model": false,
-      "forecast_hour_utc": "2026-12-17T03:00",
+      "forecast_hour_utc": "2026-12-18T00:00",
       "location_match": {
-        "lat": 36.17497,
-        "lon": -115.13722,
+        "lat": 38.89511,
+        "lon": -77.03637,
         "state_match": true,
-        "matched": "Las Vegas, Nevada, US"
+        "matched": "Washington D.C., District of Columbia, US"
       },
-      "temp_f": 45.2,
-      "feels_like_f": 36.3,
-      "wind_mph": 7.2,
-      "gust_mph": 8.3,
-      "wind_dir_deg": 264,
-      "wind_dir": "W",
+      "temp_f": 36.2,
+      "feels_like_f": 31.0,
+      "wind_mph": 2.9,
+      "gust_mph": 9.8,
+      "wind_dir_deg": 154,
+      "wind_dir": "SSE",
+      "precip_prob_pct": 3,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Clear",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-17T04:35:59+00:00"
+    },
+    "nhl-401892951": {
+      "game_id": "nhl-401892951",
+      "venue": "Nationwide Arena",
+      "city": "Columbus",
+      "state": "OH",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-18T00:00",
+      "location_match": {
+        "lat": 39.96118,
+        "lon": -82.99879,
+        "state_match": true,
+        "matched": "Columbus, Ohio, US"
+      },
+      "temp_f": 37.6,
+      "feels_like_f": 32.5,
+      "wind_mph": 4.6,
+      "gust_mph": 10.7,
+      "wind_dir_deg": 166,
+      "wind_dir": "SSE",
+      "precip_prob_pct": 23,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-17T04:36:00+00:00"
+    },
+    "nhl-401892948": {
+      "game_id": "nhl-401892948",
+      "venue": "Prudential Center",
+      "city": "Newark",
+      "state": "NJ",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-18T00:00",
+      "location_match": {
+        "lat": 40.73566,
+        "lon": -74.17237,
+        "state_match": true,
+        "matched": "Newark, New Jersey, US"
+      },
+      "temp_f": 34.8,
+      "feels_like_f": 29.1,
+      "wind_mph": 4.0,
+      "gust_mph": 7.4,
+      "wind_dir_deg": 214,
+      "wind_dir": "SW",
       "precip_prob_pct": 0,
       "precip_in": 0.0,
       "snow_in": 0.0,
@@ -83,7 +195,71 @@
       "notes": [
         "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
       ],
-      "fetched_at": "2026-12-16T04:39:19+00:00"
+      "fetched_at": "2026-12-17T04:36:01+00:00"
+    },
+    "nhl-401892952": {
+      "game_id": "nhl-401892952",
+      "venue": "Rogers Place",
+      "city": "Edmonton",
+      "state": "AB",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-18T01:00",
+      "location_match": {
+        "lat": 53.55014,
+        "lon": -113.46871,
+        "state_match": true,
+        "matched": "Edmonton, Alberta, CA"
+      },
+      "temp_f": 26.7,
+      "feels_like_f": 18.8,
+      "wind_mph": 5.6,
+      "gust_mph": 10.1,
+      "wind_dir_deg": 170,
+      "wind_dir": "S",
+      "precip_prob_pct": 0,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Overcast",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-17T04:36:02+00:00"
+    },
+    "nhl-401892953": {
+      "game_id": "nhl-401892953",
+      "venue": "Delta Center",
+      "city": "Salt Lake City",
+      "state": "UT",
+      "roof": "indoor",
+      "indoor": true,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": false,
+      "forecast_hour_utc": "2026-12-18T02:00",
+      "location_match": {
+        "lat": 40.76078,
+        "lon": -111.89105,
+        "state_match": true,
+        "matched": "Salt Lake City, Utah, US"
+      },
+      "temp_f": 28.7,
+      "feels_like_f": 22.4,
+      "wind_mph": 2.7,
+      "gust_mph": 4.7,
+      "wind_dir_deg": 303,
+      "wind_dir": "WNW",
+      "precip_prob_pct": 0,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Clear",
+      "notes": [
+        "Indoor or retractable-roof venue (roof assumed closed): weather does not affect play. Shown for travel context only."
+      ],
+      "fetched_at": "2026-12-17T04:36:03+00:00"
     }
   }
 }

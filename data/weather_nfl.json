@@ -2,7 +2,40 @@
   "meta": {
     "league": "NFL",
     "source": "Open-Meteo (free, no key)",
-    "fetched_at": "2026-12-16T04:39:19+00:00"
+    "fetched_at": "2026-12-17T04:36:04+00:00"
   },
-  "games": {}
+  "games": {
+    "nfl-401873124": {
+      "game_id": "nfl-401873124",
+      "venue": "SoFi Stadium",
+      "city": "Inglewood",
+      "state": "CA",
+      "roof": "outdoor",
+      "indoor": false,
+      "source": "Open-Meteo",
+      "available": true,
+      "affects_model": true,
+      "forecast_hour_utc": "2026-12-18T01:00",
+      "location_match": {
+        "lat": 33.96168,
+        "lon": -118.35313,
+        "state_match": true,
+        "matched": "Inglewood, California, US"
+      },
+      "temp_f": 64.4,
+      "feels_like_f": 61.7,
+      "wind_mph": 4.0,
+      "gust_mph": 7.4,
+      "wind_dir_deg": 241,
+      "wind_dir": "WSW",
+      "precip_prob_pct": 0,
+      "precip_in": 0.0,
+      "snow_in": 0.0,
+      "condition": "Clear",
+      "notes": [
+        "Mild conditions: no meaningful weather penalty expected."
+      ],
+      "fetched_at": "2026-12-17T04:36:03+00:00"
+    }
+  }
 }

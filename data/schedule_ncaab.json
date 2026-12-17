@@ -1,129 +1,99 @@
 {
   "meta": {
     "league": "NCAAB",
-    "date_et": "20261216",
+    "date_et": "20261217",
     "source": "ESPN public scoreboard feed (unofficial)",
-    "fetched_at": "2026-12-16T04:36:38+00:00",
-    "game_count": 4
+    "fetched_at": "2026-12-17T04:35:22+00:00",
+    "game_count": 3
   },
   "games": [
     {
-      "id": "ncaab-401921725",
+      "id": "ncaab-401920927",
       "sport": "NCAAB",
-      "start_time": "2026-12-17T00:00Z",
+      "start_time": "2026-12-18T00:00Z",
       "status": "pre",
       "status_detail": "Scheduled",
       "neutral": false,
       "venue": {
-        "name": "Watsco Center",
-        "city": "Coral Gables",
-        "state": "FL",
+        "name": "Pinnacle Bank Arena",
+        "city": "Lincoln",
+        "state": "NE",
         "indoor": true
       },
       "teams": {
         "away": {
-          "espn_id": "2016",
-          "name": "Alcorn State Braves",
-          "abbr": "ALCN",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2016.png",
-          "record": "0-11"
+          "espn_id": "116",
+          "name": "Mount St. Mary's Mountaineers",
+          "abbr": "MSM",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/116.png",
+          "record": "3-8"
         },
         "home": {
-          "espn_id": "2390",
-          "name": "Miami Hurricanes",
-          "abbr": "MIA",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
-          "record": "9-3"
+          "espn_id": "158",
+          "name": "Nebraska Cornhuskers",
+          "abbr": "NEB",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
+          "record": "10-1"
         }
       }
     },
     {
-      "id": "ncaab-401921770",
+      "id": "ncaab-401920813",
       "sport": "NCAAB",
-      "start_time": "2026-12-17T00:00Z",
+      "start_time": "2026-12-18T00:00Z",
       "status": "pre",
       "status_detail": "Scheduled",
       "neutral": false,
       "venue": {
-        "name": "Hope Coliseum",
-        "city": "Morgantown",
-        "state": "WV",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "2464",
-          "name": "Northern Arizona Lumberjacks",
-          "abbr": "NAU",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2464.png",
-          "record": "5-6"
-        },
-        "home": {
-          "espn_id": "277",
-          "name": "West Virginia Mountaineers",
-          "abbr": "WVU",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
-          "record": "9-2"
-        }
-      }
-    },
-    {
-      "id": "ncaab-401906857",
-      "sport": "NCAAB",
-      "start_time": "2026-12-17T01:00Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
-      "neutral": false,
-      "venue": {
-        "name": "Food City Center",
-        "city": "Knoxville",
-        "state": "TN",
-        "indoor": true
-      },
-      "teams": {
-        "away": {
-          "espn_id": "2413",
-          "name": "Morehead State Eagles",
-          "abbr": "MORE",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2413.png",
-          "record": "5-7"
-        },
-        "home": {
-          "espn_id": "2633",
-          "name": "Tennessee Volunteers",
-          "abbr": "TENN",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png",
-          "record": "8-3"
-        }
-      }
-    },
-    {
-      "id": "ncaab-401906873",
-      "sport": "NCAAB",
-      "start_time": "2026-12-17T02:00Z",
-      "status": "pre",
-      "status_detail": "Scheduled",
-      "neutral": false,
-      "venue": {
-        "name": "Moody Center",
-        "city": "Austin",
+        "name": "Reed Arena",
+        "city": "College Station",
         "state": "TX",
         "indoor": true
       },
       "teams": {
         "away": {
-          "espn_id": "235",
-          "name": "Memphis Tigers",
-          "abbr": "MEM",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
-          "record": "7-4"
+          "espn_id": "107",
+          "name": "Holy Cross Crusaders",
+          "abbr": "HC",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/107.png",
+          "record": "3-9"
         },
         "home": {
-          "espn_id": "251",
-          "name": "Texas Longhorns",
-          "abbr": "TEX",
-          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
-          "record": "11-0"
+          "espn_id": "245",
+          "name": "Texas A&M Aggies",
+          "abbr": "TA&M",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/245.png",
+          "record": "10-1"
+        }
+      }
+    },
+    {
+      "id": "ncaab-401909691",
+      "sport": "NCAAB",
+      "start_time": "2026-12-18T01:00Z",
+      "status": "pre",
+      "status_detail": "Scheduled",
+      "neutral": false,
+      "venue": {
+        "name": "Cameron Indoor Stadium",
+        "city": "Durham",
+        "state": "NC",
+        "indoor": true
+      },
+      "teams": {
+        "away": {
+          "espn_id": "2755",
+          "name": "Grambling Tigers",
+          "abbr": "GRAM",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2755.png",
+          "record": "6-5"
+        },
+        "home": {
+          "espn_id": "150",
+          "name": "Duke Blue Devils",
+          "abbr": "DUKE",
+          "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
+          "record": "9-2"
         }
       }
     }

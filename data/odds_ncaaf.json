@@ -1,29 +1,11 @@
 {
   "meta": {
     "league": "NCAAF",
-    "date_et": "20261216",
+    "date_et": "20261217",
     "source": "ESPN scoreboard odds feed (unofficial)",
-    "provider": "DraftKings",
-    "fetched_at": "2026-12-16T04:39:48+00:00",
-    "game_count": 1
+    "provider": null,
+    "fetched_at": "2026-12-17T04:36:26+00:00",
+    "game_count": 0
   },
-  "games": {
-    "ncaaf-401932016": {
-      "id": "ncaaf-401932016",
-      "provider": "DraftKings",
-      "details": "FRES -4",
-      "home_spread": -4.0,
-      "spread_price": -110.0,
-      "total": 55.5,
-      "total_price": -110.0,
-      "over_price": -110.0,
-      "under_price": -110.0,
-      "ml_home": -175.0,
-      "ml_away": 145.0,
-      "favourite": "home",
-      "home_abbr": "FRES",
-      "away_abbr": "USA",
-      "start_time": "2026-12-17T00:30Z"
-    }
-  }
+  "games": {}
 }
